@@ -1,0 +1,309 @@
+"""Live intel from the old Sources directory, stored in docs/data/intel.json.
+
+Each source is fetched on its own. A Cloudflare block or timeout is recorded and
+the rest of the job keeps going.
+
+python -m radar.intel
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.4; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+RESTOCK_RE = re.compile(
+    r"(Pokemon TCG: [^·]{6,90}?)\s+"
+    r"(Amazon|Target|Walmart|Best Buy|Pokemon Center|Sam's Club|Costco|GameStop)\s+·\s+"
+    r"\$([0-9]+(?:\.[0-9]{2})?)\s+·\s+"
+    r"([A-Z][a-z]{2} \d{1,2}, \d{4})"
+)
+SEALED_RE = re.compile(
+    r"elite trainer|booster box|booster display|booster bundle|ultra[- ]premium|collection box",
+    re.I)
+DISCORD_INVITES = (
+    ("pkmnalerts", "Pokémon Restocks and Alerts"),
+    ("pkmntcgdeals", "PKMNTCGDeals Discord"),
+    ("pokemonrestocks", "PokePings"),
+)
+CM_PRODUCTS = "https://downloads.s3.cardmarket.com/productCatalog/productList/products_nonsingles_6.json"
+CM_PRICES = "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_6.json"
+
+
+def _plain(text: str) -> str:
+    text = html.unescape(re.sub(r"(?is)<script.*?>.*?</script>", " ", text or ""))
+    text = re.sub(r"<[^>]+>", " ", text)
+    return " ".join(text.split())
+
+
+def _money(text: str) -> float | None:
+    hit = re.search(r"([0-9]+(?:,[0-9]{3})*(?:\.[0-9]+)?)", text or "")
+    if not hit:
+        return None
+    try:
+        return float(hit.group(1).replace(",", ""))
+    except ValueError:
+        return None
+
+
+def _iso_date(text: str) -> str:
+    hit = re.search(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", text or "")
+    if not hit:
+        return ""
+    month = MONTHS.get(hit.group(1).lower())
+    if not month:
+        return ""
+    return f"{int(hit.group(3)):04d}-{month:02d}-{int(hit.group(2)):02d}"
+
+
+def parse_restockd(html_text: str) -> list[dict]:
+    """Public Restockd Pokémon restock rows: product, store, price, date."""
+    plain = _plain(html_text)
+    out, seen = [], set()
+    for item, store, price, date_text in RESTOCK_RE.findall(plain):
+        name = " ".join(item.split())
+        if re.search(r"\bGO Plus\b", name, re.I):
+            continue
+        if "TCG" not in name and "Elite Trainer" not in name and "Booster" not in name:
+            continue
+        key = (name.lower(), store, date_text)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({
+            "item": name,
+            "store": store,
+            "price": float(price),
+            "date": _iso_date(date_text),
+            "source": "Restockd",
+        })
+    return out
+
+
+def parse_pokedata(html_text: str) -> list[dict]:
+    """Recent English sealed products and market values from PokéData's public page data."""
+    hit = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_text or "", re.S)
+    if not hit:
+        return []
+    try:
+        props = json.loads(hit.group(1)).get("props", {}).get("pageProps", {})
+    except json.JSONDecodeError:
+        return []
+    out = []
+    for row in props.get("recentEnglishProducts") or []:
+        name = str(row.get("name") or "").strip()
+        value = row.get("market_value")
+        if not name or value is None:
+            continue
+        out.append({
+            "name": name,
+            "market": round(float(value), 2),
+            "type": row.get("type") or "",
+            "released": str(row.get("release_date") or "")[:16],
+            "source": "PokéData",
+        })
+    return out
+
+
+def parse_pricecharting(html_text: str, set_name: str = "") -> list[dict]:
+    """Ungraded and PSA 10 prices from a public PriceCharting set page."""
+    out = []
+    for block in re.findall(r'<tr id="product-\d+"[\s\S]*?</tr>', html_text or ""):
+        title = re.search(r'<td class="title"[^>]*>\s*<a[^>]*>(.*?)</a>', block, re.S)
+        if not title:
+            continue
+        name = _plain(title.group(1))
+        ungraded = _money(_plain(re.search(r'used_price[\s\S]*?</td>', block).group(0))) if re.search(r'used_price[\s\S]*?</td>', block) else None
+        psa10 = _money(_plain(re.search(r'new_price[\s\S]*?</td>', block).group(0))) if re.search(r'new_price[\s\S]*?</td>', block) else None
+        if name and ungraded:
+            out.append({
+                "name": name,
+                "set": set_name,
+                "ungraded": ungraded,
+                "psa10": psa10,
+                "source": "PriceCharting",
+            })
+    out.sort(key=lambda r: r["ungraded"], reverse=True)
+    return out[:8]
+
+
+def join_cardmarket(products: list[dict], prices: list[dict], since: str = "2025-01-01") -> list[dict]:
+    """Recent sealed Pokémon products with Cardmarket euro trend prices."""
+    pmap = {p.get("idProduct"): p for p in prices}
+    out = []
+    for product in products:
+        name = str(product.get("name") or "")
+        added = str(product.get("dateAdded") or "")[:10]
+        if added and added < since:
+            continue
+        low_name = name.lower()
+        if "case" in low_name or not SEALED_RE.search(name):
+            continue
+        if "display" in low_name and "booster display" not in low_name and "booster box" not in low_name:
+            continue
+        row = pmap.get(product.get("idProduct")) or {}
+        trend = row.get("trend")
+        if not trend:
+            continue
+        out.append({
+            "name": name,
+            "trend": round(float(trend), 2),
+            "low": None if row.get("low") in (None, "") else round(float(row["low"]), 2),
+            "avg7": None if row.get("avg7") in (None, "") else round(float(row["avg7"]), 2),
+            "avg30": None if row.get("avg30") in (None, "") else round(float(row["avg30"]), 2),
+            "added": added,
+            "currency": "EUR",
+            "source": "Cardmarket",
+        })
+    out.sort(key=lambda r: r["trend"], reverse=True)
+    return out[:12]
+
+
+def parse_discord(payload: dict, code: str) -> dict:
+    guild = payload.get("guild") or {}
+    return {
+        "code": code,
+        "name": guild.get("name") or code,
+        "members": payload.get("approximate_member_count"),
+        "online": payload.get("approximate_presence_count"),
+        "source": "Discord",
+    }
+
+
+def _slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")
+
+
+def _session() -> requests.Session:
+    s = requests.Session()
+    s.headers["User-Agent"] = UA
+    s.headers["Accept-Encoding"] = "gzip, deflate"
+    return s
+
+
+def build(fetch=None, sets: list[str] | None = None) -> dict:
+    session = None if fetch else _session()
+
+    def get(url, as_json=False):
+        if fetch:
+            raw = fetch(url)
+            return raw
+        r = session.get(url, timeout=40)
+        r.raise_for_status()
+        return r.json() if as_json else r.text
+
+    errors, sources = [], []
+    restocks, pokedata, pricecharting, cardmarket, discord = [], [], [], [], []
+
+    def run(name, fn):
+        try:
+            value = fn()
+            sources.append({"name": name, "ok": True})
+            return value
+        except Exception as exc:  # noqa: BLE001 - one blocked source must not stop the rest
+            errors.append(f"{name}: {exc}")
+            sources.append({"name": name, "ok": False, "error": str(exc)})
+            return None
+
+    restocks = run("Restockd", lambda: parse_restockd(get("https://restockd.app/brands/pokemon"))) or []
+    pokedata = run("PokéData", lambda: parse_pokedata(get("https://www.pokedata.io"))) or []
+
+    set_names = sets
+    if set_names is None:
+        market_path = ROOT / "docs" / "data" / "market.json"
+        set_names = []
+        if market_path.exists():
+            try:
+                rows = json.loads(market_path.read_text()).get("rows") or []
+                set_names = list(dict.fromkeys(r.get("set") for r in rows if r.get("set")))[:4]
+            except (OSError, json.JSONDecodeError):
+                set_names = []
+        if not set_names:
+            set_names = ["Delta Reign", "Prismatic Evolutions"]
+
+    def load_pricecharting():
+        rows = []
+        for set_name in set_names:
+            url = f"https://www.pricecharting.com/console/pokemon-{_slug(set_name)}"
+            rows.extend(parse_pricecharting(get(url), set_name))
+        return rows[:16]
+
+    pricecharting = run("PriceCharting", load_pricecharting) or []
+
+    def load_cardmarket():
+        products = get(CM_PRODUCTS, as_json=True)
+        prices = get(CM_PRICES, as_json=True)
+        if isinstance(products, str):
+            products = json.loads(products)
+        if isinstance(prices, str):
+            prices = json.loads(prices)
+        return join_cardmarket(products.get("products") or [], prices.get("priceGuides") or [])
+
+    cardmarket = run("Cardmarket", load_cardmarket) or []
+
+    def load_discord():
+        rows = []
+        for code, _label in DISCORD_INVITES:
+            payload = get(f"https://discord.com/api/v10/invites/{code}?with_counts=true", as_json=True)
+            if isinstance(payload, str):
+                payload = json.loads(payload)
+            rows.append(parse_discord(payload, code))
+        return rows
+
+    discord = run("Discord", load_discord) or []
+
+    # Record directory sources that cannot be mirrored automatically from CI.
+    for name, note in (
+        ("TrackaLacker site", "Homepage is Cloudflare-blocked; public Google News hits are stored in news.json"),
+        ("130point", "Cloudflare challenge; no public RSS or JSON"),
+        ("GemRate", "Cloudflare challenge; pop-report pages are indexed via Google News when available"),
+        ("Card Ladder", "Cloudflare challenge; no public feed"),
+        ("Collectr", "Marketing site only; portfolio data needs a login"),
+        ("Alt", "JavaScript app shell; research pages need a signed-in session"),
+        ("SNKRDUNK", "Campaign page has no public price JSON"),
+        ("PokeNotify", "Public site is an app download page; live alerts stay in the app"),
+        ("Pokémon Center", "Automated fetches are blocked; restocks still arrive through the deals feed"),
+        ("Reddit JSON", "Direct Reddit JSON/RSS is blocked; Google News RSS still supplies post titles"),
+    ):
+        sources.append({"name": name, "ok": False, "note": note})
+
+    return {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "restocks": restocks,
+        "pokedata": pokedata,
+        "pricecharting": pricecharting,
+        "cardmarket": cardmarket,
+        "discord": discord,
+        "sources": sources,
+        "errors": errors,
+    }
+
+
+def write(data: dict, path: Path | None = None) -> Path:
+    path = path or (ROOT / "docs" / "data" / "intel.json")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
+    return path
+
+
+def main() -> int:
+    data = build()
+    write(data)
+    print(f"Wrote docs/data/intel.json: {len(data['restocks'])} restocks, "
+          f"{len(data['cardmarket'])} Cardmarket rows, {len(data['pricecharting'])} PriceCharting cards, "
+          f"{len(data['errors'])} source errors")
+    for err in data["errors"]:
+        print(f"intel error: {err}", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

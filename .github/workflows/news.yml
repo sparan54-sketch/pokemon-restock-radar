@@ -1,8 +1,8 @@
 name: News and deals
 
 # Checks PokéBeach, ICv2, the TCGplayer blog, Google News, X, YouTube, PokéGuardian, Serebii,
-# r/PKMNTCGDeals and r/PokeInvesting every hour,
-# updates the page's news feed and release calendar, and pings phones for new deals.
+# r/PKMNTCGDeals, r/PokeInvesting, Restockd, PokéData, PriceCharting, Cardmarket and Discord
+# every hour, updates the page's live data, and pings phones for new deals.
 on:
   schedule:
     - cron: "11 * * * *"
@@ -18,7 +18,7 @@ permissions:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "radar-news"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/news.json docs/data/calendar.json docs/data/calendar.ics
+          git add docs/data/news.json docs/data/calendar.json docs/data/calendar.ics docs/data/intel.json
           git commit -m "News feed $(date -u +%FT%H:%M)" || exit 0
           git pull --rebase
           git push

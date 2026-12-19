@@ -350,3 +350,185 @@ def test_icv2_parser_keeps_short_product_names():
     rows = calendar.parse_icv2(html)
     assert rows == [{"item": "Valentine's Box", "date": "2027-01-15", "kind": "release",
                      "region": "international", "source": "ICv2", "where": "Retail"}]
+
+
+RSS_WITH_BODY = """<?xml version="1.0"?><rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+<item>
+  <title>Mega Lucario Z ex Premium Collection Revealed!</title>
+  <link>https://pb/lucario</link>
+  <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
+  <description>&lt;p&gt;A new collection hits stores March 6 for $39.99 with eight packs.&lt;/p&gt;</description>
+  <content:encoded><![CDATA[<div>A new "Mega Lucario Z ex Premium Collection" will release on March 6th for $39.99! It will include eight booster packs.</div>]]></content:encoded>
+</item>
+</channel></rss>"""
+
+ATOM_WITH_MEDIA = """<?xml version="1.0"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:yt="http://www.youtube.com/xml/schemas/2015">
+  <entry>
+    <yt:videoId>mFYq__N1eFM</yt:videoId>
+    <title>Pokemon Card Allocations are CHANGING...AGAIN!</title>
+    <link href="https://www.youtube.com/watch?v=mFYq__N1eFM"/>
+    <published>2026-12-18T20:30:35+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://i.ytimg.com/vi/mFYq__N1eFM/hqdefault.jpg" width="480" height="360"/>
+      <media:description>Demand for Pokemon cards changed how allocations work. Flowing Fists may ship in two waves.</media:description>
+    </media:group>
+  </entry>
+</feed>
+"""
+
+PG_CARD_HTML = """
+<article class="jw-news-post">
+  <h2 class="jw-news-post__title">
+    <a href="/3495264_play-pokemon-prize-pack-series-ten-revealed">Play! Pokémon Prize Pack Series Ten Revealed</a>
+  </h2>
+  <p class="jw-news-post__meta"><span class="jw-news-date">17 Dec 2026</span></p>
+  <div class="jw-news-post__lead jw-news-post__lead--short"><p>More Mega Evolution!</p></div>
+</article>
+"""
+
+PG_ARTICLE_HTML = """
+<html><body>
+<p>Play! Pokemon Prize Pack Series Ten (10) got revealed and it features more 2026 Mega Evolution sets as expected. It will officially be available on January 1, 2027 at participating Play! Pokemon retail locations.</p>
+<p>Series 10 features cards from Phantasmal Flames to Pitch Black.</p>
+</body></html>
+"""
+
+SEREBII_TCG_HTML = """
+<div class="post">
+<h2><a href="/news/2026/16-December-2026.shtml">Wednesday: Pokémon TCG - Surging Sparks reprint</a></h2>
+<p class="info"><span class="date">16-12-2026 01:00 GMT / 20:00 EST</span> by Serebii.</p>
+<p>This update will be amended throughout the day so be sure to check back.</p>
+<div class="subcat"><h3>In The TCG Department</h3>
+<p class="title">Surging Sparks reprint</p>
+<p>Surging Sparks booster boxes are being reprinted for January retail. Stores should see extra Elite Trainer Boxes in the same wave.</p>
+</div>
+</div>
+"""
+
+
+def test_plain_text_strips_html_and_clips_summary():
+    raw = "<p>Walmart cut the <b>Destined Rivals</b> ETB to $49.97.&nbsp;That's under market.</p>"
+    text = news.plain_text(raw)
+    assert "<" not in text and "Destined Rivals" in text
+    clipped = news.clip_summary(text + " " + ("extra " * 80), 80)
+    assert len(clipped) <= 83
+    assert clipped.endswith("…") or len(clipped) <= 80
+
+
+def test_rss_and_atom_keep_readable_snippets_and_video_fields():
+    rss = news.parse_rss(RSS_WITH_BODY)
+    assert rss[0]["summary"]
+    assert "March 6" in rss[0]["summary"]
+    assert "<" not in rss[0]["summary"]
+    yt = news.parse_atom(ATOM_WITH_MEDIA)
+    assert yt[0]["video_id"] == "mFYq__N1eFM"
+    assert "hqdefault.jpg" in yt[0]["thumbnail"]
+    assert "allocations" in yt[0]["summary"].lower()
+    assert yt[0]["published"].startswith("2026-12-18")
+
+
+def test_pokeguardian_and_serebii_keep_dates_and_blurbs():
+    pg = news.parse_pokeguardian(PG_CARD_HTML)
+    assert pg[0]["title"].startswith("Play! Pokémon Prize Pack")
+    assert pg[0]["published"].startswith("2026-12-17")
+    assert "Mega Evolution" in pg[0]["summary"]
+    article = news.summary_from_html(PG_ARTICLE_HTML, "Play! Pokémon Prize Pack Series Ten Revealed")
+    assert "January 1, 2027" in article
+    sb = news.parse_serebii(SEREBII_TCG_HTML)
+    assert sb and "Surging Sparks" in sb[0]["title"]
+    assert "Elite Trainer Boxes" in sb[0]["summary"]
+    assert "amended throughout the day" not in sb[0]["summary"]
+
+
+def test_collect_stores_summaries_for_news_deals_and_investing():
+    cfg = {"news": {"feeds": [
+        {"name": "PokéBeach", "url": "https://pb", "kind": "news", "assume_pokemon": True},
+        {"name": "YouTube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=abc",
+         "format": "atom", "kind": "market", "via": "YouTube",
+         "source_badge": "YouTube · Danny Phantump", "assume_pokemon": True},
+        {"name": "PokéGuardian", "url": "https://www.pokeguardian.com", "format": "pokeguardian",
+         "kind": "news", "source_badge": "PokéGuardian", "assume_pokemon": True},
+        {"name": "Reddit", "google": "site:reddit.com/r/PokeInvesting when:7d",
+         "kind": "market", "via": "Reddit", "assume_pokemon": True, "source_badge": "r/PokeInvesting"},
+    ]}}
+
+    invest = """<?xml version="1.0"?><rss><channel>
+    <item><title>Is a 30th anniversary etb worth holding sealed? - Reddit</title>
+    <link>https://news.google.com/rss/articles/invest1</link>
+    <pubDate>Thu, 17 Dec 2026 02:26:04 GMT</pubDate>
+    <description>Collectors are asking if sealed 30th Celebration ETBs are worth holding through reprints.</description>
+    <source url="https://reddit.com">Reddit</source></item>
+    </channel></rss>"""
+
+    def fetch(url):
+        if url == "https://pb":
+            return RSS_WITH_BODY
+        if "youtube.com" in url:
+            return ATOM_WITH_MEDIA
+        if "pokeguardian.com" in url and "/3495264_" not in url:
+            return PG_CARD_HTML
+        if "/3495264_" in url:
+            return PG_ARTICLE_HTML
+        if "news.google.com" in url:
+            return invest
+        raise RuntimeError(url)
+
+    items, errors = news.collect(cfg, fetch=fetch)
+    assert errors == []
+    by_title = {i["title"]: i for i in items}
+    beach = by_title["Mega Lucario Z ex Premium Collection Revealed!"]
+    assert "March 6" in beach["summary"]
+    video = by_title["Pokemon Card Allocations are CHANGING...AGAIN!"]
+    assert video["video_id"] == "mFYq__N1eFM"
+    assert video["thumbnail"]
+    assert "allocations" in video["summary"].lower()
+    guardian = by_title["Play! Pokémon Prize Pack Series Ten Revealed"]
+    assert "January 1, 2027" in guardian["summary"]
+    investing = by_title["Is a 30th anniversary etb worth holding sealed?"]
+    assert "sealed 30th Celebration" in investing["summary"]
+
+
+def test_merge_keeps_previous_summary_when_fresh_item_has_none():
+    now = datetime(2026, 12, 19, 12, 0, tzinfo=timezone.utc)
+    previous = [{
+        "title": "Heroic Charge Tin revealed",
+        "link": "https://www.pokeguardian.com/1",
+        "source": "PokéGuardian",
+        "published": "2026-12-18T00:00+00:00",
+        "kind": "news",
+        "via": "PokéGuardian",
+        "key": news.key_of("Heroic Charge Tin revealed"),
+        "summary": "The Heroic Charge Tin includes a promo card and two booster packs.",
+        "first_seen": "2026-12-18T00:00+00:00",
+    }]
+    fresh = [{
+        "title": "Heroic Charge Tin revealed",
+        "link": "https://www.pokeguardian.com/1",
+        "source": "PokéGuardian",
+        "published": "2026-12-18T00:00+00:00",
+        "kind": "news",
+        "via": "PokéGuardian",
+        "key": news.key_of("Heroic Charge Tin revealed"),
+        "summary": "",
+    }]
+    kept, new = news.merge(previous, fresh, now)
+    assert new == []
+    assert "promo card" in kept[0]["summary"]
+
+
+def test_page_keeps_live_intel_in_app_without_source_directory():
+    html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text()
+    assert "Sources, intel" not in html
+    assert 'href="#look"' not in html
+    assert "Where to look" not in html
+    assert "Market videos" in html or "Market Videos" in html
+    assert "youtube-nocookie.com/embed" in html
+    assert "summary" in html
+    assert "data-kind=\"videos\"" in html or 'data-kind="videos"' in html
+    assert "r/PokeInvesting" in html
+    assert "r/PKMNTCGDeals" in html
+    assert "intel.json" in html
+    assert "Cardmarket" in html
+    assert "Restockd" in html
+    assert 'id="refs"' in html
