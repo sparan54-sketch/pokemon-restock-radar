@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:20+00:00",
+ "updated": "2026-12-19T14:28+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -7,7 +7,11 @@
    "kind": "release",
    "region": "international",
    "source": "JustInBasil",
-   "where": "Retail"
+   "where": "Participating Play! Pokémon stores, handed out at League events",
+   "price": "Free event prize, not sold at retail",
+   "contents": "Each pack has 6 cards, one of them holo, from an 85-card pool covering Mega Evolution through Pitch Black. Every card has the Play! Pokémon stamp. Revealed cards include Mega Darkrai ex, Mega Greninja ex, Alakazam, and tournament staples.",
+   "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/play-pokemon-169-en.png",
+   "note": "Distribution varies by store; busier Leagues get more packs."
   },
   {
    "item": "Valentine's Box",
@@ -15,7 +19,23 @@
    "kind": "release",
    "region": "international",
    "source": "ICv2",
-   "where": "Retail"
+   "where": "Stores that sell Pokémon TCG products",
+   "price": "$14.99",
+   "contents": "20 three-card Collect & Share booster packs (60 cards), 2 sheets of To/From labels, 3 sheets of decorating stickers, and an inner box that becomes a Valentine mailbox. Packaging art features Pikachu, Jigglypuff, Sylveon, and Luvdisc. The card list is not announced yet.",
+   "image": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2027/valentines-box/valentines-box-169-en.png",
+   "note": "Official US launch is January 15. An earlier January 27 listing is outdated."
+  },
+  {
+   "item": "Flowing Fists prerelease events begin",
+   "date": "2027-01-23",
+   "kind": "release",
+   "region": "international",
+   "source": "Play! Pokémon",
+   "where": "Participating Play! Pokémon stores",
+   "price": "Build & Battle Box $21.99",
+   "contents": "Prerelease events start January 23. Each Build & Battle Box has a 40-card ready-to-play deck, 4 Flowing Fists booster packs, and 1 of 4 foil promo cards. Stamped prerelease promos come from attending an event.",
+   "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png",
+   "note": "Retail launch is Saturday, February 6. The set hits Pokémon TCG Live on February 4."
   },
   {
    "item": "Pokémon Day 2027 Collection",
@@ -23,7 +43,11 @@
    "kind": "release",
    "region": "international",
    "source": "ICv2",
-   "where": "Retail"
+   "where": "Stores that sell Pokémon TCG products",
+   "price": "$14.99",
+   "contents": "1 foil Pikachu promo with a 2027 Pokémon Day stamp, 1 Pokémon coin, 3 Pokémon TCG booster packs, and a Pokémon TCG Live code card. Pack expansions can vary.",
+   "image": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2027/pokemon-day-2027-collection/pokemon-day-2027-collection-169-en.png",
+   "note": "Ships about four weeks before Pokémon Day on February 27."
   },
   {
    "item": "Flowing Fists",
@@ -31,7 +55,11 @@
    "kind": "release",
    "region": "international",
    "source": "ICv2 + JustInBasil + PokeGuardian",
-   "where": "Retail"
+   "where": "All retailers on the Saturday launch, plus Pokémon Center",
+   "price": "ETB $49.99, Booster Bundle $26.94, Booster Box $161.64, Pokémon Center ETB $59.99, Build & Battle Box $21.99, 3-pack blister $13.99, pack $4.49",
+   "contents": "Seventh Mega Evolution expansion, over 110 cards, headlined by Mega Lucario Z ex, with Mega Garchomp Z, Mega Absol Z, and Mega Glimmora. ETB: 9 packs, full-art Riolu promo, 65 sleeves, Energy, dice, coin, and collector box. Pokémon Center ETB: 11 packs and 2 Riolu promos, one stamped. Bundle: 6 packs. Display: 36 packs.",
+   "image": "https://primary.jwwb.nl/public/h/t/i/temp-zjpebgcobmaxydcmrfwb/me07-169-en-high.jpg",
+   "note": "Official retail date is Saturday, February 6. Some store listings still show Friday, February 5."
   },
   {
    "item": "Mega Rayquaza ex: Premium Tournament Collection",
@@ -39,17 +67,24 @@
    "kind": "release",
    "region": "international",
    "source": "ICv2",
-   "where": "Retail"
+   "where": "Stores that sell Pokémon TCG products",
+   "price": "$49.99",
+   "contents": "1 foil Mega Rayquaza ex promo, 3 foil Trainer promos (Zinnia's Trust, Adventure Lantern, Mega Rayquaza Cap), 2 cards that form Legendary Summit Stadium, 65 Dragon Shield sleeves, a Dragon Shield deck box, 1 plastic coin, 8 booster packs, and a Pokémon TCG Live code card.",
+   "image": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/mega-rayquaza-ex-premium-tournament-collection/mega-rayquaza-ex-premium-tournament-collection-169-en.png",
+   "note": ""
   }
  ],
  "drawings": [
   {
-   "item": "Pokemon 30th Celebration Binder Collection, Destined Rivals Elite Trainer Box, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 Full draw page: https://t.co/ivJTXIx6qI We’ll notify when entries go live. #Pokemo",
+   "item": "Pokemon 30th Celebration Binder Collection, Destined Rivals Elite Trainer Box, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live",
    "date": "2026-12-21",
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxaXRSLWxfNkUxZ3ROT3lFTVo5VWpKcktSclNacVRqa1ItTmJ6VU84aVhNSnJYcXNiUzFTb2RhUHNyaDFqMTZSS3BTV3c0blNKWGtHQ0dLLThnVnhTRXk1M1FoeWQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxaXRSLWxfNkUxZ3ROT3lFTVo5VWpKcktSclNacVRqa1ItTmJ6VU84aVhNSnJYcXNiUzFTb2RhUHNyaDFqMTZSS3BTV3c0blNKWGtHQ0dLLThnVnhTRXk1M1FoeWQ?oc=5",
+   "contents": "Pokemon 30th Celebration Binder Collection, Destined Rivals Elite Trainer Box, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live. X",
+   "price": "",
+   "image": ""
   },
   {
    "item": "WALMART LOTTERY DECEMBER 21ST",
@@ -57,33 +92,45 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5",
+   "contents": "Walmart · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 https://t.co/",
+   "item": "✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97",
    "date": "2026-12-21",
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbk1uWnhaUmFwLUhfOGJxTjk5QzBMcTJxbnU1amJjRGw1VWRQd3A1UllqVWV6NHhVWURpUk5GbGRYZ29FRmlzQ1drYklpV3FjNEwzb1JqR21wZF9mbExLdmU1LUpzUUVabFlBczI1Tm9rQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbk1uWnhaUmFwLUhfOGJxTjk5QzBMcTJxbnU1amJjRGw1VWRQd3A1UllqVWV6NHhVWURpUk5GbGRYZ29FRmlzQ1drYklpV3FjNEwzb1JqR21wZF9mbExLdmU1LUpzUUVabFlBczI1Tm9rQQ?oc=5",
+   "contents": "✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 Walmart · $39.97 · drop or drawing · at or under the store ceiling",
+   "price": "$39.97",
+   "image": ""
   }
  ],
  "past": [
   {
-   "item": "💫 New Target One Piece TCG Draws Live! Entries Accepted Until 12/19 at 11AM EST / 8AM PST! One Piece TCG Draws ST-37 The Desert Princess And The Pirates https://t.co/7Y6J1KtOch ST-38 Baroque Works https://t.co/qMAnKFqnG6 World's Greatest Card",
+   "item": "💫 New Target One Piece TCG Draws Live! Entries Accepted Until 12/19 at 11AM EST / 8AM PST! One Piece TCG Draws ST-37 The Desert Princess And The Pirates ST-38 Baroque Works World's Greatest Card",
    "date": "2026-12-18",
    "kind": "drawing",
    "where": "Target",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RGNUTUdMQ1h6V3ZibUdhRnUtYXhhdHpxSXp4WlhWaTBTLTZOeGpiblBRRDlvaXczeE45cVh6UU5hWmJzbURONzBHeEMwZnBUSVVIZ29RNEFTZEhleXdmaXg0anQxWmlodVZzRkVB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RGNUTUdMQ1h6V3ZibUdhRnUtYXhhdHpxSXp4WlhWaTBTLTZOeGpiblBRRDlvaXczeE45cVh6UU5hWmJzbURONzBHeEMwZnBUSVVIZ29RNEFTZEhleXdmaXg0anQxWmlodVZzRkVB?oc=5",
+   "contents": "💫 New Target One Piece TCG Draws Live! Entries Accepted Until 12/19 at 11AM EST / 8AM PST! One Piece TCG Draws ST-37 The Desert Princess And The Pirates ST-38 Baroque Works World's Greatest Card. Target · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "TARGET POKÉMON DRAWING ROUNDUP 🎯 Two Pokémon drawings were reported open in the Target app today. Entry is free on each product page, and selected entrants get the chance to buy. Mega Forces Tin - Zeraora ex ($24.99) https://t.co/kpZQ6plZW",
+   "item": "TARGET POKÉMON DRAWING ROUNDUP 🎯 Two Pokémon drawings were reported open in the Target app today. Entry is free on each product page, and selected entrants get the chance to buy. Mega Forces Tin - Zeraora ex ($24.99)",
    "date": "2026-12-18",
    "kind": "drawing",
    "where": "Target",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtN3p0c1pkM1hCbWZuMnBqZVU2ay1QSXpsd1Z1UE5Kdjg1Nkc3SFF1V1dwNUFsbnlsNDdTMzdNcGNKQTVpSXBhQkNpS0xfd0VSei1KckZqOGlLSXhBSVk2Rks4Y2NaOHFhbU03TU4tTkExdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtN3p0c1pkM1hCbWZuMnBqZVU2ay1QSXpsd1Z1UE5Kdjg1Nkc3SFF1V1dwNUFsbnlsNDdTMzdNcGNKQTVpSXBhQkNpS0xfd0VSei1KckZqOGlLSXhBSVk2Rks4Y2NaOHFhbU03TU4tTkExdw?oc=5",
+   "contents": "TARGET POKÉMON DRAWING ROUNDUP 🎯 Two Pokémon drawings were reported open in the Target app today. Entry is free on each product page, and selected entrants get the chance to buy. Mega Forces Tin - Zeraora ex ($24.99) Target · $24.99 · drop or drawing · at or under the store ceiling",
+   "price": "$24.99",
+   "image": ""
   },
   {
    "item": "Flowing Fists and more have loaded onto target! 🎯🚨 We now have the early links for Flowing Fists, Pokemon Day 2027 Collection, and the next Valentine's Box! It is not confirmed whether or not these will be released through raffle or a regular drop, but I would",
@@ -91,7 +138,10 @@
    "kind": "drawing",
    "where": "Target",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYVEpaOVJuYkVjazkxNUFuU3gtRldzX2RzSW9MRE04SFltNWZCUXc3VDJTM1kwbWZUSmJmMW9TLVhMd2M1aXVNX0FTOTk2Mmppek1UVG54bE52TlRxaTYyZzhubnRhUUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYVEpaOVJuYkVjazkxNUFuU3gtRldzX2RzSW9MRE04SFltNWZCUXc3VDJTM1kwbWZUSmJmMW9TLVhMd2M1aXVNX0FTOTk2Mmppek1UVG54bE52TlRxaTYyZzhubnRhUUE?oc=5",
+   "contents": "Flowing Fists and more have loaded onto target! 🎯🚨 We now have the early links for Flowing Fists, Pokemon Day 2027 Collection, and the next Valentine's Box! It is not confirmed whether or not these will be released through raffle or a regular drop, but I would. Target · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Ascended Heroes Mini Tins sold out at Costco, congrats if you were able to get through! Likely a smaller restock. We'll post any other drops, restocks or updates! 🔔",
@@ -99,7 +149,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93N0NabzJaN2tjNjhNeFpyY2ljX25RNkNvenp0eDQzTDhlakkxYXF4cjAtSndhdkd5TjV1TW9YY0ZFZnVBSUxXUXRXRFp5VHJiWEktcUh6MUpiM2ZSeG9FWC1Ta3RaQ1k?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93N0NabzJaN2tjNjhNeFpyY2ljX25RNkNvenp0eDQzTDhlakkxYXF4cjAtSndhdkd5TjV1TW9YY0ZFZnVBSUxXUXRXRFp5VHJiWEktcUh6MUpiM2ZSeG9FWC1Ta3RaQ1k?oc=5",
+   "contents": "Ascended Heroes Mini Tins sold out at Costco, congrats if you were able to get through! Likely a smaller restock. We'll post any other drops, restocks or updates! 🔔. Costco · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
    "item": "🚨WALMART POKÉMON DRAWING WINNERS ARE BEING SELECTED NOW! Order confirmations are starting to roll out for yesterday's massive Walmart Pokémon TCG drawings, including the 30th Celebration UPC, ETBs, Ascended Heroes & MORE! ✨CHE",
@@ -107,15 +160,21 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RkwtSW5PWG52ZTFLQkQ2RlhyVVRybTQwUTJibjNGcmRqbkdMWFhnVVNRZTJEUzlMd3BkNTRZVkdfX2R5WklJOG0xaGhMQkQ2ZGFmT1NhcU45M2dLdzktYkZVRHB2N2s?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RkwtSW5PWG52ZTFLQkQ2RlhyVVRybTQwUTJibjNGcmRqbkdMWFhnVVNRZTJEUzlMd3BkNTRZVkdfX2R5WklJOG0xaGhMQkQ2ZGFmT1NhcU45M2dLdzktYkZVRHB2N2s?oc=5",
+   "contents": "🚨WALMART POKÉMON DRAWING WINNERS ARE BEING SELECTED NOW! Order confirmations are starting to roll out for yesterday's massive Walmart Pokémon TCG drawings, including the 30th Celebration UPC, ETBs, Ascended Heroes & MORE! ✨CHE. Walmart · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "💫 Costco Queue Going Live for Ascended Heroes Mini Tins! Get in queue ASAP! https://t.co/SIJ7R4k6BN",
+   "item": "💫 Costco Queue Going Live for Ascended Heroes Mini Tins! Get in queue ASAP!",
    "date": "2026-12-17",
    "kind": "drawing",
    "where": "Costco",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aQmxvX0tsOG03UkpjOURVUk16TVV2N0lWbDd3ZmRtQXZQRzVpWmRERmwxUGxxSjJybkRybW1mTGZ5VkVuYzBtWkFTYjh1TFVvVUFIUlYwWEJqMU1JS0hmeWNycw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aQmxvX0tsOG03UkpjOURVUk16TVV2N0lWbDd3ZmRtQXZQRzVpWmRERmwxUGxxSjJybkRybW1mTGZ5VkVuYzBtWkFTYjh1TFVvVUFIUlYwWEJqMU1JS0hmeWNycw?oc=5",
+   "contents": "💫 Costco Queue Going Live for Ascended Heroes Mini Tins! Get in queue ASAP! Costco · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
    "item": "walmart has another big wave of drops live!",
@@ -123,7 +182,10 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5",
+   "contents": "Walmart · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Were you able to get anything from the Walmart Queue Last Night?",
@@ -131,15 +193,21 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4N1Z0Tkh6aTllRkNLNW1NUlZrcXJQT2Q0ZG1xYWZMQUtpMHdLNE9CWl9ScGNQZU45SzE1ZVdfNGp3Q21fSWhpTFdUTkZ2bXk1amljWEZELXdDZFRqYXdDWTJB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4N1Z0Tkh6aTllRkNLNW1NUlZrcXJQT2Q0ZG1xYWZMQUtpMHdLNE9CWl9ScGNQZU45SzE1ZVdfNGp3Q21fSWhpTFdUTkZ2bXk1amljWEZELXdDZFRqYXdDWTJB?oc=5",
+   "contents": "Were you able to get anything from the Walmart Queue Last Night?. Walmart · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "Delta Reign ETB Still Checking Out at Walmart - Limit 5 Per Order! 💫 ➡️ https://t.co/Hh4SXYRf1n More Walmart Drawing Results also going out! Keep an eye on your order history! ⚡️ See Order History: https://t.co/TNptpxjmLw Drawing Page: https://t.co/kCI4uj",
+   "item": "Delta Reign ETB Still Checking Out at Walmart - Limit 5 Per Order! 💫 ➡️ More Walmart Drawing Results also going out! Keep an eye on your order history! ⚡️",
    "date": "2026-12-17",
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0bDlqNTM4YmY2MWtNVFpaQ25hNVoxejlUb2FFcm55YWRuS05CN1RqdWpGODJOTkN0c0gzV0tFTUZYNTBPUmlUMFJwU0h1akF3WHNZMWxtWlZFRWJVeW9STE0xaTBSMkk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0bDlqNTM4YmY2MWtNVFpaQ25hNVoxejlUb2FFcm55YWRuS05CN1RqdWpGODJOTkN0c0gzV0tFTUZYNTBPUmlUMFJwU0h1akF3WHNZMWxtWlZFRWJVeW9STE0xaTBSMkk?oc=5",
+   "contents": "Delta Reign ETB Still Checking Out at Walmart - Limit 5 Per Order! 💫 ➡️ More Walmart Drawing Results also going out! Keep an eye on your order history! ⚡️ : Walmart · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Costco Queue is now live! Did any of you get lucky this time with a good queue spot",
@@ -147,23 +215,32 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04TEZINGZtNnJwRC1KcFk1dEhoQ0RDRlRlaTlEU0NsUnptRkxRSTdPWUkwc2l3S2QxV2YtWll5cFhxbW5fdld1MkpPRnp0X0JfbHpOamtqeFQ4SzBVRm9uRC1ydFd4dHM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04TEZINGZtNnJwRC1KcFk1dEhoQ0RDRlRlaTlEU0NsUnptRkxRSTdPWUkwc2l3S2QxV2YtWll5cFhxbW5fdld1MkpPRnp0X0JfbHpOamtqeFQ4SzBVRm9uRC1ydFd4dHM?oc=5",
+   "contents": "Costco Queue is now live! Did any of you get lucky this time with a good queue spot. Costco · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "Costco Queue for Ascended Heroes Mini Tins https://t.co/Wknh8D903m",
+   "item": "Costco Queue for Ascended Heroes Mini Tins",
    "date": "2026-12-17",
    "kind": "drawing",
    "where": "Costco",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MWTlGektIZDkxeURnQktNTDVRc3pSMEhlNlhObG04bTRkd1dUN1d4X2x4Vlh4NnBxcGFTbnhYYXVyRFRYLVBUd0ZpT1RHdUdyNFVYcVJVTHlSZlVyYUhfMkp3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MWTlGektIZDkxeURnQktNTDVRc3pSMEhlNlhObG04bTRkd1dUN1d4X2x4Vlh4NnBxcGFTbnhYYXVyRFRYLVBUd0ZpT1RHdUdyNFVYcVJVTHlSZlVyYUhfMkp3?oc=5",
+   "contents": "Costco Queue for Ascended Heroes Mini Tins Costco · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
-   "item": "Check your Walmart Account and Email for Lottery Results! Order History: https://t.co/SUrbOlJwRs Lottery Page: https://t.co/pvsbSbKGCM",
+   "item": "Check your Walmart Account and Email for Lottery Results! Order History: Lottery Page",
    "date": "2026-12-17",
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CZ1pCcXJEbUJHWFE0MDhiQlBSUk1YYW5PMGpkUTdNSHpRTGg5aDM0MTBrTVM1a2VaMzdTUGFKcHc2eEstZkRCTkhkNVlDN1hPZjdPcUZxTl82dDFUdlNtRDVB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CZ1pCcXJEbUJHWFE0MDhiQlBSUk1YYW5PMGpkUTdNSHpRTGg5aDM0MTBrTVM1a2VaMzdTUGFKcHc2eEstZkRCTkhkNVlDN1hPZjdPcUZxTl82dDFUdlNtRDVB?oc=5",
+   "contents": "Check your Walmart Account and Email for Lottery Results! Order History: Lottery Page: Walmart · drop or drawing",
+   "price": "",
+   "image": ""
   },
   {
    "item": "COSTCO ASCENDED TINS BUNDLE LIVE",
@@ -171,7 +248,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY3TURqU2c2R01ramh1aC1nSEE5RUItMXRoQjdhQTFENnRIMVliTTJCQ1Ria3Y4Q0RnRHl0SkpJVXBOSmZUVk5RM1R3a0RnaWRmc3BfWFU1T2VHUUJ1RGM4QmRxcS1pQ0ZuQUdfc2NBVjhORG5FMmhnajRIVWlILUV0Tl9EamVSWGJZbzlWZ1FsZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY3TURqU2c2R01ramh1aC1nSEE5RUItMXRoQjdhQTFENnRIMVliTTJCQ1Ria3Y4Q0RnRHl0SkpJVXBOSmZUVk5RM1R3a0RnaWRmc3BfWFU1T2VHUUJ1RGM4QmRxcS1pQ0ZuQUdfc2NBVjhORG5FMmhnajRIVWlILUV0Tl9EamVSWGJZbzlWZ1FsZw?oc=5",
+   "contents": "Costco · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "COSTCO ASCENDED IS LIVE",
@@ -179,7 +259,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0pDNl9XdGJLd3hyaDVoaVVrbkRBQ0xIZjZaNzFONFpEZ3prVXZhazdEUXZxRFFmbVJRVVh1VUtuOGs2aDlKaWxhYUZzNlZwUjlTODg4UmhvZjF0eFVFb0FtdWp1NERaLWhvM3pvbzFMWkpqYnZZdlRidWwwdEhkc0dqTmYyZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0pDNl9XdGJLd3hyaDVoaVVrbkRBQ0xIZjZaNzFONFpEZ3prVXZhazdEUXZxRFFmbVJRVVh1VUtuOGs2aDlKaWxhYUZzNlZwUjlTODg4UmhvZjF0eFVFb0FtdWp1NERaLWhvM3pvbzFMWkpqYnZZdlRidWwwdEhkc0dqTmYyZw?oc=5",
+   "contents": "Costco · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Ascended Heroes 5 Mini Tins + 5 Promo Cards (2-Pack) Queue going UP at Costco🚨 Price will be $86.99 for the bundle (MSRP value is $99.90, Market value is $161.22)! -Includes: (2) 5 Mini Tin boxes = 10 Mini Tins, 20 Ascended Heroes booster packs, 10 pr",
@@ -187,7 +270,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42Z0l2OEZ4M0p0NkVQY1BWRms0Z2V6YlJCNWFDVENURE83MVc1LVNXZWloOXI4N1FOV1N5dGprNDlfNG5jZ3kxUXd2TFdORHE1dUowa01RMWdId2xnZGxDazFVN01MVnUxOTJscGZxQ0U3QQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42Z0l2OEZ4M0p0NkVQY1BWRms0Z2V6YlJCNWFDVENURE83MVc1LVNXZWloOXI4N1FOV1N5dGprNDlfNG5jZ3kxUXd2TFdORHE1dUowa01RMWdId2xnZGxDazFVN01MVnUxOTJscGZxQ0U3QQ?oc=5",
+   "contents": "Ascended Heroes 5 Mini Tins + 5 Promo Cards (2-Pack) Queue going UP at Costco🚨 Price will be $86.99 for the bundle (MSRP value is $99.90, Market value is $161.22)! -Includes: (2) 5 Mini Tin boxes = 10 Mini Tins, 20 Ascended Heroes booster packs, 10 pr. Costco · $161.22 · drop or drawing · above the store ceiling",
+   "price": "$161.22",
+   "image": ""
   },
   {
    "item": "@tinykorok The random queue placement can be tough sometimes unfortunately!",
@@ -195,7 +281,10 @@
    "kind": "drawing",
    "where": "Multiple / TBD",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeFB0U1Rzd3c0X3FKQU9mTWJMQjF6cWpwRmRnNVlGSFYyLXc1a0pvMThZUHpmd3dnUFZLQllCVTFwbU9lUjg3WmJsZVEzM3lwNE5pT2Y4UEVSd1JsRGtqcWhMQkRzRWs?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeFB0U1Rzd3c0X3FKQU9mTWJMQjF6cWpwRmRnNVlGSFYyLXc1a0pvMThZUHpmd3dnUFZLQllCVTFwbU9lUjg3WmJsZVEzM3lwNE5pT2Y4UEVSd1JsRGtqcWhMQkRzRWs?oc=5",
+   "contents": "drop or drawing · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "“Flowing Fists” Preorders Now Live on Pokemon Center!",
@@ -203,7 +292,10 @@
    "kind": "drawing",
    "where": "Pokémon Center",
    "source": "PokéBeach",
-   "url": "https://www.pokebeach.com/forums/threads/%E2%80%9Cflowing-fists%E2%80%9D-preorders-now-live-on-pokemon-center.157198/"
+   "url": "https://www.pokebeach.com/forums/threads/%E2%80%9Cflowing-fists%E2%80%9D-preorders-now-live-on-pokemon-center.157198/",
+   "contents": "Preorders for select Flowing Fists products are now available on the Pokemon Center. Do not click these links until you've passed the queue: Pokemon Center Elite Trainer Box (limit 2) Booster Bundle (limit 3) Booster Box (limit 1) The set officially releases on February 6th. Thus, preorders opened 54 days early. For Delta Reign and Pitch Black",
+   "price": "",
+   "image": "https://www.pokebeach.com/news/2026/11/Flowing-Fists-Pokemon-Center-Elite-Trainer-Box-copy.jpg"
   },
   {
    "item": "WALMART LOTTERY LIVE NEEDOH AND POKEMON",
@@ -211,7 +303,10 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hwN1BYVFBxZHBMNWZSQXl2MWtKSlJzblRHZnFLVHZfR2wwclhuZVRxUUJ3aEV4MGtkMEFUSDNYeFhEQUhPbENmZTZ0aWFSNFZpRkJMNWFOTE91VFVBaDNPUU1EaUxrTUdVLVhhUlhSck5fc1psQW4xOWVKV29FOV9pZ0lqcVdYYjVJVjVBd2RPLWc5amxEZExlSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hwN1BYVFBxZHBMNWZSQXl2MWtKSlJzblRHZnFLVHZfR2wwclhuZVRxUUJ3aEV4MGtkMEFUSDNYeFhEQUhPbENmZTZ0aWFSNFZpRkJMNWFOTE91VFVBaDNPUU1EaUxrTUdVLVhhUlhSck5fc1psQW4xOWVKV29FOV9pZ0lqcVdYYjVJVjVBd2RPLWc5amxEZExlSQ?oc=5",
+   "contents": "Walmart · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Samsclub 30th lottery live",
@@ -219,7 +314,10 @@
    "kind": "drawing",
    "where": "Sam's Club",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0dmSklmdEtCdUVUSGJ0Y1JTenl4QlZqVWdmMmNSNFBoUVV4QjI2NGFvNlRZelE3U01UVFZxTGdqMFBaLS1Qd0ZhZHQxeEk3V3VXanB5cGZQWlFqWk9tbmN3ZDN2OGVhelZCNlltYVBSWjFXZHhaSzRJeTNSLU5BcmdDLUJsbHF1YUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0dmSklmdEtCdUVUSGJ0Y1JTenl4QlZqVWdmMmNSNFBoUVV4QjI2NGFvNlRZelE3U01UVFZxTGdqMFBaLS1Qd0ZhZHQxeEk3V3VXanB5cGZQWlFqWk9tbmN3ZDN2OGVhelZCNlltYVBSWjFXZHhaSzRJeTNSLU5BcmdDLUJsbHF1YUE?oc=5",
+   "contents": "Sam's Club · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "MASSIVE POKEMON DRAWING BEFORE CHRISTMAS",
@@ -227,7 +325,10 @@
    "kind": "drawing",
    "where": "Multiple / TBD",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZBcjhMajRsSm1oaGwzWF9wYUVaNUt4Q092ckZxSkk4WGI1WTY5NjQyOE0tR3RqWVg3bVZKZGMyajRPZUstOU5lbThQX2wwUzQ0clJXaEpOVTZIWTU2TzdQT1RxWFF2dVBvMXJnMnVROGtCNFRIYXpIcDd2TUwyRDRwczctRXcxTHNxV3FCQnpiNkpWeDhHdl9INWs?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZBcjhMajRsSm1oaGwzWF9wYUVaNUt4Q092ckZxSkk4WGI1WTY5NjQyOE0tR3RqWVg3bVZKZGMyajRPZUstOU5lbThQX2wwUzQ0clJXaEpOVTZIWTU2TzdQT1RxWFF2dVBvMXJnMnVROGtCNFRIYXpIcDd2TUwyRDRwczctRXcxTHNxV3FCQnpiNkpWeDhHdl9INWs?oc=5",
+   "contents": "drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "COSTCO 30TH BUNDLE LIVE!",
@@ -235,7 +336,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGk1WXBGSzZRUEpMOC12X0dnbmFuaUJHY3doeWI2alJrQ1pEZVIyU0lRel9DVnBRY2VhamtuREJKaFBhZWVBLWdmSWZTWUxyQ1kzdTZGdjhDeDZGN2RzRnF3NC1SalVUSk91NExYVE5EQXpHeEEtWm14UkdRR1VoS1phNDYxUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGk1WXBGSzZRUEpMOC12X0dnbmFuaUJHY3doeWI2alJrQ1pEZVIyU0lRel9DVnBRY2VhamtuREJKaFBhZWVBLWdmSWZTWUxyQ1kzdTZGdjhDeDZGN2RzRnF3NC1SalVUSk91NExYVE5EQXpHeEEtWm14UkdRR1VoS1phNDYxUQ?oc=5",
+   "contents": "Costco · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "SAMSCLUB FIRST DRAWING 30th minitins",
@@ -243,7 +347,10 @@
    "kind": "drawing",
    "where": "Sam's Club",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5",
+   "contents": "Sam's Club · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "NEWEST TARGET LOTTERIES",
@@ -251,7 +358,10 @@
    "kind": "drawing",
    "where": "Target",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5",
+   "contents": "Target · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "COSTCO UPC BUNDLE LIVE",
@@ -259,7 +369,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXN2aG1xVTJSNVUzaGhEb3RkdmtnbnA2MEhZUHNuemZ3bW9US1M2QVNSY3VtZ1BId3B1c3lVeHFfR2dMVDU4WTNjM2sxcnl2Q2hFcFFpSWhYZ0poTHZYWjF5cXZsQ05wVFZURjdsQndGR2g1TEpBSDBwNmhjdmdmTVRYMXo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXN2aG1xVTJSNVUzaGhEb3RkdmtnbnA2MEhZUHNuemZ3bW9US1M2QVNSY3VtZ1BId3B1c3lVeHFfR2dMVDU4WTNjM2sxcnl2Q2hFcFFpSWhYZ0poTHZYWjF5cXZsQ05wVFZURjdsQndGR2g1TEpBSDBwNmhjdmdmTVRYMXo?oc=5",
+   "contents": "Costco · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "30TH ETB AND BOOSTER BUNDLE COMBO ON COSTCO LIVE NOW",
@@ -267,7 +380,10 @@
    "kind": "drawing",
    "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQktKeGNxRXQzMHp0R002OFROQXpyWkMzT3VRbVpYU1RHWlRDM190ZDdQWVBBdDJQQ29SRnYtaVlCWlNaQlExeUo4dlFCUy13azYxOWJ0RnZxUGNKckd4X3h0M0lpRnRmLWpDZUNWSkdlTHNYOEJvcnUtMEFrenBEZHRsVHlTY2NCeG01SlN0NVZsSDh0clI3cXdMZzlDYWN1RDdyUU9WTQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQktKeGNxRXQzMHp0R002OFROQXpyWkMzT3VRbVpYU1RHWlRDM190ZDdQWVBBdDJQQ29SRnYtaVlCWlNaQlExeUo4dlFCUy13azYxOWJ0RnZxUGNKckd4X3h0M0lpRnRmLWpDZUNWSkdlTHNYOEJvcnUtMEFrenBEZHRsVHlTY2NCeG01SlN0NVZsSDh0clI3cXdMZzlDYWN1RDdyUU9WTQ?oc=5",
+   "contents": "Costco · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Pokemon Center Queue!",
@@ -275,7 +391,10 @@
    "kind": "drawing",
    "where": "Pokémon Center",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5",
+   "contents": "Pokémon Center · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Sunday Updated list of Target Lotteries",
@@ -283,7 +402,10 @@
    "kind": "drawing",
    "where": "Target",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZKOUE0ckRZcGhTeWhyUl9kTFFHRm5Kcmh4NjZhZE9pby1GY1VQbEtvYzhmM21Kam45ZzVwQmt5U1lpdW9mRVktT0JwbWxmQjU4WGdjaXRpbV9xTzFwdWhwWFBBcXF3UEFuQzFSZ3d2ajBEU2JXWF9hekI3bVRFcVBNVkx4UmFVQlRRUVYwOTlEeEpiMlVDYjF1VQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZKOUE0ckRZcGhTeWhyUl9kTFFHRm5Kcmh4NjZhZE9pby1GY1VQbEtvYzhmM21Kam45ZzVwQmt5U1lpdW9mRVktT0JwbWxmQjU4WGdjaXRpbV9xTzFwdWhwWFBBcXF3UEFuQzFSZ3d2ajBEU2JXWF9hekI3bVRFcVBNVkx4UmFVQlRRUVYwOTlEeEpiMlVDYjF1VQ?oc=5",
+   "contents": "Target · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
   }
  ],
  "errors": [],

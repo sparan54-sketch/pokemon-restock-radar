@@ -145,7 +145,7 @@ Gouge Check, star a watchlist, and add upcoming drops to Apple Calendar.
 
 ## 🗺️ Files
 
-- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `backfill.py`, `site.py`, `calendar.py`, `cards.py`, `news.py`, `msrp.py`, `notify.py`, `main.py`)
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `backfill.py`, `site.py`, `calendar.py`, `drops.py`, `cards.py`, `news.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
 - `.github/workflows/news.yml` — the hourly news and deals feed (`python scripts/fetch_news.py`)

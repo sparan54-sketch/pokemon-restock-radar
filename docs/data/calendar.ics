@@ -7,74 +7,83 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
-DESCRIPTION:release · Retail · JustInBasil
-LOCATION:Retail
+DESCRIPTION:Each pack has 6 cards\, one of them holo\, from an 85-card pool covering Mega Evolution through Pitch Black. Every card has the Play! Pokémon stamp. Revealed cards include Mega Darkrai ex\, Mega Greninja ex\, Alakazam\, and tournament staples. · Free event prize\, not sold at retail · Participating Play! Pokémon stores\, handed out at League events · Distribution varies by store\; busier Leagues get more packs.
+LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
-DESCRIPTION:release · Retail · ICv2
-LOCATION:Retail
+DESCRIPTION:20 three-card Collect & Share booster packs (60 cards)\, 2 sheets of To/From labels\, 3 sheets of decorating stickers\, and an inner box that becomes a Valentine mailbox. Packaging art features Pikachu\, Jigglypuff\, Sylveon\, and Luvdisc. The card list is not announced yet. · $14.99 · Stores that sell Pokémon TCG products · Official US launch is January 15. An earlier January 27 listing is outdated.
+LOCATION:Stores that sell Pokémon TCG products
+END:VEVENT
+BEGIN:VEVENT
+UID:10b14d78d2bac14b@pokemon-restock-radar
+DTSTAMP:20261219T142838Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Flowing Fists prerelease events begin
+DESCRIPTION:Prerelease events start January 23. Each Build & Battle Box has a 40-card ready-to-play deck\, 4 Flowing Fists booster packs\, and 1 of 4 foil promo cards. Stamped prerelease promos come from attending an event. · Build & Battle Box $21.99 · Participating Play! Pokémon stores · Retail launch is Saturday\, February 6. The set hits Pokémon TCG Live on February 4.
+LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
-DESCRIPTION:release · Retail · ICv2
-LOCATION:Retail
+DESCRIPTION:1 foil Pikachu promo with a 2027 Pokémon Day stamp\, 1 Pokémon coin\, 3 Pokémon TCG booster packs\, and a Pokémon TCG Live code card. Pack expansions can vary. · $14.99 · Stores that sell Pokémon TCG products · Ships about four weeks before Pokémon Day on February 27.
+LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
-DESCRIPTION:release · Retail · ICv2 + JustInBasil + PokeGuardian
-LOCATION:Retail
+DESCRIPTION:Seventh Mega Evolution expansion\, over 110 cards\, headlined by Mega Lucario Z ex\, with Mega Garchomp Z\, Mega Absol Z\, and Mega Glimmora. ETB: 9 packs\, full-art Riolu promo\, 65 sleeves\, Energy\, dice\, coin\, and collector box. Pokémon Center ETB: 11 packs and 2 Riolu promos\, one stamped. Bundle: 6 packs. Display: 36 packs. · ETB $49.99\, Booster Bundle $26.94\, Booster Box $161.64\, Pokémon Center ETB $59.99\, Build & Battle Box $21.99\, 3-pack blister $13.99\, pack $4.49 · All retailers on the Saturday launch\, plus Pokémon Center · Official retail date is Saturday\, February 6. Some store listings still show Friday\, February 5.
+LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
-DESCRIPTION:release · Retail · ICv2
-LOCATION:Retail
+DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trust\, Adventure Lantern\, Mega Rayquaza Cap)\, 2 cards that form Legendary Summit Stadium\, 65 Dragon Shield sleeves\, a Dragon Shield deck box\, 1 plastic coin\, 8 booster packs\, and a Pokémon TCG Live code card. · $49.99 · Stores that sell Pokémon TCG products
+LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
-UID:e111841a4b3386b4@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+UID:4b874b0e05acae7a@pokemon-restock-radar
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Pokemon 30th Celebration Binder Collection\, Destined Rivals Elite Trainer Box\, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 Full draw page: https://t.co/ivJTXIx6qI We’ll notify when entries go live. #Pokemo
-DESCRIPTION:drawing · Walmart · X · https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxaXRSLWxfNkUxZ3ROT3lFTVo5VWpKcktSclNacVRqa1ItTmJ6VU84aVhNSnJYcXNiUzFTb2RhUHNyaDFqMTZSS3BTV3c0blNKWGtHQ0dLLThnVnhTRXk1M1FoeWQ?oc=5
+SUMMARY:Pokemon 30th Celebration Binder Collection\, Destined Rivals Elite Trainer Box\, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live
+DESCRIPTION:Pokemon 30th Celebration Binder Collection\, Destined Rivals Elite Trainer Box\, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live. X · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:d500d56dbf0f32b3@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:WALMART LOTTERY DECEMBER 21ST
-DESCRIPTION:drawing · Walmart · Reddit · https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5
+DESCRIPTION:Walmart · drop or drawing · collector-reported deal · deal · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
-UID:4720af5ca56a445b@pokemon-restock-radar
-DTSTAMP:20261219T102223Z
+UID:7b9151a417d1e1c4@pokemon-restock-radar
+DTSTAMP:20261219T142838Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 https://t.co/
-DESCRIPTION:drawing · Walmart · X · https://news.google.com/rss/articles/CBMickFVX3lxTFBNbk1uWnhaUmFwLUhfOGJxTjk5QzBMcTJxbnU1amJjRGw1VWRQd3A1UllqVWV6NHhVWURpUk5GbGRYZ29FRmlzQ1drYklpV3FjNEwzb1JqR21wZF9mbExLdmU1LUpzUUVabFlBczI1Tm9rQQ?oc=5
+SUMMARY:✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97
+DESCRIPTION:✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 Walmart · $39.97 · drop or drawing · at or under the store ceiling · $39.97 · Walmart
 LOCATION:Walmart
 END:VEVENT
 END:VCALENDAR

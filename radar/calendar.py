@@ -16,6 +16,8 @@ from pathlib import Path
 import requests
 import yaml
 
+from . import drops as drops_mod
+
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.3; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
 JUSTIN = "https://www.justinbasil.com/newreleases"
@@ -41,6 +43,8 @@ ICV2_ITEM = re.compile(
     r"\s+(\d{1,2}),\s+(\d{4})\s*</i>",
     re.I)
 DRAW_RE = re.compile(r"drawing|lotter(?:y|ies)|queue|\bdrop\b", re.I)
+URL_RE = re.compile(r"https?://\S+|t\.co/\S+", re.I)
+HASH_RE = re.compile(r"(?:^|\s)#\w+")
 DAY_IN_TITLE = re.compile(
     r"(January|February|March|April|May|June|July|August|September|October|November|December|"
     r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{1,2})(?:st|nd|rd|th)?",
@@ -140,8 +144,12 @@ def releases_from_reports(folder: Path | None = None) -> list[dict]:
             continue
         if "japan" in where.lower() or "japan" in item.lower():
             continue
-        out.append({"item": item, "date": when, "kind": "release", "region": "international",
-                    "source": "Weekly report", "where": where or "Retail"})
+        row = {"item": item, "date": when, "kind": "release", "region": "international",
+               "source": "Weekly report", "where": where or "Retail"}
+        for field in ("price", "note", "contents", "image"):
+            if drop.get(field):
+                row[field] = drop[field]
+        out.append(row)
     return out
 
 
@@ -186,6 +194,17 @@ def _drawing_where(item: dict) -> str:
     return "Multiple / TBD"
 
 
+def clean_event_title(title: str) -> str:
+    """Keep the useful drawing facts and drop outbound URLs and hashtags."""
+    text = URL_RE.sub(" ", title or "")
+    text = HASH_RE.sub(" ", text)
+    text = re.sub(r"\bFull draw page:?\b", " ", text, flags=re.I)
+    text = re.sub(r"\bDrawing Page:?\b", " ", text, flags=re.I)
+    text = re.sub(r"\bSee Order History:?\b", " ", text, flags=re.I)
+    text = re.sub(r"\s+:\s+", " ", text)
+    return " ".join(text.split()).strip(" -–|:.")
+
+
 def drawings_from_items(items: list[dict], today: date | None = None) -> list[dict]:
     today = today or datetime.now(timezone.utc).date()
     out, seen = [], set()
@@ -197,15 +216,21 @@ def drawings_from_items(items: list[dict], today: date | None = None) -> list[di
         when = _title_date(title, it.get("published") or "", today)
         if not when:
             continue
-        key = (title.lower()[:80], when)
+        clean = clean_event_title(title) or title
+        key = (clean.lower()[:80], when)
         if key in seen:
             continue
         seen.add(key)
+        summary = clean_event_title(it.get("summary") or "")
+        contents = summary if summary and summary != title and summary != clean else clean
         out.append({
-            "item": title, "date": when, "kind": "drawing",
+            "item": clean, "date": when, "kind": "drawing",
             "where": _drawing_where(it),
             "source": it.get("via") or it.get("source") or "",
             "url": it.get("link") or "",
+            "contents": contents,
+            "price": f"${float(it['price']):.2f}" if it.get("price") else "",
+            "image": it.get("image") or it.get("thumbnail") or "",
         })
     out.sort(key=lambda d: d["date"])
     return out
@@ -225,6 +250,9 @@ def _merge_releases(rows: list[dict]) -> list[dict]:
             prev["item"] = r["item"]
         if (not prev.get("where") or prev.get("where") == "Retail") and r.get("where"):
             prev["where"] = r["where"]
+        for field in ("price", "contents", "image", "note"):
+            if r.get(field) and not prev.get(field):
+                prev[field] = r[field]
     return sorted(best.values(), key=lambda r: (r["date"], r["item"]))
 
 
@@ -276,7 +304,7 @@ def to_ics(data: dict, now: datetime | None = None) -> str:
         end = start + timedelta(days=1)
         title = row.get("item") or "Pokemon TCG event"
         where = row.get("where") or ""
-        desc_bits = [b for b in (row.get("kind"), where, row.get("source"), row.get("url")) if b]
+        desc_bits = [b for b in (row.get("contents"), row.get("price"), where, row.get("note")) if b]
         lines.extend([
             "BEGIN:VEVENT",
             f"UID:{_ics_uid(row)}",
@@ -341,7 +369,7 @@ def build(fetch=None, news_items: list[dict] | None = None, previous: dict | Non
             prev_past = [p for p in (previous.get("past") or []) if p.get("kind") != "drawing"]
             kept["past"] = past_d + prev_past
         return kept
-    merged = _merge_releases(releases)
+    merged = drops_mod.enrich_all(_merge_releases(releases + drops_mod.extra_events()))
     upcoming_r, past_r = split_upcoming_past(merged, today)
     upcoming_d, past_d = split_upcoming_past(drawings, today)
     source_list = [JUSTIN, GUARDIAN, "docs/data/news.json"]

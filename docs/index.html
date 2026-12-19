@@ -240,9 +240,12 @@
   .cal-card h3 { font-family: var(--pixel); font-size: 1.02rem; margin: 0 0 8px; }
   .countdown { list-style: none; padding: 0; margin: 0; }
   .countdown li { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 88px 1fr; gap: 8px 12px; }
+  .countdown li.has-art { grid-template-columns: 88px 56px 1fr; }
+  .countdown img.thumb { width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid #d7c48a; border-radius: 6px; }
   .countdown .when { font-family: var(--pixel); font-size: .78rem; color: var(--poke-blue); }
   .countdown b { display: block; }
   .countdown small { display: block; color: var(--muted); }
+  .countdown .detail { display: block; color: #24344f; font-size: .9rem; margin-top: 4px; }
   @media (max-width: 820px) { .cal-grid { grid-template-columns: 1fr; } }
 
   .two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; margin-top: 22px; }
@@ -261,7 +264,7 @@
   .gouge-art { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0 0; padding-bottom: 4px; }
   .gouge-art img { width: 72px; height: 72px; object-fit: contain; background: #fff; border: 2px solid var(--poke-navy); border-radius: 8px; }
 
-  .report { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
+  .report { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 360px); gap: 32px; }
   .report-main { max-width: 68ch; }
   .report .dateline { color: var(--muted); margin: 0 0 4px; font-size: .95rem; }
   .report h2 { font-size: 1.55rem; margin-bottom: 14px; }
@@ -271,10 +274,13 @@
   .report-main p { margin: 0 0 12px; line-height: 1.6; }
   .report aside h3:first-child { margin-top: 0; }
   .drops { list-style: none; padding: 0; margin: 0; }
-  .drops li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .drops li { padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .drops li.has-art { grid-template-columns: 64px 1fr; }
+  .drops img.thumb { width: 64px; height: 64px; object-fit: contain; background: #fff; border: 1px solid #d7c48a; border-radius: 6px; }
   .drops time { display: block; font-family: var(--pixel); font-size: .82rem; color: var(--poke-blue); }
   .drops b { display: block; }
-  .drops small { display: block; color: var(--muted); }
+  .drops small, .drops .detail { display: block; color: var(--muted); }
+  .drops .detail { color: #24344f; font-size: .9rem; margin-top: 4px; }
   .watch { padding-left: 1.1em; margin: 0; }
   .watch li { margin-bottom: 8px; }
   .sources { margin-top: 18px; font-size: .9rem; }
@@ -596,7 +602,7 @@
   <section class="calendar" aria-labelledby="cal-title" id="cal-sec" hidden>
     <h2 id="cal-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Release and drawing countdown</h2>
     <div class="seam" aria-hidden="true"></div>
-    <p>Upcoming physical set and product dates, plus retailer drawings and lotteries pulled from the live deals feed. <a class="ics-feed" href="data/calendar.ics">Add upcoming to Calendar</a></p>
+    <p>Upcoming physical set and product dates, with contents, store price, and where to buy on each card. Drawings and lotteries include the products and prices from the live deals feed. <a class="ics-feed" href="data/calendar.ics">Add upcoming to Calendar</a></p>
     <div class="cal-grid">
       <div class="cal-card"><h3>Sets coming up</h3><ul class="countdown" id="cal-releases"></ul></div>
       <div class="cal-card"><h3>Drawings and drops</h3><ul class="countdown" id="cal-drawings"></ul></div>
@@ -679,7 +685,7 @@
     <section class="ceilings" aria-labelledby="gouge">
       <h2 id="gouge"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1000.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Gouge check</h2>
       <div class="seam" aria-hidden="true"></div>
-      <p>Store charging more than this? It's marked up. Same list the radar uses to skip gougers. Tap a product to search the big stores for it. Retail and under-MSRP finds are Master or Great catches; steep markups are Gouge Alerts.</p>
+      <p>Store charging more than this? It's marked up. Same list the radar uses to skip gougers. Each ceiling is the most you should pay. Retail and under-MSRP finds are Master or Great catches; steep markups are Gouge Alerts.</p>
       <ul id="ceilings"></ul>
       <div class="gouge-art" id="gouge-art" hidden></div>
       <div class="shop" id="shop" aria-live="polite"></div>
@@ -1020,8 +1026,7 @@
       $("report-summary").innerHTML = (r.summary || []).map((t) => `<li>${esc(t)}</li>`).join("");
       $("report-body").innerHTML = (r.sections || []).map((sec) =>
         `<h3>${esc(sec.heading)}</h3>` + sec.body.map((p) => `<p>${esc(p)}</p>`).join("")).join("");
-      $("report-drops").innerHTML = (r.drops || []).map((d) => `<li><time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time>
-        <b>${esc(d.item)}</b>${d.price ? `<small>${esc(d.price)}</small>` : ""}<small>${esc(d.where)}${d.note ? ". " + esc(d.note) : ""}</small></li>`).join("");
+      $("report-drops").innerHTML = (r.drops || []).map((d) => dropCard(d)).join("");
       $("report-watch").innerHTML = (r.watch || []).map((t) => `<li>${esc(t)}</li>`).join("");
       $("report-sources").innerHTML = (r.sources || []).map((x) => `<li><a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a></li>`).join("");
       $("report").hidden = false;
@@ -1113,7 +1118,7 @@
     const q = "pokemon " + type.replace(/\s*\(.*\)/, "").toLowerCase();
     $("shop").innerHTML = `<p><b>${esc(type)}</b>: store price should be ${money(max)} or less.</p>
       <div class="stores">${STORES.map(([name, url]) => `<a href="${esc(url(q))}" rel="noopener">${esc(name)}</a>`).join("")}</div>
-      <small>Costco and Sam's Club sell their own bundles, so those links open their Pokémon section. Check the seller on Walmart, Amazon and Best Buy: marketplace sellers are where most markups are.</small>`;
+      <small>Costco and Sam's Club sell their own bundles, so those links open their Pokémon section. Marketplace sellers on Walmart, Amazon and Best Buy are where most markups are.</small>`;
     document.querySelectorAll("#ceilings li").forEach((li) => li.classList.toggle("on", li.dataset.type === type));
     showGougeArt(type);
   }
@@ -1143,8 +1148,11 @@
     if (i.msrp_tag === "over_msrp") bits.push("above the store ceiling");
     if (i.source === "r/PokeInvesting") bits.push("sealed and market discussion");
     if (i.source === "r/PKMNTCGDeals") bits.push("collector-reported deal");
+    if (i.via === "YouTube") bits.push("market video you can play on this page");
     if (bits.length) return bits.join(" · ");
-    return text || "";
+    return i.kind === "deal" ? "Deal details are in the headline, including store and price when posted."
+      : i.kind === "market" ? "Market discussion from the sealed and singles feed."
+      : "News takeaway from the live feed.";
   }
   function openVideo(id, title) {
     if (!id) return;
@@ -1182,7 +1190,6 @@
       const videoBtn = i.via === "YouTube" && i.video_id
         ? `<button type="button" class="headline" data-video="${esc(i.video_id)}" data-title="${esc(i.title)}">${esc(i.title)}</button>`
         : `<p class="headline">${esc(i.title)}</p>`;
-      const source = i.link ? `<a class="source-link" href="${esc(i.link)}" rel="noopener">Source</a>` : "";
       const snippet = snippetOf(i) ? `<p class="snippet">${esc(snippetOf(i))}</p>` : "";
       const hot = (i.kind === "deal" && i.msrp_tag === "at_msrp") || i.drop;
       const thumb = feedImage(i);
@@ -1191,7 +1198,7 @@
       ${thumb ? pic(thumb, i.title, "thumb") : ""}
       ${videoBtn}
       ${snippet}
-      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">${esc(i.source || "Reddit")}</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" || i.via === "Reddit" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}${source}</span></li>`;
+      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">${esc(i.source || "Reddit")}</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" || i.via === "Reddit" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`;
     }).join("")
       || "<li>Nothing here in the last few days.</li>";
     $("news-more").hidden = list.length <= feedShown;
@@ -1238,7 +1245,7 @@
     return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//pokemon-restock-radar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
       "BEGIN:VEVENT", `UID:${start}-${icsEscape(d.item).slice(0, 40)}@pokemon-restock-radar`, `DTSTAMP:${stamp}`,
       `DTSTART;VALUE=DATE:${start}`, `DTEND;VALUE=DATE:${end}`, `SUMMARY:${icsEscape(d.item)}`,
-      `DESCRIPTION:${icsEscape([d.kind, d.where, d.source].filter(Boolean).join(" · "))}`,
+      `DESCRIPTION:${icsEscape([d.contents, d.price, d.where, d.note].filter(Boolean).join(" · "))}`,
       `LOCATION:${icsEscape(d.where || "")}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n") + "\r\n";
   }
   function addToCalendar(d) {
@@ -1257,9 +1264,20 @@
     const n = new Date();
     return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
   }
+  function dropCard(d) {
+    const art = d.image ? pic(d.image, d.item, "thumb") : "";
+    return `<li class="${art ? "has-art" : ""}">${art}<div>
+      <time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time>
+      <b>${esc(d.item)}</b>
+      ${d.price ? `<small>${esc(d.price)}</small>` : ""}
+      ${d.contents ? `<p class="detail">${esc(d.contents)}</p>` : ""}
+      <small>${esc(d.where || "")}${d.note ? ". " + esc(d.note) : ""}</small>
+    </div></li>`;
+  }
   function calItem(d, withAdd) {
-    const add = withAdd ? `<div class="cal-actions"><button type="button" class="cal-add" data-ics="${esc(JSON.stringify({ item: d.item, date: d.date, kind: d.kind, where: d.where, source: d.source }))}">Add to Calendar</button></div>` : "";
-    return `<li><span class="when">${esc(daysUntil(d.date))}</span><div><b>${esc(d.item)}</b><small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.source ? " · " + esc(d.source) : ""}</small>${add}</div></li>`;
+    const add = withAdd ? `<div class="cal-actions"><button type="button" class="cal-add" data-ics="${esc(JSON.stringify({ item: d.item, date: d.date, kind: d.kind, where: d.where, contents: d.contents, price: d.price, note: d.note }))}">Add to Calendar</button></div>` : "";
+    const art = d.image ? pic(d.image, d.item, "thumb") : "";
+    return `<li class="${art ? "has-art" : ""}"><span class="when">${esc(daysUntil(d.date))}</span>${art}<div><b>${esc(d.item)}</b><small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.price ? " · " + esc(d.price) : ""}</small>${d.contents ? `<p class="detail">${esc(d.contents)}</p>` : ""}${d.note ? `<small>${esc(d.note)}</small>` : ""}${add}</div></li>`;
   }
   function intelRow(name, price, sub, image, sealed) {
     const art = image ? pic(image, name, sealed ? "thumb sealed" : "thumb") : "";
