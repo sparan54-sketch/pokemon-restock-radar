@@ -337,6 +337,8 @@ def test_config_has_reddit_feed_and_specific_msrp_before_generic():
     types = [m["type"] for m in CFG["msrp"]]
     assert types.index("Poster Collection") < types.index("Collection Box")
     assert types.index("Binder Collection") < types.index("Collection Box")
+    assert types.index("1-Tab Collection") < types.index("Collection Box")
+    assert types.index("3-Tab Collection") < types.index("Collection Box")
     assert types.index("League Battle Deck") < types.index("Battle Deck")
     feeds = CFG["news"]["feeds"]
     reddit = [f for f in feeds if f.get("via") == "Reddit" or "PKMNTCGDeals" in str(f)]

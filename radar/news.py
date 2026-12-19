@@ -32,36 +32,55 @@ from .msrp import check_price
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.3; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
-KEEP_DAYS = 5
+KEEP_DAYS = 30
 MAX_ITEMS = 180
-RESERVE = {"deal": 50, "reddit": 25, "market": 20, "news": 40}
+RESERVE = {"deal": 50, "reddit": 25, "x": 35, "youtube": 8, "serebii": 6, "market": 20, "news": 40}
+GOOGLE_PAUSE = 1.5
+X_HANDLES = (
+    "PokemonRestocks", "PokemonTCGIntel", "PokemonRestockr", "switchstock",
+    "PokemonDealsX", "PokemonFindr", "PokeGuardian",
+)
+X_HANDLE_RE = re.compile(r"(?:x|twitter)\.com/(" + "|".join(X_HANDLES) + r")\b|@(" + "|".join(X_HANDLES) + r")\b", re.I)
+ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+SEREBII_TCG_RE = re.compile(r"pok[eé]mon tcg|trading card game|\btrading card\b", re.I)
 
 DEAL_RE = re.compile(
     r"restock|back in stock|in stock|price cut|price drop|under market|below market|all-time low|"
-    r"\bdeal\b|\bdeals\b|\bsale\b|\bsave\b|\$\d|pre-?order|queue|drawing|lottery|sold out|"
+    r"\bdeal\b|\bdeals\b|\bsale\b|\bsave\b|\$\d|\d+\s*dollars?|pre-?order|queue|drawing|lottery|sold out|"
     r"drop(s|ped)? (at|on|today)|now available|where to buy|\blive\b", re.I)
 DROP_RE = re.compile(r"drawing|lotter(?:y|ies)|queue|\bdrop(s|ped)?\b|restock|in stock|\blive\b", re.I)
 EVENT_RE = re.compile(r"drawing|lotter(?:y|ies)|queue", re.I)
 PRICE_DROP_RE = re.compile(r"price drop|dropped to|drops to|has dropped|drop to|all-time low", re.I)
+RETAIL_LIVE_RE = re.compile(
+    r"(?:costco|walmart|target|sam'?s club|samsclub|best buy|pok[eé]mon center).{0,48}\blive\b|"
+    r"\blive\b.{0,48}(?:costco|walmart|target|sam'?s club|samsclub|best buy|pok[eé]mon center)",
+    re.I)
+GUIDE_RE = re.compile(r"\bguide\b|where to visit|travel guide", re.I)
 
 
 def is_drop_event(title: str) -> bool:
     t = title or ""
+    if is_noise(t):
+        return False
     if EVENT_RE.search(t):
         return True
     if PRICE_DROP_RE.search(t) or re.search(r"tcg live|tcg pocket", t, re.I):
         return False
+    if RETAIL_LIVE_RE.search(t):
+        return True
     return bool(re.search(r"\bdrops?\b", t, re.I))
 MARKET_RE = re.compile(r"price trends?|market|prices? (climb|drop|rise|fall|jump)|worth|value|sold for|sales|"
                        r"most expensive|investing|graded|psa|population", re.I)
-POKEMON_RE = re.compile(r"pok[eé]mon|tcg pocket|pikachu|charizard|elite trainer box", re.I)
+POKEMON_RE = re.compile(r"pok[eé]mon|pikachu|charizard|elite trainer box", re.I)
 NOISE_RE = re.compile(
-    r"\bauction\b|sold for|\bstolen\b|\bsteal\b|tcg pocket|coinbase|rip app|\bmillion\b|\bbillion\b|"
-    r"\$\d+(?:\.\d+)?\s*[kmb]\b|onchain|digital pack", re.I)
+    r"\bauction\b|sold for|\bstolen\b|\bsteal(?:ing)?\b|\btheft\b|\bheist\b|tcg pocket|coinbase|"
+    r"rip app|\bmillion\b|\bbillion\b|\$\d+(?:\.\d+)?\s*[kmb]\b|onchain|digital pack", re.I)
 SEALED_RE = re.compile(
     r"elite trainer|\betb\b|booster (box|bundle|pack|display)|collection|mini tin|\btin\b|blister|"
     r"battle deck|build & battle|upc\b|ultra[- ]premium|sealed|booster", re.I)
 PRICE_RE = re.compile(r"\$\s*(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?|\d+(?:\.\d{1,2})?)")
+WORD_PRICE_RE = re.compile(
+    r"\b(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?)\s*(?:us\s*)?dollars?\b", re.I)
 STOP = {"the", "a", "an", "of", "for", "to", "at", "in", "on", "and", "or", "with", "from",
         "pokemon", "pokémon", "tcg", "is", "are", "this", "that"}
 
@@ -94,6 +113,121 @@ def parse_rss(xml_text: str) -> list[dict]:
             "source": html.unescape(src_el.text.strip()) if src_el is not None and src_el.text else "",
         })
     return out
+
+
+def parse_atom(xml_text: str) -> list[dict]:
+    """YouTube channel feeds are Atom, not RSS."""
+    root = ET.fromstring(xml_text)
+    out = []
+    for entry in root.findall("a:entry", ATOM_NS):
+        title_el = entry.find("a:title", ATOM_NS)
+        link_el = entry.find("a:link", ATOM_NS)
+        pub_el = entry.find("a:published", ATOM_NS)
+        published = ""
+        if pub_el is not None and pub_el.text:
+            try:
+                published = datetime.fromisoformat(pub_el.text.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat(timespec="minutes")
+            except ValueError:
+                published = ""
+        out.append({
+            "title": html.unescape((title_el.text or "").strip()) if title_el is not None else "",
+            "link": (link_el.attrib.get("href") if link_el is not None else "") or "",
+            "published": published,
+            "category": "",
+            "source": "",
+        })
+    return out
+
+
+def parse_pokeguardian(html_text: str) -> list[dict]:
+    """Recent PokéGuardian homepage posts."""
+    out, seen = [], set()
+    for href, title in re.findall(r'href="(/\d+_[^"]+)"[^>]*>\s*([^<]+)</a>', html_text or ""):
+        name = html.unescape(" ".join(title.split()))
+        if not name or name.lower().startswith("read more") or href in seen:
+            continue
+        seen.add(href)
+        out.append({
+            "title": name,
+            "link": "https://www.pokeguardian.com" + href,
+            "published": "",
+            "category": "",
+            "source": "PokéGuardian",
+        })
+    return out
+
+
+def parse_serebii(html_text: str) -> list[dict]:
+    """Serebii homepage news blocks that mention physical TCG, skipping TCG Pocket."""
+    out = []
+    blocks = re.findall(
+        r'<div class="post">\s*<h2><a href="(/news/[^"]+)"[^>]*>(.*?)</a></h2>\s*'
+        r'<p class="info"><span class="date">([^<]+)</span>.*?</p>(.*?)(?=<div class="post">|$)',
+        html_text or "", re.S)
+    if not blocks:
+        blocks = re.findall(
+            r'<h2><a href="(/news/[^"]+)"[^>]*>(.*?)</a></h2>\s*'
+            r'<p class="info"><span class="date">([^<]+)</span>.*?</p>(.*?)(?=<h2>|$)',
+            html_text or "", re.S)
+    for href, title, date_text, body in blocks:
+        name = html.unescape(" ".join(re.sub(r"<[^>]+>", " ", title).split()))
+        if is_noise(name):
+            continue
+        if not SEREBII_TCG_RE.search(name):
+            continue
+        if re.search(r"tcg pocket", name, re.I) and not re.search(r"pok[eé]mon tcg(?!\s*pocket)", name, re.I):
+            continue
+        pocket = bool(re.search(r"tcg pocket|/tcgpocket/", body or "", re.I))
+        physical = bool(re.search(r"trading card game|in the tcg department|/card/[a-z0-9]", body or "", re.I))
+        if pocket and not physical:
+            continue
+        published = ""
+        dm = re.search(r"(\d{2})-(\d{2})-(\d{4})", date_text or "")
+        if dm:
+            try:
+                published = datetime(int(dm.group(3)), int(dm.group(2)), int(dm.group(1)), tzinfo=timezone.utc).isoformat(timespec="minutes")
+            except ValueError:
+                published = ""
+        link = href if href.startswith("http") else "https://www.serebii.net" + href
+        out.append({"title": name, "link": link, "published": published, "category": "", "source": "Serebii"})
+    return out
+
+
+def parse_serebii_month(html_text: str, page_url: str) -> list[dict]:
+    """Monthly Serebii news archive: keep physical TCG day headlines, skip Pocket."""
+    out = []
+    for title, date_text in re.findall(
+            r"<h2>(.*?)</h2>\s*(?:<p[^>]*>)?\s*(\d{2}-\d{2}-\d{4})",
+            html_text or "", re.S):
+        name = html.unescape(" ".join(re.sub(r"<[^>]+>", " ", title).split()))
+        if not name or is_noise(name) or re.search(r"tcg pocket", name, re.I):
+            continue
+        if not SEREBII_TCG_RE.search(name):
+            continue
+        published = ""
+        dm = re.search(r"(\d{2})-(\d{2})-(\d{4})", date_text or "")
+        if dm:
+            try:
+                published = datetime(int(dm.group(3)), int(dm.group(2)), int(dm.group(1)), tzinfo=timezone.utc).isoformat(timespec="minutes")
+            except ValueError:
+                published = ""
+        out.append({"title": name, "link": page_url, "published": published, "category": "", "source": "Serebii"})
+    return out
+
+
+def x_handle_of(title: str, link: str = "", fallback: str = "") -> str:
+    blob = f"{title or ''} {link or ''}"
+    hit = X_HANDLE_RE.search(blob)
+    if hit:
+        return hit.group(1) or hit.group(2)
+    return fallback
+
+
+def clean_x_title(title: str) -> str:
+    t = (title or "").strip()
+    t = re.sub(r"\s+-\s+X\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+-\s+Twitter\s*$", "", t, flags=re.I)
+    return t.strip()
 
 
 STORES = ["Pokémon Center", "Target", "Walmart", "Amazon", "Best Buy", "GameStop", "Costco", "Sam's Club",
@@ -140,38 +274,50 @@ def has_retail_context(title: str) -> bool:
     return bool(store_of(title) or SEALED_RE.search(title or ""))
 
 
-def classify(title: str, default: str, reddit: bool = False) -> str:
+def classify(title: str, default: str, reddit: bool = False, x_feed: bool = False) -> str:
     if is_noise(title):
         if MARKET_RE.search(title):
             return "market"
         return "news" if default == "deal" else default
+    if GUIDE_RE.search(title or "") and not DEAL_RE.search(title or ""):
+        return "news"
+    if (reddit or x_feed) and (DROP_RE.search(title) or RETAIL_LIVE_RE.search(title or "") or has_retail_context(title)):
+        return "deal"
     if reddit and DROP_RE.search(title):
         return "deal"
-    if DEAL_RE.search(title) and (has_retail_context(title) or reddit):
+    if DEAL_RE.search(title) and (has_retail_context(title) or reddit or x_feed):
         return "deal"
     if MARKET_RE.search(title):
         return "market"
-    return default if default != "deal" or has_retail_context(title) else "news"
+    # Deal-feed defaults still need deal language; a store name alone is not a drop.
+    if default == "deal":
+        return "deal" if (DEAL_RE.search(title or "") or DROP_RE.search(title or "")) and (has_retail_context(title) or x_feed) else "news"
+    return default
+
+
+def _collect_prices(text: str) -> list[float]:
+    found = []
+    for pattern in (PRICE_RE, WORD_PRICE_RE):
+        for m in pattern.finditer(text):
+            raw = m.group(1).replace(",", "")
+            try:
+                val = float(raw)
+            except ValueError:
+                continue
+            after = text[m.end():m.end() + 8].lower()
+            before = text[max(0, m.start() - 18):m.start()].lower()
+            # "$10 off" / "save almost $15" are discounts, not the shelf price.
+            if after.lstrip().startswith("off") or "save" in before or before.rstrip().endswith("over"):
+                continue
+            if 1 <= val <= 800:
+                found.append(val)
+    return found
 
 
 def parse_price(title: str) -> float | None:
     if is_noise(title):
         return None
-    text = title or ""
-    found = []
-    for m in PRICE_RE.finditer(text):
-        raw = m.group(1).replace(",", "")
-        try:
-            val = float(raw)
-        except ValueError:
-            continue
-        after = text[m.end():m.end() + 8].lower()
-        before = text[max(0, m.start() - 18):m.start()].lower()
-        # "$10 off" / "save almost $15" are discounts, not the shelf price.
-        if after.lstrip().startswith("off") or "save" in before or before.rstrip().endswith("over"):
-            continue
-        if 1 <= val <= 800:
-            found.append(val)
+    found = _collect_prices(title or "")
     return found[-1] if found else None
 
 
@@ -200,7 +346,7 @@ def is_alert_deal(item: dict) -> bool:
     title = item.get("title", "")
     if item.get("kind") != "deal" or is_noise(title):
         return False
-    if item.get("via") == "Reddit" and DROP_RE.search(title):
+    if item.get("via") in {"Reddit", "X"} and (DROP_RE.search(title) or RETAIL_LIVE_RE.search(title)):
         return True
     return has_retail_context(title)
 
@@ -211,40 +357,113 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
     session = requests.Session()
     session.headers["User-Agent"] = UA
 
-    def get(url):
+    def get(url, timeout=None, pause=None):
         if fetch:
             return fetch(url)
-        r = session.get(url, timeout=25)
-        time.sleep(0.5)
+        r = session.get(url, timeout=timeout or feed_timeout)
+        time.sleep(pause if pause is not None else 0.4)
         r.raise_for_status()
         return r.text
 
+    def parse_feed(feed, raw):
+        fmt = feed.get("format") or ""
+        url = feed.get("url") or ""
+        if fmt == "atom" or "feeds/videos.xml" in url:
+            return parse_atom(raw)
+        if fmt == "pokeguardian" or (url.rstrip("/") == "https://www.pokeguardian.com"):
+            return parse_pokeguardian(raw)
+        if fmt == "serebii" or "serebii.net/index2" in url:
+            return parse_serebii(raw)
+        return parse_rss(raw)
+
     items, errors = [], []
+    handle_titles: dict[str, str] = {}
+    handle_rows: list[tuple[str, dict]] = []
+    feed_timeout = 25
+    x_handles = []
     for feed in ncfg.get("feeds", []):
+        for handle in feed.get("handles") or []:
+            if handle not in x_handles:
+                x_handles.append(handle)
+    if x_handles and not fetch:
+        for handle in x_handles:
+            try:
+                mapped = parse_rss(get(google_news(f"site:x.com/{handle} when:7d"), pause=GOOGLE_PAUSE))
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"X @{handle}: {exc}")
+                continue
+            for row in mapped:
+                handle_titles[clean_x_title(row["title"]).lower()[:90]] = handle
+                handle_rows.append((handle, row))
+    for feed in ncfg.get("feeds", []):
+        feed_timeout = int(feed.get("timeout") or 25)
+        google_feed = "google" in feed
         url = feed["url"] if "url" in feed else google_news(feed["google"])
+        raw = None
         try:
-            rows = parse_rss(get(url))
+            raw = get(url, timeout=feed_timeout, pause=GOOGLE_PAUSE if google_feed else 0.4)
+            rows = parse_feed(feed, raw)
+            if (feed.get("format") == "serebii" or "serebii.net/index2" in url) and not fetch:
+                now = datetime.now(timezone.utc)
+                for when in (now, now.replace(day=1) - timedelta(days=1)):
+                    month_url = f"https://www.serebii.net/news/{when.year}/{when.strftime('%B')}.shtml"
+                    try:
+                        rows.extend(parse_serebii(get(month_url, timeout=feed_timeout)))
+                    except Exception as exc:  # noqa: BLE001
+                        errors.append(f"Serebii {when.strftime('%B')}: {exc}")
         except Exception as exc:  # noqa: BLE001 - one dead feed shouldn't stop the rest
+            rows = []
             errors.append(f"{feed['name']}: {exc}")
+        if not rows and feed.get("fallback_google"):
+            try:
+                raw = get(google_news(feed["fallback_google"]), pause=GOOGLE_PAUSE)
+                rows = parse_rss(raw)
+                google_feed = True
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{feed['name']} fallback: {exc}")
+                continue
+        elif not rows and errors and errors[-1].startswith(feed["name"]):
             continue
         reddit = (feed.get("via") == "Reddit") or ("PKMNTCGDeals" in str(feed.get("google", "")))
+        x_feed = feed.get("via") == "X"
         via = feed.get("via") or feed["name"]
         for r in rows:
             title, source = r["title"], r["source"] or feed["name"]
-            if "google" in feed and " - " in title:  # Google News appends " - Outlet"
+            if google_feed and " - " in title:  # Google News appends " - Outlet"
                 title, _, tail = title.rpartition(" - ")
                 source = r["source"] or tail
+            if x_feed:
+                title = clean_x_title(title)
+                handle = x_handle_of(title, r.get("link") or "", handle_titles.get(title.lower()[:90], ""))
+                source = f"X · @{handle}" if handle else "X"
+            if feed.get("source_badge"):
+                source = feed["source_badge"]
             if feed.get("category") and r["category"] != feed["category"]:
                 continue
-            needs_pokemon = (feed.get("pokemon_only") or "google" in feed) and not feed.get("assume_pokemon")
+            needs_pokemon = (feed.get("pokemon_only") or google_feed) and not feed.get("assume_pokemon")
             if needs_pokemon and not POKEMON_RE.search(title):
                 continue
             if not title or not r["link"]:
                 continue
+            if is_noise(title):
+                continue
+            if feed.get("name") == "Serebii" and not SEREBII_TCG_RE.search(title):
+                continue
             item = {"title": title, "link": r["link"], "source": source, "published": r["published"],
-                    "kind": classify(title, feed.get("kind", "news"), reddit=reddit), "via": via,
+                    "kind": classify(title, feed.get("kind", "news"), reddit=reddit, x_feed=x_feed), "via": via,
                     "store": store_of(title), "key": key_of(title)}
+            if x_feed:
+                item["handle"] = x_handle_of(title, r.get("link") or "", handle_titles.get(title.lower()[:90], ""))
             items.append(enrich_item(item, cfg))
+    # Handle lookups already paid the request cost; keep those posts so every account can appear.
+    for handle, row in handle_rows:
+        title = clean_x_title(row.get("title") or "")
+        if not title or not row.get("link") or is_noise(title):
+            continue
+        item = {"title": title, "link": row["link"], "source": f"X · @{handle}",
+                "published": row.get("published") or "", "kind": classify(title, "deal", x_feed=True),
+                "via": "X", "store": store_of(title), "key": key_of(title), "handle": handle}
+        items.append(enrich_item(item, cfg))
     return items, errors
 
 
@@ -285,6 +504,9 @@ def _cap(items: list[dict]) -> list[dict]:
             seen.add(it["key"])
 
     take(lambda i: i.get("via") == "Reddit", RESERVE["reddit"])
+    take(lambda i: i.get("via") == "X", RESERVE["x"])
+    take(lambda i: i.get("via") == "YouTube", RESERVE["youtube"])
+    take(lambda i: i.get("via") == "Serebii" or i.get("source") == "Serebii", RESERVE["serebii"])
     take(lambda i: i.get("kind") == "deal", RESERVE["deal"])
     take(lambda i: i.get("kind") == "market", RESERVE["market"])
     take(lambda i: i.get("kind") == "news", RESERVE["news"])
@@ -320,7 +542,7 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
         if not _is_dup(p, kept):
             kept.append(p)
     cutoff = now - timedelta(days=KEEP_DAYS)
-    kept = [i for i in kept if _when(i) >= cutoff]
+    kept = [i for i in kept if _when(i) >= cutoff and not is_noise(i.get("title", ""))]
     return _cap(kept), new
 
 
@@ -346,9 +568,8 @@ def _write_calendar(cfg: dict, items: list[dict], now: datetime) -> None:
             previous = json.loads(path.read_text())
         except (OSError, json.JSONDecodeError):
             previous = {}
-    data = calendar_mod.build(news_items=items, previous=previous, now=now)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
+    data = calendar_mod.build(news_items=items, previous=previous, now=now, cfg=cfg)
+    calendar_mod.write_files(data, path.parent)
 
 
 def main() -> int:
@@ -362,7 +583,14 @@ def main() -> int:
 
     fresh, errors = collect(cfg)
     items, new = merge(previous, fresh, now)
-    items = [enrich_item(it, cfg) for it in items]
+    refreshed = []
+    for it in items:
+        reddit = it.get("via") == "Reddit"
+        x_feed = it.get("via") == "X"
+        if it.get("via") not in {"YouTube"}:
+            it["kind"] = classify(it.get("title", ""), it.get("kind") or "news", reddit=reddit, x_feed=x_feed)
+        refreshed.append(enrich_item(it, cfg))
+    items = refreshed
     for e in errors:
         print(f"feed error: {e}", file=sys.stderr)
     print(f"{len(fresh)} headlines fetched, {len(new)} new, {len(items)} kept")

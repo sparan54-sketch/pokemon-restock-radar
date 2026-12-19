@@ -200,13 +200,25 @@ def describe(m: Match, retail_price: float, trends=None) -> str:
     return text
 
 
+def store_query(set_name: str, ptype: str) -> str:
+    """Search text for retailer stock checks, built from set + product type."""
+    clean_type = re.sub(r"\s*\(.*\)", "", ptype or "").strip()
+    return " ".join(p for p in ("pokemon", set_name, clean_type) if p).strip()
+
+
 def compare_links(set_name: str, ptype: str, group_id=None) -> dict:
     """Where else to check this product's price (search pages, no scraping)."""
     from urllib.parse import quote_plus
     q = quote_plus(f"pokemon {set_name} {ptype}")
+    shop = quote_plus(store_query(set_name, ptype))
     out = {
         "ebay_sold": f"https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1",
         "pricecharting": f"https://www.pricecharting.com/search-products?type=prices&q={quote_plus(set_name + ' ' + ptype)}",
+        "target": f"https://www.target.com/s?searchTerm={shop}",
+        "bestbuy": f"https://www.bestbuy.com/site/searchpage.jsp?st={shop}",
+        "walmart": f"https://www.walmart.com/search?q={shop}&facet=retailer_type%3AWalmart",
+        "pokemoncenter": f"https://www.pokemoncenter.com/search/{shop}",
+        "pokedata": f"https://www.pokedata.io/set/{quote_plus(set_name)}",
     }
     if group_id:
         slug = re.sub(r"[^a-z0-9]+", "-", set_name.lower()).strip("-")

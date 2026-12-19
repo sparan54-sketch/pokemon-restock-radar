@@ -29,12 +29,12 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python -m radar.news
+        run: python scripts/fetch_news.py
       - name: Commit feed
         run: |
           git config user.name "radar-news"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/news.json docs/data/calendar.json
+          git add docs/data/news.json docs/data/calendar.json docs/data/calendar.ics
           git commit -m "News feed $(date -u +%FT%H:%M)" || exit 0
           git pull --rebase
           git push

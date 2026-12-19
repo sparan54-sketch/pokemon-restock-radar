@@ -2,9 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Restock Radar</title>
 <meta name="description" content="Pokémon cards at store price near 08638, and what they sell for.">
+<meta name="theme-color" content="#263859">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Restock Radar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="assets/pocket.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,17 +207,44 @@
   .up { color: #1f7a3a; } .down { color: var(--gouge); }
   .compare { font-size: .85rem; }
   .compare a { margin-right: 10px; white-space: nowrap; }
+  .shops { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .shops a { display: inline-block; padding: 4px 8px; border-radius: 4px; background: var(--lcd-ink); color: var(--lcd-glow); text-decoration: none; font-size: .78rem; font-weight: 700; }
+  .star { font: inherit; background: none; border: 0; padding: 0 4px 0 0; cursor: pointer; color: #8e99aa; font-size: 1.15rem; line-height: 1; }
+  .star[aria-pressed="true"] { color: #c99212; }
+  .jump {
+    position: sticky; top: 0; z-index: 20; display: flex; gap: 6px; overflow-x: auto;
+    padding: 8px 0 10px; margin: 12px 0 0; -webkit-overflow-scrolling: touch;
+    background: linear-gradient(var(--vinyl) 70%, transparent);
+  }
+  .jump a {
+    flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; background: var(--sheet); color: var(--ink);
+    text-decoration: none; font-weight: 700; font-size: .88rem; box-shadow: inset 0 0 0 1px #b7c0ce;
+  }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 0 0 16px; }
+  .filter-bar label { font-size: .92rem; display: flex; gap: 6px; align-items: center; }
+  .filter-bar select { font: inherit; padding: 5px 8px; border-radius: 4px; border: 1px solid #b7c0ce; background: #fff; }
+  .watch-add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .watch-add button, .cal-add, .ics-feed {
+    font: inherit; font-size: .82rem; padding: 5px 9px; border-radius: 4px; border: 1px solid var(--ink);
+    background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; display: inline-block;
+  }
+  .watch-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+  .watch-chips button { font: inherit; font-size: .8rem; border: 0; background: #fff; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+  .past-cal { margin-top: 16px; }
+  .past-cal summary { cursor: pointer; font-weight: 700; }
+  .countdown .cal-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
   .chase { background: #fff; border-radius: 6px; padding: 16px; margin-top: 18px; }
   .chase label { font-weight: 700; margin-right: 8px; }
   .chase select { font: inherit; padding: 6px 8px; border-radius: 4px; border: 1px solid #b7c0ce; background: #fff; }
   .credit { font-size: .82rem; color: #4a5d80; margin: 12px 0 0; }
   /* Where to look */
   .look { background: var(--sheet); border-radius: 6px; padding: 22px; margin-top: 30px; }
-  .look-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .look-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
   .look h3 { font-family: var(--pixel); font-weight: 700; font-size: 1rem; margin: 0 0 8px; }
   .look ul { list-style: none; padding: 0; margin: 0; }
   .look li { margin-bottom: 10px; }
   .look li span { display: block; font-size: .88rem; color: #4a5d80; }
+  .look a { font-weight: 700; }
   @media (max-width: 820px) { .boards, .look-cols { grid-template-columns: 1fr; } }
 
 
@@ -260,6 +293,8 @@
   .chip.over_msrp { background: #f8d0d4; color: #8a1520; }
   .chip.unknown { background: #eceff4; color: #4a5d80; }
   .chip.reddit { background: #ffe8d6; color: #7a3b00; }
+  .chip.x { background: #dce8ff; color: #163a75; }
+  .chip.youtube { background: #f8d0d4; color: #8a1520; }
   .more-btn { font: inherit; margin-top: 12px; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: var(--ink); font-weight: 700; }
   @media (max-width: 560px) { .feed { padding: 20px 16px 14px; } .news li { grid-template-columns: 1fr; } .news .meta { grid-column: 1; } .news .when { padding: 0; } }
 
@@ -271,13 +306,15 @@
   }
   @media (max-width: 560px) {
     body { font-size: 16px; }
-    .binder { padding: 16px 12px 40px 40px; }
-    .binder::before { left: 10px; }
+    .binder { padding: 12px 12px 40px; }
+    .binder::before { display: none; }
     .screen { padding: 12px; border-radius: 14px 14px 32px 14px; }
     .lcd { grid-template-columns: 1fr; padding: 20px 18px; }
     .radar { max-width: 220px; margin: 0 auto; }
     .pockets { grid-template-columns: 1fr; }
     .ceilings ul { columns: 1; }
+    .jump { margin-left: -4px; margin-right: -4px; padding-left: 4px; }
+    .look { padding: 18px 14px; }
   }
 </style>
 </head>
@@ -307,7 +344,12 @@
     <div class="screen-foot"><span>Checks Best Buy every 5 minutes</span><span class="pips" aria-hidden="true"><span></span><span></span></span></div>
   </section>
 
-
+  <nav class="jump" aria-label="Jump to section">
+    <a href="#feed-sec">News</a>
+    <a href="#cal-sec">Calendar</a>
+    <a href="#hunt-sec">Hunting</a>
+    <a href="#gouge-sec">Gouge Check</a>
+  </nav>
 
   <section class="feed" aria-labelledby="feed-title" id="feed-sec" hidden>
     <div class="feed-head">
@@ -320,6 +362,8 @@
       <button type="button" data-kind="drop" aria-pressed="false">Drops &amp; drawings</button>
       <button type="button" data-kind="news" aria-pressed="false">News</button>
       <button type="button" data-kind="market" aria-pressed="false">Market</button>
+      <button type="button" data-kind="x" aria-pressed="false">X</button>
+      <button type="button" data-kind="youtube" aria-pressed="false">YouTube</button>
     </div>
     <ul class="news" id="news"></ul>
     <button type="button" class="more-btn" id="news-more" hidden>Show more</button>
@@ -344,16 +388,33 @@
 
   <section class="calendar" aria-labelledby="cal-title" id="cal-sec" hidden>
     <h2 id="cal-title">Release and drawing countdown</h2>
-    <p>Upcoming physical set releases from JustInBasil and PokeGuardian, plus retailer drawings and lotteries spotted in the deals feed.</p>
+    <p>Upcoming physical releases from JustInBasil, PokeGuardian, ICv2 and the weekly report, plus retailer drawings and lotteries spotted in the deals feed. <a class="ics-feed" href="data/calendar.ics">Add upcoming to Calendar</a></p>
     <div class="cal-grid">
       <div class="cal-card"><h3>Sets coming up</h3><ul class="countdown" id="cal-releases"></ul></div>
       <div class="cal-card"><h3>Drawings and drops</h3><ul class="countdown" id="cal-drawings"></ul></div>
     </div>
+    <details class="past-cal" id="cal-past-wrap" hidden>
+      <summary>Recent / Past</summary>
+      <ul class="countdown" id="cal-past"></ul>
+    </details>
   </section>
 
-  <section class="sheet" aria-labelledby="hunt">
+  <section class="sheet" aria-labelledby="hunt" id="hunt-sec">
     <h2 id="hunt">Worth hunting today</h2>
-    <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Preorders sit below so unreleased sets don't crowd out what's actually on shelves.</p>
+    <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Preorders sit below so unreleased sets don't crowd out what's actually on shelves. Star a product, set, or type to build a phone watchlist.</p>
+    <div class="filter-bar" id="hunt-filters">
+      <label><input type="checkbox" id="near-msrp"> At/Near MSRP only</label>
+      <label>Product type
+        <select id="type-filter"><option value="">All types</option></select>
+      </label>
+      <label><input type="checkbox" id="watch-only"> Watchlist only</label>
+      <div class="watch-add">
+        <button type="button" id="watch-type">Watch this type</button>
+        <button type="button" id="watch-set">Watch this set</button>
+        <label>Set <select id="set-filter"><option value="">All sets</option></select></label>
+      </div>
+    </div>
+    <div class="watch-chips" id="watch-chips" hidden></div>
     <div class="pockets" id="pockets"></div>
     <details class="more preorders" id="preorders" hidden>
       <summary>Unreleased preorders</summary>
@@ -361,12 +422,6 @@
     </details>
     <details class="more" id="more" hidden>
       <summary>See every product</summary>
-      <div class="table-tools">
-        <label><input type="checkbox" id="near-msrp"> At/Near MSRP only</label>
-        <label>Product type
-          <select id="type-filter"><option value="">All types</option></select>
-        </label>
-      </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Product</th><th class="num">Market</th><th class="num">Store</th><th class="num">Times store</th><th class="num">% over store</th><th>30-day</th><th>Trend</th><th>Compare</th></tr></thead>
@@ -397,7 +452,7 @@
     <p class="credit">Card prices: Rarebox Price History and TCGCSV (TCGplayer market prices), updated daily.</p>
   </section>
 
-  <div class="two">
+  <div class="two" id="gouge-sec">
     <section class="ceilings" aria-labelledby="gouge">
       <h2 id="gouge">Gouge check</h2>
       <p>Store charging more than this? It's marked up. Same list the radar uses to skip gougers. Tap a product to search the big stores for it.</p>
@@ -423,48 +478,55 @@
 
   <section class="look" aria-labelledby="look">
     <h2 id="look">Where to look</h2>
+    <p>Live X posts, YouTube videos, PokéGuardian and Serebii updates show in the feed above. Discord servers and restock apps need a sign-in, and slab or overseas market tools are login-walled, so those stay as direct links here.</p>
     <div class="look-cols">
       <div>
-        <h3>Drops and deals</h3>
+        <h3>X accounts (live drops)</h3>
         <ul>
-          <li><a href="https://www.reddit.com/r/PKMNTCGDeals/" rel="noopener">r/PKMNTCGDeals</a><span>Retail drops and below-MSRP deals, posted by collectors</span></li>
-          <li><a href="https://tcgdropradar.com/pokemon-tcg-drops-this-week/" rel="noopener">TCG Drop Radar</a><span>This week's releases and Pokémon Center drop windows</span></li>
-          <li><a href="https://www.pokemoncenter.com/" rel="noopener">Pokémon Center newsletter</a><span>No restock schedule exists; drops are announced on the site, socials and newsletter</span></li>
-          <li>Retailer apps<span>Target, Walmart, Best Buy, GameStop, Costco and Sam's Club: turn on stock notifications for the products you want</span></li>
-          <li><a href="https://x.com/PokemonRestocks" rel="noopener">@PokemonRestocks on X</a><span>Large restock and news account; turn on post notifications</span></li>
-          <li><a href="https://www.trackalacker.com/" rel="noopener">TrackaLacker</a><span>Free restock alerts by app, email and Discord, including Pokémon Center queue alerts</span></li>
-          <li><a href="https://discord.com/servers/1331120711405932626" rel="noopener">Restockd</a><span>Free Discord alerts for Pokémon Center, Target, Walmart, Best Buy and Amazon</span></li>
-          <li><a href="https://discord.com/servers/pokemon-restock-alerts-restockr-1348719595619614743" rel="noopener">RestockR</a><span>Discord alerts, including in-store Best Buy stock by ZIP; faster alerts are paid</span></li>
-          <li><a href="https://discord.com/servers/thehobbybin-pokemon-restocks-1339288201528868906" rel="noopener">TheHobbyBin Restocks</a><span>Free Discord alerts posted as soon as products go live at MSRP</span></li>
-          <li>Paid monitors, like PokePings<span>About $9 a month for faster pings and in-store alerts; worth it only if you're chasing hot drops</span></li>
-          <li><a href="https://www.reddit.com/r/PokemonRestocks/" rel="noopener">r/PokemonRestocks</a><span>Crowd-sourced alerts, with comments confirming who actually checked out</span></li>
+          <li><a href="https://x.com/PokemonRestocks" rel="noopener">@PokemonRestocks</a><span>Biggest restock feed (374K) for Walmart, Costco, and Pokémon Center queues and drops</span></li>
+          <li><a href="https://x.com/PokemonTCGIntel" rel="noopener">@PokemonTCGIntel</a><span>Fast Target early links, Walmart drawings, preorders, and news</span></li>
+          <li><a href="https://x.com/PokemonRestockr" rel="noopener">@PokemonRestockr</a><span>High-frequency live restock pings with timestamps and prices</span></li>
+          <li><a href="https://x.com/switchstock" rel="noopener">@switchstock</a><span>Costco queues and Target loaded-product alerts</span></li>
+          <li><a href="https://x.com/PokemonDealsX" rel="noopener">@PokemonDealsX</a><span>Live Walmart, Amazon, and eBay in-stock alerts plus drawing schedules</span></li>
+          <li><a href="https://x.com/PokemonFindr" rel="noopener">@PokemonFindr</a><span>Drops, drawing schedules, and Costco queue alerts</span></li>
+          <li><a href="https://x.com/PokeGuardian" rel="noopener">@PokeGuardian</a><span>Daily English, Japanese, and Chinese set and product reveals</span></li>
         </ul>
       </div>
       <div>
-        <h3>Real prices</h3>
+        <h3>Discord monitors &amp; restock apps</h3>
+        <ul>
+          <li><a href="https://discord.com/invite/pkmnalerts" rel="noopener">Pokémon Restocks and Alerts</a><span>Free Discord (~123K members) for fast drop pings</span></li>
+          <li><a href="https://discord.com/invite/pkmntcgdeals" rel="noopener">PKMNTCGDeals Discord</a><span>Free Discord (~106K members) focused on MSRP and below-MSRP retail restocks</span></li>
+          <li><a href="https://discord.com/invite/pokemonrestocks" rel="noopener">PokePings</a><span>~70K-member Discord covering 200+ stores with a ZIP-code in-store stock checker</span></li>
+          <li><a href="https://www.trackalacker.com" rel="noopener">TrackaLacker</a><span>Free web, app, and Discord restock tracker</span></li>
+          <li><a href="https://restockd.app" rel="noopener">Restockd</a><span>Free push-alert app and live feed for Pokémon Center queues, Target, Walmart, and Amazon</span></li>
+          <li><a href="https://www.pokenotify.com" rel="noopener">PokeNotify</a><span>Online and local in-store stock alert app</span></li>
+          <li><a href="https://www.reddit.com/r/PKMNTCGDeals/" rel="noopener">r/PKMNTCGDeals</a><span>Retail drops and below-MSRP deals, posted by collectors</span></li>
+          <li><a href="https://www.pokemoncenter.com/" rel="noopener">Pokémon Center</a><span>No restock schedule exists; drops are announced on the site, socials, and newsletter</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Deeper pricing, graded slabs &amp; global markets</h3>
         <ul>
           <li><a href="https://www.tcgplayer.com/" rel="noopener">TCGplayer</a><span>US baseline for singles and sealed</span></li>
-          <li><a href="https://130point.com/" rel="noopener">130point</a><span>What eBay sales actually closed at, best offers included</span></li>
+          <li><a href="https://www.pokedata.io" rel="noopener">PokéData</a><span>English, Japanese, and Chinese card and sealed values</span></li>
+          <li><a href="https://www.cardladder.com" rel="noopener">Card Ladder</a><span>250M+ auction/eBay sales records plus PSA/BGS/SGC pop reports</span></li>
+          <li><a href="https://www.gemrate.com" rel="noopener">GemRate</a><span>Unified pop reports and daily grading volume across PSA, BGS, SGC, and CGC</span></li>
+          <li><a href="https://alt.xyz/research" rel="noopener">Alt</a><span>Graded slab sales comps and price research</span></li>
+          <li><a href="https://snkrdunk.com/en/lp/campaign/english-tcg" rel="noopener">SNKRDUNK</a><span>Authenticated Japanese marketplace for tracking Japanese demand and pricing</span></li>
+          <li><a href="https://www.cardmarket.com/en/Pokemon" rel="noopener">Cardmarket</a><span>Main European marketplace and euro pricing baseline</span></li>
           <li><a href="https://www.pricecharting.com/category/pokemon-cards" rel="noopener">PriceCharting</a><span>Graded and ungraded price history from eBay sales</span></li>
-          <li><a href="https://www.pokeprice.gg/" rel="noopener">PokéPrice</a><span>TCGplayer and eBay sold prices side by side, 30-day movers</span></li>
-          <li><a href="https://www.pokemonwizard.com/" rel="noopener">Pokémon Wizard</a><span>Set values and sealed prices, set by set</span></li>
-          <li><a href="https://www.zardix.com/" rel="noopener">Zardix</a><span>Sealed products only: eBay and TCGplayer sales side by side, below-market deals and a monthly sealed index</span></li>
-          <li><a href="https://www.pokeinvest.io/" rel="noopener">PokeInvest</a><span>Prices by grade from completed eBay, TCGplayer and Goldin sales, with PSA and CGC populations</span></li>
-          <li><a href="https://www.gemrate.com/sales-trends-pokemon" rel="noopener">GemRate</a><span>Monthly eBay sales trends and grading populations</span></li>
-          <li><a href="https://www.cardmarket.com/en/Pokemon" rel="noopener">Cardmarket</a><span>European prices, handy for Japanese and European comparisons</span></li>
-          <li><a href="https://getcollectr.com/" rel="noopener">Collectr</a>, <a href="https://www.pokedata.io/" rel="noopener">PokeData</a> or <a href="https://folio.fyi/" rel="noopener">folio.fyi</a><span>Track a collection's value over time</span></li>
         </ul>
       </div>
       <div>
-        <h3>News and trends</h3>
+        <h3>News &amp; market-watch YouTube</h3>
         <ul>
+          <li><a href="https://www.pokeguardian.com" rel="noopener">PokéGuardian</a><span>Daily TCG news with strong Japanese set coverage</span></li>
+          <li><a href="https://www.serebii.net" rel="noopener">Serebii</a><span>Broad official Pokémon and TCG release updates</span></li>
+          <li><a href="https://www.youtube.com/@DannyPhantump" rel="noopener">Danny Phantump</a><span>Distributor allocations, print runs, and sealed market shifts</span></li>
+          <li><a href="https://www.youtube.com/@TwicebakedJake" rel="noopener">TwicebakedJake</a><span>Regular hobby news and price-movement coverage</span></li>
           <li><a href="https://www.pokebeach.com/" rel="noopener">PokéBeach</a><span>First word on English and Japanese set reveals and dates</span></li>
-          <li><a href="https://www.serebii.net/" rel="noopener">Serebii</a><span>Daily news across the games, Pokémon GO, TCG Pocket and events</span></li>
-          <li><a href="https://www.pokeviews.com/" rel="noopener">PokéViews</a><span>Market indexes, momentum and grading opportunities</span></li>
-          <li><a href="https://www.reddit.com/r/PokeInvesting/" rel="noopener">r/PokeInvesting</a><span>Sealed supply, print runs and market mood</span></li>
-          <li><a href="https://www.reddit.com/r/PokemonTCG/" rel="noopener">r/PokemonTCG</a><span>General hobby news, pull rates and what people are excited about</span></li>
           <li><a href="https://seller.tcgplayer.com/blog" rel="noopener">TCGplayer seller blog</a><span>Monthly reports on top sellers and biggest price moves</span></li>
-          <li>YouTube market channels<span>Rattle Pokémon for scams and hobby drama; sealed-market channels for investing talk</span></li>
         </ul>
       </div>
     </div>
@@ -502,11 +564,51 @@
     if (L.pricecharting) out.push(`<a href="${esc(L.pricecharting)}" rel="noopener">PriceCharting</a>`);
     if (L.pokemonwizard) out.push(`<a href="${esc(L.pokemonwizard)}" rel="noopener">Pokémon Wizard</a>`);
     if (L.pokeprice) out.push(`<a href="${esc(L.pokeprice)}" rel="noopener">PokéPrice</a>`);
+    if (L.pokedata) out.push(`<a href="${esc(L.pokedata)}" rel="noopener">PokéData</a>`);
     return out.join(" ");
+  }
+
+  function shopQuery(r) {
+    const type = String(r.type || "").replace(/\s*\(.*\)/, "").trim();
+    return encodeURIComponent(["pokemon", r.set, type].filter(Boolean).join(" "));
+  }
+  function shopLinks(r) {
+    const L = r.links || {};
+    const q = shopQuery(r);
+    const shops = [
+      ["Target", L.target || ("https://www.target.com/s?searchTerm=" + q)],
+      ["Best Buy", L.bestbuy || ("https://www.bestbuy.com/site/searchpage.jsp?st=" + q)],
+      ["Walmart", L.walmart || ("https://www.walmart.com/search?q=" + q + "&facet=retailer_type%3AWalmart")],
+      ["Pokémon Center", L.pokemoncenter || ("https://www.pokemoncenter.com/search/" + q)],
+    ];
+    return `<p class="shops">${shops.map(([name, href]) => `<a href="${esc(href)}" rel="noopener">${esc(name)}</a>`).join("")}</p>`;
   }
 
   function productName(r) {
     return `${r.set} ${r.type}` + (r.versions > 1 ? ` (${r.versions} versions)` : "");
+  }
+  function productKey(r) { return `${r.set}|${r.type}`; }
+
+  const WATCH_KEY = "radar-watchlist-v1";
+  function loadWatch() {
+    try { return JSON.parse(localStorage.getItem(WATCH_KEY) || "{}"); } catch (e) { return {}; }
+  }
+  function saveWatch(w) { localStorage.setItem(WATCH_KEY, JSON.stringify(w)); }
+  function watchState() {
+    const w = loadWatch();
+    return { products: w.products || [], sets: w.sets || [], types: w.types || [] };
+  }
+  function isWatched(r) {
+    const w = watchState();
+    return w.products.includes(productKey(r)) || w.sets.includes(r.set) || w.types.includes(r.type);
+  }
+  function toggleList(list, value) {
+    const i = list.indexOf(value);
+    if (i >= 0) list.splice(i, 1); else list.push(value);
+  }
+  function starBtn(r) {
+    const on = isWatched(r);
+    return `<button type="button" class="star" data-watch-product="${esc(productKey(r))}" aria-pressed="${on}" aria-label="${on ? "Remove from watchlist" : "Add to watchlist"}">${on ? "★" : "☆"}</button>`;
   }
 
   function pocket(r, i) {
@@ -514,7 +616,7 @@
     const over = r.over_pct;
     const overTxt = over === null || over === undefined ? "" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}% over store`;
     return `<div class="pocket"><article class="card" style="--edge:${edges[i % edges.length]}">
-      <p class="set">${esc(r.set)}</p>
+      <p class="set">${starBtn(r)}${esc(r.set)}</p>
       <h3>${esc(r.type)}</h3>
       ${r.preorder ? `<span class="tag">Preorder, out ${esc(r.released)}</span>` : ""}
       <p class="price">${money(r.market)}</p>
@@ -522,6 +624,7 @@
       <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div>
       ${sparkSvg(r.spark)}
       ${trendHtml(r) ? `<p class="trend">${trendHtml(r)}</p>` : ""}
+      ${shopLinks(r)}
       <p class="compare">${compareLinks(r)}</p>
     </article></div>`;
   }
@@ -556,37 +659,82 @@
       $("status").textContent = `Prices as of ${d.prices_as_of}.` +
         (days < 7 ? ` Trends start after a week of daily prices (${days} so far).` : "");
       const rows = d.rows || [];
-      const released = rows.filter((r) => !r.preorder);
-      const upcoming = rows.filter((r) => r.preorder);
-      const top = released.slice(0, 8).map(pocket);
-      top.splice(1, 0, photo);
-      $("pockets").innerHTML = top.join("") || photo;
-      blips(released);
-      $("preorder-pockets").innerHTML = upcoming.slice(0, 6).map(pocket).join("");
-      $("preorders").hidden = upcoming.length === 0;
       const types = [...new Set(rows.map((r) => r.type))].sort();
+      const sets = [...new Set(rows.map((r) => r.set))].sort();
       $("type-filter").innerHTML = `<option value="">All types</option>` + types.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
-      const drawTable = () => {
+      $("set-filter").innerHTML = `<option value="">All sets</option>` + sets.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+      const matches = (r) => {
         const near = $("near-msrp").checked;
         const typ = $("type-filter").value;
-        const shown = rows.filter((r) => (!near || r.near_msrp || r.ratio <= 1.15) && (!typ || r.type === typ));
+        const set = $("set-filter").value;
+        const watch = $("watch-only").checked;
+        return (!near || r.near_msrp || r.ratio <= 1.15) && (!typ || r.type === typ) && (!set || r.set === set) && (!watch || isWatched(r));
+      };
+      const drawWatchChips = () => {
+        const w = watchState();
+        const chips = [
+          ...w.products.map((p) => ["product", p, p.replace("|", " · ")]),
+          ...w.sets.map((s) => ["set", s, "Set: " + s]),
+          ...w.types.map((t) => ["type", t, "Type: " + t]),
+        ];
+        $("watch-chips").hidden = chips.length === 0;
+        $("watch-chips").innerHTML = chips.map(([kind, value, label]) =>
+          `<button type="button" data-unwatch-kind="${esc(kind)}" data-unwatch-value="${esc(value)}">${esc(label)} ×</button>`).join("");
+      };
+      const drawHunt = () => {
+        const released = rows.filter((r) => !r.preorder && matches(r));
+        const upcoming = rows.filter((r) => r.preorder && matches(r));
+        const top = released.slice(0, 8).map(pocket);
+        if (!$("watch-only").checked && !$("near-msrp").checked && !$("type-filter").value && !$("set-filter").value) top.splice(1, 0, photo);
+        $("pockets").innerHTML = top.join("") || `<p>No products match those filters.</p>`;
+        blips(released);
+        $("preorder-pockets").innerHTML = upcoming.slice(0, 6).map(pocket).join("");
+        $("preorders").hidden = upcoming.length === 0;
+        drawWatchChips();
+      };
+      const drawTable = () => {
+        const shown = rows.filter(matches);
         $("all").innerHTML = shown.map((r) => {
           const over = r.over_pct;
           const cls = over <= 15 ? "near" : "hot";
           const overTxt = over === null || over === undefined ? "—" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}%`;
           return `<tr>
-        <td class="prod">${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
+        <td class="prod">${starBtn(r)}${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
         <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
         <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td>
         <td class="num" data-label="% over store"><span class="over ${cls}">${overTxt}</span></td>
         <td data-label="30-day">${sparkSvg(r.spark) || "Not yet"}</td>
         <td data-label="Trend">${trendHtml(r) || "Not yet"}</td>
-        <td class="compare" data-label="Compare">${compareLinks(r)}</td></tr>`;
+        <td class="compare" data-label="Compare">${shopLinks(r)}${compareLinks(r)}</td></tr>`;
         }).join("") || `<tr><td colspan="8">No products match those filters.</td></tr>`;
       };
-      $("near-msrp").onchange = drawTable;
-      $("type-filter").onchange = drawTable;
-      drawTable();
+      const redraw = () => { drawHunt(); drawTable(); };
+      ["near-msrp", "type-filter", "set-filter", "watch-only"].forEach((id) => { $(id).onchange = redraw; });
+      $("watch-type").onclick = () => {
+        const typ = $("type-filter").value;
+        if (!typ) return;
+        const w = watchState(); toggleList(w.types, typ); saveWatch(w); redraw();
+      };
+      $("watch-set").onclick = () => {
+        const set = $("set-filter").value;
+        if (!set) return;
+        const w = watchState(); toggleList(w.sets, set); saveWatch(w); redraw();
+      };
+      document.addEventListener("click", (ev) => {
+        const star = ev.target.closest("[data-watch-product]");
+        if (star) {
+          const w = watchState(); toggleList(w.products, star.dataset.watchProduct); saveWatch(w); redraw();
+          return;
+        }
+        const chip = ev.target.closest("[data-unwatch-kind]");
+        if (chip) {
+          const w = watchState();
+          const key = chip.dataset.unwatchKind === "set" ? "sets" : chip.dataset.unwatchKind === "type" ? "types" : "products";
+          w[key] = (w[key] || []).filter((v) => v !== chip.dataset.unwatchValue);
+          saveWatch(w); redraw();
+        }
+      });
+      redraw();
       $("more").hidden = rows.length <= 8;
       $("ceilings").innerHTML = (d.msrp || []).map((m) =>
         `<li data-type="${esc(m.type)}"><button type="button" data-type="${esc(m.type)}" data-max="${m.max}"><span>${esc(m.type)}</span><b>${money(m.max)}</b></button></li>`).join("");
@@ -712,11 +860,17 @@
     return !!i.drop;
   }
   function drawFeed() {
-    const list = feed.filter((i) => feedKind === "all" || (feedKind === "drop" ? isDrop(i) : i.kind === feedKind));
+    const list = feed.filter((i) => {
+      if (feedKind === "all") return true;
+      if (feedKind === "drop") return isDrop(i);
+      if (feedKind === "x") return i.via === "X";
+      if (feedKind === "youtube") return i.via === "YouTube";
+      return i.kind === feedKind;
+    });
     $("news").innerHTML = list.slice(0, feedShown).map((i) => `<li>
       <span class="when">${esc(ago(i.published || i.first_seen))}</span>
       <a href="${esc(i.link)}" rel="noopener">${esc(i.title)}</a>
-      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">Reddit</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`).join("")
+      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">Reddit</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`).join("")
       || "<li>Nothing here in the last few days.</li>";
     $("news-more").hidden = list.length <= feedShown;
   }
@@ -728,7 +882,7 @@
   $("news-more").addEventListener("click", () => { feedShown += 20; drawFeed(); });
   fetch("data/news.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     feed = d.items || [];
-    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer, news sites and r/PKMNTCGDeals every hour.";
+    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer, PokéGuardian, Serebii, X restock accounts, YouTube and r/PKMNTCGDeals every hour.";
     drawFeed();
     $("feed-sec").hidden = false;
   }).catch(() => {});
@@ -742,15 +896,72 @@
     if (days < 0) return Math.abs(days) + " d ago";
     return days + " days";
   }
-  function calItem(d) {
+  function icsEscape(s) {
+    return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+  }
+  function eventIcs(d) {
+    const start = String(d.date || "").replace(/-/g, "");
+    const endDate = new Date(d.date + "T12:00:00");
+    endDate.setDate(endDate.getDate() + 1);
+    const end = endDate.toISOString().slice(0, 10).replace(/-/g, "");
+    const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+    return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//pokemon-restock-radar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+      "BEGIN:VEVENT", `UID:${start}-${icsEscape(d.item).slice(0, 40)}@pokemon-restock-radar`, `DTSTAMP:${stamp}`,
+      `DTSTART;VALUE=DATE:${start}`, `DTEND;VALUE=DATE:${end}`, `SUMMARY:${icsEscape(d.item)}`,
+      `DESCRIPTION:${icsEscape([d.kind, d.where, d.source].filter(Boolean).join(" · "))}`,
+      `LOCATION:${icsEscape(d.where || "")}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n") + "\r\n";
+  }
+  function addToCalendar(d) {
+    const blob = new Blob([eventIcs(d)], { type: "text/calendar;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = (d.date || "event") + ".ics";
+    // iPhone Safari often ignores download=; opening the blob still hands off to Calendar.
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+  }
+  function todayIso() {
+    const n = new Date();
+    return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
+  }
+  function calItem(d, withAdd) {
     const href = d.url ? `<a href="${esc(d.url)}" rel="noopener">${esc(d.item)}</a>` : `<b>${esc(d.item)}</b>`;
-    return `<li><span class="when">${esc(daysUntil(d.date))}</span><div>${href}<small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.source ? " · " + esc(d.source) : ""}</small></div></li>`;
+    const add = withAdd ? `<div class="cal-actions"><button type="button" class="cal-add" data-ics="${esc(JSON.stringify({ item: d.item, date: d.date, kind: d.kind, where: d.where, source: d.source }))}">Add to Calendar</button></div>` : "";
+    return `<li><span class="when">${esc(daysUntil(d.date))}</span><div>${href}<small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.source ? " · " + esc(d.source) : ""}</small>${add}</div></li>`;
   }
   fetch("data/calendar.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
-    $("cal-releases").innerHTML = (d.releases || []).map(calItem).join("") || "<li>No upcoming set dates loaded.</li>";
-    $("cal-drawings").innerHTML = (d.drawings || []).slice(0, 12).map(calItem).join("") || "<li>No retailer drawings in the current feed.</li>";
+    const today = todayIso();
+    const releases = (d.releases || []).filter((x) => (x.date || "") >= today);
+    const drawings = (d.drawings || []).filter((x) => (x.date || "") >= today);
+    const past = (d.past || []).concat(
+      (d.releases || []).filter((x) => (x.date || "") < today),
+      (d.drawings || []).filter((x) => (x.date || "") < today)
+    );
+    const seen = new Set();
+    const pastUniq = past.filter((x) => {
+      const k = (x.item || "") + "|" + (x.date || "");
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    $("cal-releases").innerHTML = releases.map((x) => calItem(x, true)).join("") || "<li>No upcoming set dates loaded.</li>";
+    $("cal-drawings").innerHTML = drawings.slice(0, 12).map((x) => calItem(x, true)).join("") || "<li>No upcoming retailer drawings in the current feed.</li>";
+    $("cal-past").innerHTML = pastUniq.map((x) => calItem(x, false)).join("");
+    $("cal-past-wrap").hidden = pastUniq.length === 0;
     $("cal-sec").hidden = false;
   }).catch(() => {});
+  document.addEventListener("click", (ev) => {
+    const btn = ev.target.closest(".cal-add");
+    if (!btn) return;
+    try { addToCalendar(JSON.parse(btn.dataset.ics)); } catch (e) {}
+  });
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
 })();
 </script>
 </body>

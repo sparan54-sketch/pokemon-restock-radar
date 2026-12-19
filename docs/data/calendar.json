@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:25+00:00",
+ "updated": "2026-12-19T08:52+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -10,46 +10,200 @@
    "where": "Retail"
   },
   {
+   "item": "Valentine's Box",
+   "date": "2027-01-15",
+   "kind": "release",
+   "region": "international",
+   "source": "ICv2",
+   "where": "Retail"
+  },
+  {
+   "item": "Pokémon Day 2027 Collection",
+   "date": "2027-01-29",
+   "kind": "release",
+   "region": "international",
+   "source": "ICv2",
+   "where": "Retail"
+  },
+  {
    "item": "Flowing Fists",
    "date": "2027-02-06",
    "kind": "release",
    "region": "international",
-   "source": "JustInBasil + PokeGuardian",
+   "source": "ICv2 + JustInBasil",
+   "where": "Retail"
+  },
+  {
+   "item": "Mega Rayquaza ex: Premium Tournament Collection",
+   "date": "2027-02-12",
+   "kind": "release",
+   "region": "international",
+   "source": "ICv2",
    "where": "Retail"
   }
  ],
  "drawings": [
   {
-   "item": "Flowing Fists Preorders Drop on Pokémon Center with 12-Hour Wait",
-   "date": "2026-12-14",
+   "item": "WALMART LOTTERY DECEMBER 21ST",
+   "date": "2026-12-21",
    "kind": "drawing",
-   "where": "Pokémon Center",
-   "source": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEItcVJDS2NIRy12N19OM1BYUHJYRHZkZTVsMTJZYXpDWlRjSXhSdVdHZ2NleFVOUTItVW11U1hQSHdJTzZ1X28yaWlKb2h1TWtHT3dQOGhfbkNQRWFCNkJEWVkwMU9VaGV2VVFoaGd1bVhsM1ZQd0VOUjJOaTdhRjdjSGRsSmU5QXN2VXNKSXVrUQ?oc=5"
-  },
-  {
-   "item": "Pokemon Center Queue!",
-   "date": "2026-12-14",
-   "kind": "drawing",
-   "where": "Pokémon Center",
+   "where": "Walmart",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5"
   },
   {
-   "item": "SAMSCLUB FIRST DRAWING 30th minitins",
-   "date": "2026-12-15",
+   "item": "✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 https://t.co/",
+   "date": "2026-12-21",
    "kind": "drawing",
-   "where": "Sam's Club",
-   "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5"
-  },
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNm5ET1dhWUtuMVRBLWwzVk1nVTRucUQtVjFVQ214Ti1XNDYzR055Rm1VWUhUN1d1Y25sbVZRdFJwb1VoOFhuc05UcUZoRFp1UzFua2xyVEpFV1VLUENKVDQzQVZFVWs?oc=5"
+  }
+ ],
+ "past": [
   {
-   "item": "NEWEST TARGET LOTTERIES",
-   "date": "2026-12-15",
+   "item": "💫 New Target One Piece TCG Draws Live! Entries Accepted Until 12/19 at 11AM EST / 8AM PST! One Piece TCG Draws ST-37 The Desert Princess And The Pirates https://t.co/7Y6J1KtOch ST-38 Baroque Works https://t.co/qMAnKFqnG6 World's Greatest Card",
+   "date": "2026-12-18",
    "kind": "drawing",
    "where": "Target",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RGNUTUdMQ1h6V3ZibUdhRnUtYXhhdHpxSXp4WlhWaTBTLTZOeGpiblBRRDlvaXczeE45cVh6UU5hWmJzbURONzBHeEMwZnBUSVVIZ29RNEFTZEhleXdmaXg0anQxWmlodVZzRkVB?oc=5"
+  },
+  {
+   "item": "TARGET POKÉMON DRAWING ROUNDUP 🎯 Two Pokémon drawings were reported open in the Target app today. Entry is free on each product page, and selected entrants get the chance to buy. Mega Forces Tin - Zeraora ex ($24.99) https://t.co/kpZQ6plZW",
+   "date": "2026-12-18",
+   "kind": "drawing",
+   "where": "Target",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xQ0NMUmVqU2lNbE93RGdSSEFJeUlvU3dIS1R0S2dURFBFZ3NIalN2X2IwSDIwQWZTZlVGLVdvWVdmRF9keElaVWZlSEE4UVZDOWRQTzhlcUhMN0JPUVA0eFZrUUUteG8?oc=5"
+  },
+  {
+   "item": "Flowing Fists and more have loaded onto target! 🎯🚨 We now have the early links for Flowing Fists, Pokemon Day 2027 Collection, and the next Valentine's Box! It is not confirmed whether or not these will be released through raffle or a regular drop, but I would",
+   "date": "2026-12-18",
+   "kind": "drawing",
+   "where": "Target",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYVEpaOVJuYkVjazkxNUFuU3gtRldzX2RzSW9MRE04SFltNWZCUXc3VDJTM1kwbWZUSmJmMW9TLVhMd2M1aXVNX0FTOTk2Mmppek1UVG54bE52TlRxaTYyZzhubnRhUUE?oc=5"
+  },
+  {
+   "item": "Ascended Heroes Mini Tins sold out at Costco, congrats if you were able to get through! Likely a smaller restock. We'll post any other drops, restocks or updates! 🔔",
+   "date": "2026-12-18",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93N0NabzJaN2tjNjhNeFpyY2ljX25RNkNvenp0eDQzTDhlakkxYXF4cjAtSndhdkd5TjV1TW9YY0ZFZnVBSUxXUXRXRFp5VHJiWEktcUh6MUpiM2ZSeG9FWC1Ta3RaQ1k?oc=5"
+  },
+  {
+   "item": "🚨WALMART POKÉMON DRAWING WINNERS ARE BEING SELECTED NOW! Order confirmations are starting to roll out for yesterday's massive Walmart Pokémon TCG drawings, including the 30th Celebration UPC, ETBs, Ascended Heroes & MORE! ✨CHE",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RkwtSW5PWG52ZTFLQkQ2RlhyVVRybTQwUTJibjNGcmRqbkdMWFhnVVNRZTJEUzlMd3BkNTRZVkdfX2R5WklJOG0xaGhMQkQ2ZGFmT1NhcU45M2dLdzktYkZVRHB2N2s?oc=5"
+  },
+  {
+   "item": "💫 Costco Queue Going Live for Ascended Heroes Mini Tins! Get in queue ASAP! https://t.co/SIJ7R4k6BN",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aQmxvX0tsOG03UkpjOURVUk16TVV2N0lWbDd3ZmRtQXZQRzVpWmRERmwxUGxxSjJybkRybW1mTGZ5VkVuYzBtWkFTYjh1TFVvVUFIUlYwWEJqMU1JS0hmeWNycw?oc=5"
+  },
+  {
+   "item": "✨️ Sam's Club Draw Wins Going Out! Keep an eye on your emails and your purchase history! Should be a lot of wins to go around! I never won Walmart but I won Sam’s back to back 😭 Check Purchase History: https://t.co/UJFjKZSJy4 So many draws and drop",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WWmJxVnQ0MFF4V1NRSEJLM0VSU3ZWc21jTW1LSEZrbVRvLXBsYkg3TElsVVAyTEEwaVcwcnlZejY5azg5YWQtQW56dThxeGJJTmExeDk2SEl1LWxNVUFFczJGZnUzR21fZ2ZGUnpB?oc=5"
+  },
+  {
+   "item": "walmart has another big wave of drops live!",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5"
+  },
+  {
+   "item": "Were you able to get anything from the Walmart Queue Last Night?",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4N1Z0Tkh6aTllRkNLNW1NUlZrcXJQT2Q0ZG1xYWZMQUtpMHdLNE9CWl9ScGNQZU45SzE1ZVdfNGp3Q21fSWhpTFdUTkZ2bXk1amljWEZELXdDZFRqYXdDWTJB?oc=5"
+  },
+  {
+   "item": "Delta Reign ETB Still Checking Out at Walmart - Limit 5 Per Order! 💫 ➡️ https://t.co/Hh4SXYRf1n More Walmart Drawing Results also going out! Keep an eye on your order history! ⚡️ See Order History: https://t.co/TNptpxjmLw Drawing Page: https://t.co/kCI4uj",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0bDlqNTM4YmY2MWtNVFpaQ25hNVoxejlUb2FFcm55YWRuS05CN1RqdWpGODJOTkN0c0gzV0tFTUZYNTBPUmlUMFJwU0h1akF3WHNZMWxtWlZFRWJVeW9STE0xaTBSMkk?oc=5"
+  },
+  {
+   "item": "Costco Queue is now live! Did any of you get lucky this time with a good queue spot",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04TEZINGZtNnJwRC1KcFk1dEhoQ0RDRlRlaTlEU0NsUnptRkxRSTdPWUkwc2l3S2QxV2YtWll5cFhxbW5fdld1MkpPRnp0X0JfbHpOamtqeFQ4SzBVRm9uRC1ydFd4dHM?oc=5"
+  },
+  {
+   "item": "Costco Queue for Ascended Heroes Mini Tins https://t.co/Wknh8D903m",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MWTlGektIZDkxeURnQktNTDVRc3pSMEhlNlhObG04bTRkd1dUN1d4X2x4Vlh4NnBxcGFTbnhYYXVyRFRYLVBUd0ZpT1RHdUdyNFVYcVJVTHlSZlVyYUhfMkp3?oc=5"
+  },
+  {
+   "item": "Check your Walmart Account and Email for Lottery Results! Order History: https://t.co/SUrbOlJwRs Lottery Page: https://t.co/pvsbSbKGCM",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CZ1pCcXJEbUJHWFE0MDhiQlBSUk1YYW5PMGpkUTdNSHpRTGg5aDM0MTBrTVM1a2VaMzdTUGFKcHc2eEstZkRCTkhkNVlDN1hPZjdPcUZxTl82dDFUdlNtRDVB?oc=5"
+  },
+  {
+   "item": "COSTCO ASCENDED TINS BUNDLE LIVE",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY3TURqU2c2R01ramh1aC1nSEE5RUItMXRoQjdhQTFENnRIMVliTTJCQ1Ria3Y4Q0RnRHl0SkpJVXBOSmZUVk5RM1R3a0RnaWRmc3BfWFU1T2VHUUJ1RGM4QmRxcS1pQ0ZuQUdfc2NBVjhORG5FMmhnajRIVWlILUV0Tl9EamVSWGJZbzlWZ1FsZw?oc=5"
+  },
+  {
+   "item": "COSTCO ASCENDED IS LIVE",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0pDNl9XdGJLd3hyaDVoaVVrbkRBQ0xIZjZaNzFONFpEZ3prVXZhazdEUXZxRFFmbVJRVVh1VUtuOGs2aDlKaWxhYUZzNlZwUjlTODg4UmhvZjF0eFVFb0FtdWp1NERaLWhvM3pvbzFMWkpqYnZZdlRidWwwdEhkc0dqTmYyZw?oc=5"
+  },
+  {
+   "item": "Ascended Heroes 5 Mini Tins + 5 Promo Cards (2-Pack) Queue going UP at Costco🚨 Price will be $86.99 for the bundle (MSRP value is $99.90, Market value is $161.22)! -Includes: (2) 5 Mini Tin boxes = 10 Mini Tins, 20 Ascended Heroes booster packs, 10 pr",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42Z0l2OEZ4M0p0NkVQY1BWRms0Z2V6YlJCNWFDVENURE83MVc1LVNXZWloOXI4N1FOV1N5dGprNDlfNG5jZ3kxUXd2TFdORHE1dUowa01RMWdId2xnZGxDazFVN01MVnUxOTJscGZxQ0U3QQ?oc=5"
+  },
+  {
+   "item": "@tinykorok The random queue placement can be tough sometimes unfortunately!",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Multiple / TBD",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeFB0U1Rzd3c0X3FKQU9mTWJMQjF6cWpwRmRnNVlGSFYyLXc1a0pvMThZUHpmd3dnUFZLQllCVTFwbU9lUjg3WmJsZVEzM3lwNE5pT2Y4UEVSd1JsRGtqcWhMQkRzRWs?oc=5"
+  },
+  {
+   "item": "30th Celebration UPC, Ascended Heroes & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 See Order History: https://t.co/TNptpxjmLw Drawing Page: https://t.co/kCI4ujgbeg 30th Celebration UPC: https://t.co/8W1mlxvJbq 30th Cel",
+   "date": "2026-12-17",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nN2w1MkZTYW9oZTBya0VoQi05ajYyYUJXeV9FNUpZUWxLUldtSHM4cHNyUTFYWHA2QzB3SzBrRG5zWGtLclp5VWUyX3pLbzdyeG4tSDI0TXdWaEZWZzN6TnRBYW9hTTg?oc=5"
   },
   {
    "item": "WALMART LOTTERY LIVE NEEDOH AND POKEMON",
@@ -71,32 +225,77 @@
    "item": "MASSIVE POKEMON DRAWING BEFORE CHRISTMAS",
    "date": "2026-12-16",
    "kind": "drawing",
-   "where": "Reddit",
+   "where": "Multiple / TBD",
    "source": "Reddit",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZBcjhMajRsSm1oaGwzWF9wYUVaNUt4Q092ckZxSkk4WGI1WTY5NjQyOE0tR3RqWVg3bVZKZGMyajRPZUstOU5lbThQX2wwUzQ0clJXaEpOVTZIWTU2TzdQT1RxWFF2dVBvMXJnMnVROGtCNFRIYXpIcDd2TUwyRDRwczctRXcxTHNxV3FCQnpiNkpWeDhHdl9INWs?oc=5"
   },
   {
-   "item": "walmart has another big wave of drops live!",
-   "date": "2026-12-17",
+   "item": "COSTCO 30TH BUNDLE LIVE!",
+   "date": "2026-12-16",
    "kind": "drawing",
-   "where": "Walmart",
+   "where": "Costco",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGk1WXBGSzZRUEpMOC12X0dnbmFuaUJHY3doeWI2alJrQ1pEZVIyU0lRel9DVnBRY2VhamtuREJKaFBhZWVBLWdmSWZTWUxyQ1kzdTZGdjhDeDZGN2RzRnF3NC1SalVUSk91NExYVE5EQXpHeEEtWm14UkdRR1VoS1phNDYxUQ?oc=5"
   },
   {
-   "item": "WALMART LOTTERY DECEMBER 21ST",
-   "date": "2026-12-21",
+   "item": "SAMSCLUB FIRST DRAWING 30th minitins",
+   "date": "2026-12-15",
    "kind": "drawing",
-   "where": "Walmart",
+   "where": "Sam's Club",
    "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5"
+  },
+  {
+   "item": "NEWEST TARGET LOTTERIES",
+   "date": "2026-12-15",
+   "kind": "drawing",
+   "where": "Target",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5"
+  },
+  {
+   "item": "COSTCO UPC BUNDLE LIVE",
+   "date": "2026-12-15",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXN2aG1xVTJSNVUzaGhEb3RkdmtnbnA2MEhZUHNuemZ3bW9US1M2QVNSY3VtZ1BId3B1c3lVeHFfR2dMVDU4WTNjM2sxcnl2Q2hFcFFpSWhYZ0poTHZYWjF5cXZsQ05wVFZURjdsQndGR2g1TEpBSDBwNmhjdmdmTVRYMXo?oc=5"
+  },
+  {
+   "item": "30TH ETB AND BOOSTER BUNDLE COMBO ON COSTCO LIVE NOW",
+   "date": "2026-12-15",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQktKeGNxRXQzMHp0R002OFROQXpyWkMzT3VRbVpYU1RHWlRDM190ZDdQWVBBdDJQQ29SRnYtaVlCWlNaQlExeUo4dlFCUy13azYxOWJ0RnZxUGNKckd4X3h0M0lpRnRmLWpDZUNWSkdlTHNYOEJvcnUtMEFrenBEZHRsVHlTY2NCeG01SlN0NVZsSDh0clI3cXdMZzlDYWN1RDdyUU9WTQ?oc=5"
+  },
+  {
+   "item": "Pokemon Center Queue!",
+   "date": "2026-12-14",
+   "kind": "drawing",
+   "where": "Pokémon Center",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5"
+  },
+  {
+   "item": "Sunday Updated list of Target Lotteries",
+   "date": "2026-12-13",
+   "kind": "drawing",
+   "where": "Target",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZKOUE0ckRZcGhTeWhyUl9kTFFHRm5Kcmh4NjZhZE9pby1GY1VQbEtvYzhmM21Kam45ZzVwQmt5U1lpdW9mRVktT0JwbWxmQjU4WGdjaXRpbV9xTzFwdWhwWFBBcXF3UEFuQzFSZ3d2ajBEU2JXWF9hekI3bVRFcVBNVkx4UmFVQlRRUVYwOTlEeEpiMlVDYjF1VQ?oc=5"
   }
  ],
- "errors": [],
+ "errors": [
+  "PokeGuardian: HTTPSConnectionPool(host='www.pokeguardian.com', port=443): Read timed out. (read timeout=25)"
+ ],
  "fallback": false,
  "sources": [
   "https://www.justinbasil.com/newreleases",
   "https://www.pokeguardian.com/sets/upcoming-sets",
+  "https://icv2.com/articles/news/view/61079/pokemon-tcg-2026-product-calendar",
+  "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar",
+  "docs/reports",
   "docs/data/news.json"
  ]
 }

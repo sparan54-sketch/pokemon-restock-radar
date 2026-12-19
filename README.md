@@ -112,7 +112,9 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
 Card movers, chase cards and the chase card index come from **Rarebox Price History** (CC0 open
 data built from TCGplayer prices via TCGCSV), which already has daily history, so those trends work
 from day one. Every product and card links out to TCGplayer, eBay sold listings, PriceCharting,
-PokéPrice and Pokémon Wizard for a second opinion.
+PokéPrice and Pokémon Wizard for a second opinion, plus one-tap Target, Best Buy, Walmart and
+Pokémon Center searches. The page is a phone PWA: add it to the home screen, jump between News,
+Calendar, Hunting and Gouge Check, star a watchlist, and add upcoming drops to Apple Calendar.
 
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -140,9 +142,9 @@ PokéPrice and Pokémon Wizard for a second opinion.
 - `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `backfill.py`, `site.py`, `calendar.py`, `cards.py`, `news.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
-- `.github/workflows/news.yml` — the hourly news and deals feed
+- `.github/workflows/news.yml` — the hourly news and deals feed (`python scripts/fetch_news.py`)
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day
-- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`), news (`docs/data/news.json`), calendar (`docs/data/calendar.json`)
+- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`), news (`docs/data/news.json`), calendar (`docs/data/calendar.json`, `docs/data/calendar.ics`), PWA files (`manifest.webmanifest`, `sw.js`)
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`

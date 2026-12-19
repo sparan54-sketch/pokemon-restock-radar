@@ -47,6 +47,7 @@ def links(name: str, number: str, set_name: str, card_id: str) -> dict:
         "ebay_sold": f"https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1",
         "pricecharting": f"https://www.pricecharting.com/search-products?type=prices&q={quote_plus(name + ' ' + number)}",
         "pokeprice": f"https://www.pokeprice.gg/cards/{card_id}",
+        "pokedata": f"https://www.pokedata.io/set/{quote_plus(set_name)}",
     }
 
 
