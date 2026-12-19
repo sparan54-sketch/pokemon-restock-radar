@@ -1,0 +1,50 @@
+"""Build docs/data/market.json for the GitHub Pages site from the latest market data.
+
+python -m radar.site
+"""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+from . import history, market
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def build(index: dict, cfg: dict, now: datetime) -> dict:
+    trends = history.Trends(ROOT / "history" / "sealed", now.date())
+    rows = market.digest_rows(index, cfg, int(cfg.get("market", {}).get("digest_months", 12)), now, trends)
+    snapshots = sorted(p.stem for p in (ROOT / "history" / "sealed").glob("*.csv"))
+    return {
+        "prices_as_of": index.get("source_updated", "")[:10],
+        "built_at": now.isoformat(timespec="minutes"),
+        "snapshot_days": len(snapshots),
+        "zip": str(cfg["location"]["zip"]),
+        "radius_miles": cfg["location"]["radius_miles"],
+        "rows": rows,
+        "msrp": [{"type": m["type"], "max": m["max"]} for m in cfg.get("msrp", [])],
+    }
+
+
+def main() -> int:
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
+    years = float(cfg.get("market", {}).get("sets_lookback_years", 2.5))
+    index = market.refresh(ROOT / "state" / "market.json", years)
+    if not index.get("products"):
+        print(f"No market data: {index.get('error', 'empty')}")
+        return 1
+    data = build(index, cfg, datetime.now(timezone.utc))
+    out = ROOT / "docs" / "data" / "market.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(data, indent=1))
+    print(f"Wrote {out.relative_to(ROOT)} with {len(data['rows'])} rows")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

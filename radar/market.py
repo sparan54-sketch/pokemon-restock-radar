@@ -189,9 +189,9 @@ def describe(m: Match, retail_price: float, trends=None) -> str:
     return text
 
 
-def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
-           now: datetime | None = None, trends=None) -> str | None:
-    """Daily comparison: recent sealed products ranked by market value vs MSRP."""
+def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None = None,
+                trends=None) -> list[dict]:
+    """Recent sealed products grouped by set and type, ranked by market value vs MSRP ceiling."""
     now = now or datetime.now(timezone.utc)
     cutoff = (now - timedelta(days=30 * months)).date().isoformat()
     groups: dict[tuple, list] = {}
@@ -201,26 +201,43 @@ def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
         pc = check_price(p["name"], 1.0, cfg)
         if not pc.product_type or not pc.msrp or "pokemon center" in _plain(p["name"]):
             continue
-        groups.setdefault((p["set"], pc.product_type, pc.msrp, p["published"]), []).append((p["price"], p["id"]))
-    if not groups:
-        return None
+        groups.setdefault((p["set"], pc.product_type, pc.msrp, p["published"]), []).append(p)
     today = now.date().isoformat()
     rows = []
     for (set_, ptype, msrp, published), items in groups.items():
-        items.sort()
-        prices = [i[0] for i in items]
+        items.sort(key=lambda p: p["price"])
+        prices = [p["price"] for p in items]
+        ids = [p["id"] for p in items]
         mid = prices[len(prices) // 2]
-        label = f"{set_} {ptype}"
-        if len(prices) > 1:
-            label += f" ({len(prices)} versions, median)"
-        if published > today:
-            label += f" [preorder, out {published}]"
-        trend = trends.label([i[1] for i in items], prices) if trends is not None else ""
-        rows.append((mid / msrp, label, mid, msrp, trend))
-    rows.sort(key=lambda r: r[0], reverse=True)
-    lines = [f"{label}: ${mid:.2f} market vs ${msrp:.2f} retail ({ratio:.1f}x)" + (f", {trend}" if trend else "")
-             for ratio, label, mid, msrp, trend in rows[:top]]
-    if trends is not None and not any(r[4] for r in rows[:top]):
+        row = {"set": set_, "type": ptype, "versions": len(items), "market": mid, "msrp": msrp,
+               "ratio": round(mid / msrp, 2), "released": published, "preorder": published > today,
+               "url": items[len(items) // 2].get("url", ""), "chg7": None, "chg30": None, "trend": ""}
+        if trends is not None:
+            c7, c30 = trends.change(ids, prices, 7), trends.change(ids, prices, 30)
+            row["chg7"] = None if c7 is None else round(c7, 1)
+            row["chg30"] = None if c30 is None else round(c30, 1)
+            row["trend"] = trends.label(ids, prices)
+        rows.append(row)
+    rows.sort(key=lambda r: r["ratio"], reverse=True)
+    return rows
+
+
+def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
+           now: datetime | None = None, trends=None) -> str | None:
+    """Daily comparison message: recent sealed products ranked by market value vs MSRP."""
+    rows = digest_rows(index, cfg, months, now, trends)
+    if not rows:
+        return None
+    lines = []
+    for r in rows[:top]:
+        label = f"{r['set']} {r['type']}"
+        if r["versions"] > 1:
+            label += f" ({r['versions']} versions, median)"
+        if r["preorder"]:
+            label += f" [preorder, out {r['released']}]"
+        lines.append(f"{label}: ${r['market']:.2f} market vs ${r['msrp']:.2f} retail ({r['ratio']:.1f}x)"
+                     + (f", {r['trend']}" if r["trend"] else ""))
+    if trends is not None and not any(r["trend"] for r in rows[:top]):
         lines.append("\n(Trends appear once a week of daily price snapshots has built up.)")
     asof = index.get("source_updated", "")[:10]
     return ("Biggest gaps between store price and TCGplayer market (sets from the last "

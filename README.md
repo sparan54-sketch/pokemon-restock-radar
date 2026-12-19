@@ -11,6 +11,9 @@ an alert means "go check now."
 
 ## ⚡ What it does
 
+**Web page:** https://sparan54-sketch.github.io/pokemon-restock-radar/ (today's market check, the
+gouge-check price list, and how to get alerts; refreshed daily).
+
 - Checks **Best Buy** online stock, preorders, and in-store pickup stock at stores within 25 miles.
 - Checks **Walmart** online stock for the items you list (optional, needs an approved Walmart key).
 - Skips anything priced above MSRP (see the list in `config.yaml`) and anything sold by a
@@ -129,4 +132,5 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day
+- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`)
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`

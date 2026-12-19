@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restock Radar</title>
+<meta name="description" content="Pokémon cards at store price near 08638, and what they sell for.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --vinyl: #263859;
+    --vinyl-deep: #1b2840;
+    --sheet: #e6eaf1;
+    --lcd-ink: #0f380f;
+    --lcd-mid: #306230;
+    --lcd-lit: #8bac0f;
+    --lcd-glow: #9bbc0f;
+    --blip: #ffd166;
+    --gouge: #d62839;
+    --ink: #1b2840;
+    --pixel: "Silkscreen", "Courier New", monospace;
+    --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 1px 1px, rgba(255,255,255,.06) 1px, transparent 1.5px) 0 0 / 6px 6px,
+      var(--vinyl);
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--blip); outline-offset: 3px; }
+
+  /* Binder rings down the left edge */
+  .binder { max-width: 1080px; margin: 0 auto; padding: 28px 20px 48px 64px; position: relative; }
+  .binder::before {
+    content: ""; position: absolute; left: 22px; top: 0; bottom: 0; width: 18px;
+    background:
+      radial-gradient(circle at 9px 9px, #c9d1dc 7px, #8e99aa 8px, transparent 9px) 0 60px / 18px 220px repeat-y;
+  }
+
+  /* Hero: handheld screen */
+  .screen {
+    background: var(--vinyl-deep);
+    border-radius: 18px 18px 48px 18px;
+    padding: 22px;
+    box-shadow: inset 0 0 0 2px #34496f;
+  }
+  .lcd {
+    background: var(--lcd-glow);
+    color: var(--lcd-ink);
+    border-radius: 6px;
+    padding: 26px 26px 22px;
+    display: grid;
+    grid-template-columns: 1fr minmax(180px, 280px);
+    gap: 18px 28px;
+    align-items: center;
+    background-image: linear-gradient(rgba(15,56,15,.07) 1px, transparent 1px);
+    background-size: 100% 4px;
+  }
+  h1 {
+    font-family: var(--pixel); font-weight: 700;
+    font-size: clamp(2.2rem, 7vw, 4.4rem); line-height: .95; letter-spacing: -.02em;
+    margin: 0 0 14px;
+  }
+  .lede { font-size: 1.1rem; max-width: 34ch; margin: 0 0 14px; }
+  .status { font-size: .92rem; color: var(--lcd-mid); margin: 0; max-width: 46ch; }
+  .radar { width: 100%; aspect-ratio: 1; display: block; }
+  .sweep { transform-origin: 100px 100px; animation: spin 4s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .sweep { animation: none; } }
+  .screen-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; color: #8e99aa; font-family: var(--pixel); font-size: .75rem; }
+  .pips span { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--gouge); margin-left: 6px; }
+  .pips span + span { background: #4a5d80; }
+
+  /* Binder sheet with sleeve pockets */
+  .sheet { background: var(--sheet); border-radius: 6px; padding: 26px 22px 22px; margin-top: 30px; }
+  h2 { font-family: var(--pixel); font-weight: 700; font-size: 1.6rem; line-height: 1.1; margin: 0 0 6px; }
+  .sheet > p { margin: 0 0 20px; max-width: 62ch; }
+  .pockets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .pocket {
+    position: relative; border-radius: 6px; padding: 10px;
+    background: linear-gradient(160deg, rgba(255,255,255,.75), rgba(255,255,255,.25) 45%, rgba(255,255,255,.6));
+    box-shadow: inset 0 0 0 1px #b7c0ce, inset 0 -6px 0 rgba(27,40,64,.06);
+  }
+  .card {
+    background: #fff; border-radius: 10px; padding: 14px 14px 12px; height: 100%;
+    display: flex; flex-direction: column; gap: 6px;
+    border: 3px solid var(--edge, #ffd166);
+  }
+  .card .set { font-size: .85rem; color: #4a5d80; margin: 0; }
+  .card h3 { font-family: var(--pixel); font-weight: 400; font-size: 1.05rem; line-height: 1.15; margin: 0; }
+  .card .price { font-size: 2rem; font-weight: 700; line-height: 1; margin: 6px 0 0; font-variant-numeric: tabular-nums; }
+  .card .vs { margin: 0; font-size: .92rem; }
+  .meter { height: 10px; background: #e6eaf1; border-radius: 2px; overflow: hidden; margin-top: 4px; }
+  .meter i { display: block; height: 100%; background: repeating-linear-gradient(90deg, var(--gouge) 0 8px, #ff6b6b 8px 10px); }
+  .trend { font-size: .88rem; margin: 0; color: #4a5d80; }
+  .trend .up { color: #1f7a3a; font-weight: 700; }
+  .trend .down { color: var(--gouge); font-weight: 700; }
+  .tag { align-self: flex-start; font-size: .78rem; background: var(--lcd-ink); color: var(--lcd-glow); padding: 2px 8px; border-radius: 3px; }
+  .card a { margin-top: auto; padding-top: 6px; font-size: .9rem; }
+  .pocket.photo .card { padding: 0; overflow: hidden; border: 3px solid transparent;
+    background: linear-gradient(#fff,#fff) padding-box, conic-gradient(from 200deg, #ffd166, #ff8fab, #7cf5c4, #6c8cff, #ffd166) border-box; }
+  .pocket.photo img { display: block; width: 100%; height: 100%; object-fit: cover; min-height: 220px; }
+
+  .more { margin-top: 18px; }
+  .more summary { cursor: pointer; font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; margin-top: 12px; font-size: .95rem; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #c5ccd8; vertical-align: top; }
+  th { font-weight: 700; }
+  td.num, th.num { text-align: right; }
+  .table-wrap { overflow-x: auto; }
+
+  /* Gouge check: LCD price list */
+  .two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; margin-top: 30px; }
+  .ceilings { background: var(--lcd-glow); color: var(--lcd-ink); border-radius: 6px; padding: 22px; }
+  .ceilings p { margin: 0 0 12px; }
+  .ceilings ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 22px; }
+  .ceilings li { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px dashed rgba(15,56,15,.35); break-inside: avoid; }
+  .ceilings li b { font-variant-numeric: tabular-nums; }
+  .pings { background: var(--sheet); border-radius: 6px; padding: 22px; }
+  .pings ol { margin: 0; padding-left: 1.3em; }
+  .pings li { margin-bottom: 10px; }
+  .pings blockquote { margin: 14px 0 0; padding: 12px 14px; background: #fff; border-left: 4px solid var(--blip); border-radius: 0 6px 6px 0; font-size: .92rem; }
+
+  footer { color: #b7c3d6; font-size: .88rem; margin-top: 30px; max-width: 70ch; }
+
+  @media (max-width: 820px) {
+    .pockets { grid-template-columns: repeat(2, 1fr); }
+    .two { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .binder { padding: 16px 12px 40px 40px; }
+    .binder::before { left: 10px; }
+    .screen { padding: 12px; border-radius: 14px 14px 32px 14px; }
+    .lcd { grid-template-columns: 1fr; padding: 20px 18px; }
+    .radar { max-width: 220px; margin: 0 auto; }
+    .pockets { grid-template-columns: 1fr; }
+    .ceilings ul { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<main class="binder">
+
+  <section class="screen" aria-labelledby="title">
+    <div class="lcd">
+      <div>
+        <h1 id="title">Restock radar</h1>
+        <p class="lede">Pokémon cards at store price near <span id="zip">08638</span>, and what they really sell for.</p>
+        <p class="status" id="status">Loading prices…</p>
+      </div>
+      <svg class="radar" viewBox="0 0 200 200" role="img" aria-label="Radar screen with blips for the products furthest above store price">
+        <circle cx="100" cy="100" r="96" fill="#8bac0f" stroke="#0f380f" stroke-width="4"/>
+        <g fill="none" stroke="#306230" stroke-width="2" opacity=".6">
+          <circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="44"/><circle cx="100" cy="100" r="18"/>
+          <line x1="4" y1="100" x2="196" y2="100"/><line x1="100" y1="4" x2="100" y2="196"/>
+        </g>
+        <g class="sweep">
+          <path d="M100 100 L196 100 A96 96 0 0 0 167.9 32.1 Z" fill="#306230" opacity=".45"/>
+          <line x1="100" y1="100" x2="196" y2="100" stroke="#0f380f" stroke-width="3"/>
+        </g>
+        <g id="blips"></g>
+      </svg>
+    </div>
+    <div class="screen-foot"><span>Checks Best Buy every 5 minutes</span><span class="pips" aria-hidden="true"><span></span><span></span></span></div>
+  </section>
+
+  <section class="sheet" aria-labelledby="hunt">
+    <h2 id="hunt">Worth hunting today</h2>
+    <p>Sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. The bar shows how marked up the resale market is.</p>
+    <div class="pockets" id="pockets"></div>
+    <details class="more" id="more" hidden>
+      <summary>See every product</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Product</th><th class="num">Market</th><th class="num">Store</th><th class="num">Times store</th><th>Trend</th></tr></thead>
+          <tbody id="all"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <div class="two">
+    <section class="ceilings" aria-labelledby="gouge">
+      <h2 id="gouge">Gouge check</h2>
+      <p>Store charging more than this? It's marked up. Same list the radar uses to skip gougers.</p>
+      <ul id="ceilings"></ul>
+    </section>
+    <section class="pings" aria-labelledby="ping">
+      <h2 id="ping">Get the pings</h2>
+      <ol>
+        <li>Install the free ntfy app on your phone.</li>
+        <li>Ask for the private topic name and subscribe to it.</li>
+        <li>Leave notifications on. You'll get a ping when something lands at store price, plus a market check every morning.</li>
+      </ol>
+      <blockquote>
+        <strong>Wild restock nearby! Best Buy</strong><br>
+        Phantasmal Flames Elite Trainer Box<br>
+        $54.99, market $156.45, 2.8x this price<br>
+        In store: Hamilton, 6 mi
+      </blockquote>
+    </section>
+  </div>
+
+  <footer>
+    Market prices are TCGplayer's daily figures from recent sales, via tcgcsv.com. Store prices are the MSRP ceilings above, not each product's exact sticker. Not affiliated with Nintendo, The Pokémon Company, Best Buy or TCGplayer.
+  </footer>
+</main>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const money = (n) => "$" + Number(n).toFixed(2);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const edges = ["#ffd166", "#7cf5c4", "#ff8fab", "#6c8cff", "#f4a261", "#8bac0f"];
+
+  function trendHtml(r) {
+    const bits = [];
+    for (const [k, label] of [["chg7", "7 days"], ["chg30", "30 days"]]) {
+      const v = r[k];
+      if (v === null || v === undefined) continue;
+      const cls = v > 0.5 ? "up" : v < -0.5 ? "down" : "";
+      const arrow = v > 0.5 ? "▲" : v < -0.5 ? "▼" : "▬";
+      bits.push(`<span class="${cls}">${arrow} ${Math.abs(v).toFixed(0)}%</span> in ${label}`);
+    }
+    return bits.join(", ");
+  }
+
+  function productName(r) {
+    return `${r.set} ${r.type}` + (r.versions > 1 ? ` (${r.versions} versions)` : "");
+  }
+
+  function pocket(r, i) {
+    const pct = Math.min(100, Math.round((r.ratio / 4) * 100));
+    return `<div class="pocket"><article class="card" style="--edge:${edges[i % edges.length]}">
+      <p class="set">${esc(r.set)}</p>
+      <h3>${esc(r.type)}</h3>
+      ${r.preorder ? `<span class="tag">Preorder, out ${esc(r.released)}</span>` : ""}
+      <p class="price">${money(r.market)}</p>
+      <p class="vs">Store ${money(r.msrp)}, ${r.ratio.toFixed(1)}x${r.versions > 1 ? ` (median of ${r.versions})` : ""}</p>
+      <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div>
+      ${trendHtml(r) ? `<p class="trend">${trendHtml(r)}</p>` : ""}
+      ${r.url ? `<a href="${esc(r.url)}" rel="noopener">See it on TCGplayer</a>` : ""}
+    </article></div>`;
+  }
+
+  const photo = `<div class="pocket photo"><div class="card"><img src="assets/pocket.jpg" alt=""></div></div>`;
+
+  function blips(rows) {
+    const g = $("blips");
+    const spots = [[150, 62], [58, 140], [132, 150], [64, 58]];
+    g.innerHTML = rows.slice(0, 4).map((r, i) =>
+      `<circle cx="${spots[i][0]}" cy="${spots[i][1]}" r="${i === 0 ? 7 : 5}" fill="#0f380f"/>`).join("");
+  }
+
+  fetch("data/market.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => {
+      $("zip").textContent = d.zip;
+      const days = d.snapshot_days;
+      $("status").textContent = `Prices as of ${d.prices_as_of}.` +
+        (days < 7 ? ` Trends start after a week of daily prices (${days} so far).` : "");
+      const rows = d.rows || [];
+      const top = rows.slice(0, 8).map(pocket);
+      top.splice(1, 0, photo);
+      $("pockets").innerHTML = top.join("");
+      blips(rows);
+      $("all").innerHTML = rows.map((r) => `<tr>
+        <td>${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
+        <td class="num">${money(r.market)}</td><td class="num">${money(r.msrp)}</td>
+        <td class="num">${r.ratio.toFixed(1)}x</td><td>${trendHtml(r) || "Not yet"}</td></tr>`).join("");
+      $("more").hidden = rows.length <= 8;
+      $("ceilings").innerHTML = (d.msrp || []).map((m) =>
+        `<li><span>${esc(m.type)}</span><b>${money(m.max)}</b></li>`).join("");
+    })
+    .catch(() => {
+      $("status").textContent = "Prices didn't load. Refresh the page; if it keeps happening, the daily price job may have failed.";
+      $("pockets").innerHTML = photo;
+    });
+})();
+</script>
+</body>
+</html>
