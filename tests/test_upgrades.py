@@ -345,3 +345,4 @@ def test_config_has_reddit_feed_and_specific_msrp_before_generic():
     assert reddit
     blob = json.dumps(reddit)
     assert "site:reddit.com/r/PKMNTCGDeals" in blob
+    assert "site:reddit.com/r/PokeInvesting" in blob

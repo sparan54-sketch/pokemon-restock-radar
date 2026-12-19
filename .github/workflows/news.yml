@@ -1,6 +1,7 @@
 name: News and deals
 
-# Checks PokéBeach, ICv2, the TCGplayer blog, Google News and r/PKMNTCGDeals every hour,
+# Checks PokéBeach, ICv2, the TCGplayer blog, Google News, X, YouTube, PokéGuardian, Serebii,
+# r/PKMNTCGDeals and r/PokeInvesting every hour,
 # updates the page's news feed and release calendar, and pings phones for new deals.
 on:
   schedule:

@@ -213,6 +213,7 @@ def compare_links(set_name: str, ptype: str, group_id=None) -> dict:
     shop = quote_plus(store_query(set_name, ptype))
     out = {
         "ebay_sold": f"https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1",
+        "point130": "https://130point.com/",
         "pricecharting": f"https://www.pricecharting.com/search-products?type=prices&q={quote_plus(set_name + ' ' + ptype)}",
         "target": f"https://www.target.com/s?searchTerm={shop}",
         "bestbuy": f"https://www.bestbuy.com/site/searchpage.jsp?st={shop}",

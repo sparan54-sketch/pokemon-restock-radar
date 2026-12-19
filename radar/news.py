@@ -1,8 +1,10 @@
 """Live news, deals and market headlines from public feeds, checked every hour.
 
 Sources that allow automated reading: PokéBeach front-page news, ICv2, the TCGplayer
-seller blog, Google News searches, and r/PKMNTCGDeals via Google News RSS (direct
-Reddit feeds are blocked). Headlines and links only; no article text is copied.
+seller blog, Google News searches, PokéGuardian, Serebii, YouTube channel feeds, X
+restock accounts via Google News, and r/PKMNTCGDeals plus r/PokeInvesting via Google
+News RSS (direct Reddit feeds are blocked). Headlines and links only; no article
+text is copied.
 
 python -m radar.news            # update docs/data/news.json and ping new deals
 python -m radar.news --dry-run  # print, send nothing, write nothing
@@ -34,7 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.3; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
 KEEP_DAYS = 30
 MAX_ITEMS = 180
-RESERVE = {"deal": 50, "reddit": 25, "x": 35, "youtube": 8, "serebii": 6, "market": 20, "news": 40}
+RESERVE = {"deal": 50, "reddit": 25, "pokeinvesting": 12, "x": 35, "youtube": 8, "serebii": 6, "market": 20, "news": 40}
 GOOGLE_PAUSE = 1.5
 X_HANDLES = (
     "PokemonRestocks", "PokemonTCGIntel", "PokemonRestockr", "switchstock",
@@ -45,7 +47,7 @@ ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
 SEREBII_TCG_RE = re.compile(r"pok[eé]mon tcg|trading card game|\btrading card\b", re.I)
 
 DEAL_RE = re.compile(
-    r"restock|back in stock|in stock|price cut|price drop|under market|below market|all-time low|"
+    r"restock|back in stock|in stock|price cut|price drop|under market|below market|under msrp|below msrp|all-time low|"
     r"\bdeal\b|\bdeals\b|\bsale\b|\bsave\b|\$\d|\d+\s*dollars?|pre-?order|queue|drawing|lottery|sold out|"
     r"drop(s|ped)? (at|on|today)|now available|where to buy|\blive\b", re.I)
 DROP_RE = re.compile(r"drawing|lotter(?:y|ies)|queue|\bdrop(s|ped)?\b|restock|in stock|\blive\b", re.I)
@@ -424,7 +426,10 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
                 continue
         elif not rows and errors and errors[-1].startswith(feed["name"]):
             continue
-        reddit = (feed.get("via") == "Reddit") or ("PKMNTCGDeals" in str(feed.get("google", "")))
+        reddit = (
+            "PKMNTCGDeals" in str(feed.get("google", ""))
+            or (feed.get("via") == "Reddit" and feed.get("kind") == "deal")
+        )
         x_feed = feed.get("via") == "X"
         via = feed.get("via") or feed["name"]
         for r in rows:
@@ -503,7 +508,8 @@ def _cap(items: list[dict]) -> list[dict]:
             picked.append(it)
             seen.add(it["key"])
 
-    take(lambda i: i.get("via") == "Reddit", RESERVE["reddit"])
+    take(lambda i: i.get("via") == "Reddit" and i.get("source") != "r/PokeInvesting", RESERVE["reddit"])
+    take(lambda i: i.get("source") == "r/PokeInvesting", RESERVE["pokeinvesting"])
     take(lambda i: i.get("via") == "X", RESERVE["x"])
     take(lambda i: i.get("via") == "YouTube", RESERVE["youtube"])
     take(lambda i: i.get("via") == "Serebii" or i.get("source") == "Serebii", RESERVE["serebii"])
@@ -585,7 +591,7 @@ def main() -> int:
     items, new = merge(previous, fresh, now)
     refreshed = []
     for it in items:
-        reddit = it.get("via") == "Reddit"
+        reddit = it.get("via") == "Reddit" and it.get("source") != "r/PokeInvesting"
         x_feed = it.get("via") == "X"
         if it.get("via") not in {"YouTube"}:
             it["kind"] = classify(it.get("title", ""), it.get("kind") or "news", reddit=reddit, x_feed=x_feed)
