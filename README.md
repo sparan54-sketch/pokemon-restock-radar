@@ -16,6 +16,9 @@ an alert means "go check now."
 - Sends a **daily market check** around 9 am Eastern: recent sets' sealed products ranked by how far
   TCGplayer market sits above retail, so you know what's worth hunting. This part works even before
   you set up a store key.
+- Saves a **daily price snapshot** of sealed products (`history/sealed/`, about 20 KB a day), so
+  alerts and the daily check show trends like "up 12% in 30d". Trends start showing after a week
+  of snapshots (30-day trends after a month).
 - Sends one "Radar is live" message on its first successful run, and warns you if a store
   check has been failing for about an hour.
 
@@ -90,8 +93,10 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
 
 ## Files
 
-- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `msrp.py`, `notify.py`, `main.py`)
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
-- `.github/workflows/keepalive.yml` — a monthly commit so GitHub never pauses the schedule
+- `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
+- `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
+- `history/sealed/` — one CSV of sealed-product market prices per day
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`

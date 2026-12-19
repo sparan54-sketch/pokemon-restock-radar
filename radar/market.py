@@ -126,6 +126,8 @@ class Match:
     name: str
     url: str
     versions: int
+    ids: list = None       # TCGplayer product ids behind this match (for trends)
+    prices: list = None
 
 
 def lookup(index: dict, retail_name: str, cfg: dict) -> Match | None:
@@ -167,22 +169,28 @@ def lookup(index: dict, retail_name: str, cfg: dict) -> Match | None:
         # can't tell which version: give the range
         prices = sorted(p["price"] for p in top)
         mid = prices[len(prices) // 2] if len(prices) % 2 else (prices[len(prices) // 2 - 1] + prices[len(prices) // 2]) / 2
-        return Match(round(mid, 2), prices[0], prices[-1], f"{the_set} {rtype}", top[0]["url"], len(top))
+        return Match(round(mid, 2), prices[0], prices[-1], f"{the_set} {rtype}", top[0]["url"], len(top),
+                     [p["id"] for p in top], [p["price"] for p in top])
     p = top[0]
-    return Match(p["price"], p["price"], p["price"], p["name"], p["url"], 1)
+    return Match(p["price"], p["price"], p["price"], p["name"], p["url"], 1, [p["id"]], [p["price"]])
 
 
-def describe(m: Match, retail_price: float) -> str:
+def describe(m: Match, retail_price: float, trends=None) -> str:
     if m.versions > 1:
         val = f"about ${m.price:.2f} (median of {m.versions} versions, ${m.low:.2f}-${m.high:.2f})"
     else:
         val = f"${m.price:.2f}"
     ratio = m.price / retail_price if retail_price else 0
-    return f"TCGplayer market {val}, {ratio:.1f}x this price"
+    text = f"TCGplayer market {val}, {ratio:.1f}x this price"
+    if trends is not None and m.ids:
+        t = trends.label(m.ids, m.prices)
+        if t:
+            text += f" ({t})"
+    return text
 
 
 def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
-           now: datetime | None = None) -> str | None:
+           now: datetime | None = None, trends=None) -> str | None:
     """Daily comparison: recent sealed products ranked by market value vs MSRP."""
     now = now or datetime.now(timezone.utc)
     cutoff = (now - timedelta(days=30 * months)).date().isoformat()
@@ -193,23 +201,27 @@ def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
         pc = check_price(p["name"], 1.0, cfg)
         if not pc.product_type or not pc.msrp or "pokemon center" in _plain(p["name"]):
             continue
-        groups.setdefault((p["set"], pc.product_type, pc.msrp, p["published"]), []).append(p["price"])
+        groups.setdefault((p["set"], pc.product_type, pc.msrp, p["published"]), []).append((p["price"], p["id"]))
     if not groups:
         return None
     today = now.date().isoformat()
     rows = []
-    for (set_, ptype, msrp, published), prices in groups.items():
-        prices.sort()
+    for (set_, ptype, msrp, published), items in groups.items():
+        items.sort()
+        prices = [i[0] for i in items]
         mid = prices[len(prices) // 2]
         label = f"{set_} {ptype}"
         if len(prices) > 1:
             label += f" ({len(prices)} versions, median)"
         if published > today:
             label += f" [preorder, out {published}]"
-        rows.append((mid / msrp, label, mid, msrp))
+        trend = trends.label([i[1] for i in items], prices) if trends is not None else ""
+        rows.append((mid / msrp, label, mid, msrp, trend))
     rows.sort(key=lambda r: r[0], reverse=True)
-    lines = [f"{label}: ${mid:.2f} market vs ${msrp:.2f} retail ({ratio:.1f}x)"
-             for ratio, label, mid, msrp in rows[:top]]
+    lines = [f"{label}: ${mid:.2f} market vs ${msrp:.2f} retail ({ratio:.1f}x)" + (f", {trend}" if trend else "")
+             for ratio, label, mid, msrp, trend in rows[:top]]
+    if trends is not None and not any(r[4] for r in rows[:top]):
+        lines.append("\n(Trends appear once a week of daily price snapshots has built up.)")
     asof = index.get("source_updated", "")[:10]
     return ("Biggest gaps between store price and TCGplayer market (sets from the last "
             f"{months} months; retail = MSRP ceiling from config). Prices as of {asof}:\n\n"

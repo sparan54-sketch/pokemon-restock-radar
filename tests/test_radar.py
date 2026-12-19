@@ -202,15 +202,15 @@ from datetime import datetime, timezone  # noqa: E402
 from radar import market  # noqa: E402
 
 IDX = {"source_updated": "2026-12-18T20:00:00+0000", "products": [
-    {"name": "Phantasmal Flames Elite Trainer Box", "set": "Phantasmal Flames", "price": 156.45, "url": "t1", "published": "2025-11-14", "main_set": True},
-    {"name": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)", "set": "Phantasmal Flames", "price": 235.17, "url": "t2", "published": "2025-11-14", "main_set": True},
-    {"name": "Phantasmal Flames 3 Pack Blister [Sneasel]", "set": "Phantasmal Flames", "price": 39.08, "url": "t3", "published": "2025-11-14", "main_set": True},
-    {"name": "Phantasmal Flames 3 Pack Blister [Weavile]", "set": "Phantasmal Flames", "price": 41.30, "url": "t4", "published": "2025-11-14", "main_set": True},
-    {"name": "30th Celebration Mini Tin [Mew]", "set": "30th Celebration", "price": 23.08, "url": "t5", "published": "2026-09-16", "main_set": True},
-    {"name": "30th Celebration Mini Tin [Lapras]", "set": "30th Celebration", "price": 21.83, "url": "t6", "published": "2026-09-16", "main_set": True},
-    {"name": "30th Celebration Mini Tin [Espeon]", "set": "30th Celebration", "price": 24.20, "url": "t7", "published": "2026-09-16", "main_set": True},
-    {"name": "Pokemon 30th Celebration Mini Tin 4-Pack (Sam's Club)", "set": "30th Celebration", "price": 66.75, "url": "t8", "published": "2026-09-16", "main_set": True},
-    {"name": "POP Series 1 Pack", "set": "POP Series 1", "price": 178.49, "url": "t9", "published": "2026-12-18", "main_set": False},
+    {"id": 101, "name": "Phantasmal Flames Elite Trainer Box", "set": "Phantasmal Flames", "price": 156.45, "url": "t1", "published": "2025-11-14", "main_set": True},
+    {"id": 102, "name": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)", "set": "Phantasmal Flames", "price": 235.17, "url": "t2", "published": "2025-11-14", "main_set": True},
+    {"id": 103, "name": "Phantasmal Flames 3 Pack Blister [Sneasel]", "set": "Phantasmal Flames", "price": 39.08, "url": "t3", "published": "2025-11-14", "main_set": True},
+    {"id": 104, "name": "Phantasmal Flames 3 Pack Blister [Weavile]", "set": "Phantasmal Flames", "price": 41.30, "url": "t4", "published": "2025-11-14", "main_set": True},
+    {"id": 105, "name": "30th Celebration Mini Tin [Mew]", "set": "30th Celebration", "price": 23.08, "url": "t5", "published": "2026-09-16", "main_set": True},
+    {"id": 106, "name": "30th Celebration Mini Tin [Lapras]", "set": "30th Celebration", "price": 21.83, "url": "t6", "published": "2026-09-16", "main_set": True},
+    {"id": 107, "name": "30th Celebration Mini Tin [Espeon]", "set": "30th Celebration", "price": 24.20, "url": "t7", "published": "2026-09-16", "main_set": True},
+    {"id": 108, "name": "Pokemon 30th Celebration Mini Tin 4-Pack (Sam's Club)", "set": "30th Celebration", "price": 66.75, "url": "t8", "published": "2026-09-16", "main_set": True},
+    {"id": 109, "name": "POP Series 1 Pack", "set": "POP Series 1", "price": 178.49, "url": "t9", "published": "2026-12-18", "main_set": False},
 ]}
 
 
@@ -261,3 +261,31 @@ def test_market_refresh_uses_cache(tmp_path):
     idx = market.refresh(p, now=datetime(2026, 12, 18, 20, 0, tzinfo=timezone.utc),
                          session=FakeSession({}))
     assert idx["products"] == [{"x": 1}]  # under 20 hours old: no download
+
+
+# ---------- price history and trends ----------
+
+from radar import history  # noqa: E402
+
+
+def test_snapshots_and_trends(tmp_path):
+    from datetime import date
+    folder = tmp_path / "sealed"
+    old = {"products": [dict(p, price=p["price"] / 2) for p in IDX["products"]]}
+    history.write_snapshot(old, folder, date(2026, 11, 18))          # 30 days back: half price
+    history.write_snapshot(IDX, folder, date(2026, 12, 11))          # 7 days back: same price
+    path = history.write_snapshot(IDX, folder, date(2026, 12, 18))
+    text = path.read_text()
+    assert "Phantasmal Flames Elite Trainer Box" in text and "POP Series" not in text and "Sam" not in text
+    t = history.Trends(folder, date(2026, 12, 18))
+    assert t.label([101], [156.45]) == "flat over 7d, up 100% in 30d"
+    # snapshot missing on the exact day: uses one up to 3 days earlier
+    t2 = history.Trends(folder, date(2026, 12, 20))
+    assert t2.change([101], [156.45], 9) == 0
+    # no history at all: no label
+    assert history.Trends(tmp_path / "none", date(2026, 12, 18)).label([101], [1.0]) == ""
+    # trends flow into alert text and the daily check
+    m = market.lookup(IDX, "Pokemon TCG Phantasmal Flames Elite Trainer Box", CFG)
+    assert "up 100% in 30d" in market.describe(m, 54.99, t)
+    d = market.digest(IDX, CFG, months=14, now=datetime(2026, 12, 18, tzinfo=timezone.utc), trends=t)
+    assert "up 100% in 30d" in d
