@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from . import history, market
+from . import cards, history, market
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -35,6 +35,8 @@ def main() -> int:
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     years = float(cfg.get("market", {}).get("sets_lookback_years", 2.5))
     index = market.refresh(ROOT / "state" / "market.json", years)
+    if index.get("products") and "group" not in index["products"][0]:
+        index = market.refresh(ROOT / "state" / "market.json", years, force=True)
     if not index.get("products"):
         print(f"No market data: {index.get('error', 'empty')}")
         return 1
@@ -43,6 +45,12 @@ def main() -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, indent=1))
     print(f"Wrote {out.relative_to(ROOT)} with {len(data['rows'])} rows")
+    try:
+        cdata = cards.build(datetime.now(timezone.utc).date())
+        (out.parent / "cards.json").write_text(json.dumps(cdata))
+        print(f"Wrote cards.json: {cdata['cards_tracked']} cards across {len(cdata['sets'])} sets")
+    except Exception as exc:  # noqa: BLE001 - keep yesterday's cards.json if Rarebox is down
+        print(f"cards.json not updated: {exc}")
     return 0
 
 

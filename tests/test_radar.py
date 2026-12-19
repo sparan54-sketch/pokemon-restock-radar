@@ -289,3 +289,40 @@ def test_snapshots_and_trends(tmp_path):
     assert "up 100% in 30d" in market.describe(m, 54.99, t)
     d = market.digest(IDX, CFG, months=14, now=datetime(2026, 12, 18, tzinfo=timezone.utc), trends=t)
     assert "up 100% in 30d" in d
+
+
+# ---------- chase cards (Rarebox) ----------
+
+from datetime import date  # noqa: E402
+
+from radar import cards  # noqa: E402
+
+
+def test_cards_build_with_fake_data():
+    today = date(2026, 12, 19)
+    d0 = cards.epoch_day(today)
+    sets = [{"id": "me2", "name": "Phantasmal Flames", "series": "Mega Evolution", "releaseDate": "2025/11/14", "total": 130},
+            {"id": "x-30c", "name": "TCGplayer only", "series": "Mega Evolution", "releaseDate": "2026-09-16", "total": 200},
+            {"id": "base1", "name": "Base", "series": "Base", "releaseDate": "1999/01/09", "total": 102}]
+    catalog = [{"id": "me2-130", "name": "Mega Charizard X ex", "number": "130", "rarity": "Mega Hyper Rare"},
+               {"id": "me2-1", "name": "Oddish", "number": "1", "rarity": "Common"}]
+    hist = {"cards": {
+        "130": {"holofoil": [[d0 - 100, 100.0], [d0 - 30, 150.0], [d0 - 7, 180.0], [d0, 200.0]]},
+        "1": {"normal": [[d0 - 100, 20.0], [d0 - 30, 20.0], [d0, 10.0]]},
+    }}
+    def fetch(url):
+        if url.endswith("/sets.json"):
+            return sets
+        if "/catalog/pokemon/sets/me2.json" in url:
+            return catalog
+        if url.endswith("/me2.json"):
+            return hist
+        raise AssertionError(url)
+    d = cards.build(today, fetch=fetch)
+    assert d["sets"] == ["Phantasmal Flames"]
+    top = d["chase"][0]["cards"][0]
+    assert top["name"] == "Mega Charizard X ex" and top["price"] == 200.0 and top["chg30"] == 33.3
+    assert top["links"]["pokeprice"].endswith("/cards/me2-130")
+    assert d["risers"][0]["name"] == "Mega Charizard X ex"
+    assert d["fallers"] == []  # Oddish is under $15, so not a mover
+    assert d["index"]["points"][-1][1] == round(100 * ((200 / 100) + (10 / 20)) / 2, 1)

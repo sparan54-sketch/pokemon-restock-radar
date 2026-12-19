@@ -105,6 +105,7 @@ def refresh(cache_path: Path, years: float = 2.5, session: requests.Session | No
             for p in prods:
                 if p["productId"] in prices:
                     products.append({"id": p["productId"], "name": p["name"], "url": p.get("url", ""),
+                                     "group": g["groupId"], "group_name": g["name"],
                                      "set": set_name(g["name"]), "published": (g.get("publishedOn") or "")[:10],
                                      "main_set": is_main_set(g),
                                      "price": round(float(prices[p["productId"]]), 2)})
@@ -189,6 +190,20 @@ def describe(m: Match, retail_price: float, trends=None) -> str:
     return text
 
 
+def compare_links(set_name: str, ptype: str, group_id=None) -> dict:
+    """Where else to check this product's price (search pages, no scraping)."""
+    from urllib.parse import quote_plus
+    q = quote_plus(f"pokemon {set_name} {ptype}")
+    out = {
+        "ebay_sold": f"https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1",
+        "pricecharting": f"https://www.pricecharting.com/search-products?type=prices&q={quote_plus(set_name + ' ' + ptype)}",
+    }
+    if group_id:
+        slug = re.sub(r"[^a-z0-9]+", "-", set_name.lower()).strip("-")
+        out["pokemonwizard"] = f"https://www.pokemonwizard.com/sets/{group_id}/{slug}"
+    return out
+
+
 def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None = None,
                 trends=None) -> list[dict]:
     """Recent sealed products grouped by set and type, ranked by market value vs MSRP ceiling."""
@@ -210,6 +225,7 @@ def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None =
         ids = [p["id"] for p in items]
         mid = prices[len(prices) // 2]
         row = {"set": set_, "type": ptype, "versions": len(items), "market": mid, "msrp": msrp,
+               "links": compare_links(set_, ptype, items[0].get("group")),
                "ratio": round(mid / msrp, 2), "released": published, "preorder": published > today,
                "url": items[len(items) // 2].get("url", ""), "chg7": None, "chg30": None, "trend": ""}
         if trends is not None:

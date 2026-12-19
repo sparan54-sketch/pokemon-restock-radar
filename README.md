@@ -103,6 +103,11 @@ Market price = TCGplayer's figure from recent completed sales. When a store list
 several versions (for example "Mini Tin, styles may vary"), the alert shows the median and range.
 Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comparison.
 
+Card movers, chase cards and the chase card index come from **Rarebox Price History** (CC0 open
+data built from TCGplayer prices via TCGCSV), which already has daily history, so those trends work
+from day one. Every product and card links out to TCGplayer, eBay sold listings, PriceCharting,
+PokéPrice and Pokémon Wizard for a second opinion.
+
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -126,11 +131,11 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
 
 ## 🗺️ Files
 
-- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `msrp.py`, `notify.py`, `main.py`)
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `site.py`, `cards.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day
-- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`)
+- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`)
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`
