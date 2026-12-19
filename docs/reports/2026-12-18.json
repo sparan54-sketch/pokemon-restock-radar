@@ -40,7 +40,8 @@
   {
    "heading": "How to catch a Pokémon Center drop",
    "body": [
-    "Pokémon Center doesn't publish a schedule. One tracker logged 19 queue openings in 2026: all on weekdays, between about 10 am and 1:15 pm Eastern, most often around noon, with midweek busiest. Use an account that's at least a month old, since new accounts get extra bot checks, and expect holiday drops to sell out faster."
+    "Pokémon Center's own support page says it has no restock schedule and posts news on its website, its social feeds and its email newsletter, so sign up for the newsletter and treat any exact drop time you see online as a tracker's observation, not a promise.",
+    "One tracker logged 19 queue openings in 2026: all on weekdays, between about 10 am and 1:15 pm Eastern, most often around noon, with midweek busiest. Use an account that's at least a month old, since new accounts get extra bot checks, and expect holiday drops to sell out faster."
    ]
   }
  ],
@@ -71,7 +72,7 @@
    "item": "Mega Evolution: Flowing Fists",
    "where": "All retailers (Saturday launch)",
    "price": "ETB $49.99, Booster Bundle $26.94, Booster Box $161.64, Pokémon Center ETB $59.99",
-   "note": "First Saturday release"
+   "note": "First Saturday release. PokéBeach lists February 5"
   },
   {
    "date": "2027-02-12",
@@ -86,6 +87,20 @@
    "where": "Japan",
    "price": "",
    "note": ""
+  },
+  {
+   "date": "2027-03-19",
+   "item": "MEGA Attack Special Set (Japan only)",
+   "where": "Japan",
+   "price": "",
+   "note": "Contents not announced yet"
+  },
+  {
+   "date": "2027-05-21",
+   "item": "Pokémon ex★ series: Magma Heartbeat, Aurora Ripples and Lightning Impact (Japan)",
+   "where": "Japan",
+   "price": "",
+   "note": "Triple launch of a new series, with Gold & Silver products; English versions usually follow months later"
   }
  ],
  "watch": [
@@ -105,6 +120,10 @@
   {
    "title": "Pikawiz: Pokémon TCG release schedule",
    "url": "https://www.pikawiz.com/guides/pokemon-tcg-release-schedule"
+  },
+  {
+   "title": "PokéBeach: release schedule through mid-2027 (Nov 26, 2026)",
+   "url": "https://www.pokebeach.com/2026/11/aura-seeker-all-32-secret-rares-revealed-tcg-release-schedule-through-mid-2027"
   },
   {
    "title": "ICv2: Pokémon TCG 2027 product release calendar",
@@ -145,6 +164,10 @@
   {
    "title": "Radar's own market data (TCGplayer via TCGCSV)",
    "url": "https://sparan54-sketch.github.io/pokemon-restock-radar/data/market.json"
+  },
+  {
+   "title": "Pokémon Center Support: how often items restock",
+   "url": "https://support.pokemoncenter.com/hc/en-us/articles/23363169957012-How-often-does-Pok%C3%A9mon-Center-restock-items"
   }
  ]
 }
