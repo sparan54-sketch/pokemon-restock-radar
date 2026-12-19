@@ -117,6 +117,7 @@ def build(today: date | None = None, session: requests.Session | None = None, mo
                 "variant": variant, "price": round(now, 2),
                 "chg7": pct(now, price_on(series, d0 - 7)),
                 "chg30": pct(now, price_on(series, d0 - 30)),
+                "image": meta.get("image") or "",
                 "links": links(name, number, st["name"], card_id),
                 "_series": series,
             })

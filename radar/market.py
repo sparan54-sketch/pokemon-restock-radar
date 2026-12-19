@@ -59,6 +59,17 @@ def is_multi(name: str) -> bool:
     return "bundle" in n and "booster bundle" not in n
 
 
+def tcg_image(product_id, image_url: str = "") -> str:
+    """TCGplayer CDN thumbnail for a sealed product or card."""
+    if image_url:
+        return image_url
+    try:
+        pid = int(product_id)
+    except (TypeError, ValueError):
+        return ""
+    return f"https://tcgplayer-cdn.tcgplayer.com/product/{pid}_200w.jpg" if pid else ""
+
+
 def is_sealed(product: dict) -> bool:
     if any(e.get("name") == "Number" for e in product.get("extendedData", []) or []):
         return False  # single cards carry a card number
@@ -115,6 +126,7 @@ def refresh(cache_path: Path, years: float = 2.5, session: requests.Session | No
                                      "group": g["groupId"], "group_name": g["name"],
                                      "set": set_name(g["name"]), "published": (g.get("publishedOn") or "")[:10],
                                      "main_set": is_main_set(g),
+                                     "imageUrl": tcg_image(p["productId"], p.get("imageUrl") or ""),
                                      "price": round(float(prices[p["productId"]]), 2)})
         index = {"fetched_at": now.isoformat(), "source_updated": stamp, "products": products}
         cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -248,14 +260,17 @@ def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None =
         items.sort(key=lambda p: p["price"])
         prices = [p["price"] for p in items]
         ids = [p["id"] for p in items]
+        mid_item = items[len(items) // 2]
         mid = prices[len(prices) // 2]
         ratio = round(mid / msrp, 2)
         row = {"set": set_, "type": ptype, "versions": len(items), "market": mid, "msrp": msrp,
                "links": compare_links(set_, ptype, items[0].get("group")),
                "ratio": ratio, "released": published, "preorder": published > today,
-               "url": items[len(items) // 2].get("url", ""), "chg7": None, "chg30": None, "trend": "",
+               "url": mid_item.get("url", ""), "chg7": None, "chg30": None, "trend": "",
                "over_pct": round((mid - msrp) / msrp * 100, 1),
-               "near_msrp": mid <= msrp * 1.15, "ids": ids}
+               "near_msrp": mid <= msrp * 1.15, "ids": ids,
+               "product_id": mid_item.get("id"),
+               "image": tcg_image(mid_item.get("id"), mid_item.get("imageUrl") or "")}
         if trends is not None:
             c7, c30 = trends.change(ids, prices, 7), trends.change(ids, prices, 30)
             row["chg7"] = None if c7 is None else round(c7, 1)

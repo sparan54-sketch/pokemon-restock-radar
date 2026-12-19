@@ -51,6 +51,14 @@ ATOM_NS = {
     "yt": "http://www.youtube.com/xml/schemas/2015",
 }
 CONTENT_ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
+MEDIA_THUMB = "{http://search.yahoo.com/mrss/}thumbnail"
+MEDIA_CONTENT = "{http://search.yahoo.com/mrss/}content"
+IMG_SRC_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+OG_IMAGE_RE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']'
+    r'|<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+    re.I)
+IMAGE_URL_RE = re.compile(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", re.I)
 SEREBII_TCG_RE = re.compile(r"pok[eé]mon tcg|trading card game|\btrading card\b", re.I)
 YT_ID_RE = re.compile(r"(?:v=|/embed/|/vi/|youtu\.be/)([\w-]{11})")
 PG_DATE_RE = re.compile(
@@ -190,6 +198,42 @@ def _rss_body(item) -> str:
     return _text(item, "description")
 
 
+def _looks_like_image(url: str, mime: str = "") -> bool:
+    if not url or url.startswith("data:"):
+        return False
+    if mime.startswith("image"):
+        return True
+    return bool(IMAGE_URL_RE.search(url) or "ytimg.com" in url or "tcgplayer" in url
+                or "pokebeach.com/news/" in url or "jwwb.nl/" in url)
+
+
+def rss_image(item) -> str:
+    """Best article or product thumbnail from an RSS item."""
+    enc = item.find("enclosure")
+    if enc is not None:
+        url = (enc.attrib.get("url") or "").strip()
+        if _looks_like_image(url, enc.attrib.get("type") or ""):
+            return html.unescape(url)
+    for tag in (MEDIA_THUMB, MEDIA_CONTENT):
+        el = item.find(tag)
+        if el is not None:
+            url = (el.attrib.get("url") or "").strip()
+            if _looks_like_image(url, el.attrib.get("type") or el.attrib.get("medium") or ""):
+                return html.unescape(url)
+    body = _rss_body(item) or ""
+    hit = IMG_SRC_RE.search(body)
+    if hit and _looks_like_image(hit.group(1)):
+        return html.unescape(hit.group(1).strip())
+    return ""
+
+
+def image_from_html(html_text: str) -> str:
+    hit = OG_IMAGE_RE.search(html_text or "")
+    if not hit:
+        return ""
+    return html.unescape((hit.group(1) or hit.group(2) or "").strip())
+
+
 def parse_rss(xml_text: str) -> list[dict]:
     """Return [{title, link, published, category, source, summary}] from an RSS feed."""
     root = ET.fromstring(xml_text)
@@ -209,6 +253,7 @@ def parse_rss(xml_text: str) -> list[dict]:
             "category": _text(item, "category"),
             "source": html.unescape(src_el.text.strip()) if src_el is not None and src_el.text else "",
             "summary": useful_summary(_rss_body(item), title),
+            "image": rss_image(item),
         })
     return out
 
@@ -654,8 +699,9 @@ def attach_media(item: dict, row: dict | None = None) -> dict:
     if not summary:
         summary = clip_summary(item.get("title") or "")
     item["summary"] = summary
-    if row.get("image") or item.get("image"):
-        item["image"] = row.get("image") or item.get("image")
+    image = row.get("image") or item.get("image") or row.get("thumbnail") or ""
+    if image:
+        item["image"] = image
     video_id = youtube_id(item.get("link") or "", row.get("video_id") or item.get("video_id") or "")
     if video_id or item.get("via") == "YouTube":
         item["video_id"] = video_id
@@ -684,11 +730,13 @@ def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
         attach_media(item)
         link = item.get("link") or ""
         summary = item.get("summary") or ""
-        needs_page = (
+        needs_summary = (
             ("pokeguardian.com/" in link and len(summary) < 80)
             or ("serebii.net/news/" in link and len(summary) < 80)
         )
-        if not needs_page or fetched >= limit:
+        needs_image = (not item.get("image") and not item.get("thumbnail")
+                       and any(host in link for host in ("pokebeach.com/", "pokeguardian.com/", "serebii.net/")))
+        if (not needs_summary and not needs_image) or fetched >= limit:
             continue
         try:
             page = get(link)
@@ -698,6 +746,10 @@ def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
         better = summary_from_html(page, item.get("title") or "")
         if len(better) > len(summary):
             item["summary"] = better
+        if not item.get("image"):
+            found = image_from_html(page)
+            if found and _looks_like_image(found):
+                item["image"] = found
 
 
 def _when(i: dict) -> datetime:

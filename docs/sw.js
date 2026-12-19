@@ -1,5 +1,5 @@
 /* Restock Radar service worker: network-first for live JSON, cache fallback offline. */
-const CACHE = "radar-shell-v4";
+const CACHE = "radar-shell-v5";
 const SHELL = [
   "./",
   "./index.html",
@@ -7,7 +7,6 @@ const SHELL = [
   "./apple-touch-icon.png",
   "./icon-192.png",
   "./icon-512.png",
-  "./assets/pocket.jpg",
 ];
 
 self.addEventListener("install", (event) => {

@@ -113,6 +113,14 @@ def parse_pokedata(html_text: str) -> list[dict]:
     return out
 
 
+def _pc_image(block: str) -> str:
+    hit = re.search(r'<img[^>]+class="photo"[^>]+src="([^"]+)"', block or "", re.I)
+    if not hit:
+        hit = re.search(r'<img[^>]+src="(https://storage\.googleapis\.com/images\.pricecharting\.com/[^"]+)"', block or "", re.I)
+    url = hit.group(1) if hit else ""
+    return re.sub(r"/60\.jpg$", "/240.jpg", url)
+
+
 def parse_pricecharting(html_text: str, set_name: str = "") -> list[dict]:
     """Ungraded and PSA 10 prices from a public PriceCharting set page."""
     out = []
@@ -124,15 +132,113 @@ def parse_pricecharting(html_text: str, set_name: str = "") -> list[dict]:
         ungraded = _money(_plain(re.search(r'used_price[\s\S]*?</td>', block).group(0))) if re.search(r'used_price[\s\S]*?</td>', block) else None
         psa10 = _money(_plain(re.search(r'new_price[\s\S]*?</td>', block).group(0))) if re.search(r'new_price[\s\S]*?</td>', block) else None
         if name and ungraded:
-            out.append({
+            row = {
                 "name": name,
                 "set": set_name,
                 "ungraded": ungraded,
                 "psa10": psa10,
                 "source": "PriceCharting",
-            })
+            }
+            image = _pc_image(block)
+            if image:
+                row["image"] = image
+            out.append(row)
     out.sort(key=lambda r: r["ungraded"], reverse=True)
     return out[:8]
+
+
+def _norm(text: str) -> str:
+    text = html.unescape(text or "").lower().replace("pokémon", "pokemon")
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", text).split())
+
+
+def _type_tokens(ptype: str) -> list[str]:
+    clean = _norm(re.sub(r"\(.*?\)", " ", ptype or ""))
+    tokens = [clean] if clean else []
+    if "booster box" in clean:
+        tokens.extend(["booster box", "booster display"])
+    if "elite trainer box" in clean:
+        tokens.append("elite trainer box")
+    if "ultra premium" in clean:
+        tokens.extend(["ultra premium collection", "ultra premium"])
+    return list(dict.fromkeys(t for t in tokens if t))
+
+
+def _sealed_image(name: str, market_rows: list[dict]) -> str:
+    needle = _norm(name)
+    best, score = "", 0
+    for row in market_rows:
+        image = row.get("image") or ""
+        if not image:
+            continue
+        set_n = _norm(row.get("set") or "")
+        if not set_n or set_n not in needle:
+            continue
+        type_hit = next((tok for tok in _type_tokens(row.get("type") or "") if tok in needle), "")
+        if not type_hit:
+            continue
+        hit = len(set_n) + len(type_hit)
+        if hit > score:
+            best, score = image, hit
+    return best
+
+
+def _card_image(name: str, set_name: str, card_rows: list[dict]) -> str:
+    needle = _norm(name)
+    set_n = _norm(set_name)
+    num_hit = re.search(r"#\s*([a-z0-9]+)", name or "", re.I)
+    number = (num_hit.group(1) if num_hit else "").lower()
+    for row in card_rows:
+        image = row.get("image") or ""
+        if not image:
+            continue
+        if set_n and _norm(row.get("set") or "") != set_n:
+            continue
+        row_num = str(row.get("number") or "").lower()
+        row_name = _norm(row.get("name") or "")
+        if number and row_num == number and (not row_name or row_name in needle or needle in row_name):
+            return image
+        if row_name and row_name in needle:
+            return image
+    return ""
+
+
+def attach_images(data: dict, market_rows: list[dict] | None = None,
+                  card_rows: list[dict] | None = None) -> dict:
+    """Fill missing intel thumbnails from sealed market rows and chase-card art."""
+    market_rows = market_rows or []
+    card_rows = card_rows or []
+    for row in data.get("restocks") or []:
+        row["image"] = row.get("image") or _sealed_image(row.get("item") or "", market_rows)
+    for row in data.get("pokedata") or []:
+        row["image"] = row.get("image") or _sealed_image(row.get("name") or "", market_rows)
+    for row in data.get("cardmarket") or []:
+        row["image"] = row.get("image") or _sealed_image(row.get("name") or "", market_rows)
+    for row in data.get("pricecharting") or []:
+        if row.get("image"):
+            continue
+        row["image"] = (
+            _card_image(row.get("name") or "", row.get("set") or "", card_rows)
+            or _sealed_image(f"{row.get('set') or ''} {row.get('name') or ''}", market_rows)
+        )
+    return data
+
+
+def _local_rows(path: Path, key: str) -> list[dict]:
+    if not path.exists():
+        return []
+    try:
+        payload = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return []
+    if key == "cards":
+        rows = []
+        for block in payload.get("chase") or []:
+            rows.extend(block.get("cards") or [])
+        rows.extend(payload.get("risers") or [])
+        rows.extend(payload.get("fallers") or [])
+        return rows
+    return payload.get(key) or []
 
 
 def join_cardmarket(products: list[dict], prices: list[dict], since: str = "2025-01-01") -> list[dict]:
@@ -275,7 +381,7 @@ def build(fetch=None, sets: list[str] | None = None) -> dict:
     ):
         sources.append({"name": name, "ok": False, "note": note})
 
-    return {
+    data = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "restocks": restocks,
         "pokedata": pokedata,
@@ -285,6 +391,11 @@ def build(fetch=None, sets: list[str] | None = None) -> dict:
         "sources": sources,
         "errors": errors,
     }
+    return attach_images(
+        data,
+        _local_rows(ROOT / "docs" / "data" / "market.json", "rows"),
+        _local_rows(ROOT / "docs" / "data" / "cards.json", "cards"),
+    )
 
 
 def write(data: dict, path: Path | None = None) -> Path:

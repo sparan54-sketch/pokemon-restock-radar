@@ -14,6 +14,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23fff' stroke='%23111' stroke-width='4'/%3E%3Cpath d='M4 32a28 28 0 0 1 56 0' fill='%23DC0A2D'/%3E%3Cpath d='M4 32h56' stroke='%23111' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23fff' stroke='%23111' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link rel="preconnect" href="https://tcgplayer-cdn.tcgplayer.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -56,18 +58,14 @@
 
   .binder { max-width: 1120px; margin: 0 auto; padding: 22px 18px 48px; }
 
-  /* Pokédex / Trainer Radar header */
   .pokedex {
-    background:
-      linear-gradient(180deg, #f23b4d 0%, var(--poke-red) 42%, #b10824 100%);
+    background: linear-gradient(180deg, #f23b4d 0%, var(--poke-red) 42%, #b10824 100%);
     border-radius: 28px 28px 18px 18px;
     padding: 16px 16px 14px;
     box-shadow: 0 10px 0 #8a071c, 0 18px 28px rgba(8,16,36,.35);
     color: #fff;
   }
-  .dex-top {
-    display: flex; align-items: center; gap: 12px; margin-bottom: 12px;
-  }
+  .dex-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
   .lens {
     width: 54px; height: 54px; border-radius: 50%;
     background: radial-gradient(circle at 35% 30%, #d9fbff, var(--poke-cyan) 38%, #1488c7 72%, #0b3d6e);
@@ -104,10 +102,10 @@
     background: #10284f;
     color: #f4f7fb;
     border-radius: 8px 8px 28px 8px;
-    padding: 20px 20px 16px;
+    padding: 18px 18px 14px;
     display: grid;
-    grid-template-columns: 1fr minmax(160px, 240px);
-    gap: 16px 22px;
+    grid-template-columns: minmax(0, 1.15fr) minmax(220px, 340px);
+    gap: 12px 18px;
     align-items: center;
     box-shadow: inset 0 0 0 3px #2A75BB, inset 0 0 0 6px #0b1c38;
   }
@@ -118,15 +116,37 @@
   }
   .lede { font-size: 1.08rem; max-width: 36ch; margin: 0 0 12px; color: #fff; }
   .status { font-size: .92rem; color: #c9dcff; margin: 0; max-width: 48ch; }
-  .radar { width: 100%; aspect-ratio: 1; display: block; }
-  .sweep { transform-origin: 100px 100px; animation: spin 4s linear infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
+  .hero-art {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
+    align-items: end;
+  }
+  .hero-art figure {
+    margin: 0; text-align: center;
+    background: radial-gradient(circle at 50% 70%, rgba(255,203,5,.28), transparent 62%);
+  }
+  .hero-art img {
+    display: block; width: 100%; height: auto; max-height: 118px;
+    object-fit: contain; filter: drop-shadow(0 8px 10px rgba(0,0,0,.35));
+  }
+  .hero-art figcaption {
+    font-family: var(--pixel); font-size: .58rem; color: #ffe58a; margin-top: 2px;
+  }
   .dex-foot {
     display: flex; justify-content: space-between; align-items: center; gap: 10px;
     margin-top: 12px; color: #fff8dc; font-family: var(--body); font-size: .82rem; font-weight: 700;
   }
 
-  h2 { font-family: var(--pixel); font-weight: 700; font-size: 1.35rem; line-height: 1.2; margin: 0 0 8px; color: var(--poke-navy); }
+  h2 {
+    font-family: var(--pixel); font-weight: 700; font-size: 1.35rem; line-height: 1.2;
+    margin: 0 0 8px; color: var(--poke-navy);
+    display: flex; align-items: center; gap: 10px;
+  }
+  h2 .mascot, .jump img.mini-sprite {
+    width: 42px; height: 42px; object-fit: contain; image-rendering: pixelated; flex: 0 0 auto;
+  }
+  .jump img.mini-sprite { width: 22px; height: 22px; }
   .seam {
     height: 14px; margin: 0 0 14px;
     background:
@@ -155,7 +175,6 @@
     background: #fff; color: var(--poke-navy); text-decoration: none; font-weight: 700; font-size: .86rem;
     border: 2px solid var(--poke-navy); box-shadow: 0 2px 0 #0d2244;
   }
-  .jump a .mini-ball { width: 18px; height: 18px; }
   .jump a.on, .jump a[aria-current="true"] {
     background: var(--poke-red); color: #fff; border-color: #7a0618;
     box-shadow: 0 0 0 2px var(--poke-gold), 0 2px 0 #7a0618;
@@ -169,10 +188,15 @@
     box-shadow: inset 0 0 0 1px #d7c48a;
   }
   .card {
-    background: #fff; border-radius: 10px; padding: 14px 14px 12px; height: 100%;
+    background: #fff; border-radius: 10px; padding: 10px 12px 12px; height: 100%;
     display: flex; flex-direction: column; gap: 6px;
     border: 3px solid var(--edge, var(--poke-gold));
     box-shadow: inset 0 0 0 2px #fff, 0 0 0 1px var(--poke-navy);
+  }
+  .product-art {
+    display: block; width: 100%; height: 132px; object-fit: contain;
+    background: linear-gradient(180deg, #fffdf6, #f4e7b8);
+    border-radius: 8px; border: 1px solid #ead9a4;
   }
   .card .set { font-size: .85rem; color: var(--muted); margin: 0; }
   .card h3 { font-family: var(--pixel); font-weight: 400; font-size: 1.02rem; line-height: 1.2; margin: 0; }
@@ -185,9 +209,6 @@
   .trend .down { color: var(--gouge); font-weight: 700; }
   .tag { align-self: flex-start; font-size: .78rem; background: var(--poke-navy); color: var(--poke-gold); padding: 2px 8px; border-radius: 3px; }
   .card a { margin-top: auto; padding-top: 6px; font-size: .9rem; }
-  .pocket.photo .card { padding: 0; overflow: hidden; border: 3px solid transparent;
-    background: linear-gradient(#fff,#fff) padding-box, conic-gradient(from 200deg, #FFCB05, #DC0A2D, #2A75BB, #3EE0FF, #FFCB05) border-box; }
-  .pocket.photo img { display: block; width: 100%; height: 100%; object-fit: cover; min-height: 220px; }
 
   .catch {
     display: inline-flex; align-items: center; gap: 5px; align-self: flex-start;
@@ -208,6 +229,7 @@
   th { font-weight: 700; }
   td.num, th.num { text-align: right; }
   .table-wrap { overflow-x: auto; }
+  .table-wrap td.prod img.thumb { width: 56px; height: 56px; object-fit: contain; vertical-align: middle; margin-right: 8px; }
   .spark { width: 88px; height: 28px; display: block; }
   .over { font-weight: 700; }
   .over.hot { color: var(--gouge); }
@@ -228,6 +250,7 @@
     background: var(--poke-gold); color: var(--ink); border-radius: 14px; padding: 22px;
     border: 3px solid var(--poke-navy); box-shadow: 0 0 0 3px var(--poke-red), 6px 8px 0 rgba(8,16,36,.22);
   }
+  .ceilings h2 { color: var(--ink); }
   .ceilings p { margin: 0 0 12px; }
   .ceilings ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 22px; }
   .ceilings li { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px dashed rgba(18,32,58,.35); break-inside: avoid; }
@@ -235,6 +258,8 @@
   .pings ol { margin: 0; padding-left: 1.3em; }
   .pings li { margin-bottom: 10px; }
   .pings blockquote { margin: 14px 0 0; padding: 12px 14px; background: var(--sheet); border-left: 4px solid var(--poke-red); border-radius: 0 8px 8px 0; font-size: .92rem; }
+  .gouge-art { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0 0; padding-bottom: 4px; }
+  .gouge-art img { width: 72px; height: 72px; object-fit: contain; background: #fff; border: 2px solid var(--poke-navy); border-radius: 8px; }
 
   .report { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
   .report-main { max-width: 68ch; }
@@ -274,9 +299,16 @@
   .board h3, .chase h3 { font-family: var(--pixel); font-weight: 700; font-size: 1.02rem; margin: 0 0 8px; }
   .rows { list-style: none; padding: 0; margin: 0; }
   .rows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .rows li.has-art { grid-template-columns: 52px 1fr auto; align-items: start; }
+  .rows li.has-art img.thumb {
+    grid-row: 1 / span 3; width: 52px; height: 72px; object-fit: contain;
+    background: #fff; border-radius: 4px; border: 1px solid #d7c48a;
+  }
+  .rows li.has-art img.thumb.sealed { height: 52px; }
   .rows li:last-child { border-bottom: 0; }
   .rows .nm { font-weight: 700; }
   .rows .sub { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); }
+  .rows li.has-art .sub { grid-column: 2 / -1; }
   .rows .pr { text-align: right; font-variant-numeric: tabular-nums; }
   .rows .pr small { display: block; font-weight: 700; }
   .up { color: var(--ok); } .down { color: var(--gouge); }
@@ -308,8 +340,17 @@
   .chase { background: var(--sheet); border-radius: 10px; padding: 16px; margin-top: 18px; border: 2px solid var(--poke-gold); }
   .chase label { font-weight: 700; margin-right: 8px; }
   .chase select { font: inherit; padding: 6px 8px; border-radius: 4px; border: 1px solid #b7c0ce; background: #fff; }
+  .chase-gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .tcg-card {
+    background: #fff; border-radius: 10px; padding: 8px; border: 3px solid var(--poke-gold);
+    box-shadow: inset 0 0 0 2px #fff, 0 0 0 1px var(--poke-navy);
+    display: flex; flex-direction: column; gap: 6px; min-width: 0;
+  }
+  .tcg-card img { display: block; width: 100%; aspect-ratio: 63 / 88; object-fit: contain; background: #10284f; border-radius: 6px; }
+  .tcg-card b { font-size: .86rem; line-height: 1.25; }
+  .tcg-card small { color: var(--muted); }
   .credit { font-size: .82rem; color: var(--muted); margin: 12px 0 0; }
-  @media (max-width: 820px) { .boards { grid-template-columns: 1fr; } }
+  @media (max-width: 820px) { .boards { grid-template-columns: 1fr; } .chase-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
   @media (max-width: 700px) {
     .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap td { display: block; width: 100%; }
@@ -317,6 +358,7 @@
     .table-wrap tr { background: #fff; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; border: 2px solid var(--poke-navy); }
     .table-wrap td { border: 0; padding: 3px 0; text-align: left; }
     .table-wrap td.prod { font-weight: 700; padding-bottom: 6px; }
+    .table-wrap td.prod img.thumb { width: 56px; height: 56px; object-fit: contain; vertical-align: middle; margin-right: 8px; }
     .table-wrap td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); }
     .table-wrap td.compare::before { display: block; }
   }
@@ -350,10 +392,13 @@
   .filters button[aria-pressed="true"] { background: var(--poke-navy); color: #fff; border-color: var(--poke-gold); }
   .news { list-style: none; padding: 0; margin: 0; }
   .news li { padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 74px 1fr; gap: 2px 14px; }
+  .news li.has-thumb { grid-template-columns: 74px 72px 1fr; }
   .news .when { font-size: .82rem; color: var(--muted); padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .news img.thumb { width: 72px; height: 72px; object-fit: cover; border-radius: 8px; border: 2px solid var(--poke-navy); background: #10284f; }
   .news li, .news .headline, .news .snippet, .news .meta, .news .when { min-width: 0; overflow-wrap: anywhere; }
   .news .headline { font-weight: 700; text-decoration: none; color: var(--ink); line-height: 1.35; margin: 0; background: none; border: 0; padding: 0; font: inherit; font-weight: 700; text-align: left; cursor: pointer; max-width: 100%; }
   .news .snippet { grid-column: 2; margin: 4px 0 0; color: #24344f; font-size: .95rem; line-height: 1.45; }
+  .news li.has-thumb .headline, .news li.has-thumb .snippet, .news li.has-thumb .meta { grid-column: 3; }
   .news .meta { grid-column: 2; font-size: .85rem; color: var(--muted); }
   .news .source-link { font-weight: 400; font-size: .82rem; color: var(--poke-blue); margin-left: 8px; }
   .video-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -381,7 +426,15 @@
   .chip.x { background: #dce8ff; color: #163a75; }
   .chip.youtube { background: #f8d0d4; color: #8a1520; }
   .more-btn { font: inherit; margin-top: 12px; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: var(--ink); font-weight: 700; }
-  @media (max-width: 560px) { .feed, .videos { padding: 18px 14px 14px; } .news li { grid-template-columns: 1fr; } .news .meta, .news .snippet { grid-column: 1; } .news .when { padding: 0; } .video-strip { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) {
+    .feed, .videos { padding: 18px 14px 14px; }
+    .news li, .news li.has-thumb { grid-template-columns: 72px 1fr; }
+    .news .when { grid-column: 1 / -1; padding: 0; }
+    .news .meta, .news .snippet, .news li.has-thumb .headline, .news li.has-thumb .meta, .news li.has-thumb .snippet { grid-column: 2; }
+    .news li:not(.has-thumb) .headline, .news li:not(.has-thumb) .snippet, .news li:not(.has-thumb) .meta { grid-column: 1 / -1; }
+    .video-strip { grid-template-columns: 1fr; }
+    .chase-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
 
   .foil { position: relative; overflow: hidden; }
   .foil::after {
@@ -398,13 +451,18 @@
   @media (max-width: 820px) {
     .pockets { grid-template-columns: repeat(2, 1fr); }
     .two { grid-template-columns: 1fr; }
+    .dex-screen { grid-template-columns: 1fr; }
+    .hero-art img { max-height: 86px; }
   }
   @media (max-width: 560px) {
     body { font-size: 16px; }
     .binder { padding: 12px 10px 40px; }
     .pokedex { padding: 12px; border-radius: 22px 22px 14px 14px; }
-    .dex-screen { grid-template-columns: 1fr; padding: 16px 14px; }
-    .radar { max-width: 200px; margin: 0 auto; }
+    .dex-screen { padding: 14px 12px; }
+    .hero-art { gap: 2px; }
+    .hero-art img { max-height: 68px; }
+    .hero-art figcaption { font-size: .5rem; }
+    h2 .mascot { width: 34px; height: 34px; }
     .pockets { grid-template-columns: 1fr; }
     .ceilings ul { columns: 1; }
     .jump { margin-left: -2px; margin-right: -2px; padding-left: 2px; }
@@ -412,7 +470,7 @@
     h2 { font-size: 1.15rem; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .sweep, .lens-core, .foil::after { animation: none; }
+    .lens-core, .foil::after { animation: none; }
   }
 </style>
 </head>
@@ -448,13 +506,6 @@
     <path d="M5 32h54" stroke="#111" stroke-width="5"/>
     <circle cx="32" cy="32" r="9" fill="#fff" stroke="#111" stroke-width="4"/>
   </symbol>
-  <symbol id="icon-star" viewBox="0 0 24 24">
-    <path d="M12 2.4 14.7 9l7 .4-5.4 4.4 1.8 6.8L12 16.8 5.9 20.6l1.8-6.8L2.3 9.4 9.3 9z" fill="#FFCB05" stroke="#1B3B6F" stroke-width="1.2"/>
-  </symbol>
-  <symbol id="icon-energy" viewBox="0 0 32 32">
-    <circle cx="16" cy="16" r="14" fill="#FFCB05" stroke="#1B3B6F" stroke-width="2"/>
-    <path d="M16 6 10 17h5l-1 9 8-13h-5z" fill="#1B3B6F"/>
-  </symbol>
 </svg>
 <main class="binder">
 
@@ -468,40 +519,35 @@
     </div>
     <div class="dex-screen">
       <div>
-        <p class="dex-kicker">Pokédex · Trainer Radar</p>
+        <p class="dex-kicker">Pokédex · Trainer Radar · TCG binder</p>
         <h1 id="title">Restock Radar</h1>
         <p class="lede">Pokémon cards at store price near <span id="zip">08638</span>, and what they really sell for.</p>
         <p class="status" id="status">Loading prices…</p>
       </div>
-      <svg class="radar" viewBox="0 0 200 200" role="img" aria-label="Radar screen with blips for the products furthest above store price">
-        <circle cx="100" cy="100" r="96" fill="#10284f" stroke="#3EE0FF" stroke-width="4"/>
-        <g fill="none" stroke="#2A75BB" stroke-width="2" opacity=".85">
-          <circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="44"/><circle cx="100" cy="100" r="18"/>
-          <line x1="4" y1="100" x2="196" y2="100"/><line x1="100" y1="4" x2="100" y2="196"/>
-        </g>
-        <g class="sweep">
-          <path d="M100 100 L196 100 A96 96 0 0 0 167.9 32.1 Z" fill="#3EE0FF" opacity=".28"/>
-          <line x1="100" y1="100" x2="196" y2="100" stroke="#FFCB05" stroke-width="3"/>
-        </g>
-        <g id="blips"></g>
-      </svg>
+      <div class="hero-art" aria-label="Featured Pokémon artwork">
+        <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" alt="Charizard official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Charizard</figcaption></figure>
+        <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Pikachu</figcaption></figure>
+        <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png" alt="Umbreon official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Umbreon</figcaption></figure>
+        <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png" alt="Rayquaza official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Rayquaza</figcaption></figure>
+        <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Gengar</figcaption></figure>
+      </div>
     </div>
     <div class="dex-foot"><span>Checks Best Buy every 5 minutes</span><span>MSRP scanner online</span></div>
   </section>
 
   <nav class="jump" aria-label="Jump to section">
-    <a href="#feed-sec" class="on" aria-current="true"><svg class="mini-ball" aria-hidden="true"><use href="#icon-pokeball"/></svg>News</a>
-    <a href="#videos-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-greatball"/></svg>Videos</a>
-    <a href="#cal-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-ultraball"/></svg>Calendar</a>
-    <a href="#intel-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-pokeball"/></svg>Restocks</a>
-    <a href="#hunt-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-greatball"/></svg>Hunting</a>
-    <a href="#cardmarket-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-masterball"/></svg>Market</a>
-    <a href="#gouge-sec"><svg class="mini-ball" aria-hidden="true"><use href="#icon-ultraball"/></svg>Gouge Check</a>
+    <a href="#feed-sec" class="on" aria-current="true"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">News</a>
+    <a href="#videos-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Videos</a>
+    <a href="#cal-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Calendar</a>
+    <a href="#intel-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Restocks</a>
+    <a href="#hunt-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Hunting</a>
+    <a href="#cardmarket-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/197.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Market</a>
+    <a href="#gouge-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1000.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Gouge Check</a>
   </nav>
 
   <section class="feed" aria-labelledby="feed-title" id="feed-sec" hidden>
     <div class="feed-head">
-      <h2 id="feed-title">Latest news and deals</h2>
+      <h2 id="feed-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Latest news and deals</h2>
       <p id="feed-updated"></p>
     </div>
     <div class="seam" aria-hidden="true"></div>
@@ -520,7 +566,7 @@
   </section>
 
   <section class="videos" aria-labelledby="videos-title" id="videos-sec" hidden>
-    <h2 id="videos-title">Market videos</h2>
+    <h2 id="videos-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Market videos</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>Latest sealed-market videos from Danny Phantump and TwicebakedJake. Play them here; the takeaway sits under each title.</p>
     <div class="video-strip" id="video-strip"></div>
@@ -548,7 +594,7 @@
   </section>
 
   <section class="calendar" aria-labelledby="cal-title" id="cal-sec" hidden>
-    <h2 id="cal-title">Release and drawing countdown</h2>
+    <h2 id="cal-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Release and drawing countdown</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>Upcoming physical set and product dates, plus retailer drawings and lotteries pulled from the live deals feed. <a class="ics-feed" href="data/calendar.ics">Add upcoming to Calendar</a></p>
     <div class="cal-grid">
@@ -562,7 +608,7 @@
   </section>
 
   <section class="intel" aria-labelledby="intel-title" id="intel-sec" hidden>
-    <h2 id="intel-title">Live restocks and market intel</h2>
+    <h2 id="intel-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Live restocks and market intel</h2>
     <div class="seam" aria-hidden="true"></div>
     <p id="intel-updated">Restock detections, PokéData sealed values, PriceCharting chase prices, Cardmarket euro trends, and Discord community counts, refreshed with the hourly feed.</p>
     <div class="boards">
@@ -575,7 +621,7 @@
   </section>
 
   <section class="sheet" aria-labelledby="hunt" id="hunt-sec">
-    <h2 id="hunt">Worth hunting today</h2>
+    <h2 id="hunt"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Worth hunting today</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Preorders sit below so unreleased sets don't crowd out what's actually on shelves. Star a product, set, or type to build a phone watchlist.</p>
     <div class="filter-bar" id="hunt-filters">
@@ -607,9 +653,8 @@
     </details>
   </section>
 
-
   <section class="market" aria-labelledby="cardmarket" id="cardmarket-sec" hidden>
-    <h2 id="cardmarket">Card market</h2>
+    <h2 id="cardmarket"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/197.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Card market</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>How the most valuable cards from the last two years of sets are moving, from TCGplayer's daily market prices.</p>
     <div class="chart-wrap">
@@ -624,21 +669,23 @@
     <div class="chase foil">
       <h3>Chase cards</h3>
       <label for="chase-set">Set</label><select id="chase-set"></select>
-      <ul class="rows" id="chase-list"></ul>
+      <div class="chase-gallery" id="chase-gallery"></div>
+      <ul class="rows" id="chase-list" hidden></ul>
     </div>
     <p class="credit">Card prices: Rarebox Price History and TCGCSV (TCGplayer market prices), updated daily.</p>
   </section>
 
   <div class="two" id="gouge-sec">
     <section class="ceilings" aria-labelledby="gouge">
-      <h2 id="gouge">Gouge check</h2>
+      <h2 id="gouge"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1000.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Gouge check</h2>
       <div class="seam" aria-hidden="true"></div>
       <p>Store charging more than this? It's marked up. Same list the radar uses to skip gougers. Tap a product to search the big stores for it. Retail and under-MSRP finds are Master or Great catches; steep markups are Gouge Alerts.</p>
       <ul id="ceilings"></ul>
+      <div class="gouge-art" id="gouge-art" hidden></div>
       <div class="shop" id="shop" aria-live="polite"></div>
     </section>
     <section class="pings" aria-labelledby="ping">
-      <h2 id="ping">Get the pings</h2>
+      <h2 id="ping"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Get the pings</h2>
       <div class="seam" aria-hidden="true"></div>
       <ol>
         <li>Install the free ntfy app on your phone.</li>
@@ -654,9 +701,8 @@
     </section>
   </div>
 
-
   <footer>
-    Market prices are TCGplayer's daily figures from recent sales, via tcgcsv.com. Store prices are the MSRP ceilings above, not each product's exact sticker. Not affiliated with Nintendo, The Pokémon Company, Best Buy or TCGplayer.
+    Market prices are TCGplayer's daily figures from recent sales, via tcgcsv.com. Store prices are the MSRP ceilings above, not each product's exact sticker. Pokémon artwork from PokéAPI sprites. Product photos from TCGplayer. Not affiliated with Nintendo, The Pokémon Company, Best Buy or TCGplayer.
     <details class="refs" id="refs">
       <summary>Source notes</summary>
       <p>Live numbers and headlines above are pulled into this page. These names are the original publishers, listed only as attribution.</p>
@@ -705,6 +751,21 @@
   const money = (n) => "$" + Number(n).toFixed(2);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const edges = ["#FFCB05", "#2A75BB", "#DC0A2D", "#7B4BB3", "#E3350D", "#0E7A3D"];
+  const TCG_CDN = "https://tcgplayer-cdn.tcgplayer.com/product/";
+
+  function pic(src, alt, cls, lazy) {
+    if (!src) return "";
+    const load = lazy === false ? "" : ` loading="lazy"`;
+    return `<img class="${cls || "thumb"}" src="${esc(src)}" alt="${esc(alt || "")}"${load} decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;
+  }
+  function productImage(r) {
+    if (r && r.image) return r.image;
+    const id = r && (r.product_id || ((String(r.url || "").match(/\/product\/(\d+)/) || [])[1]));
+    return id ? TCG_CDN + id + "_200w.jpg" : "";
+  }
+  function feedImage(i) {
+    return i.thumbnail || i.image || "";
+  }
 
   function catchTier(ratio) {
     const n = Number(ratio);
@@ -815,7 +876,9 @@
     const over = r.over_pct;
     const overTxt = over === null || over === undefined ? "" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}% over store`;
     const foil = r.ratio <= 1.15 || r.ratio >= 2.5 ? " foil" : "";
+    const art = productImage(r);
     return `<div class="pocket"><article class="card${foil}" style="--edge:${edges[i % edges.length]}">
+      ${art ? pic(art, productName(r), "product-art") : ""}
       <p class="set">${starBtn(r)}${esc(r.set)}</p>
       <h3>${esc(r.type)}</h3>
       ${catchBadge(r.ratio)}
@@ -843,13 +906,13 @@
     return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="#1B3B6F" stroke-width="1.6"/></svg>`;
   }
 
-  const photo = `<div class="pocket photo"><div class="card"><img src="assets/pocket.jpg" alt=""></div></div>`;
-
-  function blips(rows) {
-    const g = $("blips");
-    const spots = [[150, 62], [58, 140], [132, 150], [64, 58]];
-    g.innerHTML = rows.slice(0, 4).map((r, i) =>
-      `<circle cx="${spots[i][0]}" cy="${spots[i][1]}" r="${i === 0 ? 7 : 5}" fill="#FFCB05"/>`).join("");
+  let marketRows = [];
+  function showGougeArt(type) {
+    const box = $("gouge-art");
+    if (!box) return;
+    const hits = marketRows.filter((r) => r.type === type && productImage(r)).slice(0, 6);
+    box.hidden = hits.length === 0;
+    box.innerHTML = hits.map((r) => pic(productImage(r), productName(r), "thumb")).join("");
   }
 
   fetch("data/market.json?v=" + Date.now(), { cache: "no-store" })
@@ -860,6 +923,7 @@
       $("status").textContent = `Prices as of ${d.prices_as_of}.` +
         (days < 7 ? ` Trends start after a week of daily prices (${days} so far).` : "");
       const rows = d.rows || [];
+      marketRows = rows;
       const types = [...new Set(rows.map((r) => r.type))].sort();
       const sets = [...new Set(rows.map((r) => r.set))].sort();
       $("type-filter").innerHTML = `<option value="">All types</option>` + types.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
@@ -885,22 +949,21 @@
       const drawHunt = () => {
         const released = rows.filter((r) => !r.preorder && matches(r));
         const upcoming = rows.filter((r) => r.preorder && matches(r));
-        const top = released.slice(0, 8).map(pocket);
-        if (!$("watch-only").checked && !$("near-msrp").checked && !$("type-filter").value && !$("set-filter").value) top.splice(1, 0, photo);
-        $("pockets").innerHTML = top.join("") || `<p>No products match those filters.</p>`;
-        blips(released);
-        $("preorder-pockets").innerHTML = upcoming.slice(0, 6).map(pocket).join("");
+        $("pockets").innerHTML = released.slice(0, 8).map(pocket).join("") || `<p>No products match those filters.</p>`;
         $("preorders").hidden = upcoming.length === 0;
+        $("preorder-pockets").innerHTML = $("preorders").open ? upcoming.slice(0, 6).map(pocket).join("") : "";
         drawWatchChips();
       };
       const drawTable = () => {
+        if (!$("more").open) { $("all").innerHTML = ""; return; }
         const shown = rows.filter(matches);
         $("all").innerHTML = shown.map((r) => {
           const over = r.over_pct;
           const cls = over <= 15 ? "near" : "hot";
           const overTxt = over === null || over === undefined ? "—" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}%`;
+          const art = productImage(r);
           return `<tr>
-        <td class="prod">${starBtn(r)}${esc(productName(r))}${r.preorder ? " (preorder)" : ""} ${catchBadge(r.ratio)}</td>
+        <td class="prod">${art ? pic(art, productName(r), "thumb sealed") : ""}${starBtn(r)}${esc(productName(r))}${r.preorder ? " (preorder)" : ""} ${catchBadge(r.ratio)}</td>
         <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
         <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td>
         <td class="num" data-label="% over store"><span class="over ${cls}">${overTxt}</span></td>
@@ -911,6 +974,8 @@
       };
       const redraw = () => { drawHunt(); drawTable(); };
       ["near-msrp", "type-filter", "set-filter", "watch-only"].forEach((id) => { $(id).onchange = redraw; });
+      $("preorders").addEventListener("toggle", drawHunt);
+      $("more").addEventListener("toggle", drawTable);
       $("watch-type").onclick = () => {
         const typ = $("type-filter").value;
         if (!typ) return;
@@ -944,10 +1009,9 @@
     })
     .catch(() => {
       $("status").textContent = "Prices didn't load. Refresh the page; if it keeps happening, the daily price job may have failed.";
-      $("pockets").innerHTML = photo;
+      $("pockets").innerHTML = `<p>Sealed prices did not load.</p>`;
     });
 
-  // Weekly report + archive
   const fmtDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
   function showReport(file, list) {
     return fetch("reports/" + file + "?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((r) => {
@@ -976,17 +1040,24 @@
     return showReport(list[0].file);
   }).catch(() => {});
 
-  // Card market: index chart, movers, chase cards
   function chg(v) {
     if (v === null || v === undefined) return "";
     const cls = v > 0.5 ? "up" : v < -0.5 ? "down" : "";
     return `<span class="${cls}">${v > 0 ? "+" : ""}${v.toFixed(1)}%</span>`;
   }
   function cardRow(c) {
-    return `<li><span class="nm">${esc(c.name)} <small>#${esc(c.number)}</small></span>
+    const art = c.image ? pic(c.image, c.name, "thumb") : "";
+    return `<li class="${art ? "has-art" : ""}">${art}<span class="nm">${esc(c.name)} <small>#${esc(c.number)}</small></span>
       <span class="pr">${money(c.price)}<small>${chg(c.chg30)}</small></span>
       <span class="sub">${esc(c.set)}${c.rarity ? ", " + esc(c.rarity) : ""}</span>
       <span class="sub compare">${compareLinks({ url: c.links.tcgplayer, links: c.links })}</span></li>`;
+  }
+  function chaseCard(c) {
+    return `<article class="tcg-card foil">${c.image ? pic(c.image, c.name, "card-face") : ""}
+      <b>${esc(c.name)} <small>#${esc(c.number)}</small></b>
+      <span>${money(c.price)} ${chg(c.chg30)}</span>
+      <small>${esc(c.rarity || c.set)}</small>
+      <span class="compare">${compareLinks({ url: c.links.tcgplayer, links: c.links })}</span></article>`;
   }
   function drawChart(points) {
     const svg = $("chart");
@@ -1017,13 +1088,16 @@
     $("fallers").innerHTML = (d.fallers || []).slice(0, 8).map(cardRow).join("") || "<li>No big fallers this month.</li>";
     const sel = $("chase-set");
     sel.innerHTML = (d.chase || []).map((c, i) => `<option value="${i}">${esc(c.set)}</option>`).join("");
-    const showSet = () => { const c = d.chase[sel.value]; $("chase-list").innerHTML = c ? c.cards.map(cardRow).join("") : ""; };
+    const showSet = () => {
+      const c = d.chase[sel.value];
+      $("chase-gallery").innerHTML = c ? c.cards.map(chaseCard).join("") : "";
+      $("chase-list").innerHTML = "";
+    };
     sel.addEventListener("change", showSet);
     showSet();
     $("cardmarket-sec").hidden = false;
   }).catch(() => {});
 
-  // Gouge check: tap a product type to search the big stores for it
   const STORES = [
     ["Pokémon Center", (q) => "https://www.pokemoncenter.com/search/" + encodeURIComponent(q)],
     ["Target", (q) => "https://www.target.com/s?searchTerm=" + encodeURIComponent(q)],
@@ -1041,13 +1115,13 @@
       <div class="stores">${STORES.map(([name, url]) => `<a href="${esc(url(q))}" rel="noopener">${esc(name)}</a>`).join("")}</div>
       <small>Costco and Sam's Club sell their own bundles, so those links open their Pokémon section. Check the seller on Walmart, Amazon and Best Buy: marketplace sellers are where most markups are.</small>`;
     document.querySelectorAll("#ceilings li").forEach((li) => li.classList.toggle("on", li.dataset.type === type));
+    showGougeArt(type);
   }
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest("#ceilings button");
     if (b) shopFor(b.dataset.type, Number(b.dataset.max));
   });
 
-  // Live feed: PokéBeach, ICv2, TCGplayer blog and Google News, refreshed hourly
   const ago = (iso) => {
     const m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000));
     if (m < 60) return m + " min ago";
@@ -1057,9 +1131,7 @@
   let feed = [], feedKind = "all", feedShown = 15;
   const KIND_LABEL = { deal: "Deal", news: "News", market: "Market" };
   const MSRP_LABEL = { at_msrp: "Great Catch · At MSRP", over_msrp: "Gouge Alert · Over MSRP", unknown: "Price ?" };
-  function isDrop(i) {
-    return !!i.drop;
-  }
+  function isDrop(i) { return !!i.drop; }
   function snippetOf(i) {
     const text = (i.summary || "").trim();
     if (text && text !== i.title) return text;
@@ -1090,7 +1162,7 @@
       const id = i.video_id || ((i.link || "").split("v=")[1] || "").slice(0, 11);
       const thumb = i.thumbnail || (id ? "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg" : "");
       return `<button type="button" class="video-card" data-video="${esc(id)}" data-title="${esc(i.title)}">
-        ${thumb ? `<img src="${esc(thumb)}" alt="">` : ""}
+        ${thumb ? pic(thumb, i.title, "thumb") : ""}
         <span class="copy"><b>${esc(i.title)}</b><small>${esc(i.source || "YouTube")} · ${esc(ago(i.published || i.first_seen))}</small>
         ${snippetOf(i) ? `<p>${esc(snippetOf(i))}</p>` : ""}</span></button>`;
     }).join("") || "<p>No market videos in the current feed.</p>";
@@ -1113,8 +1185,10 @@
       const source = i.link ? `<a class="source-link" href="${esc(i.link)}" rel="noopener">Source</a>` : "";
       const snippet = snippetOf(i) ? `<p class="snippet">${esc(snippetOf(i))}</p>` : "";
       const hot = (i.kind === "deal" && i.msrp_tag === "at_msrp") || i.drop;
-      return `<li class="${hot ? "foil" : ""}">
+      const thumb = feedImage(i);
+      return `<li class="${hot ? "foil " : ""}${thumb ? "has-thumb" : ""}">
       <span class="when">${esc(ago(i.published || i.first_seen))}</span>
+      ${thumb ? pic(thumb, i.title, "thumb") : ""}
       ${videoBtn}
       ${snippet}
       <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">${esc(i.source || "Reddit")}</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" || i.via === "Reddit" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}${source}</span></li>`;
@@ -1173,7 +1247,6 @@
     const a = document.createElement("a");
     a.href = url;
     a.download = (d.date || "event") + ".ics";
-    // iPhone Safari often ignores download=; opening the blob still hands off to Calendar.
     a.rel = "noopener";
     document.body.appendChild(a);
     a.click();
@@ -1188,24 +1261,25 @@
     const add = withAdd ? `<div class="cal-actions"><button type="button" class="cal-add" data-ics="${esc(JSON.stringify({ item: d.item, date: d.date, kind: d.kind, where: d.where, source: d.source }))}">Add to Calendar</button></div>` : "";
     return `<li><span class="when">${esc(daysUntil(d.date))}</span><div><b>${esc(d.item)}</b><small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.source ? " · " + esc(d.source) : ""}</small>${add}</div></li>`;
   }
+  function intelRow(name, price, sub, image, sealed) {
+    const art = image ? pic(image, name, sealed ? "thumb sealed" : "thumb") : "";
+    return `<li class="${art ? "has-art" : ""}">${art}<span class="nm">${esc(name)}</span><span class="pr">${price}</span>
+       <span class="sub">${sub}</span></li>`;
+  }
   fetch("data/intel.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     $("intel-updated").textContent = "Updated " + ago(d.updated) + ". Restockd detections, PokéData sealed values, PriceCharting chase prices, Cardmarket euro trends, and Discord community counts.";
     if (d.updated) setFreshness(d.updated);
     $("intel-restocks").innerHTML = (d.restocks || []).slice(0, 8).map((r) =>
-      `<li><span class="nm">${esc(r.item)}</span><span class="pr">${r.price ? money(r.price) : ""}</span>
-       <span class="sub">${esc(r.store || "")}${r.date ? " · " + esc(r.date) : ""}</span></li>`).join("")
+      intelRow(r.item, r.price ? money(r.price) : "", `${esc(r.store || "")}${r.date ? " · " + esc(r.date) : ""}`, r.image, true)).join("")
       || "<li>No Pokémon TCG restocks in the latest Restockd snapshot.</li>";
     $("intel-pokedata").innerHTML = (d.pokedata || []).slice(0, 8).map((r) =>
-      `<li><span class="nm">${esc(r.name)}</span><span class="pr">${money(r.market)}</span>
-       <span class="sub">${esc(r.type || "Sealed")}</span></li>`).join("")
+      intelRow(r.name, money(r.market), esc(r.type || "Sealed"), r.image, true)).join("")
       || "<li>PokéData sealed values did not load.</li>";
     $("intel-pc").innerHTML = (d.pricecharting || []).slice(0, 8).map((r) =>
-      `<li><span class="nm">${esc(r.name)}</span><span class="pr">${money(r.ungraded)}<small>${r.psa10 ? "PSA 10 " + money(r.psa10) : ""}</small></span>
-       <span class="sub">${esc(r.set || "")}</span></li>`).join("")
+      intelRow(r.name, `${money(r.ungraded)}<small>${r.psa10 ? "PSA 10 " + money(r.psa10) : ""}</small>`, esc(r.set || ""), r.image, false)).join("")
       || "<li>PriceCharting set pages did not load.</li>";
     $("intel-cm").innerHTML = (d.cardmarket || []).slice(0, 8).map((r) =>
-      `<li><span class="nm">${esc(r.name)}</span><span class="pr">€${Number(r.trend).toFixed(2)}</span>
-       <span class="sub">${r.low ? "Low €" + Number(r.low).toFixed(2) : "Trend price"}${r.avg7 ? " · 7-day €" + Number(r.avg7).toFixed(2) : ""}</span></li>`).join("")
+      intelRow(r.name, `€${Number(r.trend).toFixed(2)}`, `${r.low ? "Low €" + Number(r.low).toFixed(2) : "Trend price"}${r.avg7 ? " · 7-day €" + Number(r.avg7).toFixed(2) : ""}`, r.image, true)).join("")
       || "<li>Cardmarket sealed prices did not load.</li>";
     $("intel-discord").innerHTML = (d.discord || []).map((r) =>
       `<li><span class="nm">${esc(r.name)}</span><span class="pr">${r.members ? Number(r.members).toLocaleString() : "—"}</span>
