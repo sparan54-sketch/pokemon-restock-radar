@@ -69,6 +69,11 @@ MONTH_NUM = {m: i for i, m in enumerate(
 SEREBII_BOILER_RE = re.compile(
     r"This update will be amended throughout the day.*?send them in\.?",
     re.I | re.S)
+VIDEO_BOILER_RE = re.compile(
+    r"(?:join us on discord\s*[-:]?\s*\S+|subscribe to our shorts channel!?|"
+    r"check out buyee[^.!\n]*[.!]?|https?://\S+)",
+    re.I,
+)
 
 DEAL_RE = re.compile(
     r"restock|back in stock|in stock|price cut|price drop|under market|below market|under msrp|below msrp|all-time low|"
@@ -160,6 +165,84 @@ def useful_summary(raw: str, title: str = "") -> str:
     if compact_title and compact_text.startswith(compact_title) and len(compact_text) <= len(compact_title) + 18:
         return ""
     return text
+
+
+def clean_video_summary(text: str) -> str:
+    """Drop Discord, sponsor, and bare-link boilerplate from video descriptions."""
+    return " ".join(VIDEO_BOILER_RE.sub(" ", text or "").split())
+
+
+URL_RE = re.compile(r"https?://\S+|t\.co/\S+", re.I)
+
+
+def strip_urls(text: str) -> str:
+    cleaned = URL_RE.sub(" ", text or "")
+    cleaned = re.sub(r"\bhttps?:?\.?", " ", cleaned, flags=re.I)
+    return " ".join(cleaned.split())
+
+
+def takeaway(item: dict) -> str:
+    """Readable in-app summary so a card never depends on a Source click."""
+    title = item.get("title") or ""
+    raw = strip_urls(item.get("summary") or "")
+    if item.get("via") == "YouTube":
+        raw = clean_video_summary(raw)
+    summary = useful_summary(raw, title)
+    rebuilt = (
+        "deal details from the headline",
+        "Pokémon TCG news",
+        "sealed and market discussion",
+        "collector-reported deal",
+        "market video you can play on this page",
+        "news takeaway",
+        "deal details from the headline",
+    )
+    if summary and any(m in summary.lower() for m in rebuilt):
+        summary = ""
+    if summary and len(summary) < 48 and not PRICE_RE.search(summary):
+        summary = ""
+    if summary:
+        return summary
+    bits = []
+    store = item.get("store") or store_of(title)
+    if store:
+        bits.append(str(store))
+    price = item.get("price")
+    if price in (None, "") and not re.search(r"\bsave\b|\boff\b", title, re.I):
+        hit = PRICE_RE.search(title)
+        price = hit.group(1).replace(",", "") if hit else None
+    if price not in (None, ""):
+        try:
+            bits.append(f"${float(price):.2f}")
+        except (TypeError, ValueError):
+            pass
+    if item.get("drop"):
+        bits.append("drop or drawing")
+    tag = item.get("msrp_tag")
+    if tag == "at_msrp":
+        bits.append("at or under the store ceiling")
+    elif tag == "over_msrp":
+        bits.append("above the store ceiling")
+    if item.get("via") == "YouTube":
+        bits.append("market video you can play on this page")
+    if item.get("source") == "r/PKMNTCGDeals":
+        bits.append("collector-reported deal")
+    if item.get("source") == "r/PokeInvesting":
+        bits.append("sealed and market discussion")
+    kind = item.get("kind")
+    if item.get("kind") == "deal":
+        if re.search(r"under market|below market", title, re.I):
+            bits.append("under market price")
+        elif re.search(r"price cut|price drop", title, re.I):
+            bits.append("price cut")
+        else:
+            bits.append("deal")
+    extra = " · ".join(dict.fromkeys(bits))
+    if extra and extra.lower() not in {"amazon", "walmart", "target", "best buy", "gamestop", "costco"}:
+        return clip_summary(extra)
+    if extra:
+        return clip_summary(f"{extra} · {strip_urls(title)}")
+    return clip_summary(strip_urls(title) or "Pokémon TCG update")
 
 
 def youtube_id(link: str = "", explicit: str = "") -> str:
@@ -279,7 +362,7 @@ def parse_atom(xml_text: str) -> list[dict]:
         thumb_el = entry.find("media:group/media:thumbnail", ATOM_NS)
         desc_el = entry.find("media:group/media:description", ATOM_NS)
         thumbnail = thumb_el.attrib.get("url", "") if thumb_el is not None else ""
-        summary = useful_summary(desc_el.text if desc_el is not None else "", title)
+        summary = useful_summary(clean_video_summary(desc_el.text if desc_el is not None else ""), title)
         out.append({
             "title": title,
             "link": link,
@@ -689,16 +772,18 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
         attach_media(item, row)
         items.append(enrich_item(item, cfg))
     fill_summaries(items, fetch=fetch)
+    for item in items:
+        item["summary"] = takeaway(item)
     return items, errors
 
 
 def attach_media(item: dict, row: dict | None = None) -> dict:
     """Copy snippet, thumbnail and video id onto a feed item."""
     row = row or {}
-    summary = useful_summary(row.get("summary") or item.get("summary") or "", item.get("title") or "")
-    if not summary:
-        summary = clip_summary(item.get("title") or "")
-    item["summary"] = summary
+    raw = row.get("summary") or item.get("summary") or ""
+    if item.get("via") == "YouTube" or row.get("video_id"):
+        raw = clean_video_summary(raw)
+    item["summary"] = useful_summary(raw, item.get("title") or "")
     image = row.get("image") or item.get("image") or row.get("thumbnail") or ""
     if image:
         item["image"] = image
@@ -730,9 +815,9 @@ def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
         attach_media(item)
         link = item.get("link") or ""
         summary = item.get("summary") or ""
-        needs_summary = (
-            ("pokeguardian.com/" in link and len(summary) < 80)
-            or ("serebii.net/news/" in link and len(summary) < 80)
+        thin = len(useful_summary(summary, item.get("title") or "")) < 80
+        needs_summary = thin and any(
+            host in link for host in ("pokeguardian.com/", "serebii.net/news/", "pokebeach.com/", "icv2.com/")
         )
         needs_image = (not item.get("image") and not item.get("thumbnail")
                        and any(host in link for host in ("pokebeach.com/", "pokeguardian.com/", "serebii.net/")))
@@ -833,6 +918,7 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
                 if not it.get(field) and old.get(field):
                     it[field] = old[field]
         attach_media(it)
+        it["summary"] = takeaway(it)
         if not old:
             new.append(it)
         kept.append(it)
@@ -889,6 +975,7 @@ def main() -> int:
         if it.get("via") not in {"YouTube"}:
             it["kind"] = classify(it.get("title", ""), it.get("kind") or "news", reddit=reddit, x_feed=x_feed)
         attach_media(it)
+        it["summary"] = takeaway(it)
         refreshed.append(enrich_item(it, cfg))
     items = [i for i in refreshed
              if i.get("source") != "TCGplayer Infinite" or POKEMON_RE.search(i.get("title") or "")]

@@ -1,0 +1,139 @@
+"""Inline drop details, pointer-copy bans, and news takeaways."""
+from __future__ import annotations
+
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from radar import calendar, drops, news
+
+ROOT = Path(__file__).resolve().parent.parent
+POINTER_BITS = (
+    "listed on",
+    "calendar says",
+    "via Pikawiz",
+    "Date listed",
+    "says January",
+    "says Saturday",
+)
+
+
+def test_catalog_enriches_every_known_upcoming_drop():
+    names = [
+        "Prize Pack Series 10",
+        "Valentine's Box",
+        "Flowing Fists prerelease events begin",
+        "Pokémon Day 2027 Collection",
+        "Mega Evolution: Flowing Fists",
+        "Flowing Fists",
+        "Mega Rayquaza ex Premium Tournament Collection",
+        "MEGA x MEGA Parade (Japan only)",
+        "MEGA Attack Special Set (Japan only)",
+        "Pokémon ex★ series: Magma Heartbeat, Aurora Ripples and Lightning Impact (Japan)",
+    ]
+    for name in names:
+        row = drops.enrich({"item": name, "date": "2027-01-01", "where": "Retail"})
+        assert row.get("contents"), name
+        assert row.get("price") or row["contents"] == drops.UNANNOUNCED, name
+        assert row.get("image"), name
+        blob = " ".join(str(row.get(k) or "") for k in ("note", "contents", "where", "price"))
+        for bit in POINTER_BITS:
+            assert bit.lower() not in blob.lower(), (name, bit)
+
+
+def test_unknown_drop_says_unannounced_instead_of_pointing_elsewhere():
+    row = drops.enrich({
+        "item": "Mystery Collection Box",
+        "note": "Date listed on Pokémon.com",
+    })
+    assert row["contents"] == drops.UNANNOUNCED
+    assert "listed on" not in (row.get("note") or "").lower()
+
+
+def test_weekly_report_drops_show_contents_and_prices_inline():
+    report = json.loads((ROOT / "docs" / "reports" / "2026-12-18.json").read_text())
+    items = [d["item"] for d in report["drops"]]
+    for needed in (
+        "Valentine's Box",
+        "Flowing Fists prerelease events begin",
+        "Pokémon Day 2027 Collection",
+        "Mega Evolution: Flowing Fists",
+        "Mega Rayquaza ex Premium Tournament Collection",
+        "MEGA x MEGA Parade (Japan only)",
+    ):
+        assert needed in items
+    blob = json.dumps(report["drops"])
+    for bit in POINTER_BITS:
+        assert bit not in blob
+    for drop in report["drops"]:
+        assert drop.get("contents"), drop["item"]
+        assert drop.get("price") or drop["contents"] == drops.UNANNOUNCED
+        assert drop.get("image"), drop["item"]
+
+
+def test_calendar_build_attaches_inline_product_details():
+    justin = """
+    <h2>Release Calendar (International)</h2>
+    <ul>
+    <li>January 15th, 2027 - Valentine's Box</li>
+    <li>February 6th, 2027 - Flowing Fists</li>
+    </ul>
+    <h2>Release Calendar (Japan)</h2>
+    <ul></ul>
+    """
+    built = calendar.build(
+        fetch=lambda url: justin,
+        news_items=[],
+        previous={},
+        now=datetime(2026, 12, 19, tzinfo=timezone.utc),
+        include_local=False,
+    )
+    by_item = {r["item"]: r for r in built["releases"]}
+    box = next(r for r in built["releases"] if "Valentine" in r["item"])
+    assert "Collect & Share" in box["contents"]
+    assert "$14.99" in box["price"]
+    fists = next(r for r in built["releases"] if r["item"] == "Flowing Fists")
+    assert "Mega Lucario Z" in fists["contents"]
+    pre = next(r for r in built["releases"] if "prerelease" in r["item"].lower())
+    assert "Build & Battle" in pre["contents"]
+    assert "prerelease" in " ".join(by_item).lower() or any(
+        "prerelease" in r["item"].lower() for r in built["releases"]
+    )
+
+
+def test_drawing_titles_drop_outbound_urls():
+    drawings = calendar.drawings_from_items([
+        {"title": "WALMART LOTTERY DECEMBER 21ST Full draw page: https://t.co/abc123 #Pokemon",
+         "published": "2026-12-18T21:59+00:00", "store": "Walmart",
+         "summary": "30th Celebration Binder Collection $39.97 and Destined Rivals ETB $69.97",
+         "price": 39.97, "link": "https://r/l", "kind": "deal", "via": "Reddit"},
+    ], today=datetime(2026, 12, 19).date())
+    assert drawings
+    assert "http" not in drawings[0]["item"]
+    assert "t.co" not in drawings[0]["item"]
+    assert "Binder Collection" in drawings[0]["contents"]
+    assert drawings[0]["price"] == "$39.97"
+
+
+def test_takeaway_replaces_title_only_summaries():
+    item = {
+        "title": "Phantasmal Flames Booster Bundles are back under market price at Amazon",
+        "summary": "Phantasmal Flames Booster Bundles are back under market price at Amazon",
+        "store": "Amazon",
+        "kind": "deal",
+        "msrp_tag": "unknown",
+    }
+    text = news.takeaway(item)
+    assert text != item["title"]
+    assert "Amazon" in text
+
+
+def test_page_shows_drop_details_without_source_cta():
+    html = (ROOT / "docs" / "index.html").read_text()
+    assert "function dropCard" in html
+    assert "d.contents" in html
+    assert 'class="source-link"' not in html
+    assert ">Source</a>" not in html
+    report = (ROOT / "docs" / "reports" / "2026-12-18.json").read_text()
+    assert "listed on Pokémon.com" not in report
+    assert "via Pikawiz" not in report
