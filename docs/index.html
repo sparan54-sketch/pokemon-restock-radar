@@ -195,6 +195,17 @@
   .look li span { display: block; font-size: .88rem; color: #4a5d80; }
   @media (max-width: 820px) { .boards, .look-cols { grid-template-columns: 1fr; } }
 
+
+  @media (max-width: 700px) {
+    .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap td { display: block; width: 100%; }
+    .table-wrap thead { display: none; }
+    .table-wrap tr { background: #fff; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; }
+    .table-wrap td { border: 0; padding: 3px 0; text-align: left; }
+    .table-wrap td.prod { font-weight: 700; padding-bottom: 6px; }
+    .table-wrap td[data-label]::before { content: attr(data-label) ": "; color: #4a5d80; }
+    .table-wrap td.compare::before { display: block; }
+  }
+
   footer { color: #b7c3d6; font-size: .88rem; margin-top: 30px; max-width: 70ch; }
 
   @media (max-width: 820px) {
@@ -427,7 +438,7 @@
       `<circle cx="${spots[i][0]}" cy="${spots[i][1]}" r="${i === 0 ? 7 : 5}" fill="#0f380f"/>`).join("");
   }
 
-  fetch("data/market.json", { cache: "no-cache" })
+  fetch("data/market.json?v=" + Date.now(), { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => {
       $("zip").textContent = d.zip;
@@ -440,9 +451,10 @@
       $("pockets").innerHTML = top.join("");
       blips(rows);
       $("all").innerHTML = rows.map((r) => `<tr>
-        <td>${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
-        <td class="num">${money(r.market)}</td><td class="num">${money(r.msrp)}</td>
-        <td class="num">${r.ratio.toFixed(1)}x</td><td>${trendHtml(r) || "Not yet"}</td><td class="compare">${compareLinks(r)}</td></tr>`).join("");
+        <td class="prod">${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
+        <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
+        <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td><td data-label="Trend">${trendHtml(r) || "Not yet"}</td>
+        <td class="compare" data-label="Compare">${compareLinks(r)}</td></tr>`).join("");
       $("more").hidden = rows.length <= 8;
       $("ceilings").innerHTML = (d.msrp || []).map((m) =>
         `<li><span>${esc(m.type)}</span><b>${money(m.max)}</b></li>`).join("");
@@ -455,7 +467,7 @@
   // Weekly report + archive
   const fmtDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
   function showReport(file, list) {
-    return fetch("reports/" + file, { cache: "no-cache" }).then((r) => r.json()).then((r) => {
+    return fetch("reports/" + file + "?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((r) => {
       $("report-date").textContent = "Week of " + fmtDate(r.date);
       $("report-title").textContent = r.title;
       $("report-summary").innerHTML = (r.summary || []).map((t) => `<li>${esc(t)}</li>`).join("");
@@ -469,7 +481,7 @@
       document.querySelectorAll("#archive-list button").forEach((b) => b.setAttribute("aria-current", b.dataset.file === file ? "true" : "false"));
     });
   }
-  fetch("reports/index.json", { cache: "no-cache" }).then((r) => r.json()).then((list) => {
+  fetch("reports/index.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((list) => {
     if (!list.length) return;
     $("archive-list").innerHTML = list.map((e) =>
       `<li><button type="button" data-file="${esc(e.file)}">${esc(fmtDate(e.date))}: ${esc(e.title)}</button></li>`).join("");
@@ -509,7 +521,7 @@
       <path d="${line}" fill="none" stroke="#0f380f" stroke-width="3" vector-effect="non-scaling-stroke"/>
       <circle cx="${x(points.length - 1)}" cy="${y(vals[vals.length - 1])}" r="5" fill="#0f380f"/>`;
   }
-  fetch("data/cards.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+  fetch("data/cards.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     const ix = d.index || {};
     const pts = ix.points || [];
     if (pts.length) {
