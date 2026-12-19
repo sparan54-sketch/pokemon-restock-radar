@@ -1,0 +1,83 @@
+# Pokémon Restock Radar settings. Edit on github.com: open this file, tap the pencil, commit.
+# Keys and your alert topic do NOT go here (this repo is public). They go in
+# Settings > Secrets and variables > Actions. See README.
+
+location:
+  zip: "08638"          # Ewing / Trenton area
+  radius_miles: 25      # in-store results farther than this are ignored
+
+alerts:
+  # Alert again for the same product only after it went out of stock and came back.
+  realert_after_restock: true
+  # Also alert for products whose type isn't in the MSRP list below (marked "MSRP unknown").
+  alert_on_unknown_type: true
+  # Never alert above this price, even for unknown types.
+  max_price_unknown_type: 60.00
+
+# Price ceilings by product type (US MSRP). Anything above ceiling + tolerance is treated as
+# gouged and skipped. Matching is by words in the product name, checked top to bottom, so
+# more specific types come first. MSRPs change with new sets: update when a set launches.
+# Last checked 2026-12-18 (ETBs ran $49.99 to $59.99 across 2025-26 sets; packs $4.49).
+tolerance: 1.00
+msrp:
+  - type: Ultra Premium Collection
+    match: ["ultra premium collection", "ultra-premium collection"]
+    max: 179.99
+  - type: Super Premium Collection
+    match: ["super premium collection"]
+    max: 119.99
+  - type: Booster Box (36 packs)
+    match: ["booster box", "booster display"]
+    max: 179.64
+  - type: Elite Trainer Box
+    match: ["elite trainer box", " etb"]
+    max: 59.99
+  - type: Premium Collection
+    match: ["premium collection"]
+    max: 59.99
+  - type: Booster Bundle
+    match: ["booster bundle"]
+    max: 29.99
+  - type: Mini Tin
+    match: ["mini tin"]
+    max: 9.99
+  - type: Tin
+    match: [" tin"]
+    max: 26.99
+  - type: Build & Battle
+    match: ["build & battle", "build and battle"]
+    max: 21.99
+  - type: ex Box
+    match: [" ex box", "ex collection box"]
+    max: 21.99
+  - type: Surprise Box
+    match: ["surprise box"]
+    max: 24.99
+  - type: 3-Pack Blister
+    match: ["3 pack", "3-pack", "three pack", "3 booster"]
+    max: 14.99
+  - type: Single Booster Pack
+    match: ["sleeved booster", "booster pack", "1 pack", "single pack"]
+    max: 4.99
+  - type: Collection Box
+    match: ["collection"]
+    max: 49.99
+
+# Which products count as Pokémon TCG (name must contain one of `require`
+# and none of `exclude`).
+filters:
+  require: ["pokemon", "pokémon"]
+  card_words: ["trading card", "tcg", "booster", "elite trainer", "collection", "tin", "blister", "build & battle", "card game"]
+  exclude: ["video game", "nintendo switch", "plush", "figure", "funko", "lego", "sleeves only", "binder", "deck box", "playmat", "costume", "t-shirt", "backpack", "pokemon go plus", "amiibo", "book", "guide"]
+
+stores:
+  bestbuy:
+    enabled: true
+    # Search terms sent to Best Buy (each is a separate search).
+    searches: ["pokemon trading card", "pokemon tcg", "pokemon elite trainer box", "pokemon booster"]
+  walmart:
+    # Needs an approved walmart.io affiliate account (see README). Stays off until
+    # the WALMART_* secrets exist. Walmart's API looks up specific item IDs, so list
+    # the products to watch here (the number at the end of a walmart.com product link).
+    enabled: true
+    item_ids: []

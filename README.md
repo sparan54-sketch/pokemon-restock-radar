@@ -1,0 +1,79 @@
+# Pokémon Restock Radar
+
+Phone alerts when Pokémon TCG products are in stock **at MSRP**, online or in stores near ZIP 08638.
+It runs free on GitHub every 5 minutes. It only uses official store APIs and never buys anything:
+an alert means "go check now."
+
+## What it does
+
+- Checks **Best Buy** online stock, preorders, and in-store pickup stock at stores within 25 miles.
+- Checks **Walmart** online stock for the items you list (optional, needs an approved Walmart key).
+- Skips anything priced above MSRP (see the list in `config.yaml`) and anything sold by a
+  third-party / resale seller.
+- Alerts once per restock. If an item sells out and comes back, you get a new alert.
+- Sends one "Radar is live" message on its first successful run, and warns you if a store
+  check has been failing for about an hour.
+
+## Setup (about 15 minutes)
+
+All secrets go in **Settings > Secrets and variables > Actions > New repository secret**.
+Never put keys in the code: this repo is public.
+
+### 1. Phone alerts (pick one or both)
+
+**ntfy (easiest):** install the free **ntfy** app (iPhone or Android), tap **+**, and subscribe
+to a topic name only you know (long and random, like `pokeradar-k3x9q2mwv7`). Anyone who knows
+the topic name can read it, so don't share it. Add a secret:
+- `NTFY_TOPIC` = that topic name
+
+**Discord:** in your server, Channel settings > Integrations > Webhooks > New webhook > Copy URL.
+- `DISCORD_WEBHOOK_URL` = that URL
+
+### 2. Best Buy API key (free)
+
+1. Go to developer.bestbuy.com and choose **Get API Key**.
+2. **Use an email on your own domain.** Best Buy no longer issues keys to Gmail, Yahoo or other
+   free email addresses.
+3. Activate it from the email, then add a secret:
+- `BESTBUY_API_KEY` = your key
+
+### 3. Turn it on
+
+Open the **Actions** tab. If GitHub asks, tap **I understand my workflows, enable them**.
+Open **Restock radar**, tap **Run workflow**. Within a minute you should get "Radar is live."
+After that it runs by itself every 5 minutes.
+
+### 4. Walmart (optional)
+
+Walmart's API needs an approved account at walmart.io (Affiliate program). If you get one, add
+`WALMART_CONSUMER_ID`, `WALMART_KEY_VERSION`, and `WALMART_PRIVATE_KEY` (the whole PEM key), then
+list the products to watch under `walmart: item_ids:` in `config.yaml` (the number at the end of a
+walmart.com product link). This part follows Walmart's published request format but hasn't been
+run against a live approved key yet, so expect a small fix the first time.
+
+## Changing settings
+
+Edit `config.yaml` on github.com (open it, tap the pencil, commit):
+- `zip` and `radius_miles`: where to look in stores.
+- `msrp`: the price ceiling for each product type. **Update it when a new set launches**; prices
+  have shifted between sets (ETBs ran $49.99 to $59.99 in 2025-26).
+- `searches`: what to search Best Buy for.
+
+## Honest limits
+
+- **Speed:** GitHub runs every 5 minutes at best, and scheduled runs can start several minutes late.
+  Drops that sell out in 2 minutes can still be missed.
+- **Stores not covered:** Target, Pokémon Center, GameStop and Costco offer no public stock API and
+  block automated checks; this tool doesn't try to get around that. Amazon's product API requires an
+  Associates account with recent sales.
+- **MSRP list:** it's a guide you maintain. An item that matches no type is alerted only if it's
+  under $60 and marked "MSRP not on list, check."
+- **Store stock is near real-time, not live:** a store can show stock that's already been grabbed.
+
+## Files
+
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `msrp.py`, `notify.py`, `main.py`)
+- `config.yaml` — your settings
+- `.github/workflows/radar.yml` — the 5-minute schedule
+- `.github/workflows/keepalive.yml` — a monthly commit so GitHub never pauses the schedule
+- `tests/` — run `pip install -r requirements.txt pytest && pytest`
