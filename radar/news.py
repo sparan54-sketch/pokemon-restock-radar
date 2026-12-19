@@ -1,10 +1,10 @@
-"""Live news, deals and market headlines from public feeds, checked every hour.
+"""Live news, deals and market intel from public feeds, checked every hour.
 
 Sources that allow automated reading: PokéBeach front-page news, ICv2, the TCGplayer
 seller blog, Google News searches, PokéGuardian, Serebii, YouTube channel feeds, X
 restock accounts via Google News, and r/PKMNTCGDeals plus r/PokeInvesting via Google
-News RSS (direct Reddit feeds are blocked). Headlines and links only; no article
-text is copied.
+News RSS (direct Reddit feeds are blocked). Each item stores a short plain-text
+summary so the GitHub Pages app can show the takeaway without sending people away.
 
 python -m radar.news            # update docs/data/news.json and ping new deals
 python -m radar.news --dry-run  # print, send nothing, write nothing
@@ -36,15 +36,31 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.3; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
 KEEP_DAYS = 30
 MAX_ITEMS = 180
-RESERVE = {"deal": 50, "reddit": 25, "pokeinvesting": 12, "x": 35, "youtube": 8, "serebii": 6, "market": 20, "news": 40}
+SUMMARY_LEN = 420
+RESERVE = {"deal": 50, "reddit": 25, "pokeinvesting": 12, "x": 35, "youtube": 12, "serebii": 6,
+           "pokeguardian": 10, "pokebeach": 8, "market": 20, "news": 40}
 GOOGLE_PAUSE = 1.5
 X_HANDLES = (
     "PokemonRestocks", "PokemonTCGIntel", "PokemonRestockr", "switchstock",
     "PokemonDealsX", "PokemonFindr", "PokeGuardian",
 )
 X_HANDLE_RE = re.compile(r"(?:x|twitter)\.com/(" + "|".join(X_HANDLES) + r")\b|@(" + "|".join(X_HANDLES) + r")\b", re.I)
-ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+ATOM_NS = {
+    "a": "http://www.w3.org/2005/Atom",
+    "media": "http://search.yahoo.com/mrss/",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+}
+CONTENT_ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
 SEREBII_TCG_RE = re.compile(r"pok[eé]mon tcg|trading card game|\btrading card\b", re.I)
+YT_ID_RE = re.compile(r"(?:v=|/embed/|/vi/|youtu\.be/)([\w-]{11})")
+PG_DATE_RE = re.compile(
+    r"(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(\d{4})",
+    re.I)
+MONTH_NUM = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+SEREBII_BOILER_RE = re.compile(
+    r"This update will be amended throughout the day.*?send them in\.?",
+    re.I | re.S)
 
 DEAL_RE = re.compile(
     r"restock|back in stock|in stock|price cut|price drop|under market|below market|under msrp|below msrp|all-time low|"
@@ -104,8 +120,78 @@ def _text(el, tag):
     return html.unescape((found.text or "").strip()) if found is not None and found.text else ""
 
 
+def plain_text(raw: str) -> str:
+    """Strip tags and collapse whitespace so feed HTML becomes readable copy."""
+    text = html.unescape(raw or "")
+    text = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", text)
+    text = re.sub(r"(?i)<br\s*/?>", " ", text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = text.replace("\xa0", " ")
+    text = re.sub(r"Click to expand\.\.\.\s*Read more\.?", " ", text, flags=re.I)
+    text = re.sub(r"(?:^|\s)#[\w]+", " ", text)
+    return " ".join(text.split())
+
+
+def clip_summary(text: str, limit: int = SUMMARY_LEN) -> str:
+    text = " ".join((text or "").split())
+    if len(text) <= limit:
+        return text
+    cut = text[: max(limit - 1, 1)].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return (cut or text[:limit]).rstrip() + "…"
+
+
+def useful_summary(raw: str, title: str = "") -> str:
+    """Keep a snippet only when it adds more than the headline itself."""
+    text = clip_summary(plain_text(raw))
+    if not text:
+        return ""
+    compact_text = re.sub(r"[^a-z0-9]+", "", text.lower())
+    compact_title = re.sub(r"[^a-z0-9]+", "", (title or "").lower())
+    if compact_title and compact_text == compact_title:
+        return ""
+    if compact_title and compact_text.startswith(compact_title) and len(compact_text) <= len(compact_title) + 18:
+        return ""
+    return text
+
+
+def youtube_id(link: str = "", explicit: str = "") -> str:
+    if explicit and re.fullmatch(r"[\w-]{11}", explicit):
+        return explicit
+    hit = YT_ID_RE.search(link or "")
+    return hit.group(1) if hit else ""
+
+
+def youtube_thumb(video_id: str, explicit: str = "") -> str:
+    if explicit:
+        return explicit
+    return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" if video_id else ""
+
+
+def summary_from_html(html_text: str, title: str = "") -> str:
+    """Pull the first readable paragraphs from an article page."""
+    paras = []
+    for block in re.findall(r"<p[^>]*>(.*?)</p>", html_text or "", re.I | re.S):
+        text = plain_text(block)
+        if len(text) < 40:
+            continue
+        if re.search(r"cookie|subscribe|sign in|javascript|privacy policy", text, re.I):
+            continue
+        paras.append(text)
+        if sum(len(p) for p in paras) >= SUMMARY_LEN:
+            break
+    blob = " ".join(paras) if paras else plain_text(html_text)
+    return useful_summary(blob, title) or clip_summary(blob)
+
+
+def _rss_body(item) -> str:
+    encoded = item.find(CONTENT_ENCODED)
+    if encoded is not None and (encoded.text or "").strip():
+        return encoded.text
+    return _text(item, "description")
+
+
 def parse_rss(xml_text: str) -> list[dict]:
-    """Return [{title, link, published, category, source}] from an RSS feed."""
+    """Return [{title, link, published, category, source, summary}] from an RSS feed."""
     root = ET.fromstring(xml_text)
     out = []
     for item in root.iter("item"):
@@ -115,12 +201,14 @@ def parse_rss(xml_text: str) -> list[dict]:
         except (TypeError, ValueError):
             when = None
         src_el = item.find("source")
+        title = _text(item, "title")
         out.append({
-            "title": _text(item, "title"),
+            "title": title,
             "link": _text(item, "link"),
             "published": when.isoformat(timespec="minutes") if when else "",
             "category": _text(item, "category"),
             "source": html.unescape(src_el.text.strip()) if src_el is not None and src_el.text else "",
+            "summary": useful_summary(_rss_body(item), title),
         })
     return out
 
@@ -139,19 +227,68 @@ def parse_atom(xml_text: str) -> list[dict]:
                 published = datetime.fromisoformat(pub_el.text.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat(timespec="minutes")
             except ValueError:
                 published = ""
+        title = html.unescape((title_el.text or "").strip()) if title_el is not None else ""
+        link = (link_el.attrib.get("href") if link_el is not None else "") or ""
+        vid_el = entry.find("yt:videoId", ATOM_NS)
+        video_id = youtube_id(link, (vid_el.text or "").strip() if vid_el is not None else "")
+        thumb_el = entry.find("media:group/media:thumbnail", ATOM_NS)
+        desc_el = entry.find("media:group/media:description", ATOM_NS)
+        thumbnail = thumb_el.attrib.get("url", "") if thumb_el is not None else ""
+        summary = useful_summary(desc_el.text if desc_el is not None else "", title)
         out.append({
-            "title": html.unescape((title_el.text or "").strip()) if title_el is not None else "",
-            "link": (link_el.attrib.get("href") if link_el is not None else "") or "",
+            "title": title,
+            "link": link,
             "published": published,
             "category": "",
             "source": "",
+            "summary": summary,
+            "video_id": video_id,
+            "thumbnail": youtube_thumb(video_id, thumbnail),
         })
     return out
 
 
+def _pg_date(text: str) -> str:
+    hit = PG_DATE_RE.search(text or "")
+    if not hit:
+        return ""
+    month = MONTH_NUM.get(hit.group(2).lower()[:3])
+    if not month:
+        return ""
+    try:
+        return datetime(int(hit.group(3)), month, int(hit.group(1)), tzinfo=timezone.utc).isoformat(timespec="minutes")
+    except ValueError:
+        return ""
+
+
 def parse_pokeguardian(html_text: str) -> list[dict]:
-    """Recent PokéGuardian homepage posts."""
+    """Recent PokéGuardian homepage posts, with dates and short leads when present."""
     out, seen = [], set()
+    articles = re.findall(r'<article class="jw-news-post[\s\S]*?</article>', html_text or "", re.I)
+    for block in articles:
+        href_m = re.search(r'href="(/\d+_[^"]+)"', block)
+        title_m = re.search(r"<h2[^>]*>\s*<a[^>]*>\s*([^<]+)</a>", block, re.I)
+        if not href_m or not title_m:
+            continue
+        href = href_m.group(1)
+        name = html.unescape(" ".join(title_m.group(1).split()))
+        if not name or name.lower().startswith("read more") or href in seen:
+            continue
+        seen.add(href)
+        lead_m = re.search(r'jw-news-post__lead[^>]*>\s*<p>(.*?)</p>', block, re.I | re.S)
+        date_m = re.search(r'jw-news-date[^>]*>([^<]+)', block, re.I)
+        img_m = re.search(r"background-image:\s*url\(([^)]+)\)", block, re.I)
+        out.append({
+            "title": name,
+            "link": "https://www.pokeguardian.com" + href,
+            "published": _pg_date(date_m.group(1) if date_m else ""),
+            "category": "",
+            "source": "PokéGuardian",
+            "summary": useful_summary(lead_m.group(1) if lead_m else "", name) or clip_summary(plain_text(lead_m.group(1) if lead_m else "")),
+            "image": (img_m.group(1).strip(" '\"") if img_m else ""),
+        })
+    if out:
+        return out
     for href, title in re.findall(r'href="(/\d+_[^"]+)"[^>]*>\s*([^<]+)</a>', html_text or ""):
         name = html.unescape(" ".join(title.split()))
         if not name or name.lower().startswith("read more") or href in seen:
@@ -163,6 +300,7 @@ def parse_pokeguardian(html_text: str) -> list[dict]:
             "published": "",
             "category": "",
             "source": "PokéGuardian",
+            "summary": "",
         })
     return out
 
@@ -199,8 +337,22 @@ def parse_serebii(html_text: str) -> list[dict]:
             except ValueError:
                 published = ""
         link = href if href.startswith("http") else "https://www.serebii.net" + href
-        out.append({"title": name, "link": link, "published": published, "category": "", "source": "Serebii"})
+        out.append({"title": name, "link": link, "published": published, "category": "",
+                    "source": "Serebii", "summary": serebii_summary(body, name)})
     return out
+
+
+def serebii_summary(body: str, title: str = "") -> str:
+    """Keep the TCG paragraph from a Serebii news block, minus the daily boilerplate."""
+    text = SEREBII_BOILER_RE.sub(" ", plain_text(body))
+    text = re.sub(r"Last Update:.*?(?=In The |$)", " ", text, flags=re.I)
+    dept = re.search(r"In The TCG Department\s*(.*?)(?:In The |$)", text, re.I)
+    chunk = dept.group(1) if dept else text
+    if not dept:
+        tcg_bits = [s.strip() for s in re.split(r"(?<=[.!?])\s+", chunk) if SEREBII_TCG_RE.search(s)]
+        if tcg_bits:
+            chunk = " ".join(tcg_bits)
+    return useful_summary(chunk, title) or clip_summary(chunk)
 
 
 def parse_serebii_month(html_text: str, page_url: str) -> list[dict]:
@@ -221,7 +373,8 @@ def parse_serebii_month(html_text: str, page_url: str) -> list[dict]:
                 published = datetime(int(dm.group(3)), int(dm.group(2)), int(dm.group(1)), tzinfo=timezone.utc).isoformat(timespec="minutes")
             except ValueError:
                 published = ""
-        out.append({"title": name, "link": page_url, "published": published, "category": "", "source": "Serebii"})
+        out.append({"title": name, "link": page_url, "published": published, "category": "",
+                    "source": "Serebii", "summary": ""})
     return out
 
 
@@ -374,6 +527,7 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
     ncfg = cfg.get("news", {})
     session = requests.Session()
     session.headers["User-Agent"] = UA
+    session.headers["Accept-Encoding"] = "gzip, deflate"
 
     def get(url, timeout=None, pause=None):
         if fetch:
@@ -475,6 +629,7 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
             item = {"title": title, "link": r["link"], "source": source, "published": r["published"],
                     "kind": classify(title, feed.get("kind", "news"), reddit=reddit, x_feed=x_feed), "via": via,
                     "store": store_of(title), "key": key_of(title)}
+            attach_media(item, r)
             if x_feed:
                 item["handle"] = x_handle_of(title, r.get("link") or "", handle_titles.get(title.lower()[:90], ""))
             items.append(enrich_item(item, cfg))
@@ -486,8 +641,63 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
         item = {"title": title, "link": row["link"], "source": f"X · @{handle}",
                 "published": row.get("published") or "", "kind": classify(title, "deal", x_feed=True),
                 "via": "X", "store": store_of(title), "key": key_of(title), "handle": handle}
+        attach_media(item, row)
         items.append(enrich_item(item, cfg))
+    fill_summaries(items, fetch=fetch)
     return items, errors
+
+
+def attach_media(item: dict, row: dict | None = None) -> dict:
+    """Copy snippet, thumbnail and video id onto a feed item."""
+    row = row or {}
+    summary = useful_summary(row.get("summary") or item.get("summary") or "", item.get("title") or "")
+    if not summary:
+        summary = clip_summary(item.get("title") or "")
+    item["summary"] = summary
+    if row.get("image") or item.get("image"):
+        item["image"] = row.get("image") or item.get("image")
+    video_id = youtube_id(item.get("link") or "", row.get("video_id") or item.get("video_id") or "")
+    if video_id or item.get("via") == "YouTube":
+        item["video_id"] = video_id
+        item["thumbnail"] = youtube_thumb(video_id, row.get("thumbnail") or item.get("thumbnail") or "")
+    return item
+
+
+def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
+    """Fetch a few article pages when the feed only gave a headline or a tiny lead."""
+    session = None
+    if fetch is None:
+        session = requests.Session()
+        session.headers["User-Agent"] = UA
+        session.headers["Accept-Encoding"] = "gzip, deflate"
+
+    def get(url):
+        if fetch:
+            return fetch(url)
+        r = session.get(url, timeout=20)
+        time.sleep(0.35)
+        r.raise_for_status()
+        return r.text
+
+    fetched = 0
+    for item in items:
+        attach_media(item)
+        link = item.get("link") or ""
+        summary = item.get("summary") or ""
+        needs_page = (
+            ("pokeguardian.com/" in link and len(summary) < 80)
+            or ("serebii.net/news/" in link and len(summary) < 80)
+        )
+        if not needs_page or fetched >= limit:
+            continue
+        try:
+            page = get(link)
+        except Exception:  # noqa: BLE001 - keep the headline if the article is blocked
+            continue
+        fetched += 1
+        better = summary_from_html(page, item.get("title") or "")
+        if len(better) > len(summary):
+            item["summary"] = better
 
 
 def _when(i: dict) -> datetime:
@@ -531,6 +741,8 @@ def _cap(items: list[dict]) -> list[dict]:
     take(lambda i: i.get("via") == "X", RESERVE["x"])
     take(lambda i: i.get("via") == "YouTube", RESERVE["youtube"])
     take(lambda i: i.get("via") == "Serebii" or i.get("source") == "Serebii", RESERVE["serebii"])
+    take(lambda i: i.get("via") == "PokéGuardian" or i.get("source") == "PokéGuardian", RESERVE["pokeguardian"])
+    take(lambda i: i.get("via") == "PokéBeach" or i.get("source") == "PokéBeach", RESERVE["pokebeach"])
     take(lambda i: i.get("kind") == "deal", RESERVE["deal"])
     take(lambda i: i.get("kind") == "market", RESERVE["market"])
     take(lambda i: i.get("kind") == "news", RESERVE["news"])
@@ -562,6 +774,13 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
             # Also treat a similar previous title as already seen.
             old = next((p for p in previous if similar_title(it["title"], p.get("title", ""))), None)
         it["first_seen"] = old["first_seen"] if old and old.get("first_seen") else now.isoformat(timespec="minutes")
+        if old:
+            if len(old.get("summary") or "") > len(it.get("summary") or ""):
+                it["summary"] = old["summary"]
+            for field in ("video_id", "thumbnail", "image", "handle"):
+                if not it.get(field) and old.get(field):
+                    it[field] = old[field]
+        attach_media(it)
         if not old:
             new.append(it)
         kept.append(it)
@@ -617,8 +836,10 @@ def main() -> int:
         x_feed = it.get("via") == "X"
         if it.get("via") not in {"YouTube"}:
             it["kind"] = classify(it.get("title", ""), it.get("kind") or "news", reddit=reddit, x_feed=x_feed)
+        attach_media(it)
         refreshed.append(enrich_item(it, cfg))
-    items = refreshed
+    items = [i for i in refreshed
+             if i.get("source") != "TCGplayer Infinite" or POKEMON_RE.search(i.get("title") or "")]
     for e in errors:
         print(f"feed error: {e}", file=sys.stderr)
     print(f"{len(fresh)} headlines fetched, {len(new)} new, {len(items)} kept")
@@ -650,6 +871,12 @@ def main() -> int:
         print("Wrote docs/data/calendar.json")
     except Exception as exc:  # noqa: BLE001 - keep yesterday's calendar if sources fail
         print(f"calendar.json not updated: {exc}", file=sys.stderr)
+    try:
+        from . import intel
+        intel.write(intel.build())
+        print("Wrote docs/data/intel.json")
+    except Exception as exc:  # noqa: BLE001 - keep yesterday's intel if a source blocks
+        print(f"intel.json not updated: {exc}", file=sys.stderr)
     return 0
 
 

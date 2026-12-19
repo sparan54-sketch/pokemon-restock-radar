@@ -143,7 +143,7 @@ market:
   digest_months: 12          # only compare sets released in the last 12 months
   digest_top: 10
 
-# Live news and deals, checked every hour. Headlines and links only.
+# Live news and deals, checked every hour. Each item keeps a short in-app summary.
 # Direct Reddit RSS/JSON is blocked, so r/PKMNTCGDeals and r/PokeInvesting are read through Google News.
 news:
   ping_deals: true     # phone ping when a new deal or restock post appears (batched)
@@ -160,6 +160,16 @@ news:
       url: https://seller.tcgplayer.com/blog/rss.xml
       pokemon_only: true
       kind: market
+    - name: TCGplayer Infinite
+      google: "site:tcgplayer.com/content pokemon when:14d"
+      kind: market
+      pokemon_only: true
+      source_badge: TCGplayer Infinite
+    - name: TrackaLacker
+      google: "site:trackalacker.com pokemon when:14d"
+      kind: deal
+      assume_pokemon: true
+      source_badge: TrackaLacker
     - name: Google News
       google: "pokemon tcg when:3d"
       kind: news

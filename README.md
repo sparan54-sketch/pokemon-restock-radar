@@ -27,11 +27,13 @@ gouge-check price list, and how to get alerts; refreshed daily).
 - **Live news and deals feed**, checked every hour: PokéBeach front-page news, ICv2, the TCGplayer
   seller blog, Google News searches, PokéGuardian, Serebii, X restock accounts, YouTube (Danny
   Phantump and TwicebakedJake), plus **r/PKMNTCGDeals** and **r/PokeInvesting** through Google News
-  RSS (direct Reddit feeds are blocked). Deal pings require a retailer or sealed-product headline,
-  and skip auctions, thefts, Coinbase and TCG Pocket noise. New deal posts also ping your phone.
-- **Sources, intel and market tools** on the page: verified X restock accounts, Discord monitors,
-  restock apps, and pricing tools such as 130point, Collectr, Card Ladder, GemRate, Alt, SNKRDUNK
-  and Cardmarket.
+  RSS (direct Reddit feeds are blocked). Each item stores a short plain-text summary so the takeaway
+  is readable on the page. Market videos play in an in-app player. Deal pings require a retailer or
+  sealed-product headline, and skip auctions, thefts, Coinbase and TCG Pocket noise. New deal posts
+  also ping your phone.
+- **Live restocks and market intel** on the page: Restockd Pokémon detections, PokéData sealed
+  values, PriceCharting chase-card prices, Cardmarket euro sealed trends, and Discord community
+  counts, written to `docs/data/intel.json` by the hourly job.
 - **Release and drawing calendar** on the page, rebuilt from JustInBasil, PokeGuardian and the
   deals feed.
 - Saves a **daily price snapshot** of sealed products (`history/sealed/`, about 20 KB a day), so
@@ -116,10 +118,9 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
 Card movers, chase cards and the chase card index come from **Rarebox Price History** (CC0 open
 data built from TCGplayer prices via TCGCSV), which already has daily history, so those trends work
 from day one. Every product and card links out to TCGplayer, eBay sold listings, PriceCharting,
-PokéPrice, Pokémon Wizard, PokéData and 130point for a second opinion, plus one-tap Target, Best Buy,
-Walmart and Pokémon Center searches. The page is a phone PWA: add it to the home screen, jump between
-News, Calendar, Hunting, Gouge Check and Sources, star a watchlist, and add upcoming drops to Apple
-Calendar.
+plus one-tap Target, Best Buy, Walmart and Pokémon Center searches when you are hunting. The page is
+a phone PWA: add it to the home screen, jump between News, Videos, Calendar, Hunting, Market and
+Gouge Check, star a watchlist, and add upcoming drops to Apple Calendar.
 
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -151,5 +152,5 @@ Calendar.
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day
-- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`), news (`docs/data/news.json`), calendar (`docs/data/calendar.json`, `docs/data/calendar.ics`), PWA files (`manifest.webmanifest`, `sw.js`)
+- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`), news (`docs/data/news.json`), live intel (`docs/data/intel.json`), calendar (`docs/data/calendar.json`, `docs/data/calendar.ics`), PWA files (`manifest.webmanifest`, `sw.js`)
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`

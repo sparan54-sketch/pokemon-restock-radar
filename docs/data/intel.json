@@ -1,0 +1,402 @@
+{
+ "updated": "2026-12-19T10:22+00:00",
+ "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-19",
+   "source": "Restockd"
+  },
+  {
+   "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
+   "store": "Amazon",
+   "price": 119.99,
+   "date": "2026-12-19",
+   "source": "Restockd"
+  },
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-18",
+   "source": "Restockd"
+  },
+  {
+   "item": "Pokemon TCG: 30th Celebration Binder Collection",
+   "store": "Amazon",
+   "price": 39.99,
+   "date": "2026-12-18",
+   "source": "Restockd"
+  }
+ ],
+ "pokedata": [
+  {
+   "name": "Delta Reign 3 Pack Blister Seel",
+   "market": 19.75,
+   "type": "BLISTERPACK",
+   "released": "Fri, 06 Nov 2026",
+   "source": "PokéData"
+  },
+  {
+   "name": "Delta Reign Booster Box",
+   "market": 170.33,
+   "type": "BOOSTERBOX",
+   "released": "Fri, 06 Nov 2026",
+   "source": "PokéData"
+  },
+  {
+   "name": "Delta Reign Booster Box Case",
+   "market": 940.75,
+   "type": "BOOSTERBOX",
+   "released": "Fri, 06 Nov 2026",
+   "source": "PokéData"
+  },
+  {
+   "name": "Delta Reign Booster Bundle",
+   "market": 35.98,
+   "type": "BOOSTERPACK",
+   "released": "Fri, 06 Nov 2026",
+   "source": "PokéData"
+  },
+  {
+   "name": "Delta Reign Booster Bundle Case",
+   "market": 811.62,
+   "type": "BOOSTERPACK",
+   "released": "Fri, 06 Nov 2026",
+   "source": "PokéData"
+  }
+ ],
+ "pricecharting": [
+  {
+   "name": "Booster Bundle Display Box",
+   "set": "Ascended Heroes",
+   "ungraded": 1406.05,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mega Gengar ex #284",
+   "set": "Ascended Heroes",
+   "ungraded": 584.14,
+   "psa10": 1279.9,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Pikachu ex #276",
+   "set": "Ascended Heroes",
+   "ungraded": 559.61,
+   "psa10": 1300.0,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mega Dragonite ex #290",
+   "set": "Ascended Heroes",
+   "ungraded": 354.77,
+   "psa10": 749.5,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Elite Trainer Box [Pokemon Center]",
+   "set": "Ascended Heroes",
+   "ungraded": 292.95,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mini Tin Display",
+   "set": "Ascended Heroes",
+   "ungraded": 221.98,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mega Charizard Y ex #294",
+   "set": "Ascended Heroes",
+   "ungraded": 201.73,
+   "psa10": 1976.44,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Pikachu ex #277",
+   "set": "Ascended Heroes",
+   "ungraded": 195.0,
+   "psa10": 430.5,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mew R/RGB",
+   "set": "30th Celebration",
+   "ungraded": 3329.24,
+   "psa10": 6833.37,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mew B/RGB",
+   "set": "30th Celebration",
+   "ungraded": 3101.62,
+   "psa10": 6794.69,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mew G/RGB",
+   "set": "30th Celebration",
+   "ungraded": 2729.7,
+   "psa10": 6000.0,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Ultra-Premium Collection: Night",
+   "set": "30th Celebration",
+   "ungraded": 315.25,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Ultra-Premium Collection: Day",
+   "set": "30th Celebration",
+   "ungraded": 299.88,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Mini Tin Display",
+   "set": "30th Celebration",
+   "ungraded": 195.0,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Elite Trainer Box [Pokemon Center]",
+   "set": "30th Celebration",
+   "ungraded": 179.58,
+   "psa10": null,
+   "source": "PriceCharting"
+  },
+  {
+   "name": "Sealed Costco 2-Pack",
+   "set": "30th Celebration",
+   "ungraded": 159.62,
+   "psa10": null,
+   "source": "PriceCharting"
+  }
+ ],
+ "cardmarket": [
+  {
+   "name": "Pokémon The Movie Koko Collection Box",
+   "trend": 797.42,
+   "low": 1050.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-02-07",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Destined Rivals Pokémon Center Elite Trainer Box",
+   "trend": 532.91,
+   "low": 424.75,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-03-24",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "30th Celebration: Umbreon ex Ultra-Premium Collection",
+   "trend": 325.15,
+   "low": 39.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2026-06-30",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Mega Evolution Enhanced Booster Box",
+   "trend": 311.25,
+   "low": 262.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-07-11",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "30th Celebration: Espeon ex Ultra-Premium Collection",
+   "trend": 304.65,
+   "low": 39.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2026-06-30",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Destined Rivals Booster Box",
+   "trend": 272.92,
+   "low": 179.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-03-24",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Journey Together Enhanced Booster Box",
+   "trend": 272.61,
+   "low": 229.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-01-10",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Black Bolt Pokémon Center Elite Trainer Box",
+   "trend": 268.38,
+   "low": 245.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-05-07",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Phantasmal Flames Booster Box",
+   "trend": 264.83,
+   "low": 145.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-09-04",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Team Rocket's Moltres ex Ultra-Premium Collection",
+   "trend": 264.59,
+   "low": 215.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-08-22",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "Journey Together Pokémon Center Elite Trainer Box",
+   "trend": 237.2,
+   "low": 200.0,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-01-10",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  },
+  {
+   "name": "White Flare Pokémon Center Elite Trainer Box",
+   "trend": 235.17,
+   "low": 209.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-05-07",
+   "currency": "EUR",
+   "source": "Cardmarket"
+  }
+ ],
+ "discord": [
+  {
+   "code": "pkmnalerts",
+   "name": "Pokemon Restocks and Alerts",
+   "members": 123335,
+   "online": 11837,
+   "source": "Discord"
+  },
+  {
+   "code": "pkmntcgdeals",
+   "name": "PKMNTCGDeals",
+   "members": 105555,
+   "online": 12778,
+   "source": "Discord"
+  },
+  {
+   "code": "pokemonrestocks",
+   "name": "PokePings - Restock Alerts",
+   "members": 69874,
+   "online": 6010,
+   "source": "Discord"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Restockd",
+   "ok": true
+  },
+  {
+   "name": "PokéData",
+   "ok": true
+  },
+  {
+   "name": "PriceCharting",
+   "ok": true
+  },
+  {
+   "name": "Cardmarket",
+   "ok": true
+  },
+  {
+   "name": "Discord",
+   "ok": true
+  },
+  {
+   "name": "TrackaLacker site",
+   "ok": false,
+   "note": "Homepage is Cloudflare-blocked; public Google News hits are stored in news.json"
+  },
+  {
+   "name": "130point",
+   "ok": false,
+   "note": "Cloudflare challenge; no public RSS or JSON"
+  },
+  {
+   "name": "GemRate",
+   "ok": false,
+   "note": "Cloudflare challenge; pop-report pages are indexed via Google News when available"
+  },
+  {
+   "name": "Card Ladder",
+   "ok": false,
+   "note": "Cloudflare challenge; no public feed"
+  },
+  {
+   "name": "Collectr",
+   "ok": false,
+   "note": "Marketing site only; portfolio data needs a login"
+  },
+  {
+   "name": "Alt",
+   "ok": false,
+   "note": "JavaScript app shell; research pages need a signed-in session"
+  },
+  {
+   "name": "SNKRDUNK",
+   "ok": false,
+   "note": "Campaign page has no public price JSON"
+  },
+  {
+   "name": "PokeNotify",
+   "ok": false,
+   "note": "Public site is an app download page; live alerts stay in the app"
+  },
+  {
+   "name": "Pokémon Center",
+   "ok": false,
+   "note": "Automated fetches are blocked; restocks still arrive through the deals feed"
+  },
+  {
+   "name": "Reddit JSON",
+   "ok": false,
+   "note": "Direct Reddit JSON/RSS is blocked; Google News RSS still supplies post titles"
+  }
+ ],
+ "errors": []
+}
