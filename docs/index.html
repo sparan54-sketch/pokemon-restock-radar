@@ -220,6 +220,7 @@
     flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; background: var(--sheet); color: var(--ink);
     text-decoration: none; font-weight: 700; font-size: .88rem; box-shadow: inset 0 0 0 1px #b7c0ce;
   }
+  #feed-sec, #cal-sec, #hunt-sec, #gouge-sec, #look { scroll-margin-top: 68px; }
   .filter-bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 0 0 16px; }
   .filter-bar label { font-size: .92rem; display: flex; gap: 6px; align-items: center; }
   .filter-bar select { font: inherit; padding: 5px 8px; border-radius: 4px; border: 1px solid #b7c0ce; background: #fff; }
@@ -349,6 +350,7 @@
     <a href="#cal-sec">Calendar</a>
     <a href="#hunt-sec">Hunting</a>
     <a href="#gouge-sec">Gouge Check</a>
+    <a href="#look">Sources</a>
   </nav>
 
   <section class="feed" aria-labelledby="feed-title" id="feed-sec" hidden>
@@ -364,6 +366,7 @@
       <button type="button" data-kind="market" aria-pressed="false">Market</button>
       <button type="button" data-kind="x" aria-pressed="false">X</button>
       <button type="button" data-kind="youtube" aria-pressed="false">YouTube</button>
+      <button type="button" data-kind="reddit" aria-pressed="false">Reddit</button>
     </div>
     <ul class="news" id="news"></ul>
     <button type="button" class="more-btn" id="news-more" hidden>Show more</button>
@@ -476,18 +479,18 @@
   </div>
 
 
-  <section class="look" aria-labelledby="look">
-    <h2 id="look">Where to look</h2>
-    <p>Live X posts, YouTube videos, PokéGuardian and Serebii updates show in the feed above. Discord servers and restock apps need a sign-in, and slab or overseas market tools are login-walled, so those stay as direct links here.</p>
+  <section class="look" aria-labelledby="look-title" id="look">
+    <h2 id="look-title">Sources, intel &amp; market tools</h2>
+    <p>Jump straight to the verified restock accounts, Discord monitors, restock apps, and pricing tools. Live headlines from X, YouTube, PokéGuardian, Serebii, r/PKMNTCGDeals and r/PokeInvesting already land in the feed above. Discord servers and restock apps need a sign-in, so those stay as direct links here.</p>
     <div class="look-cols">
       <div>
         <h3>X accounts (live drops)</h3>
         <ul>
-          <li><a href="https://x.com/PokemonRestocks" rel="noopener">@PokemonRestocks</a><span>Biggest restock feed (374K) for Walmart, Costco, and Pokémon Center queues and drops</span></li>
-          <li><a href="https://x.com/PokemonTCGIntel" rel="noopener">@PokemonTCGIntel</a><span>Fast Target early links, Walmart drawings, preorders, and news</span></li>
+          <li><a href="https://x.com/PokemonRestocks" rel="noopener">@PokemonRestocks</a><span>Walmart, Costco, and Pokémon Center queues and drops</span></li>
+          <li><a href="https://x.com/PokemonTCGIntel" rel="noopener">@PokemonTCGIntel</a><span>Target early links, Walmart drawings, preorders, and news</span></li>
           <li><a href="https://x.com/PokemonRestockr" rel="noopener">@PokemonRestockr</a><span>High-frequency live restock pings with timestamps and prices</span></li>
           <li><a href="https://x.com/switchstock" rel="noopener">@switchstock</a><span>Costco queues and Target loaded-product alerts</span></li>
-          <li><a href="https://x.com/PokemonDealsX" rel="noopener">@PokemonDealsX</a><span>Live Walmart, Amazon, and eBay in-stock alerts plus drawing schedules</span></li>
+          <li><a href="https://x.com/PokemonDealsX" rel="noopener">@PokemonDealsX</a><span>Walmart, Amazon, and eBay in-stock alerts plus drawings</span></li>
           <li><a href="https://x.com/PokemonFindr" rel="noopener">@PokemonFindr</a><span>Drops, drawing schedules, and Costco queue alerts</span></li>
           <li><a href="https://x.com/PokeGuardian" rel="noopener">@PokeGuardian</a><span>Daily English, Japanese, and Chinese set and product reveals</span></li>
         </ul>
@@ -496,36 +499,39 @@
         <h3>Discord monitors &amp; restock apps</h3>
         <ul>
           <li><a href="https://discord.com/invite/pkmnalerts" rel="noopener">Pokémon Restocks and Alerts</a><span>Free Discord (~123K members) for fast drop pings</span></li>
-          <li><a href="https://discord.com/invite/pkmntcgdeals" rel="noopener">PKMNTCGDeals Discord</a><span>Free Discord (~106K members) focused on MSRP and below-MSRP retail restocks</span></li>
-          <li><a href="https://discord.com/invite/pokemonrestocks" rel="noopener">PokePings</a><span>~70K-member Discord covering 200+ stores with a ZIP-code in-store stock checker</span></li>
+          <li><a href="https://discord.com/invite/pkmntcgdeals" rel="noopener">PKMNTCGDeals Discord</a><span>Free Discord (~106K members) for MSRP and below-MSRP restocks</span></li>
+          <li><a href="https://discord.com/invite/pokemonrestocks" rel="noopener">PokePings</a><span>200+ stores plus a ZIP-code in-store stock checker</span></li>
           <li><a href="https://www.trackalacker.com" rel="noopener">TrackaLacker</a><span>Free web, app, and Discord restock tracker</span></li>
           <li><a href="https://restockd.app" rel="noopener">Restockd</a><span>Free push-alert app and live feed for Pokémon Center queues, Target, Walmart, and Amazon</span></li>
-          <li><a href="https://www.pokenotify.com" rel="noopener">PokeNotify</a><span>Online and local in-store stock alert app</span></li>
+          <li><a href="https://www.pokenotify.com" rel="noopener">PokeNotify</a><span>Online and local in-store stock alerts</span></li>
           <li><a href="https://www.reddit.com/r/PKMNTCGDeals/" rel="noopener">r/PKMNTCGDeals</a><span>Retail drops and below-MSRP deals, posted by collectors</span></li>
           <li><a href="https://www.pokemoncenter.com/" rel="noopener">Pokémon Center</a><span>No restock schedule exists; drops are announced on the site, socials, and newsletter</span></li>
         </ul>
       </div>
       <div>
-        <h3>Deeper pricing, graded slabs &amp; global markets</h3>
+        <h3>Pricing, graded slabs &amp; global markets</h3>
         <ul>
-          <li><a href="https://www.tcgplayer.com/" rel="noopener">TCGplayer</a><span>US baseline for singles and sealed</span></li>
+          <li><a href="https://www.tcgplayer.com/" rel="noopener">TCGplayer</a><span>US raw singles and sealed market baseline</span></li>
+          <li><a href="https://130point.com/" rel="noopener">130point</a><span>Accepted eBay Best Offer comps</span></li>
+          <li><a href="https://www.pricecharting.com/category/pokemon-cards" rel="noopener">PriceCharting</a><span>Historical raw and graded price charts</span></li>
+          <li><a href="https://getcollectr.com/" rel="noopener">Collectr</a><span>Portfolio tracking for sealed and raw cards</span></li>
           <li><a href="https://www.pokedata.io" rel="noopener">PokéData</a><span>English, Japanese, and Chinese card and sealed values</span></li>
-          <li><a href="https://www.cardladder.com" rel="noopener">Card Ladder</a><span>250M+ auction/eBay sales records plus PSA/BGS/SGC pop reports</span></li>
-          <li><a href="https://www.gemrate.com" rel="noopener">GemRate</a><span>Unified pop reports and daily grading volume across PSA, BGS, SGC, and CGC</span></li>
-          <li><a href="https://alt.xyz/research" rel="noopener">Alt</a><span>Graded slab sales comps and price research</span></li>
-          <li><a href="https://snkrdunk.com/en/lp/campaign/english-tcg" rel="noopener">SNKRDUNK</a><span>Authenticated Japanese marketplace for tracking Japanese demand and pricing</span></li>
-          <li><a href="https://www.cardmarket.com/en/Pokemon" rel="noopener">Cardmarket</a><span>Main European marketplace and euro pricing baseline</span></li>
-          <li><a href="https://www.pricecharting.com/category/pokemon-cards" rel="noopener">PriceCharting</a><span>Graded and ungraded price history from eBay sales</span></li>
+          <li><a href="https://www.cardladder.com" rel="noopener">Card Ladder</a><span>Auction and eBay sales records plus pop reports for high-end slabs</span></li>
+          <li><a href="https://www.gemrate.com" rel="noopener">GemRate</a><span>Unified PSA, BGS, SGC, and CGC pop reports and daily grading trends</span></li>
+          <li><a href="https://alt.xyz/research" rel="noopener">Alt</a><span>Graded slab sales comps and research</span></li>
+          <li><a href="https://snkrdunk.com/en/lp/campaign/english-tcg" rel="noopener">SNKRDUNK</a><span>Authenticated Japanese marketplace pricing and demand</span></li>
+          <li><a href="https://www.cardmarket.com/en/Pokemon" rel="noopener">Cardmarket</a><span>European marketplace and euro pricing baseline</span></li>
         </ul>
       </div>
       <div>
-        <h3>News &amp; market-watch YouTube</h3>
+        <h3>News &amp; market-watch</h3>
         <ul>
+          <li><a href="https://www.pokebeach.com/" rel="noopener">PokéBeach</a><span>English and Japanese set reveals and the release calendar</span></li>
           <li><a href="https://www.pokeguardian.com" rel="noopener">PokéGuardian</a><span>Daily TCG news with strong Japanese set coverage</span></li>
-          <li><a href="https://www.serebii.net" rel="noopener">Serebii</a><span>Broad official Pokémon and TCG release updates</span></li>
-          <li><a href="https://www.youtube.com/@DannyPhantump" rel="noopener">Danny Phantump</a><span>Distributor allocations, print runs, and sealed market shifts</span></li>
-          <li><a href="https://www.youtube.com/@TwicebakedJake" rel="noopener">TwicebakedJake</a><span>Regular hobby news and price-movement coverage</span></li>
-          <li><a href="https://www.pokebeach.com/" rel="noopener">PokéBeach</a><span>First word on English and Japanese set reveals and dates</span></li>
+          <li><a href="https://www.serebii.net" rel="noopener">Serebii</a><span>Official Pokémon and TCG updates</span></li>
+          <li><a href="https://www.youtube.com/@DannyPhantump" rel="noopener">Danny Phantump</a><span>Allocations, print runs, and sealed market analysis</span></li>
+          <li><a href="https://www.youtube.com/@TwicebakedJake" rel="noopener">TwicebakedJake</a><span>Hobby news and price-movement coverage</span></li>
+          <li><a href="https://www.reddit.com/r/PokeInvesting/" rel="noopener">r/PokeInvesting</a><span>Sealed supply, print runs, and market mood</span></li>
           <li><a href="https://seller.tcgplayer.com/blog" rel="noopener">TCGplayer seller blog</a><span>Monthly reports on top sellers and biggest price moves</span></li>
         </ul>
       </div>
@@ -561,6 +567,7 @@
     const out = [];
     if (r.url) out.push(`<a href="${esc(r.url)}" rel="noopener">TCGplayer</a>`);
     if (L.ebay_sold) out.push(`<a href="${esc(L.ebay_sold)}" rel="noopener">eBay sold</a>`);
+    if (L.point130) out.push(`<a href="${esc(L.point130)}" rel="noopener">130point</a>`);
     if (L.pricecharting) out.push(`<a href="${esc(L.pricecharting)}" rel="noopener">PriceCharting</a>`);
     if (L.pokemonwizard) out.push(`<a href="${esc(L.pokemonwizard)}" rel="noopener">Pokémon Wizard</a>`);
     if (L.pokeprice) out.push(`<a href="${esc(L.pokeprice)}" rel="noopener">PokéPrice</a>`);
@@ -865,6 +872,7 @@
       if (feedKind === "drop") return isDrop(i);
       if (feedKind === "x") return i.via === "X";
       if (feedKind === "youtube") return i.via === "YouTube";
+      if (feedKind === "reddit") return i.via === "Reddit";
       return i.kind === feedKind;
     });
     $("news").innerHTML = list.slice(0, feedShown).map((i) => `<li>
@@ -882,7 +890,7 @@
   $("news-more").addEventListener("click", () => { feedShown += 20; drawFeed(); });
   fetch("data/news.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     feed = d.items || [];
-    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer, PokéGuardian, Serebii, X restock accounts, YouTube and r/PKMNTCGDeals every hour.";
+    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer, PokéGuardian, Serebii, X restock accounts, YouTube, r/PKMNTCGDeals and r/PokeInvesting every hour.";
     drawFeed();
     $("feed-sec").hidden = false;
   }).catch(() => {});

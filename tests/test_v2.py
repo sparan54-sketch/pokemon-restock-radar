@@ -209,6 +209,7 @@ def test_store_search_links_are_built_from_set_and_type():
     q = market.store_query("30th Celebration", "Booster Box (36 packs)")
     assert q == "pokemon 30th Celebration Booster Box"
     assert "pokedata.io/set/" in links["pokedata"]
+    assert links["point130"] == "https://130point.com/"
 
 
 ATOM = """<?xml version="1.0"?>
@@ -298,6 +299,47 @@ def test_live_source_parsers_and_x_badges():
     assert by_via["YouTube"][0]["source"] == "YouTube · Danny Phantump"
     assert by_via["PokéGuardian"][0]["source"] == "PokéGuardian"
     assert by_via["Serebii"][0]["source"] == "Serebii"
+
+
+INVEST_RSS = """<?xml version="1.0"?><rss><channel>
+<item><title>The Biggest Price Spikes in Pokemon This Week! - Reddit</title>
+<link>https://news.google.com/rss/articles/invest1</link>
+<pubDate>Thu, 17 Dec 2026 02:26:04 GMT</pubDate><source url="https://reddit.com">Reddit</source></item>
+<item><title>Flowing Fists Booster Boxes UNDER msrp - Reddit</title>
+<link>https://news.google.com/rss/articles/invest2</link>
+<pubDate>Thu, 17 Dec 2026 03:26:04 GMT</pubDate><source url="https://reddit.com">Reddit</source></item>
+<item><title>Localized Rip - Reddit</title>
+<link>https://news.google.com/rss/articles/invest3</link>
+<pubDate>Thu, 17 Dec 2026 04:26:04 GMT</pubDate><source url="https://reddit.com">Reddit</source></item>
+</channel></rss>"""
+
+
+def test_pokeinvesting_feed_stays_market_unless_retail_deal():
+    cfg = {"news": {"feeds": [{
+        "name": "Reddit",
+        "google": "site:reddit.com/r/PokeInvesting when:7d",
+        "kind": "market",
+        "via": "Reddit",
+        "assume_pokemon": True,
+        "source_badge": "r/PokeInvesting",
+    }]}}
+    items, errors = news.collect(cfg, fetch=lambda url: INVEST_RSS)
+    assert errors == []
+    by_title = {i["title"]: i for i in items}
+    spike = by_title["The Biggest Price Spikes in Pokemon This Week!"]
+    assert spike["source"] == "r/PokeInvesting"
+    assert spike["via"] == "Reddit"
+    assert spike["kind"] == "market"
+    deal = by_title["Flowing Fists Booster Boxes UNDER msrp"]
+    assert deal["kind"] == "deal"
+    assert "Localized Rip" not in by_title
+    assert news.classify("Need advice on insanely lucky pull!", "market", reddit=False) == "market"
+    assert news.classify("WALMART LOTTERY DECEMBER 21ST", "deal", reddit=True) == "deal"
+    assert news.keep_investing("Is a 30th anniversary etb worth holding sealed?")
+    assert news.keep_investing("The Biggest Price Spikes in Pokemon This Week!")
+    assert not news.keep_investing("Hi I'm nobody I'm addicted to Pokemon")
+    assert not news.keep_investing("Localized Rip")
+    assert not news.keep_investing("Mail Day! What Did You Pick Up This Week?")
 
 
 def test_icv2_parser_keeps_short_product_names():

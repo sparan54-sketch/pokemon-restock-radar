@@ -1,6 +1,6 @@
 {
  "prices_as_of": "2026-12-18",
- "built_at": "2026-12-19T08:52+00:00",
+ "built_at": "2026-12-19T09:22+00:00",
  "snapshot_days": 30,
  "zip": "08638",
  "radius_miles": 25,
@@ -13,6 +13,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+3-Tab+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+3-Tab+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+3-Tab+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+3-Tab+Collection",
@@ -72,6 +73,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Mini+Tin&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Mini+Tin",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Mini+Tin",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Mini+Tin",
@@ -131,6 +133,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Booster+Bundle",
@@ -190,6 +193,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+1-Tab+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+1-Tab+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+1-Tab+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+1-Tab+Collection",
@@ -249,6 +253,7 @@
    "msrp": 49.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Premium+Poster+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Premium+Poster+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Premium+Poster+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Premium+Poster+Collection",
@@ -308,6 +313,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Mini+Tin&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Mini+Tin",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Mini+Tin",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Mini+Tin",
@@ -367,6 +373,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Elite+Trainer+Box",
@@ -426,6 +433,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Premium+Checklane+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Premium+Checklane+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Premium+Checklane+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Premium+Checklane+Blister",
@@ -485,6 +493,7 @@
    "msrp": 6.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Single+Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Single+Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Single+Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Single+Pack+Blister",
@@ -544,6 +553,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+ex+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+ex+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+ex+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+ex+Box",
@@ -603,6 +613,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Single+Booster+Pack",
@@ -662,6 +673,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Knock+Out+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Knock+Out+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Knock+Out+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Knock+Out+Collection",
@@ -721,6 +733,7 @@
    "msrp": 24.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Deluxe+Pin+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Deluxe+Pin+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Deluxe+Pin+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Deluxe+Pin+Collection",
@@ -780,6 +793,7 @@
    "msrp": 6.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Single+Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Single+Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Single+Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Single+Pack+Blister",
@@ -839,6 +853,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Booster+Bundle",
@@ -898,6 +913,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+ex+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+ex+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+ex+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+ex+Box",
@@ -957,6 +973,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Elite+Trainer+Box",
@@ -1016,6 +1033,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Figure+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Figure+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Figure+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Figure+Collection",
@@ -1075,6 +1093,7 @@
    "msrp": 26.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Tin&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Tin",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Tin",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Tin",
@@ -1134,6 +1153,7 @@
    "msrp": 15.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Tech+Sticker+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Tech+Sticker+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Tech+Sticker+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Tech+Sticker+Collection",
@@ -1193,6 +1213,7 @@
    "msrp": 179.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Ultra+Premium+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Ultra+Premium+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Ultra+Premium+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Ultra+Premium+Collection",
@@ -1252,6 +1273,7 @@
    "msrp": 15.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Tech+Sticker+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Tech+Sticker+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Tech+Sticker+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Tech+Sticker+Collection",
@@ -1311,6 +1333,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Premium+Checklane+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Premium+Checklane+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Premium+Checklane+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Premium+Checklane+Blister",
@@ -1370,6 +1393,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Single+Booster+Pack",
@@ -1429,6 +1453,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Premium+Checklane+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Premium+Checklane+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Premium+Checklane+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Premium+Checklane+Blister",
@@ -1488,6 +1513,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Build+%26+Battle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Build+%26+Battle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Build+%26+Battle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Build+%26+Battle",
@@ -1547,6 +1573,7 @@
    "msrp": 31.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Binder+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Binder+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Binder+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Binder+Collection",
@@ -1606,6 +1633,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Build+%26+Battle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Build+%26+Battle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Build+%26+Battle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Build+%26+Battle",
@@ -1665,6 +1693,7 @@
    "msrp": 18.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Poster+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Poster+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Poster+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Poster+Collection",
@@ -1724,6 +1753,7 @@
    "msrp": 9.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Premium+Checklane+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Premium+Checklane+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Premium+Checklane+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Premium+Checklane+Blister",
@@ -1783,6 +1813,7 @@
    "msrp": 26.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Tin&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Ascended+Heroes+Tin",
     "target": "https://www.target.com/s?searchTerm=pokemon+Ascended+Heroes+Tin",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Ascended+Heroes+Tin",
@@ -1842,6 +1873,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Booster+Bundle",
@@ -1901,6 +1933,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Single+Booster+Pack",
@@ -1960,6 +1993,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Build+%26+Battle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Build+%26+Battle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Build+%26+Battle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Build+%26+Battle",
@@ -2019,6 +2053,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Build+%26+Battle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Build+%26+Battle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Build+%26+Battle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Build+%26+Battle",
@@ -2078,6 +2113,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Single+Booster+Pack",
@@ -2137,6 +2173,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Booster+Bundle",
@@ -2196,6 +2233,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Single+Booster+Pack",
@@ -2255,6 +2293,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Single+Booster+Pack",
@@ -2314,6 +2353,7 @@
    "msrp": 14.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+3-Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+3-Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+3-Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+3-Pack+Blister",
@@ -2373,6 +2413,7 @@
    "msrp": 49.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Collection+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Collection+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Collection+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Collection+Box",
@@ -2432,6 +2473,7 @@
    "msrp": 14.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+3-Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+3-Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+3-Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+3-Pack+Blister",
@@ -2491,6 +2533,7 @@
    "msrp": 14.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+3-Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+3-Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+3-Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+3-Pack+Blister",
@@ -2550,6 +2593,7 @@
    "msrp": 14.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+3-Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+3-Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+3-Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+3-Pack+Blister",
@@ -2609,6 +2653,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Premium+Collection&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Premium+Collection",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Premium+Collection",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Premium+Collection",
@@ -2668,6 +2713,7 @@
    "msrp": 19.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Battle+Deck&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=30th+Celebration+Battle+Deck",
     "target": "https://www.target.com/s?searchTerm=pokemon+30th+Celebration+Battle+Deck",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+30th+Celebration+Battle+Deck",
@@ -2727,6 +2773,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Booster+Bundle",
@@ -2786,6 +2833,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Elite+Trainer+Box",
@@ -2845,6 +2893,7 @@
    "msrp": 6.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Single+Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Single+Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Single+Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Single+Pack+Blister",
@@ -2904,6 +2953,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Elite+Trainer+Box",
@@ -2963,6 +3013,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Booster+Bundle",
@@ -3022,6 +3073,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Elite+Trainer+Box",
@@ -3081,6 +3133,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Elite+Trainer+Box",
@@ -3140,6 +3193,7 @@
    "msrp": 6.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Single+Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Single+Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Single+Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Single+Pack+Blister",
@@ -3199,6 +3253,7 @@
    "msrp": 179.64,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Booster+Box+%2836+packs%29&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Pitch+Black+Booster+Box+%2836+packs%29",
     "target": "https://www.target.com/s?searchTerm=pokemon+Pitch+Black+Booster+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Pitch+Black+Booster+Box",
@@ -3258,6 +3313,7 @@
    "msrp": 179.64,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Booster+Box+%2836+packs%29&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Chaos+Rising+Booster+Box+%2836+packs%29",
     "target": "https://www.target.com/s?searchTerm=pokemon+Chaos+Rising+Booster+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Chaos+Rising+Booster+Box",
@@ -3317,6 +3373,7 @@
    "msrp": 179.64,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Booster+Box+%2836+packs%29&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Delta+Reign+Booster+Box+%2836+packs%29",
     "target": "https://www.target.com/s?searchTerm=pokemon+Delta+Reign+Booster+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Delta+Reign+Booster+Box",
@@ -3376,6 +3433,7 @@
    "msrp": 179.64,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Booster+Box+%2836+packs%29&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Perfect+Order+Booster+Box+%2836+packs%29",
     "target": "https://www.target.com/s?searchTerm=pokemon+Perfect+Order+Booster+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Perfect+Order+Booster+Box",
@@ -3435,6 +3493,7 @@
    "msrp": 4.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Single+Booster+Pack&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Single+Booster+Pack",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Single+Booster+Pack",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Single+Booster+Pack",
@@ -3493,6 +3552,7 @@
    "msrp": 6.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Single+Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Single+Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Single+Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Single+Pack+Blister",
@@ -3551,6 +3611,7 @@
    "msrp": 21.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Build+%26+Battle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Build+%26+Battle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Build+%26+Battle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Build+%26+Battle",
@@ -3609,6 +3670,7 @@
    "msrp": 14.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+3-Pack+Blister&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+3-Pack+Blister",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+3-Pack+Blister",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+3-Pack+Blister",
@@ -3667,6 +3729,7 @@
    "msrp": 59.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Elite+Trainer+Box&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Elite+Trainer+Box",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Elite+Trainer+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Elite+Trainer+Box",
@@ -3725,6 +3788,7 @@
    "msrp": 29.99,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Booster+Bundle&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Booster+Bundle",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Booster+Bundle",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Booster+Bundle",
@@ -3783,6 +3847,7 @@
    "msrp": 179.64,
    "links": {
     "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Booster+Box+%2836+packs%29&LH_Sold=1&LH_Complete=1",
+    "point130": "https://130point.com/",
     "pricecharting": "https://www.pricecharting.com/search-products?type=prices&q=Flowing+Fists+Booster+Box+%2836+packs%29",
     "target": "https://www.target.com/s?searchTerm=pokemon+Flowing+Fists+Booster+Box",
     "bestbuy": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+Flowing+Fists+Booster+Box",

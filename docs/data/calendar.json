@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:52+00:00",
+ "updated": "2026-12-19T09:22+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -30,7 +30,7 @@
    "date": "2027-02-06",
    "kind": "release",
    "region": "international",
-   "source": "ICv2 + JustInBasil",
+   "source": "ICv2 + JustInBasil + PokeGuardian",
    "where": "Retail"
   },
   {
@@ -57,7 +57,7 @@
    "kind": "drawing",
    "where": "Walmart",
    "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNm5ET1dhWUtuMVRBLWwzVk1nVTRucUQtVjFVQ214Ti1XNDYzR055Rm1VWUhUN1d1Y25sbVZRdFJwb1VoOFhuc05UcUZoRFp1UzFua2xyVEpFV1VLUENKVDQzQVZFVWs?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbk1uWnhaUmFwLUhfOGJxTjk5QzBMcTJxbnU1amJjRGw1VWRQd3A1UllqVWV6NHhVWURpUk5GbGRYZ29FRmlzQ1drYklpV3FjNEwzb1JqR21wZF9mbExLdmU1LUpzUUVabFlBczI1Tm9rQQ?oc=5"
   }
  ],
  "past": [
@@ -286,9 +286,7 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZKOUE0ckRZcGhTeWhyUl9kTFFHRm5Kcmh4NjZhZE9pby1GY1VQbEtvYzhmM21Kam45ZzVwQmt5U1lpdW9mRVktT0JwbWxmQjU4WGdjaXRpbV9xTzFwdWhwWFBBcXF3UEFuQzFSZ3d2ajBEU2JXWF9hekI3bVRFcVBNVkx4UmFVQlRRUVYwOTlEeEpiMlVDYjF1VQ?oc=5"
   }
  ],
- "errors": [
-  "PokeGuardian: HTTPSConnectionPool(host='www.pokeguardian.com', port=443): Read timed out. (read timeout=25)"
- ],
+ "errors": [],
  "fallback": false,
  "sources": [
   "https://www.justinbasil.com/newreleases",

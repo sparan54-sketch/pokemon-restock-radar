@@ -144,7 +144,7 @@ market:
   digest_top: 10
 
 # Live news and deals, checked every hour. Headlines and links only.
-# Direct Reddit RSS/JSON is blocked, so r/PKMNTCGDeals is read through Google News.
+# Direct Reddit RSS/JSON is blocked, so r/PKMNTCGDeals and r/PokeInvesting are read through Google News.
 news:
   ping_deals: true     # phone ping when a new deal or restock post appears (batched)
   feeds:
@@ -180,6 +180,13 @@ news:
       kind: deal
       via: Reddit
       assume_pokemon: true
+      source_badge: r/PKMNTCGDeals
+    - name: Reddit
+      google: "site:reddit.com/r/PokeInvesting when:7d"
+      kind: market
+      via: Reddit
+      assume_pokemon: true
+      source_badge: r/PokeInvesting
     # Two compact Google News queries (not 7 rapid hits) plus a polite handle map.
     - name: X
       google: "(site:x.com/PokemonRestocks OR site:x.com/PokemonTCGIntel OR site:x.com/PokemonRestockr OR site:x.com/switchstock) when:7d"
