@@ -66,7 +66,7 @@ def main() -> int:
         if cal_path.exists():
             prev = json.loads(cal_path.read_text())
         cal = calendar.build(news_items=items, previous=prev)
-        cal_path.write_text(json.dumps(cal, indent=1, ensure_ascii=False))
+        calendar.write_files(cal, cal_path.parent)
         print(f"Wrote calendar.json: {len(cal.get('releases', []))} releases, {len(cal.get('drawings', []))} drawings")
     except Exception as exc:  # noqa: BLE001
         print(f"calendar.json not updated: {exc}")

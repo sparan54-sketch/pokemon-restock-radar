@@ -107,9 +107,24 @@ msrp:
   - type: Pin Collection
     match: ["pin collection"]
     max: 14.99
+  # 1-Tab / 3-Tab collections (Ascended Heroes Erika/Larry, etc.) are $9.99,
+  # not the $49.99 Collection Box ceiling. Keep these before the catch-all.
+  - type: 1-Tab Collection
+    match: ["1-tab", "1 tab"]
+    max: 9.99
+  - type: 3-Tab Collection
+    match: ["3-tab", "3 tab"]
+    max: 9.99
   - type: Collection Box
     match: ["collection"]
     max: 49.99
+
+# Extra release-calendar sources. ICv2 lists physical products (Valentine's Box,
+# Pokémon Day collections, tournament collections) that set-list sites often skip.
+calendar:
+  icv2:
+    - https://icv2.com/articles/news/view/61079/pokemon-tcg-2026-product-calendar
+    - https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar
 
 # Which products count as Pokémon TCG (name must contain one of `require`
 # and none of `exclude`).
@@ -164,6 +179,48 @@ news:
       google: "site:reddit.com/r/PKMNTCGDeals when:7d"
       kind: deal
       via: Reddit
+      assume_pokemon: true
+    # Two compact Google News queries (not 7 rapid hits) plus a polite handle map.
+    - name: X
+      google: "(site:x.com/PokemonRestocks OR site:x.com/PokemonTCGIntel OR site:x.com/PokemonRestockr OR site:x.com/switchstock) when:7d"
+      kind: deal
+      via: X
+      assume_pokemon: true
+      handles: ["PokemonRestocks", "PokemonTCGIntel", "PokemonRestockr", "switchstock", "PokemonDealsX", "PokemonFindr", "PokeGuardian"]
+    - name: X
+      google: "(site:x.com/PokemonDealsX OR site:x.com/PokemonFindr OR site:x.com/PokeGuardian) when:7d"
+      kind: deal
+      via: X
+      assume_pokemon: true
+    - name: PokéGuardian
+      url: https://www.pokeguardian.com
+      format: pokeguardian
+      timeout: 30
+      fallback_google: "site:pokeguardian.com when:14d"
+      kind: news
+      source_badge: PokéGuardian
+      assume_pokemon: true
+    - name: Serebii
+      url: https://www.serebii.net/index2.shtml
+      format: serebii
+      timeout: 30
+      fallback_google: "site:serebii.net/news \"Pokémon TCG\" -Pocket when:30d"
+      kind: news
+      source_badge: Serebii
+      pokemon_only: true
+    - name: YouTube
+      url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcWWKSAKzPkwGCr7B7QJ1hA
+      format: atom
+      kind: market
+      via: YouTube
+      source_badge: "YouTube · Danny Phantump"
+      assume_pokemon: true
+    - name: YouTube
+      url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8FyZ-7SuPVVaoxpFOE5pvA
+      format: atom
+      kind: market
+      via: YouTube
+      source_badge: "YouTube · TwicebakedJake"
       assume_pokemon: true
 
 stores:
