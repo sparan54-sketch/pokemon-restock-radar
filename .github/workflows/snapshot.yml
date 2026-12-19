@@ -27,7 +27,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m radar.snapshot
-      - run: python -m radar.site      # refresh the web page's data
+      - run: python -m radar.site      # refresh the web page's data and calendar
       - name: Commit snapshot
         run: |
           git config user.name "radar-snapshot"

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Restock Radar</title>
 <meta name="description" content="Pokémon cards at store price near 08638, and what they sell for.">
+<link rel="icon" href="assets/pocket.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
@@ -117,6 +118,24 @@
   th { font-weight: 700; }
   td.num, th.num { text-align: right; }
   .table-wrap { overflow-x: auto; }
+  .table-tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 12px 0 4px; }
+  .table-tools label { font-size: .92rem; display: flex; gap: 6px; align-items: center; }
+  .table-tools select { font: inherit; padding: 5px 8px; border-radius: 4px; border: 1px solid #b7c0ce; background: #fff; }
+  .spark { width: 88px; height: 28px; display: block; }
+  .over { font-weight: 700; }
+  .over.hot { color: var(--gouge); }
+  .over.near { color: #1f7a3a; }
+  .preorders { margin-top: 16px; }
+  .calendar { background: var(--sheet); border-radius: 6px; padding: 24px 22px 18px; margin-top: 30px; }
+  .cal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .cal-card { background: #fff; border-radius: 6px; padding: 14px 16px; }
+  .cal-card h3 { font-family: var(--pixel); font-size: 1.05rem; margin: 0 0 8px; }
+  .countdown { list-style: none; padding: 0; margin: 0; }
+  .countdown li { padding: 10px 0; border-bottom: 1px solid #e3e7ee; display: grid; grid-template-columns: 88px 1fr; gap: 8px 12px; }
+  .countdown .when { font-family: var(--pixel); font-size: .82rem; color: var(--lcd-mid); }
+  .countdown b { display: block; }
+  .countdown small { display: block; color: #4a5d80; }
+  @media (max-width: 820px) { .cal-grid { grid-template-columns: 1fr; } }
 
   /* Gouge check: LCD price list */
   .two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; margin-top: 30px; }
@@ -236,6 +255,11 @@
   .chip.deal { background: #ffe8a3; color: #5a4300; }
   .chip.news { background: #dfe7f5; color: #1b2840; }
   .chip.market { background: #d9f0dc; color: #14532d; }
+  .chip.drop { background: #ffd6e8; color: #7a1848; }
+  .chip.at_msrp { background: #d9f0dc; color: #14532d; }
+  .chip.over_msrp { background: #f8d0d4; color: #8a1520; }
+  .chip.unknown { background: #eceff4; color: #4a5d80; }
+  .chip.reddit { background: #ffe8d6; color: #7a3b00; }
   .more-btn { font: inherit; margin-top: 12px; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: var(--ink); font-weight: 700; }
   @media (max-width: 560px) { .feed { padding: 20px 16px 14px; } .news li { grid-template-columns: 1fr; } .news .meta { grid-column: 1; } .news .when { padding: 0; } }
 
@@ -293,6 +317,7 @@
     <div class="filters" role="group" aria-label="Filter the feed">
       <button type="button" data-kind="all" aria-pressed="true">All</button>
       <button type="button" data-kind="deal" aria-pressed="false">Deals and restocks</button>
+      <button type="button" data-kind="drop" aria-pressed="false">Drops &amp; drawings</button>
       <button type="button" data-kind="news" aria-pressed="false">News</button>
       <button type="button" data-kind="market" aria-pressed="false">Market</button>
     </div>
@@ -317,15 +342,34 @@
     </aside>
   </section>
 
+  <section class="calendar" aria-labelledby="cal-title" id="cal-sec" hidden>
+    <h2 id="cal-title">Release and drawing countdown</h2>
+    <p>Upcoming physical set releases from JustInBasil and PokeGuardian, plus retailer drawings and lotteries spotted in the deals feed.</p>
+    <div class="cal-grid">
+      <div class="cal-card"><h3>Sets coming up</h3><ul class="countdown" id="cal-releases"></ul></div>
+      <div class="cal-card"><h3>Drawings and drops</h3><ul class="countdown" id="cal-drawings"></ul></div>
+    </div>
+  </section>
+
   <section class="sheet" aria-labelledby="hunt">
     <h2 id="hunt">Worth hunting today</h2>
-    <p>Sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. The bar shows how marked up the resale market is.</p>
+    <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Preorders sit below so unreleased sets don't crowd out what's actually on shelves.</p>
     <div class="pockets" id="pockets"></div>
+    <details class="more preorders" id="preorders" hidden>
+      <summary>Unreleased preorders</summary>
+      <div class="pockets" id="preorder-pockets"></div>
+    </details>
     <details class="more" id="more" hidden>
       <summary>See every product</summary>
+      <div class="table-tools">
+        <label><input type="checkbox" id="near-msrp"> At/Near MSRP only</label>
+        <label>Product type
+          <select id="type-filter"><option value="">All types</option></select>
+        </label>
+      </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Product</th><th class="num">Market</th><th class="num">Store</th><th class="num">Times store</th><th>Trend</th><th>Compare</th></tr></thead>
+          <thead><tr><th>Product</th><th class="num">Market</th><th class="num">Store</th><th class="num">Times store</th><th class="num">% over store</th><th>30-day</th><th>Trend</th><th>Compare</th></tr></thead>
           <tbody id="all"></tbody>
         </table>
       </div>
@@ -467,16 +511,32 @@
 
   function pocket(r, i) {
     const pct = Math.min(100, Math.round((r.ratio / 4) * 100));
+    const over = r.over_pct;
+    const overTxt = over === null || over === undefined ? "" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}% over store`;
     return `<div class="pocket"><article class="card" style="--edge:${edges[i % edges.length]}">
       <p class="set">${esc(r.set)}</p>
       <h3>${esc(r.type)}</h3>
       ${r.preorder ? `<span class="tag">Preorder, out ${esc(r.released)}</span>` : ""}
       <p class="price">${money(r.market)}</p>
-      <p class="vs">Store ${money(r.msrp)}, ${r.ratio.toFixed(1)}x${r.versions > 1 ? ` (median of ${r.versions})` : ""}</p>
+      <p class="vs">Store ${money(r.msrp)}, ${r.ratio.toFixed(1)}x${r.versions > 1 ? ` (median of ${r.versions})` : ""}${overTxt ? " · " + overTxt : ""}</p>
       <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div>
+      ${sparkSvg(r.spark)}
       ${trendHtml(r) ? `<p class="trend">${trendHtml(r)}</p>` : ""}
       <p class="compare">${compareLinks(r)}</p>
     </article></div>`;
+  }
+
+  function sparkSvg(values) {
+    const pts = (values || []).filter((v) => v !== null && v !== undefined);
+    if (pts.length < 2) return "";
+    const w = 88, h = 28, pad = 2;
+    const lo = Math.min(...pts), hi = Math.max(...pts), span = hi - lo || 1;
+    const d = pts.map((v, i) => {
+      const x = pad + (i / (pts.length - 1)) * (w - 2 * pad);
+      const y = h - pad - ((v - lo) / span) * (h - 2 * pad);
+      return `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`;
+    }).join(" ");
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="#1b2840" stroke-width="1.6"/></svg>`;
   }
 
   const photo = `<div class="pocket photo"><div class="card"><img src="assets/pocket.jpg" alt=""></div></div>`;
@@ -496,15 +556,37 @@
       $("status").textContent = `Prices as of ${d.prices_as_of}.` +
         (days < 7 ? ` Trends start after a week of daily prices (${days} so far).` : "");
       const rows = d.rows || [];
-      const top = rows.slice(0, 8).map(pocket);
+      const released = rows.filter((r) => !r.preorder);
+      const upcoming = rows.filter((r) => r.preorder);
+      const top = released.slice(0, 8).map(pocket);
       top.splice(1, 0, photo);
-      $("pockets").innerHTML = top.join("");
-      blips(rows);
-      $("all").innerHTML = rows.map((r) => `<tr>
+      $("pockets").innerHTML = top.join("") || photo;
+      blips(released);
+      $("preorder-pockets").innerHTML = upcoming.slice(0, 6).map(pocket).join("");
+      $("preorders").hidden = upcoming.length === 0;
+      const types = [...new Set(rows.map((r) => r.type))].sort();
+      $("type-filter").innerHTML = `<option value="">All types</option>` + types.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+      const drawTable = () => {
+        const near = $("near-msrp").checked;
+        const typ = $("type-filter").value;
+        const shown = rows.filter((r) => (!near || r.near_msrp || r.ratio <= 1.15) && (!typ || r.type === typ));
+        $("all").innerHTML = shown.map((r) => {
+          const over = r.over_pct;
+          const cls = over <= 15 ? "near" : "hot";
+          const overTxt = over === null || over === undefined ? "—" : `${over > 0 ? "+" : ""}${Number(over).toFixed(0)}%`;
+          return `<tr>
         <td class="prod">${esc(productName(r))}${r.preorder ? " (preorder)" : ""}</td>
         <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
-        <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td><td data-label="Trend">${trendHtml(r) || "Not yet"}</td>
-        <td class="compare" data-label="Compare">${compareLinks(r)}</td></tr>`).join("");
+        <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td>
+        <td class="num" data-label="% over store"><span class="over ${cls}">${overTxt}</span></td>
+        <td data-label="30-day">${sparkSvg(r.spark) || "Not yet"}</td>
+        <td data-label="Trend">${trendHtml(r) || "Not yet"}</td>
+        <td class="compare" data-label="Compare">${compareLinks(r)}</td></tr>`;
+        }).join("") || `<tr><td colspan="8">No products match those filters.</td></tr>`;
+      };
+      $("near-msrp").onchange = drawTable;
+      $("type-filter").onchange = drawTable;
+      drawTable();
       $("more").hidden = rows.length <= 8;
       $("ceilings").innerHTML = (d.msrp || []).map((m) =>
         `<li data-type="${esc(m.type)}"><button type="button" data-type="${esc(m.type)}" data-max="${m.max}"><span>${esc(m.type)}</span><b>${money(m.max)}</b></button></li>`).join("");
@@ -625,12 +707,16 @@
   };
   let feed = [], feedKind = "all", feedShown = 15;
   const KIND_LABEL = { deal: "Deal", news: "News", market: "Market" };
+  const MSRP_LABEL = { at_msrp: "At MSRP", over_msrp: "Over MSRP", unknown: "Price ?" };
+  function isDrop(i) {
+    return !!i.drop;
+  }
   function drawFeed() {
-    const list = feed.filter((i) => feedKind === "all" || i.kind === feedKind);
+    const list = feed.filter((i) => feedKind === "all" || (feedKind === "drop" ? isDrop(i) : i.kind === feedKind));
     $("news").innerHTML = list.slice(0, feedShown).map((i) => `<li>
       <span class="when">${esc(ago(i.published || i.first_seen))}</span>
       <a href="${esc(i.link)}" rel="noopener">${esc(i.title)}</a>
-      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`).join("")
+      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">Reddit</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`).join("")
       || "<li>Nothing here in the last few days.</li>";
     $("news-more").hidden = list.length <= feedShown;
   }
@@ -642,9 +728,28 @@
   $("news-more").addEventListener("click", () => { feedShown += 20; drawFeed(); });
   fetch("data/news.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     feed = d.items || [];
-    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer and news sites every hour.";
+    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer, news sites and r/PKMNTCGDeals every hour.";
     drawFeed();
     $("feed-sec").hidden = false;
+  }).catch(() => {});
+
+  function daysUntil(iso) {
+    const then = new Date(iso + "T12:00:00");
+    const now = new Date();
+    const days = Math.round((then - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+    if (days === 0) return "Today";
+    if (days === 1) return "Tomorrow";
+    if (days < 0) return Math.abs(days) + " d ago";
+    return days + " days";
+  }
+  function calItem(d) {
+    const href = d.url ? `<a href="${esc(d.url)}" rel="noopener">${esc(d.item)}</a>` : `<b>${esc(d.item)}</b>`;
+    return `<li><span class="when">${esc(daysUntil(d.date))}</span><div>${href}<small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.source ? " · " + esc(d.source) : ""}</small></div></li>`;
+  }
+  fetch("data/calendar.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
+    $("cal-releases").innerHTML = (d.releases || []).map(calItem).join("") || "<li>No upcoming set dates loaded.</li>";
+    $("cal-drawings").innerHTML = (d.drawings || []).slice(0, 12).map(calItem).join("") || "<li>No retailer drawings in the current feed.</li>";
+    $("cal-sec").hidden = false;
   }).catch(() => {});
 })();
 </script>

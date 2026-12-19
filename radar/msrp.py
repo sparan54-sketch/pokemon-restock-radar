@@ -13,8 +13,14 @@ def is_pokemon_tcg(name: str, filters: dict) -> bool:
     n = _norm(name)
     if not any(_norm(w).strip() in n for w in filters.get("require", [])):
         return False
-    if any(_norm(w).strip() in n for w in filters.get("exclude", [])):
-        return False
+    collection = " collection " in n
+    for w in filters.get("exclude", []):
+        token = _norm(w).strip()
+        # Binder Collection and Figure Collection are sealed TCG products, not accessories.
+        if collection and token in {"binder", "figure"}:
+            continue
+        if token in n:
+            return False
     return any(_norm(w).strip() in n for w in filters.get("card_words", []))
 
 

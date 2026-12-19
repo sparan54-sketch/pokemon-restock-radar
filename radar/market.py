@@ -41,6 +41,12 @@ def is_main_set(group: dict) -> bool:
     return bool(re.match(r"^[A-Z]{2,5}\d{0,3}: ", group.get("name", ""))) and not group.get("isSupplemental")
 
 
+def is_international(name: str) -> bool:
+    """International / overseas versions aren't US retail and skew US averages."""
+    n = _plain(name)
+    return "international version" in n or "international edition" in n
+
+
 def is_multi(name: str) -> bool:
     """Club-store bundles and multi-packs (5-pack of mini tins etc.) aren't the retail item."""
     n = _plain(name)
@@ -77,6 +83,7 @@ def refresh(cache_path: Path, years: float = 2.5, session: requests.Session | No
 
     s = session or requests.Session()
     s.headers["User-Agent"] = UA
+    s.headers["Accept-Encoding"] = "gzip, deflate"
 
     def get(url):
         r = s.get(url, timeout=30)
@@ -144,6 +151,7 @@ def lookup(index: dict, retail_name: str, cfg: dict) -> Match | None:
     if not rtype:
         return None
     pc_retail = "pokemon center" in rn
+    intl_retail = is_international(retail_name)
     cands = []
     for p in products:
         if p["set"] != the_set:
@@ -153,6 +161,8 @@ def lookup(index: dict, retail_name: str, cfg: dict) -> Match | None:
         if ("pokemon center" in _plain(p["name"])) != pc_retail:
             continue
         if is_multi(p["name"]) != is_multi(retail_name):
+            continue
+        if is_international(p["name"]) != intl_retail:
             continue
         cands.append(p)
     if not cands:
@@ -213,6 +223,8 @@ def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None =
     for p in index.get("products", []):
         if p["published"] < cutoff or not p.get("main_set") or is_multi(p["name"]):
             continue
+        if is_international(p["name"]):
+            continue
         pc = check_price(p["name"], 1.0, cfg)
         if not pc.product_type or not pc.msrp or "pokemon center" in _plain(p["name"]):
             continue
@@ -224,17 +236,23 @@ def digest_rows(index: dict, cfg: dict, months: int = 12, now: datetime | None =
         prices = [p["price"] for p in items]
         ids = [p["id"] for p in items]
         mid = prices[len(prices) // 2]
+        ratio = round(mid / msrp, 2)
         row = {"set": set_, "type": ptype, "versions": len(items), "market": mid, "msrp": msrp,
                "links": compare_links(set_, ptype, items[0].get("group")),
-               "ratio": round(mid / msrp, 2), "released": published, "preorder": published > today,
-               "url": items[len(items) // 2].get("url", ""), "chg7": None, "chg30": None, "trend": ""}
+               "ratio": ratio, "released": published, "preorder": published > today,
+               "url": items[len(items) // 2].get("url", ""), "chg7": None, "chg30": None, "trend": "",
+               "over_pct": round((mid - msrp) / msrp * 100, 1),
+               "near_msrp": mid <= msrp * 1.15, "ids": ids}
         if trends is not None:
             c7, c30 = trends.change(ids, prices, 7), trends.change(ids, prices, 30)
             row["chg7"] = None if c7 is None else round(c7, 1)
             row["chg30"] = None if c30 is None else round(c30, 1)
             row["trend"] = trends.label(ids, prices)
+            spark = [v for v in trends.sparkline(ids, 30) if v is not None]
+            row["spark"] = spark[-31:]
         rows.append(row)
-    rows.sort(key=lambda r: r["ratio"], reverse=True)
+    # Released, buyable products first; preorders after, each group by markup.
+    rows.sort(key=lambda r: (r["preorder"], -r["ratio"]))
     return rows
 
 
@@ -244,8 +262,11 @@ def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
     rows = digest_rows(index, cfg, months, now, trends)
     if not rows:
         return None
+    released = [r for r in rows if not r["preorder"]]
+    preorders = [r for r in rows if r["preorder"]]
+    ranked = released + preorders
     lines = []
-    for r in rows[:top]:
+    for r in ranked[:top]:
         label = f"{r['set']} {r['type']}"
         if r["versions"] > 1:
             label += f" ({r['versions']} versions, median)"
@@ -253,7 +274,7 @@ def digest(index: dict, cfg: dict, months: int = 12, top: int = 10,
             label += f" [preorder, out {r['released']}]"
         lines.append(f"{label}: ${r['market']:.2f} market vs ${r['msrp']:.2f} retail ({r['ratio']:.1f}x)"
                      + (f", {r['trend']}" if r["trend"] else ""))
-    if trends is not None and not any(r["trend"] for r in rows[:top]):
+    if trends is not None and not any(r["trend"] for r in ranked[:top]):
         lines.append("\n(Trends appear once a week of daily price snapshots has built up.)")
     asof = index.get("source_updated", "")[:10]
     return ("Biggest gaps between store price and TCGplayer market (sets from the last "

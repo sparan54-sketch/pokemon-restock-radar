@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cards, history, market
+from . import calendar, cards, history, market
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -19,6 +19,11 @@ ROOT = Path(__file__).resolve().parent.parent
 def build(index: dict, cfg: dict, now: datetime) -> dict:
     trends = history.Trends(ROOT / "history" / "sealed", now.date())
     rows = market.digest_rows(index, cfg, int(cfg.get("market", {}).get("digest_months", 12)), now, trends)
+    public = []
+    for r in rows:
+        item = dict(r)
+        item.pop("ids", None)
+        public.append(item)
     snapshots = sorted(p.stem for p in (ROOT / "history" / "sealed").glob("*.csv"))
     return {
         "prices_as_of": index.get("source_updated", "")[:10],
@@ -26,7 +31,7 @@ def build(index: dict, cfg: dict, now: datetime) -> dict:
         "snapshot_days": len(snapshots),
         "zip": str(cfg["location"]["zip"]),
         "radius_miles": cfg["location"]["radius_miles"],
-        "rows": rows,
+        "rows": public,
         "msrp": [{"type": m["type"], "max": m["max"]} for m in cfg.get("msrp", [])],
     }
 
@@ -51,6 +56,20 @@ def main() -> int:
         print(f"Wrote cards.json: {cdata['cards_tracked']} cards across {len(cdata['sets'])} sets")
     except Exception as exc:  # noqa: BLE001 - keep yesterday's cards.json if Rarebox is down
         print(f"cards.json not updated: {exc}")
+    try:
+        news_path = out.parent / "news.json"
+        items = []
+        if news_path.exists():
+            items = json.loads(news_path.read_text()).get("items", [])
+        prev = {}
+        cal_path = out.parent / "calendar.json"
+        if cal_path.exists():
+            prev = json.loads(cal_path.read_text())
+        cal = calendar.build(news_items=items, previous=prev)
+        cal_path.write_text(json.dumps(cal, indent=1, ensure_ascii=False))
+        print(f"Wrote calendar.json: {len(cal.get('releases', []))} releases, {len(cal.get('drawings', []))} drawings")
+    except Exception as exc:  # noqa: BLE001
+        print(f"calendar.json not updated: {exc}")
     return 0
 
 

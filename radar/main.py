@@ -154,8 +154,10 @@ def main() -> int:
         print(f"\n--- ALERT: {title}\n{body}")
         if args.dry_run:
             continue
+        actions = [("view", "Open product", click)] if click else None
         errs = notify.send(title, body, click, env.get("NTFY_TOPIC"),
-                           env.get("NTFY_SERVER") or "https://ntfy.sh", env.get("DISCORD_WEBHOOK_URL"))
+                           env.get("NTFY_SERVER") or "https://ntfy.sh", env.get("DISCORD_WEBHOOK_URL"),
+                           priority="high", actions=actions)
         for e in errs:
             print(f"alert send error: {e}", file=sys.stderr)
     if messages and not (env.get("NTFY_TOPIC") or env.get("DISCORD_WEBHOOK_URL")):

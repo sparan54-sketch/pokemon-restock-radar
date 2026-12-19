@@ -25,12 +25,14 @@ gouge-check price list, and how to get alerts; refreshed daily).
   TCGplayer market sits above retail, so you know what's worth hunting. This part works even before
   you set up a store key.
 - **Live news and deals feed**, checked every hour: PokéBeach front-page news, ICv2, the TCGplayer
-  seller blog, and Google News searches that pick up deal and restock posts (Mashable, ComicBook,
-  IGN and others). New deal posts also ping your phone. Reddit, X, Discord and TrackaLacker block
-  automated readers, so they're linked on the page instead.
+  seller blog, Google News searches, and **r/PKMNTCGDeals** through Google News RSS (direct Reddit
+  feeds are blocked). Deal pings require a retailer or sealed-product headline, and skip auctions,
+  thefts, Coinbase and TCG Pocket noise. New deal posts also ping your phone.
+- **Release and drawing calendar** on the page, rebuilt from JustInBasil, PokeGuardian and the
+  deals feed.
 - Saves a **daily price snapshot** of sealed products (`history/sealed/`, about 20 KB a day), so
-  alerts and the daily check show trends like "up 12% in 30d". Trends start showing after a week
-  of snapshots (30-day trends after a month).
+  alerts and the daily check show trends like "up 12% in 30d". A one-time backfill from TCGCSV
+  archives can fill the last 30 days: `python -m radar.backfill`.
 - Sends one "Radar is live" message on its first successful run, and warns you if a store
   check has been failing for about an hour.
 
@@ -135,12 +137,12 @@ PokéPrice and Pokémon Wizard for a second opinion.
 
 ## 🗺️ Files
 
-- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `site.py`, `cards.py`, `msrp.py`, `notify.py`, `main.py`)
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `backfill.py`, `site.py`, `calendar.py`, `cards.py`, `news.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
 - `.github/workflows/news.yml` — the hourly news and deals feed
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day
-- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`)
+- `docs/` — the web page (GitHub Pages, branch `main`, folder `/docs`): weekly report and archive (`docs/reports/`), market data (`docs/data/market.json`), card market (`docs/data/cards.json`), news (`docs/data/news.json`), calendar (`docs/data/calendar.json`)
 - `tests/` — run `pip install -r requirements.txt pytest && pytest`
