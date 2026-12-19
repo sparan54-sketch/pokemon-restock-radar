@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T15:28+00:00",
+ "updated": "2026-12-19T19:47+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-19",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: 151 Binder Collection",
    "store": "Amazon",
@@ -10,28 +18,12 @@
    "image": ""
   },
   {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
-   "store": "Amazon",
-   "price": 179.99,
-   "date": "2026-12-19",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
-  },
-  {
    "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
    "store": "Amazon",
    "price": 119.99,
    "date": "2026-12-19",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
-   "store": "Amazon",
-   "price": 179.99,
-   "date": "2026-12-18",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
   }
  ],
  "pokedata": [
@@ -344,22 +336,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123341,
-   "online": 12879,
+   "members": 123346,
+   "online": 17999,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
    "members": 105566,
-   "online": 13290,
+   "online": 18493,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69886,
-   "online": 6471,
+   "members": 69860,
+   "online": 8709,
    "source": "Discord"
   }
  ],
