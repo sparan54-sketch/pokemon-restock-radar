@@ -1,5 +1,5 @@
 /* Restock Radar service worker: network-first for live JSON, cache fallback offline. */
-const CACHE = "radar-shell-v3";
+const CACHE = "radar-shell-v4";
 const SHELL = [
   "./",
   "./index.html",

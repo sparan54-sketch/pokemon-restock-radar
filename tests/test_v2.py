@@ -532,3 +532,31 @@ def test_page_keeps_live_intel_in_app_without_source_directory():
     assert "Cardmarket" in html
     assert "Restockd" in html
     assert 'id="refs"' in html
+
+
+def test_page_uses_pokedex_tcg_theme_without_dropping_live_sections():
+    html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text()
+    for token in ("#DC0A2D", "#FFCB05", "#2A75BB", "#1B3B6F"):
+        assert token in html
+    assert 'class="pokedex"' in html
+    assert 'id="leds"' in html
+    assert 'id="icon-pokeball"' in html
+    assert 'id="icon-greatball"' in html
+    assert 'id="icon-ultraball"' in html
+    assert 'id="icon-masterball"' in html
+    assert "prefers-reduced-motion" in html
+    assert "Master Catch" in html
+    assert "Gouge Alert" in html
+    for section_id in (
+        "feed-sec", "videos-sec", "cal-sec", "intel-sec", "hunt-sec",
+        "cardmarket-sec", "gouge-sec", "video-modal", "news", "ceilings",
+    ):
+        assert f'id="{section_id}"' in html
+    assert 'data-kind="deal"' in html
+    assert 'data-kind="drop"' in html
+    assert 'data-kind="market"' in html
+    assert 'data-kind="reddit"' in html
+    assert 'data-kind="x"' in html
+    assert "youtube-nocookie.com/embed" in html
+    assert "intel.json" in html
+    assert "calendar.json" in html
