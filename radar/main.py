@@ -10,11 +10,12 @@ import json
 import os
 import sys
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import yaml
 
-from . import bestbuy, notify, walmart
+from . import bestbuy, market, notify, walmart
 from .models import StoreResult
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,7 +32,8 @@ def load_state(path: Path) -> dict | None:
 
 
 def run(cfg: dict, state: dict | None, env: dict, dry_run: bool = False,
-        results: list[StoreResult] | None = None) -> tuple[dict, list[tuple[str, str, str]], list[str]]:
+        results: list[StoreResult] | None = None, market_index: dict | None = None,
+        now_utc: datetime | None = None) -> tuple[dict, list[tuple[str, str, str]], list[str]]:
     """Return (new_state, messages_to_send, log_lines). `results` can be injected for tests."""
     log: list[str] = []
     if results is None:
@@ -50,7 +52,8 @@ def run(cfg: dict, state: dict | None, env: dict, dry_run: bool = False,
     prev_in_stock: dict = state.get("in_stock", {})
     ever: dict = state.get("ever_alerted", {})
     failures: dict = state.get("failures", {})
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    now_dt = now_utc or datetime.now(timezone.utc)
+    now = now_dt.isoformat(timespec="seconds")
 
     new_in_stock: dict = {}
     new_offers = []
@@ -83,6 +86,12 @@ def run(cfg: dict, state: dict | None, env: dict, dry_run: bool = False,
                 new_offers.append(o)
                 ever[o.key] = now
 
+    if market_index and market_index.get("products"):
+        for o in new_offers:
+            m = market.lookup(market_index, o.name, cfg)
+            if m:
+                o.market_note = market.describe(m, o.price)
+
     if first_run and not any_store_ran:
         log.append("No store checked successfully yet; the 'Radar is live' alert waits until one does.")
         messages = [m for m in messages if m[0].startswith("Radar problem")]
@@ -96,10 +105,23 @@ def run(cfg: dict, state: dict | None, env: dict, dry_run: bool = False,
     else:
         messages.extend(notify.build_messages(new_offers))
 
+    # Once a day: MSRP vs market comparison
+    mcfg = cfg.get("market", {})
+    last_digest = state.get("last_digest", "")
+    et = now_dt.astimezone(ZoneInfo("America/New_York"))
+    if (mcfg.get("enabled") and mcfg.get("daily_digest") and market_index
+            and et.hour >= int(mcfg.get("digest_hour_et", 9)) and last_digest != et.date().isoformat()):
+        text = market.digest(market_index, cfg, int(mcfg.get("digest_months", 12)),
+                             int(mcfg.get("digest_top", 10)), now_dt)
+        if text:
+            messages.append(("Daily Pokemon market check", text, ""))
+            last_digest = et.date().isoformat()
+
     if len(ever) > 3000:  # keep the history file small: drop the oldest entries
         ever = dict(sorted(ever.items(), key=lambda kv: kv[1])[-2000:])
     new_state = {"in_stock": new_in_stock, "ever_alerted": ever, "failures": failures,
-                 "initialized": bool(state.get("initialized") or any_store_ran), "last_run": now}
+                 "initialized": bool(state.get("initialized") or any_store_ran), "last_run": now,
+                 "last_digest": last_digest}
     return new_state, messages, log
 
 
@@ -113,7 +135,16 @@ def main() -> int:
     state_path = Path(args.state)
     env = dict(os.environ)
 
-    new_state, messages, log = run(cfg, load_state(state_path), env, args.dry_run)
+    market_index = None
+    if cfg.get("market", {}).get("enabled"):
+        market_index = market.refresh(state_path.parent / "market.json",
+                                      float(cfg["market"].get("sets_lookback_years", 2.5)))
+        print(f"Market data: {len(market_index.get('products', []))} sealed products "
+              f"(TCGplayer via TCGCSV, updated {market_index.get('source_updated', '?')})"
+              + (f" ERROR: {market_index['error']}" if market_index.get("error") else ""))
+
+    new_state, messages, log = run(cfg, load_state(state_path), env, args.dry_run,
+                                   market_index=market_index)
     for line in log:
         print(line)
 

@@ -16,6 +16,7 @@ class Offer:
     low_stock: bool = False
     product_type: str | None = None
     msrp: float | None = None
+    market_note: str = ""    # filled in from TCGplayer market data when a match is found
 
     @property
     def key(self) -> str:

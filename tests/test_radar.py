@@ -193,3 +193,71 @@ def test_many_new_offers_combined():
     st, _, _ = main.run(CFG, None, {}, results=[StoreResult("Best Buy", [])])
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [offer(str(i)) for i in range(9)])])
     assert len(msgs) == 1 and msgs[0][0].startswith("9 Pokemon restocks")
+
+
+# ---------- market values ----------
+
+from datetime import datetime, timezone  # noqa: E402
+
+from radar import market  # noqa: E402
+
+IDX = {"source_updated": "2026-12-18T20:00:00+0000", "products": [
+    {"name": "Phantasmal Flames Elite Trainer Box", "set": "Phantasmal Flames", "price": 156.45, "url": "t1", "published": "2025-11-14", "main_set": True},
+    {"name": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)", "set": "Phantasmal Flames", "price": 235.17, "url": "t2", "published": "2025-11-14", "main_set": True},
+    {"name": "Phantasmal Flames 3 Pack Blister [Sneasel]", "set": "Phantasmal Flames", "price": 39.08, "url": "t3", "published": "2025-11-14", "main_set": True},
+    {"name": "Phantasmal Flames 3 Pack Blister [Weavile]", "set": "Phantasmal Flames", "price": 41.30, "url": "t4", "published": "2025-11-14", "main_set": True},
+    {"name": "30th Celebration Mini Tin [Mew]", "set": "30th Celebration", "price": 23.08, "url": "t5", "published": "2026-09-16", "main_set": True},
+    {"name": "30th Celebration Mini Tin [Lapras]", "set": "30th Celebration", "price": 21.83, "url": "t6", "published": "2026-09-16", "main_set": True},
+    {"name": "30th Celebration Mini Tin [Espeon]", "set": "30th Celebration", "price": 24.20, "url": "t7", "published": "2026-09-16", "main_set": True},
+    {"name": "Pokemon 30th Celebration Mini Tin 4-Pack (Sam's Club)", "set": "30th Celebration", "price": 66.75, "url": "t8", "published": "2026-09-16", "main_set": True},
+    {"name": "POP Series 1 Pack", "set": "POP Series 1", "price": 178.49, "url": "t9", "published": "2026-12-18", "main_set": False},
+]}
+
+
+def test_market_lookup():
+    m = market.lookup(IDX, "Pokémon Trading Card Game: Mega Evolution—Phantasmal Flames Elite Trainer Box", CFG)
+    assert m.name == "Phantasmal Flames Elite Trainer Box" and m.price == 156.45
+    m = market.lookup(IDX, "Pokemon TCG Phantasmal Flames Pokemon Center Elite Trainer Box", CFG)
+    assert m.price == 235.17
+    m = market.lookup(IDX, "Pokemon TCG Phantasmal Flames 3-Pack Blister - Weavile", CFG)
+    assert m.price == 41.30 and m.versions == 1
+    m = market.lookup(IDX, "Pokemon TCG 30th Celebration Mini Tin (Styles May Vary)", CFG)
+    assert m.versions == 3 and m.price == 23.08 and m.high == 24.20  # Sam's Club 4-pack excluded
+    assert market.lookup(IDX, "Pokemon TCG Surging Sparks Booster Bundle", CFG) is None
+    assert "1.9x" in market.describe(market.Match(100, 100, 100, "x", "u", 1), 54.0)
+
+
+def test_market_digest_and_helpers():
+    text = market.digest(IDX, CFG, months=14, now=datetime(2026, 12, 18, tzinfo=timezone.utc))
+    assert "Phantasmal Flames Elite Trainer Box" in text and "POP" not in text and "Sam" not in text
+    assert "Pokemon Center" not in text
+    assert market.set_name("ME02: Phantasmal Flames") == "Phantasmal Flames"
+    assert market.is_main_set({"name": "SV: Black Bolt"}) and not market.is_main_set({"name": "POP Series 1"})
+    assert market.is_multi("Costco Ascended Heroes Mega ex Box Bundle")
+    assert not market.is_multi("Phantasmal Flames 3 Pack Blister [Sneasel]")
+    assert not market.is_multi("Phantasmal Flames Booster Bundle")
+
+
+def test_alerts_carry_market_value_and_digest_once_a_day():
+    o = Offer(store="Best Buy", sku="9", name="Pokemon TCG Phantasmal Flames Elite Trainer Box", price=54.99,
+              channel="online", url="u", product_type="Elite Trainer Box", msrp=59.99)
+    t = datetime(2026, 12, 18, 15, 0, tzinfo=timezone.utc)  # 10 am Eastern
+    st, _, _ = main.run(CFG, None, {}, results=[StoreResult("Best Buy", [])], market_index=IDX,
+                        now_utc=datetime(2026, 12, 18, 12, 0, tzinfo=timezone.utc))  # 7 am ET: no digest yet
+    assert st["last_digest"] == ""
+    st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [o])], market_index=IDX, now_utc=t)
+    titles = [m[0] for m in msgs]
+    assert "Daily Pokemon market check" in titles
+    alert = [m for m in msgs if m[0].startswith("In stock")][0]
+    assert "TCGplayer market $156.45, 2.8x this price" in alert[1]
+    st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [o])], market_index=IDX, now_utc=t)
+    assert msgs == []  # digest already sent today, item already alerted
+
+
+def test_market_refresh_uses_cache(tmp_path):
+    p = tmp_path / "market.json"
+    import json
+    p.write_text(json.dumps({"fetched_at": "2026-12-18T10:00:00+00:00", "products": [{"x": 1}]}))
+    idx = market.refresh(p, now=datetime(2026, 12, 18, 20, 0, tzinfo=timezone.utc),
+                         session=FakeSession({}))
+    assert idx["products"] == [{"x": 1}]  # under 20 hours old: no download

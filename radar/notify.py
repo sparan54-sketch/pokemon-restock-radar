@@ -16,7 +16,8 @@ def describe(o: Offer) -> str:
     else:
         where = "Online"
     msrp = f" (MSRP ${o.msrp:.2f})" if o.msrp else " (MSRP not on list, check)"
-    return f"{o.store}: {o.name}\n${o.price:.2f}{msrp}\n{where}\n{o.url}"
+    market = f"\n{o.market_note}" if o.market_note else ""
+    return f"{o.store}: {o.name}\n${o.price:.2f}{msrp}{market}\n{where}\n{o.url}"
 
 
 def build_messages(offers: list[Offer]) -> list[tuple[str, str, str]]:

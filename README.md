@@ -11,6 +11,11 @@ an alert means "go check now."
 - Skips anything priced above MSRP (see the list in `config.yaml`) and anything sold by a
   third-party / resale seller.
 - Alerts once per restock. If an item sells out and comes back, you get a new alert.
+- Adds the **real market value** to every alert: TCGplayer's market price (based on recent
+  sales) for that exact product, and how many times the store price it is.
+- Sends a **daily market check** around 9 am Eastern: recent sets' sealed products ranked by how far
+  TCGplayer market sits above retail, so you know what's worth hunting. This part works even before
+  you set up a store key.
 - Sends one "Radar is live" message on its first successful run, and warns you if a store
   check has been failing for about an hour.
 
@@ -59,6 +64,15 @@ Edit `config.yaml` on github.com (open it, tap the pencil, commit):
   have shifted between sets (ETBs ran $49.99 to $59.99 in 2025-26).
 - `searches`: what to search Best Buy for.
 
+## Where market values come from
+
+TCGplayer's own API is closed to new developers, so the radar uses **TCGCSV** (tcgcsv.com), a free
+service that republishes TCGplayer's catalog and market prices once a day. The radar downloads
+recent sets once a day (about 120 requests, within TCGCSV's rules) and keeps a local copy.
+Market price = TCGplayer's figure from recent completed sales. When a store listing could be
+several versions (for example "Mini Tin, styles may vary"), the alert shows the median and range.
+Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comparison.
+
 ## Honest limits
 
 - **Speed:** GitHub runs every 5 minutes at best, and scheduled runs can start several minutes late.
@@ -69,10 +83,14 @@ Edit `config.yaml` on github.com (open it, tap the pencil, commit):
 - **MSRP list:** it's a guide you maintain. An item that matches no type is alerted only if it's
   under $60 and marked "MSRP not on list, check."
 - **Store stock is near real-time, not live:** a store can show stock that's already been grabbed.
+- **Market values are daily and approximate:** one day behind at most, and matching a store's
+  product name to TCGplayer's can miss. If there's no market line on an alert, no confident match
+  was found. "Retail" in the daily check is the MSRP ceiling from `config.yaml`, not each product's
+  exact MSRP.
 
 ## Files
 
-- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `msrp.py`, `notify.py`, `main.py`)
+- `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
 - `.github/workflows/keepalive.yml` — a monthly commit so GitHub never pauses the schedule

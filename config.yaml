@@ -56,6 +56,12 @@ msrp:
   - type: 3-Pack Blister
     match: ["3 pack", "3-pack", "three pack", "3 booster"]
     max: 14.99
+  - type: Premium Checklane Blister
+    match: ["premium checklane"]
+    max: 9.99
+  - type: Single Pack Blister
+    match: ["single pack blister", "1 pack blister", "checklane blister"]
+    max: 6.99
   - type: Single Booster Pack
     match: ["sleeved booster", "booster pack", "1 pack", "single pack"]
     max: 4.99
@@ -69,6 +75,16 @@ filters:
   require: ["pokemon", "pokémon"]
   card_words: ["trading card", "tcg", "booster", "elite trainer", "collection", "tin", "blister", "build & battle", "card game"]
   exclude: ["video game", "nintendo switch", "plush", "figure", "funko", "lego", "sleeves only", "binder", "deck box", "playmat", "costume", "t-shirt", "backpack", "pokemon go plus", "amiibo", "book", "guide"]
+
+# Market values: TCGplayer market prices (free daily data from tcgcsv.com), added to each
+# alert so you can see what the item actually sells for. Plus a once-a-day comparison message.
+market:
+  enabled: true
+  sets_lookback_years: 2.5   # which sets to load market prices for
+  daily_digest: true
+  digest_hour_et: 9          # send the daily MSRP vs market comparison around 9 am Eastern
+  digest_months: 12          # only compare sets released in the last 12 months
+  digest_top: 10
 
 stores:
   bestbuy:
