@@ -1,10 +1,15 @@
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Pokémon Restock Radar banner"></p>
+
 # Pokémon Restock Radar
 
 Phone alerts when Pokémon TCG products are in stock **at MSRP**, online or in stores near ZIP 08638.
 It runs free on GitHub every 5 minutes. It only uses official store APIs and never buys anything:
 an alert means "go check now."
 
-## What it does
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ⚡ What it does
 
 - Checks **Best Buy** online stock, preorders, and in-store pickup stock at stores within 25 miles.
 - Checks **Walmart** online stock for the items you list (optional, needs an approved Walmart key).
@@ -22,12 +27,23 @@ an alert means "go check now."
 - Sends one "Radar is live" message on its first successful run, and warns you if a store
   check has been failing for about an hour.
 
-## Setup (about 15 minutes)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🎒 Setup (about 15 minutes)
 
 All secrets go in **Settings > Secrets and variables > Actions > New repository secret**.
 Never put keys in the code: this repo is public.
 
 ### 1. Phone alerts (pick one or both)
+
+What a ping looks like:
+
+> **Wild restock nearby! Best Buy**
+> Pokémon TCG Phantasmal Flames Elite Trainer Box
+> $54.99 (MSRP $59.99)
+> TCGplayer market $156.45, 2.8x this price (up 12% in 30d)
+> In store: Hamilton (Hamilton, 6 mi), LOW STOCK
 
 **ntfy (easiest):** install the free **ntfy** app (iPhone or Android), tap **+**, and subscribe
 to a topic name only you know (long and random, like `pokeradar-k3x9q2mwv7`). Anyone who knows
@@ -59,7 +75,10 @@ list the products to watch under `walmart: item_ids:` in `config.yaml` (the numb
 walmart.com product link). This part follows Walmart's published request format but hasn't been
 run against a live approved key yet, so expect a small fix the first time.
 
-## Changing settings
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🔧 Changing settings
 
 Edit `config.yaml` on github.com (open it, tap the pencil, commit):
 - `zip` and `radius_miles`: where to look in stores.
@@ -67,7 +86,10 @@ Edit `config.yaml` on github.com (open it, tap the pencil, commit):
   have shifted between sets (ETBs ran $49.99 to $59.99 in 2025-26).
 - `searches`: what to search Best Buy for.
 
-## Where market values come from
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 💰 Where market values come from
 
 TCGplayer's own API is closed to new developers, so the radar uses **TCGCSV** (tcgcsv.com), a free
 service that republishes TCGplayer's catalog and market prices once a day. The radar downloads
@@ -76,7 +98,10 @@ Market price = TCGplayer's figure from recent completed sales. When a store list
 several versions (for example "Mini Tin, styles may vary"), the alert shows the median and range.
 Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comparison.
 
-## Honest limits
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🧭 Honest limits
 
 - **Speed:** GitHub runs every 5 minutes at best, and scheduled runs can start several minutes late.
   Drops that sell out in 2 minutes can still be missed.
@@ -91,7 +116,10 @@ Club-store bundles (Costco, Sam's Club) and multi-packs are left out of the comp
   was found. "Retail" in the daily check is the MSRP ceiling from `config.yaml`, not each product's
   exact MSRP.
 
-## Files
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🗺️ Files
 
 - `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings

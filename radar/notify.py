@@ -27,13 +27,13 @@ def build_messages(offers: list[Offer]) -> list[tuple[str, str, str]]:
     if len(offers) <= MAX_SINGLE:
         out = []
         for o in offers:
-            label = {"in-store": "In stock nearby", "preorder": "Preorder open"}.get(o.channel, "In stock online")
-            out.append((f"{label}: {o.store}", describe(o), o.url))
+            label = {"in-store": "Wild restock nearby!", "preorder": "Preorder unlocked!"}.get(o.channel, "Wild restock online!")
+            out.append((f"{label} {o.store}", describe(o), o.url))
         return out
     body = "\n\n".join(describe(o) for o in offers[:25])
     if len(offers) > 25:
         body += f"\n\n...and {len(offers) - 25} more. See the Actions log."
-    return [(f"{len(offers)} Pokemon restocks at MSRP", body, offers[0].url)]
+    return [(f"{len(offers)} wild restocks appeared! All at MSRP", body, offers[0].url)]
 
 
 def send(title: str, body: str, click: str, ntfy_topic: str | None, ntfy_server: str,
@@ -43,7 +43,7 @@ def send(title: str, body: str, click: str, ntfy_topic: str | None, ntfy_server:
         try:
             # Header values must be latin-1; keep the title plain.
             headers = {"Title": title.encode("latin-1", "ignore").decode("latin-1"),
-                       "Priority": priority, "Tags": "rotating_light"}
+                       "Priority": priority, "Tags": "zap,dart"}
             if click:
                 headers["Click"] = click
             r = requests.post(f"{ntfy_server.rstrip('/')}/{ntfy_topic}",

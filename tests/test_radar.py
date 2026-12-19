@@ -158,7 +158,7 @@ def test_alert_flow():
     assert msgs == []
     # new item: one alert
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [offer("1"), offer("2"), offer("3", "in-store", "Hamilton")])])
-    assert len(msgs) == 1 and "In stock nearby" in msgs[0][0]
+    assert len(msgs) == 1 and "Wild restock nearby!" in msgs[0][0]
     # a failed run keeps memory, so recovery doesn't re-alert
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", ok=False, error="timeout")])
     assert msgs == [] and len(st["in_stock"]) == 3
@@ -192,7 +192,7 @@ def test_no_store_set_up_yet_sends_nothing():
 def test_many_new_offers_combined():
     st, _, _ = main.run(CFG, None, {}, results=[StoreResult("Best Buy", [])])
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [offer(str(i)) for i in range(9)])])
-    assert len(msgs) == 1 and msgs[0][0].startswith("9 Pokemon restocks")
+    assert len(msgs) == 1 and msgs[0][0].startswith("9 wild restocks appeared")
 
 
 # ---------- market values ----------
@@ -248,7 +248,7 @@ def test_alerts_carry_market_value_and_digest_once_a_day():
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [o])], market_index=IDX, now_utc=t)
     titles = [m[0] for m in msgs]
     assert "Daily Pokemon market check" in titles
-    alert = [m for m in msgs if m[0].startswith("In stock")][0]
+    alert = [m for m in msgs if m[0].startswith("Wild restock")][0]
     assert "TCGplayer market $156.45, 2.8x this price" in alert[1]
     st, msgs, _ = main.run(CFG, st, {}, results=[StoreResult("Best Buy", [o])], market_index=IDX, now_utc=t)
     assert msgs == []  # digest already sent today, item already alerted
