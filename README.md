@@ -87,6 +87,8 @@ Edit `config.yaml` on github.com (open it, tap the pencil, commit):
 - `searches`: what to search Best Buy for.
 
 
+<p align="center"><img src="assets/img_0501.jpg" width="420" alt=""></p>
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 💰 Where market values come from
