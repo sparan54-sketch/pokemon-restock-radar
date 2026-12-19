@@ -51,7 +51,7 @@
    "item": "Valentine's Box",
    "where": "Retail",
    "price": "",
-   "note": "ICv2's date; some calendars list January 27"
+   "note": "ICv2's 2027 calendar says January 15; PokeCottage's release calendar says January 27"
   },
   {
    "date": "2027-01-23",
@@ -72,7 +72,7 @@
    "item": "Mega Evolution: Flowing Fists",
    "where": "All retailers (Saturday launch)",
    "price": "ETB $49.99, Booster Bundle $26.94, Booster Box $161.64, Pokémon Center ETB $59.99",
-   "note": "First Saturday release. PokéBeach lists February 5"
+   "note": "Pokémon.com (via Pikawiz) says Saturday, February 6; PokéBeach and PokeCottage list February 5"
   },
   {
    "date": "2027-02-12",
@@ -124,6 +124,10 @@
   {
    "title": "PokéBeach: release schedule through mid-2027 (Nov 26, 2026)",
    "url": "https://www.pokebeach.com/2026/11/aura-seeker-all-32-secret-rares-revealed-tcg-release-schedule-through-mid-2027"
+  },
+  {
+   "title": "PokeCottage: Pokémon set release calendar",
+   "url": "https://pokecottage.com/pokemon-set-release-calendar"
   },
   {
    "title": "ICv2: Pokémon TCG 2027 product release calendar",
