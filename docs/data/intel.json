@@ -6,28 +6,32 @@
    "store": "Amazon",
    "price": 179.99,
    "date": "2026-12-19",
-   "source": "Restockd"
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
   },
   {
    "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
    "store": "Amazon",
    "price": 119.99,
    "date": "2026-12-19",
-   "source": "Restockd"
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
   },
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
    "store": "Amazon",
    "price": 179.99,
    "date": "2026-12-18",
-   "source": "Restockd"
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
   },
   {
    "item": "Pokemon TCG: 30th Celebration Binder Collection",
    "store": "Amazon",
    "price": 39.99,
    "date": "2026-12-18",
-   "source": "Restockd"
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704169_200w.jpg"
   }
  ],
  "pokedata": [
@@ -36,35 +40,40 @@
    "market": 19.75,
    "type": "BLISTERPACK",
    "released": "Fri, 06 Nov 2026",
-   "source": "PokéData"
+   "source": "PokéData",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712093_200w.jpg"
   },
   {
    "name": "Delta Reign Booster Box",
    "market": 170.33,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
-   "source": "PokéData"
+   "source": "PokéData",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
   },
   {
    "name": "Delta Reign Booster Box Case",
    "market": 940.75,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
-   "source": "PokéData"
+   "source": "PokéData",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712096_200w.jpg"
   },
   {
    "name": "Delta Reign Booster Bundle",
    "market": 35.98,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
-   "source": "PokéData"
+   "source": "PokéData",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg"
   },
   {
    "name": "Delta Reign Booster Bundle Case",
    "market": 811.62,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
-   "source": "PokéData"
+   "source": "PokéData",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg"
   }
  ],
  "pricecharting": [
@@ -73,112 +82,128 @@
    "set": "Ascended Heroes",
    "ungraded": 1406.05,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/vrwcwxtgmd2a4sih/240.jpg"
   },
   {
    "name": "Mega Gengar ex #284",
    "set": "Ascended Heroes",
    "ungraded": 584.14,
    "psa10": 1279.9,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/pifh7ilyhjsczrkp/240.jpg"
   },
   {
    "name": "Pikachu ex #276",
    "set": "Ascended Heroes",
    "ungraded": 559.61,
    "psa10": 1300.0,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/o7oe255flanpc7fa/240.jpg"
   },
   {
    "name": "Mega Dragonite ex #290",
    "set": "Ascended Heroes",
    "ungraded": 354.77,
    "psa10": 749.5,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/bbtd2tuihgusrxnx/240.jpg"
   },
   {
    "name": "Elite Trainer Box [Pokemon Center]",
    "set": "Ascended Heroes",
    "ungraded": 292.95,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/mj5fegtbzvuadryw/240.jpg"
   },
   {
    "name": "Mini Tin Display",
    "set": "Ascended Heroes",
    "ungraded": 221.98,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/rgsh346vh3ul2h76/240.jpg"
   },
   {
    "name": "Mega Charizard Y ex #294",
    "set": "Ascended Heroes",
    "ungraded": 201.73,
    "psa10": 1976.44,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/pkxgasfmpkn27trm/240.jpg"
   },
   {
    "name": "Pikachu ex #277",
    "set": "Ascended Heroes",
    "ungraded": 195.0,
    "psa10": 430.5,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/br63idkozy4kdqvm/240.jpg"
   },
   {
    "name": "Mew R/RGB",
    "set": "30th Celebration",
    "ungraded": 3329.24,
    "psa10": 6833.37,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/o4qakohgyp75apyb/240.jpg"
   },
   {
    "name": "Mew B/RGB",
    "set": "30th Celebration",
    "ungraded": 3101.62,
    "psa10": 6794.69,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/ix4ihcimka4gqvo6/240.jpg"
   },
   {
    "name": "Mew G/RGB",
    "set": "30th Celebration",
    "ungraded": 2729.7,
    "psa10": 6000.0,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/3qh4l5dpr2ibltif/240.jpg"
   },
   {
    "name": "Ultra-Premium Collection: Night",
    "set": "30th Celebration",
    "ungraded": 315.25,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/sgejgxtwdmnjd5mt/240.jpg"
   },
   {
    "name": "Ultra-Premium Collection: Day",
    "set": "30th Celebration",
    "ungraded": 299.88,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/fab7adqsnagdq25n/240.jpg"
   },
   {
    "name": "Mini Tin Display",
    "set": "30th Celebration",
    "ungraded": 195.0,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/smyt6pdu4zaalcvt/240.jpg"
   },
   {
    "name": "Elite Trainer Box [Pokemon Center]",
    "set": "30th Celebration",
    "ungraded": 179.58,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/5eqitkbhdpscxygx/240.jpg"
   },
   {
    "name": "Sealed Costco 2-Pack",
    "set": "30th Celebration",
    "ungraded": 159.62,
    "psa10": null,
-   "source": "PriceCharting"
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/ygcmtbezeu5illnf/240.jpg"
   }
  ],
  "cardmarket": [
@@ -190,7 +215,8 @@
    "avg30": null,
    "added": "2025-02-07",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": ""
   },
   {
    "name": "Destined Rivals Pokémon Center Elite Trainer Box",
@@ -200,7 +226,8 @@
    "avg30": null,
    "added": "2025-03-24",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/624675_200w.jpg"
   },
   {
    "name": "30th Celebration: Umbreon ex Ultra-Premium Collection",
@@ -210,7 +237,8 @@
    "avg30": null,
    "added": "2026-06-30",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704191_200w.jpg"
   },
   {
    "name": "Mega Evolution Enhanced Booster Box",
@@ -220,7 +248,8 @@
    "avg30": null,
    "added": "2025-07-11",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/644300_200w.jpg"
   },
   {
    "name": "30th Celebration: Espeon ex Ultra-Premium Collection",
@@ -230,7 +259,8 @@
    "avg30": null,
    "added": "2026-06-30",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704191_200w.jpg"
   },
   {
    "name": "Destined Rivals Booster Box",
@@ -240,7 +270,8 @@
    "avg30": null,
    "added": "2025-03-24",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/624679_200w.jpg"
   },
   {
    "name": "Journey Together Enhanced Booster Box",
@@ -250,7 +281,8 @@
    "avg30": null,
    "added": "2025-01-10",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/623628_200w.jpg"
   },
   {
    "name": "Black Bolt Pokémon Center Elite Trainer Box",
@@ -260,7 +292,8 @@
    "avg30": null,
    "added": "2025-05-07",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/630687_200w.jpg"
   },
   {
    "name": "Phantasmal Flames Booster Box",
@@ -270,7 +303,8 @@
    "avg30": null,
    "added": "2025-09-04",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/654137_200w.jpg"
   },
   {
    "name": "Team Rocket's Moltres ex Ultra-Premium Collection",
@@ -280,7 +314,8 @@
    "avg30": null,
    "added": "2025-08-22",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/656997_200w.jpg"
   },
   {
    "name": "Journey Together Pokémon Center Elite Trainer Box",
@@ -290,7 +325,8 @@
    "avg30": null,
    "added": "2025-01-10",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/610929_200w.jpg"
   },
   {
    "name": "White Flare Pokémon Center Elite Trainer Box",
@@ -300,7 +336,8 @@
    "avg30": null,
    "added": "2025-05-07",
    "currency": "EUR",
-   "source": "Cardmarket"
+   "source": "Cardmarket",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/630688_200w.jpg"
   }
  ],
  "discord": [
