@@ -13,6 +13,13 @@ alerts:
   alert_on_unknown_type: true
   # Never alert above this price, even for unknown types.
   max_price_unknown_type: 60.00
+  # Optional quiet hours for news/deal pings. Off unless you set enabled: true
+  # or the QUIET_HOURS=1 environment variable. Restock pings still go out.
+  quiet_hours:
+    enabled: false
+    start: "22:00"
+    end: "07:00"
+    tz: America/New_York
 
 # Price ceilings by product type (US MSRP). Anything above ceiling + tolerance is treated as
 # gouged and skipped. Matching is by words in the product name, checked top to bottom, so
@@ -47,6 +54,12 @@ msrp:
   - type: Build & Battle
     match: ["build & battle", "build and battle"]
     max: 21.99
+  - type: League Battle Deck
+    match: ["league battle deck"]
+    max: 29.99
+  - type: Battle Deck
+    match: ["battle deck"]
+    max: 19.99
   - type: ex Box
     match: [" ex box", "ex collection box"]
     max: 21.99
@@ -65,6 +78,35 @@ msrp:
   - type: Single Booster Pack
     match: ["sleeved booster", "booster pack", "1 pack", "single pack"]
     max: 4.99
+  # Specific collection boxes come before the generic Collection Box catch-all.
+  # Ceilings are current US retail (Pokemon Center / recent sets), 2026-12.
+  - type: Premium Poster Collection
+    match: ["premium poster collection"]
+    max: 49.99
+  - type: Premium Figure Collection
+    match: ["premium figure collection"]
+    max: 69.99
+  - type: Deluxe Pin Collection
+    match: ["deluxe pin collection"]
+    max: 24.99
+  - type: Binder Collection
+    match: ["binder collection"]
+    max: 31.99
+  - type: Poster Collection
+    match: ["poster collection"]
+    max: 18.99
+  - type: Tech Sticker Collection
+    match: ["tech sticker collection", "sticker collection"]
+    max: 15.99
+  - type: Figure Collection
+    match: ["figure collection"]
+    max: 29.99
+  - type: Knock Out Collection
+    match: ["knock out collection", "knockout collection"]
+    max: 9.99
+  - type: Pin Collection
+    match: ["pin collection"]
+    max: 14.99
   - type: Collection Box
     match: ["collection"]
     max: 49.99
@@ -73,7 +115,7 @@ msrp:
 # and none of `exclude`).
 filters:
   require: ["pokemon", "pokémon"]
-  card_words: ["trading card", "tcg", "booster", "elite trainer", "collection", "tin", "blister", "build & battle", "card game"]
+  card_words: ["trading card", "tcg", "booster", "elite trainer", "collection", "tin", "blister", "build & battle", "battle deck", "card game"]
   exclude: ["video game", "nintendo switch", "plush", "figure", "funko", "lego", "sleeves only", "binder", "deck box", "playmat", "costume", "t-shirt", "backpack", "pokemon go plus", "amiibo", "book", "guide"]
 
 # Market values: TCGplayer market prices (free daily data from tcgcsv.com), added to each
@@ -87,7 +129,7 @@ market:
   digest_top: 10
 
 # Live news and deals, checked every hour. Headlines and links only.
-# Reddit, X, Discord and TrackaLacker block automated readers, so they aren't here.
+# Direct Reddit RSS/JSON is blocked, so r/PKMNTCGDeals is read through Google News.
 news:
   ping_deals: true     # phone ping when a new deal or restock post appears (batched)
   feeds:
@@ -118,6 +160,11 @@ news:
     - name: Google News
       google: "pokemon card prices (market OR sales OR graded OR psa) when:7d"
       kind: market
+    - name: Reddit
+      google: "site:reddit.com/r/PKMNTCGDeals when:7d"
+      kind: deal
+      via: Reddit
+      assume_pokemon: true
 
 stores:
   bestbuy:

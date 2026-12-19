@@ -1,8 +1,36 @@
 {
- "updated": "2026-12-19T03:32+00:00",
- "feeds_ok": 8,
+ "updated": "2026-12-19T05:25+00:00",
+ "feeds_ok": 9,
  "errors": [],
  "items": [
+  {
+   "title": "“Mega Lucario Z ex Premium Collection” Revealed for March!",
+   "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-lucario-z-ex-premium-collection%E2%80%9D-revealed-for-march.157208/",
+   "source": "PokéBeach",
+   "published": "2026-12-19T05:20+00:00",
+   "kind": "news",
+   "via": "PokéBeach",
+   "store": "",
+   "key": "megalucariozexpremiumcollectionrevealedformarch",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "The Pokémon TCG 30th Celebration Binder Collection is over $10 off at Amazon: Shop now before it sells out",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm9NU2ZfOG9jZjhyQUVGX2J0RVN3aEstdTFKWjdqeW1ZN0tyWlFQTUh5VlR5OTVyTHhJSXlUWC1xTkcxMWJVZmVrZjZFaFdkLTZiakltRkxvejZFdVpRLXM3TG9iUnNXWGo5R3hDbGY0U2pXZW1jS19kRWNHaWUya1NOMm95dzg?oc=5",
+   "source": "Mashable",
+   "published": "2026-12-19T03:45+00:00",
+   "kind": "deal",
+   "via": "Google News",
+   "store": "Amazon",
+   "key": "thepokmontcg30thcelebrationbindercollectionisover10offatamazonshopnowb",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T03:32+00:00"
+  },
   {
    "title": "7 Valuable Stantler Pokémon Cards Worth Hitching to Santa’s Sleigh",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXBkUnVnVWZDMlhUM3BxNG84dE10RTdYVGxzODR1VDhRMG5MVWw5LXJtekk1UldtaVVIOWpRV0M4Yl9yMVN6SlFUdHdQNjdYaWNBc3RVY0N6LU1obXRHSmExZE9mQl8wbm5aeEJuUGp6azQ3Z3F2eTM0TTNrdHBoUVo1MkZHZUFOY1NmOElhMXB3a0Jjd2d2WDRDX3FyZmZ2Q3pZUkNHeTBTdw?oc=5",
@@ -12,6 +40,9 @@
    "via": "Google News",
    "store": "",
    "key": "7valuablestantlerpokmoncardsworthhitchingtosantassleigh",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -23,6 +54,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "megaevolutiontcgstackingtinsrevealedformarch",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -34,17 +68,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "gempackvol8toreleaseinchinafeaturingexclusiveflaaffy",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "“Mega Lucario Z ex Premium Collection” Revealed for March!",
-   "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-lucario-z-ex-premium-collection%E2%80%9D-revealed-for-march.157208/",
-   "source": "PokéBeach",
-   "published": "2026-12-19T02:19+00:00",
-   "kind": "news",
-   "via": "PokéBeach",
-   "store": "",
-   "key": "megalucariozexpremiumcollectionrevealedformarch",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -56,6 +82,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "pokmontcgphantasmalflamesboosterbundlesarebackundermarketpriceatamazon",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -67,6 +96,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationultrapremiumcollectiongetsapricecutatamazon",
+   "price": 374.99,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -78,6 +110,9 @@
    "via": "Google News",
    "store": "",
    "key": "bestpokmontcgdealprismaticevolutionselitetrainerboxiswellundermarketpr",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -89,6 +124,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationpostercollectionisunder41onamazon19off",
+   "price": 41.0,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -100,6 +138,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcgmegaforcestinsareclosetotheiralltimelowpriceonamazonsavene",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -111,6 +152,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "prizepackseriestentoreleaseinjanuaryfullsetlistrevealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -122,7 +166,24 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcgprismaticevolutionssuperpremiumcollectionisundermarketpric",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "WALMART LOTTERY DECEMBER 21ST",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-18T21:59+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Walmart",
+   "key": "walmartlotterydecember21st",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145",
@@ -133,6 +194,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationelitetrainerboxisbackinstockatamazonshopfor",
+   "price": 145.0,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -144,6 +208,9 @@
    "via": "Google News",
    "store": "",
    "key": "bestpokmontcgdealgrabthelumiosecityminitinsatmarketprice",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -155,17 +222,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "thepokmontcgdestinedrivalselitetrainerboxissignificantlyundermarketpri",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "The Pokémon TCG 30th Celebration Binder Collection is over $10 off at Amazon: Shop now before it sells out",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm9NU2ZfOG9jZjhyQUVGX2J0RVN3aEstdTFKWjdqeW1ZN0tyWlFQTUh5VlR5OTVyTHhJSXlUWC1xTkcxMWJVZmVrZjZFaFdkLTZiakltRkxvejZFdVpRLXM3TG9iUnNXWGo5R3hDbGY0U2pXZW1jS19kRWNHaWUya1NOMm95dzg?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-18T20:01+00:00",
-   "kind": "deal",
-   "via": "Google News",
-   "store": "Amazon",
-   "key": "thepokmontcg30thcelebrationbindercollectionisover10offatamazonshopnowb",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -177,6 +236,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokemontcgpocketbestmegaeelektrossexdeckguide",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -188,6 +250,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "walmartsextendedcybermondaysalepokmon30thcelebrationanddestinedrivalsa",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -199,6 +264,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "bestpokmontcgdeal36packpitchblackboosterdisplayboxisbacktoaround190ata",
+   "price": 190.0,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -210,6 +278,9 @@
    "via": "Google News",
    "store": "",
    "key": "gameonpokmontcgpocketgetsnewexpansion",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -221,6 +292,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "thepokmontcg30thcelebrationboosterbundleisclosetomarketpricewitharecor",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -232,6 +306,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "bestpokmontcgdeal30thcelebrationetbisalmost60offatwalmart",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -243,6 +320,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcgcharizardexspecialcollectionisclosetomarketpriceonamazonsa",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -254,17 +334,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcgpitchblackdisplayboxgetsasurpriseholidaydiscountatamazonsa",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Unassuming Pokemon Rare Card Spikes 292% and Crosses $100 Value",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSzF3ZUpqLW5jRlBMdG5UQVYyX2tOTEFtRWpNX2hPOGtMU2RLWjJYVzY0dWprNmdrZXBfSlViOTNsMU5YX3dGMUdZVnI1ME5kWjFha3JYNkpzcDRLRDZQWVVxdjVpemZtV2pFX1BuV1FVNDljemRZbGQweHVrS192U1kxLVlSU2ZCSUZfNXNUaXRrSllOV2ppQjNmcw?oc=5",
-   "source": "OpenCritic",
-   "published": "2026-12-18T16:59+00:00",
-   "kind": "deal",
-   "via": "Google News",
-   "store": "",
-   "key": "unassumingpokemonrarecardspikes292andcrosses100value",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -276,6 +348,9 @@
    "via": "Google News",
    "store": "",
    "key": "bestpokmondealmegaevolutionpitchblackboosterbundleisonsalefor5224",
+   "price": 52.24,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -287,6 +362,9 @@
    "via": "Google News",
    "store": "",
    "key": "inthisbizarreofficialpokmontournamenthumanplayersfollowaiorders",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -298,6 +376,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokemontcg30thcelebrationelitetrainerboxdeal60offrightnow",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -309,6 +390,9 @@
    "via": "Google News",
    "store": "",
    "key": "coinbasecollectletsusersbuygradedpokmoncardswithusdc",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -320,6 +404,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "walmartcutspokmon30thcelebrationboxpriceto119dollars",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -331,17 +418,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "walmartandamazonexpandpokmon30thanniversarydeals",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Walmart Cuts Pokémon 30th Celebration Box Price to $119",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JdW5saEtFYWdQWlJ1SjA1c3I1VTN0am42NlRCb055bkVXN2V0X0ZDM1FtcW8wdWpWR3ZraXJSZW85dTNVcGJoUmlFQXNha1hsSjQzdi1EWTkxTTZQQVNqT3ZPWjMydWtrUkpVemowcFFSN29xd2d4aUotWQ?oc=5",
-   "source": "Demokratis.co.id",
-   "published": "2026-12-18T15:12+00:00",
-   "kind": "deal",
-   "via": "Google News",
-   "store": "Walmart",
-   "key": "walmartcutspokmon30thcelebrationboxpriceto119",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -353,6 +432,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "pokmon30thcelebrationboxesreachholidaydealsatwalmart",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -364,6 +446,23 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "walmartcutspokmon30thcelebrationbundleto6397dollars",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Unassuming Pokemon Rare Card Spikes 292% and Crosses $100 Value",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUtVSzNRY3NHNXlud1RhN0Y5cE1EMDFjXzg2aURDUjBrTXZodERVUGhzMUtUSTFXM2lNMlRta1JYTE9NSWZfbzJHVDF6U1kxYk93ZWJMU3djYkJXNWRhZWx0OVZnRDdmaFo0NEFwTVBCeTdISFI3bFlUazI5SV9hYjlfS053V0tBVkpBSHh4WUptWjZRMWc?oc=5",
+   "source": "GameRant",
+   "published": "2026-12-18T15:00+00:00",
+   "kind": "market",
+   "via": "Google News",
+   "store": "",
+   "key": "unassumingpokemonrarecardspikes292andcrosses100value",
+   "price": 100.0,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -375,6 +474,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmoncustom30thcelebrationtshirtshowtogetanypokmonmashable",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -386,6 +488,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "thepokmontcg30thcelebrationelitetrainerboxisclosetomarketpricewithwalm",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -397,6 +502,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokemontcgchinasgempack8isflaaffythemedanditsincredible",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -408,6 +516,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "24ofthebestcollectiblegiftsatamazonlastminutedealsonpokmonmagicthegath",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -419,6 +530,9 @@
    "via": "Google News",
    "store": "Walmart",
    "key": "bestpokmontcgdealflowingfistselitetrainerboxisalreadydowntoarecordlowp",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -430,6 +544,9 @@
    "via": "Google News",
    "store": "",
    "key": "bestpokmontcgdealdeltareignelitetrainerboxdropstoanalltimelowprice",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -441,6 +558,9 @@
    "via": "Google News",
    "store": "",
    "key": "bestapptorippokemoncards2026pokemonripapps",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -452,17 +572,23 @@
    "via": "Google News",
    "store": "",
    "key": "tcgpocketlegendofthesilveroceanexcardanalysis",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
    "title": "Bangkok Pokémon Center Guide (2027): Exclusive Merchandise & Events",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFRfRnZ2LXdqZXcwUjNQYng0M2pibC1fZFRRaVpWOENpU1VXemExR0JHWGJGU3NRakoyeU5EdGVsMVMxVTdtTmIyclFEalViQjJ4bjBmVEdXWm9QZXhtbjQ0QlZnZS1HUWpvanJFdzBZdjJIaGRyMUhzZTVxUl9wZGdvQXp6WHpGR2pTaGs4UDd3dk5sMDNfcWJvNDRxUkk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWnZjUHhBSUxqOTFLQ0VqOFNPZjZDTi1iZE9ORjhOWnZkRkNZeUZyUTROdXVaSnRXLVdlT3JfVF9KMzZYSnE5RGtza1E0M0RMU0dyZ1RmdkYwclR2ZV8xT0dTLWgwbEV2dWlKSw?oc=5",
    "source": "Funliday",
    "published": "2026-12-18T06:37+00:00",
    "kind": "deal",
    "via": "Google News",
    "store": "Pokémon Center",
    "key": "bangkokpokmoncenterguide2027exclusivemerchandiseevents",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -474,6 +600,9 @@
    "via": "Google News",
    "store": "",
    "key": "crooksstealboxesofpokmoncardsinwarehouseheist",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -481,10 +610,13 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3NyV3ZuaFRRalk4bENQRWxrSXlIMnJoNGhHWFd5dVFQaTRuc2gxd1U4U0dUZlh0SFZ5LWY4UDZPNmZQTkpwRmNIV3hFU3lIS2RCd1RHY1R2bXkzWExwSmhmN1FseDFEZ2xWXzhIMmt4Ulp6aG1MVTM3WVg2NXNaRWlJekF3U1lkcDN0OVVENG9vQWRhQXU4Rg?oc=5",
    "source": "Bitcoin News",
    "published": "2026-12-18T04:30+00:00",
-   "kind": "deal",
+   "kind": "market",
    "via": "Google News",
    "store": "",
    "key": "coinbaseenters23bonchaintradingcardmarketwithpokmonpacks",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -496,6 +628,9 @@
    "via": "Google News",
    "store": "",
    "key": "10mostvaluablepokmoncardsfromtheswordshielderarankedbyprice",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -507,6 +642,9 @@
    "via": "Google News",
    "store": "",
    "key": "4new2027pokmontcgreleasesconfirmedwonderfulwaterstinsmegalucariozexpre",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -518,6 +656,9 @@
    "via": "Google News",
    "store": "",
    "key": "newpokemontcgflowingfistscardrevealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -529,6 +670,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmontcgpocketunveilsmajesticpiplupartfornewexpansion",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -536,11 +680,28 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGxiMTlvRGNQZ1JQR0FSN3R5WUNNWDlvWm83VWVMZlc5LW4wVnlNOFJkWkRHUUJ5V25LdDVFNUk3b2xWNnlZRE1ncGE0UHk4Z3N0QXlTTFFVQVZkOUp0UFpWeGtjYUpFeGdSbjBTS01vUFJTbjh5UVMwLVZnY3B4azN6TXhic2ZjRlB1ZXdMRDBIY0dfaWQxdGszaVNWYUU5VVNGa1pfTHFER2hKOGFNMzM3WDVUcnFjNS1mVmlTbDBxXzFNWGY1NDlpMmlNdzZ2?oc=5",
    "source": "ComicBook.com",
    "published": "2026-12-17T23:58+00:00",
-   "kind": "deal",
+   "kind": "market",
    "via": "Google News",
    "store": "",
    "key": "4uniquelyrarepsa10pokmoncardsfrom1997combineforatowering1266kinrecenta",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "COSTCO ASCENDED TINS BUNDLE LIVE",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY3TURqU2c2R01ramh1aC1nSEE5RUItMXRoQjdhQTFENnRIMVliTTJCQ1Ria3Y4Q0RnRHl0SkpJVXBOSmZUVk5RM1R3a0RnaWRmc3BfWFU1T2VHUUJ1RGM4QmRxcS1pQ0ZuQUdfc2NBVjhORG5FMmhnajRIVWlILUV0Tl9EamVSWGJZbzlWZ1FsZw?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-17T23:23+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Costco",
+   "key": "costcoascendedtinsbundlelive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "The Pokémon TCG 30th Celebration Figure Collection has dropped to a new low price on Amazon",
@@ -551,6 +712,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationfigurecollectionhasdroppedtoanewlowpriceona",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -562,6 +726,9 @@
    "via": "Google News",
    "store": "",
    "key": "coinbasecollectlaunchespokmoncardripping",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -569,10 +736,13 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDZIdjlxc3Q0Mnk1X0o4YXhEa2hMOXNEWFVMQXAwakZfRWgwdXVuN1VZelZTLWEtdThSQk9NQXM1bWJlclRhYmR3blNLbm1xV01EYUVNVl8za2VPME10VExuWHN3MFJJVElnWUxSVTBwelNaOGJFNFpjVzdiLWJjODJwdmlmQ21BT0RGX24xM3M5cEJRRGNKdW16d3pLdTdYbXhhbjY1S3BkTEpsNnd1R05HYUxFS0QzbXg2a3NWaGUyekgt?oc=5",
    "source": "NewsBreak: Local News & Alerts",
    "published": "2026-12-17T22:04+00:00",
-   "kind": "deal",
+   "kind": "market",
    "via": "Google News",
    "store": "",
    "key": "pokmoncardsworthatleast9000stolenfrompelhamcomicbookstore",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -580,10 +750,13 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPNmFCYmx5aWx5a1BGWFZycUJwZ1RGclB5UGRFM3pMOXBQbjNETi0tSjhKTWI4WkRqamZnRHpERGZaQWlzS0JMdDk1NWdkak9LTDZtb2VrVDBHbWR1ODk3RlVERFJVZWhkYUlWZ3c0Y1E3bUJySjNMOQ?oc=5",
    "source": "Comic Book Resources",
    "published": "2026-12-17T21:50+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "pokmontcgboosterboxsellsfor13millionwithouteverbeingopened",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -595,6 +768,9 @@
    "via": "Google News",
    "store": "",
    "key": "coinbaseisaddingpokemoncardpackripping",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -606,6 +782,9 @@
    "via": "Google News",
    "store": "",
    "key": "howwerankedthebestpokmoncardsof2026",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -617,6 +796,9 @@
    "via": "Google News",
    "store": "",
    "key": "iexploredtheentirehistoryofpokmoncardscollectiblesyoutube",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -628,6 +810,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokemontcgenhanced2packblisterflygongoodrakommoorevealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -639,6 +824,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmontcgwonderfulwatersminitin",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -650,6 +838,9 @@
    "via": "Google News",
    "store": "",
    "key": "getexclusivecosmeticrewardsthisholidayseasoninpokmontcglive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -661,6 +852,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "pokmonscarletvioletboosterboxwayundermarketonamazon",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -672,17 +866,9 @@
    "via": "Google News",
    "store": "",
    "key": "playpokmonprizepackseriestenrevealed",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Rip Pokemon Packs Online 2026 - Best Pokemon Rip Apps",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uc2N0LTZWcXdTc0NSZjhhekJEeTYzTVN2WVNoRjctVzV5dGpFS1R1aFhqOHpweHZlY2ROSFZwU2RSNm54SEJ5UjlJSW1xQlpFeDlnQUlSU2FBYXZ4VlZDcUR3?oc=5",
-   "source": "GamesHub",
-   "published": "2026-12-17T16:15+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "rippokemonpacksonline2026bestpokemonripapps",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -694,6 +880,9 @@
    "via": "Google News",
    "store": "",
    "key": "receiveplaypokmonprizepackseriestenatyourlocalplaypokmonstore",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -705,6 +894,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "legendofthesilveroceanall132cardsrevealedfrompocket",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -716,6 +908,9 @@
    "via": "Google News",
    "store": "",
    "key": "onlinepokemonpackopening2026bestpokemonripapps",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -727,6 +922,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmontcgpocketslegendofthesilveroceanisoutnow",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -738,6 +936,9 @@
    "via": "Google News",
    "store": "",
    "key": "machampblastoiseandmorepokmoncardsrevealedforflowingfists",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -749,6 +950,9 @@
    "via": "ICv2",
    "store": "",
    "key": "psarevealsmonsterhitsforgodzillacgpokmonmagicandmore",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -756,10 +960,13 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX2dMMFlCSEQtdHRVU0t0ZUtvZDVGcm5BaDBtbml0QmNVQk5UZUQtX2hQWXdQcTJkU3poUXh6cHYtZnVPX1ZuUXFQby1Nak5LaTVtSjZtOTlvaFgtZ1c3Z1JXUmFhcFA5UWFNUy1HWmdWVEZZRWRYSWdydw?oc=5",
    "source": "Mashable",
    "published": "2026-12-17T11:25+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "bestlastminutepokmondeals202630thcelebrationmegaforcestinsascendedhero",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -767,10 +974,13 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qZHNVYTc2cnpsVzc3X0ZDSy0wbEFBdUV0VmpNSXhGdFFFb3RUYXBmWGpKeXM2V0VYTTFTU1hJVGF0WW9FaGVxUkx3UjB5ejJ4bTlSUHZLaUFaODl6cTFydl9TZjN5Tl9uU2J4Qmp4UUhIS2VscFV4bVVCOEtZNEk?oc=5",
    "source": "Wargamer",
    "published": "2026-12-17T11:24+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "ancientpokmontcgboosterboxsellsfor1375million",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -778,10 +988,13 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFQ5aUl6ME5GTHVsb0lOT2ZLNXg3MGZiUy1KOXFYQzVHUnJFdWQwbmxsWGZSZWpaajVtdE9VamRfczNDMlNOdzR2M3F6QVdRX3hoX0F2cGprWkVOcE84aEZjbUN1R1hBaUZCVXVYV3dCT0ZjUDJjN252NmdNQlJENkFteTgyLVJWOGRqODZQOHpWTjcwWlo5d2lZWEhmQkY5SXlJUnFaVQ?oc=5",
    "source": "Gambling News",
    "published": "2026-12-17T10:29+00:00",
-   "kind": "deal",
+   "kind": "market",
    "via": "Google News",
    "store": "",
    "key": "itsofficialcoinbaseenters2bdigitalpackripsmarketwithpokmon",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -793,7 +1006,24 @@
    "via": "Google News",
    "store": "",
    "key": "threenewpokmoncardsrevealedaheadofflowingfiststcglaunch",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Pokémon TCG Flowing Fists: Exclusive Squirtle, Wartortle, and Blastoise Card Reveal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWR2M3B1N2MzY3U4eDBDNFU2VVNYMHNjbEU0elNsUnlFXzc3ZVZ3Vy1vZ1JBb2dWLWxhNWJoLVFUakNwYS1HUXk3UHpEMmdhSFhuX0d6bGprUWlpcEN4THNjMU1KYmI2TllQUW5IYlNRRHRZWG5pN2xIZFpCMTRJdThGMThFbmJORHV4ZzNQX3JhakU3X1JfVW4zcw?oc=5",
+   "source": "IGN",
+   "published": "2026-12-17T10:03+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "pokmontcgflowingfistsexclusivesquirtlewartortleandblastoisecardreveal",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "Exclusive: First Look at the New Squirtle, Wartortle, and Blastoise Cards in Pokémon TCG’s Flowing Fists Expansion",
@@ -804,7 +1034,10 @@
    "via": "Google News",
    "store": "",
    "key": "exclusivefirstlookatthenewsquirtlewartortleandblastoisecardsinpokmontc",
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T03:32+00:00",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false
   },
   {
    "title": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
@@ -815,6 +1048,9 @@
    "via": "Google News",
    "store": "",
    "key": "exclusiveherespokmonsnexttcgcardfromfistofthenorthstarcocreator",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -826,28 +1062,23 @@
    "via": "Google News",
    "store": "",
    "key": "exclusivefirstlookattwonewcardsfrompokemonsnextmegaevolutionset",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
    "title": "McDonald’s x Pokémon Happy Meal Launches With Trading Cards, Mini Charms And More",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4c01TZUI0di14aWw2SlRYY1RCRXpIbXdBUnpyc1FiRGF1alotQUd4TG5hTUtScDdwcTJHYThHMmtrVzBmS3JjUVRjenNwVFZMSndnNjJJWjdMbmw10gHcAkFVX3lxTE5CbG90bkxRbUxzWHFYZEJTOGx6QlVaVGRyOVJwLTJGWG9uOGktUXNBdmtWRmkwRDdvWHNUcEhleDZFc1VhcVpkQmJFSlFseGgtemZFekpkVmRnbkw3RmN3WVFKblpVcUoxQXNtSGxsZF9vWVJCZDQ2MVhYZUhHVUZHMzRGZUY1U1JfRWVLeWtiWkdSRWtLQ0hFeUJwNUxOVVdzWVYyVl92OHFWSFA5Y1RNX0gxWmpFb3dtU1FqQlBZMVNnMU9JOG1lSG5TUm41MUlERi1DZmp0RUNZUW56dHJDbUdNNFNMVDAxb3lPR3hfU2d2b3lNOHpDVkN5QnN4aldYWXdYOHJuOEg4UnZfQVJNWTlSdk9WaDMxbm93eFl6bWEwSWF3aGZSWkdfdWx3LVFGMkIta1dDaGhoSGVuOVFRVXY1eHdjRDlEZHBRX05lUU4xX1ItUGxIZG5ITw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4c01TZUI0di14aWw2SlRYY1RCRXpIbXdBUnpyc1FiRGF1alotQUd4TG5hTUtScDdwcTJHYThHMmtrVzBmS3JjUVRjenNwVFZMSndnNjJJWjdMbmw10gFiQVVfeXFMT0VYSEFmcElLS0YzckItX2VCZWJjaHVYRlg4OWItT3l6VGRMVUFHbU5GMnd5OUtVcTZsUzkzSWpoZlBweG9keWZxQzMyYnVpN3JZTUhDc3RXRV8xUkszb0RwRXc?oc=5",
    "source": "Eatbook.sg",
    "published": "2026-12-17T09:08+00:00",
    "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "mcdonaldsxpokmonhappymeallauncheswithtradingcardsminicharmsandmore",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Complete Pokémon Flowing Fists Set List Revealed",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1EX0xaZ3R0Y1ZMQm9Uc2x3X3lmUVlZRjlyUjlZbTA1U0E0VnJhdlVRelNxUm9yOGFSRlQ5YjVvRHo4YkQwSXU0aTVqT2s4SjZzSWVXZjhMT0gxTFpOWElmaHBmRGxOWVRTVDFLQ3BTS01GMFYwdV96MlljWUNlQUdKTEJneUJpeFBXQlNfSWJxcjd1TDZHNDhKUlZKalZPWTZWRlVsUHU?oc=5",
-   "source": "Joseph Writer Anderson",
-   "published": "2026-12-17T08:00+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "completepokmonflowingfistssetlistrevealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -859,6 +1090,23 @@
    "via": "Google News",
    "store": "",
    "key": "pokemonmysteryboxeswhichsitesareworthit",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Complete Pokémon Flowing Fists Set List Revealed",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1EX0xaZ3R0Y1ZMQm9Uc2x3X3lmUVlZRjlyUjlZbTA1U0E0VnJhdlVRelNxUm9yOGFSRlQ5YjVvRHo4YkQwSXU0aTVqT2s4SjZzSWVXZjhMT0gxTFpOWElmaHBmRGxOWVRTVDFLQ3BTS01GMFYwdV96MlljWUNlQUdKTEJneUJpeFBXQlNfSWJxcjd1TDZHNDhKUlZKalZPWTZWRlVsUHU?oc=5",
+   "source": "Joseph Writer Anderson",
+   "published": "2026-12-17T08:00+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "completepokmonflowingfistssetlistrevealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -870,6 +1118,9 @@
    "via": "Google News",
    "store": "Pokémon Center",
    "key": "euic2027inlondonspectatorticketspricespokmoncenterandhowtogettherefrom",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -881,6 +1132,9 @@
    "via": "Google News",
    "store": "",
    "key": "psa10charmanderarsv2a168165enhancedexpansionpackpokemoncard151",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -892,6 +1146,9 @@
    "via": "Google News",
    "store": "",
    "key": "fivepleadguiltytohighvaluepokmoncardburglary",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -903,6 +1160,9 @@
    "via": "Google News",
    "store": "",
    "key": "psa10slowpokepmp070pokemoncardgamemegapromocardpackvol3",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -914,6 +1174,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmonenthusiastturnshobbytocareerwithnewshop",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -925,7 +1188,10 @@
    "via": "Google News",
    "store": "",
    "key": "lostoriginelitetrainerboxpackopeningpart377channelprofitlossseriespoke",
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T03:32+00:00",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false
   },
   {
    "title": "Coinbase Launches Pokémon Card Packs on Base",
@@ -936,7 +1202,24 @@
    "via": "Google News",
    "store": "",
    "key": "coinbaselaunchespokmoncardpacksonbase",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "COSTCO ASCENDED IS LIVE",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0pDNl9XdGJLd3hyaDVoaVVrbkRBQ0xIZjZaNzFONFpEZ3prVXZhazdEUXZxRFFmbVJRVVh1VUtuOGs2aDlKaWxhYUZzNlZwUjlTODg4UmhvZjF0eFVFb0FtdWp1NERaLWhvM3pvbzFMWkpqYnZZdlRidWwwdEhkc0dqTmYyZw?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-17T02:26+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Costco",
+   "key": "costcoascendedislive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "New Pokémon TCG Pocket Expansion Is Now Live With Lugia ex and Mega Delphox ex",
@@ -947,29 +1230,80 @@
    "via": "Google News",
    "store": "",
    "key": "newpokmontcgpocketexpansionisnowlivewithlugiaexandmegadelphoxex",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "walmart has another big wave of drops live!",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-17T02:07+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Walmart",
+   "key": "walmarthasanotherbigwaveofdropslive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "Regular Holo Lucario Pokémon Card From 2011 Pulls In an Astounding $45.6K at Auction",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1QycjNFb2NXOVlmdE9KN0xRLS1QaVBhNG5lWXFUR3lpZkF5M1pOS1NxVmFSeHo0dENoamozbXNvdFk3S3lVU01XQjhFRHVGVW5XZTYwbHQ3eTVuS2dQazVnMWtrQkhCeUhpTHkxdEhUU2N4S0Z0QUNBSXNDZVVmVmxSVUszZUQ5Y1Y1ZDNiaTFmeUo0UVd2QlR2WE4yTlN0dXBvMHU0M3BMVGJ3MFA3QjNjcUdYWjNXUXJhQjYwcVFFdw?oc=5",
    "source": "ComicBook.com",
    "published": "2026-12-16T23:26+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "regularhololucariopokmoncardfrom2011pullsinanastounding456katauction",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "COSTCO 30TH BUNDLE LIVE!",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGk1WXBGSzZRUEpMOC12X0dnbmFuaUJHY3doeWI2alJrQ1pEZVIyU0lRel9DVnBRY2VhamtuREJKaFBhZWVBLWdmSWZTWUxyQ1kzdTZGdjhDeDZGN2RzRnF3NC1SalVUSk91NExYVE5EQXpHeEEtWm14UkdRR1VoS1phNDYxUQ?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-16T23:10+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Costco",
+   "key": "costco30thbundlelive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "Ultra Rare Promo Pokemon Card From 1999 Sells For Over $610,000",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tWEstcmtWeEw3TjR5aHpyUzRDMVlRSGRGMVZmQ29Na2VMLVl5ZzE5anBwVWFDLWFGV3BXdVMtX1NQRk5yOExYa3BjdVlHVW52V1V5NlFpdEVmWGhOM1JGM3BvS043Z0k?oc=5",
    "source": "IMDb",
    "published": "2026-12-16T22:08+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "ultrararepromopokemoncardfrom1999sellsforover610000",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "WALMART LOTTERY LIVE NEEDOH AND POKEMON",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hwN1BYVFBxZHBMNWZSQXl2MWtKSlJzblRHZnFLVHZfR2wwclhuZVRxUUJ3aEV4MGtkMEFUSDNYeFhEQUhPbENmZTZ0aWFSNFZpRkJMNWFOTE91VFVBaDNPUU1EaUxrTUdVLVhhUlhSck5fc1psQW4xOWVKV29FOV9pZ0lqcVdYYjVJVjVBd2RPLWc5amxEZExlSQ?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-16T21:58+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Walmart",
+   "key": "walmartlotteryliveneedohandpokemon",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "The Pokémon Company - Pokémon Trading Card Game & Pokémon TCG Pocket – \"Mega Evolve Your Collection\" - LBB",
@@ -980,7 +1314,24 @@
    "via": "Google News",
    "store": "",
    "key": "thepokmoncompanypokmontradingcardgamepokmontcgpocketmegaevolveyourcoll",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Samsclub 30th lottery live",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0dmSklmdEtCdUVUSGJ0Y1JTenl4QlZqVWdmMmNSNFBoUVV4QjI2NGFvNlRZelE3U01UVFZxTGdqMFBaLS1Qd0ZhZHQxeEk3V3VXanB5cGZQWlFqWk9tbmN3ZDN2OGVhelZCNlltYVBSWjFXZHhaSzRJeTNSLU5BcmdDLUJsbHF1YUE?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-16T21:11+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Sam's Club",
+   "key": "samsclub30thlotterylive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "Five men accused of stealing valuable Pokémon cards from Nottinghamshire warehouse plead guilty",
@@ -991,6 +1342,9 @@
    "via": "Google News",
    "store": "",
    "key": "fivemenaccusedofstealingvaluablepokmoncardsfromnottinghamshirewarehous",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -998,10 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1hWenFUeW5IWFZHUHR2MGx3cTFiQ3FvMjMtRDVIOGxVZ1JzVlh0d3VOdDFQUmxCRVVOMk9XVzJBN3VVNzhwNXpfRFF0dlExUk84bEo3VlppWEFNOGRfcHg1TWk0VkVwMFRGRmVna2FGZlI1N2hDeV83SDFzZjgwRVJTQzkzMGNPM0lGSFM1Yw?oc=5",
    "source": "The Game Haus",
    "published": "2026-12-16T20:53+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "bestpokmoncardstockingstuffersunder252026",
+   "price": 25.0,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1009,21 +1366,13 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmRsSHdTcUlJWktMRHJxX1QtVVBQSlVnM3QyOEVKYTFvSk9WbFBkMFMzWXp0ZV9hbmNPb0JkZ2hqNjRDUzk1aHZUU1JMaEkxUWV5bjFaM1ZzXzlGWk8xWFZEdFVrUmIxZ0hsYmJ6cFBWWjNSSEtKeHRLRVQwUjROUHNNcEtWaE1ERTg3eUZmcFE5NS1hbWFxQVlqQ2xURUVySm1DN3Y0eldpTmMtV2V1N3dGS1ZhMVlKM2w5Zw?oc=5",
    "source": "GoNintendo",
    "published": "2026-12-16T19:17+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "reminderpokmontcgpocketlegendofthesilveroceanexpansionnowavailable",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Coinbase Collect lets users buy graded Pokémon cards with odds upfront",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xcUQ0WE1LTVFkWF9xMDVyRThTQ3JLdnVicUFwczhFZkVVSUduTjBWN1Bsc3gzV1ZzN0xvNjdLc3p5WUtMZmpsVGxqU0tQYWgya0pOYmgzTzRmYlhVNzlBRlEyb09rV1pxOFBDX3pFWUM?oc=5",
-   "source": "The Cryptonomist",
-   "published": "2026-12-16T18:46+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "coinbasecollectletsusersbuygradedpokmoncardswithoddsupfront",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1035,6 +1384,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmontcgpocketslatestboosterpacklegendofthesilveroceanisnowlive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1046,6 +1398,9 @@
    "via": "Google News",
    "store": "",
    "key": "abulbasaurarsv2a166165enhancedexpansionpackpokemoncard151",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1057,6 +1412,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmoncardsworth4400stolenbyyobleavesmanfeelingviolated",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1068,6 +1426,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "snagthepokmontcg30thcelebrationelitetrainerboxfor145atamazonclosetomar",
+   "price": 145.0,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1079,6 +1440,9 @@
    "via": "Google News",
    "store": "",
    "key": "newpokmonleaguekitsarecomingtoplaypokmonstoresinjanuary2027",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1090,6 +1454,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thispokmontcgmegaforcestinis27offatamazonandarrivesbeforechristmas",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1101,6 +1468,9 @@
    "via": "ICv2",
    "store": "",
    "key": "anothercompanyjustbannedgradingcertainhighendpokmontcgcards",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1112,6 +1482,9 @@
    "via": "PokéBeach",
    "store": "Pokémon Center",
    "key": "flowingfistspreordersnowliveonpokemoncenter",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1123,6 +1496,9 @@
    "via": "Google News",
    "store": "",
    "key": "wheretobuypokmoncardslateststockupdatessealedsetsatmsrppricesandmore",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1134,6 +1510,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmontcg2027productreleasecalendar",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1145,6 +1524,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationpostercollectionisbackunder40onamazon",
+   "price": 40.0,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1156,6 +1538,9 @@
    "via": "Google News",
    "store": "",
    "key": "megacharizardupcpokemoncardsopeningpokemonunboxingpokemontcg",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1167,6 +1552,9 @@
    "via": "Google News",
    "store": "",
    "key": "apokemontcgboosterboxjustbrokeaworldrecord",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1178,6 +1566,9 @@
    "via": "Google News",
    "store": "",
    "key": "10mostexpensivepokmoncardseversold2026list",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1189,6 +1580,9 @@
    "via": "Google News",
    "store": "",
    "key": "therarestpokmoncardsandwhattheysoldfor",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1200,17 +1594,9 @@
    "via": "Google News",
    "store": "",
    "key": "the15mostexpensive30thcelebrationpokmoncards",
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Pokemon Card Packs 2026 - Where to Buy Pokemon Cards Online",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZkpmdjF6TjAzeDE4QlpyUFFUWjVsS0tEUHlJWGpxeG1OcDlhb21OMDlQZGtyWDRYRWoxUXNoM3ZYVTltdGg3QzJ1LTdpMWFvTWI3WFVXWTU0dmNTSWlTeGE5b2ZmRDlhYWNaY2dFSkhlV29leXVLSDJn?oc=5",
-   "source": "Total Football Analysis",
-   "published": "2026-12-16T08:00+00:00",
-   "kind": "deal",
-   "via": "Google News",
-   "store": "",
-   "key": "pokemoncardpacks2026wheretobuypokemoncardsonline",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1222,7 +1608,80 @@
    "via": "Google News",
    "store": "",
    "key": "bestpokemonripapps2026rippokemonpacksonline",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Pokemon Card Packs 2026 - Where to Buy Pokemon Cards Online",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZkpmdjF6TjAzeDE4QlpyUFFUWjVsS0tEUHlJWGpxeG1OcDlhb21OMDlQZGtyWDRYRWoxUXNoM3ZYVTltdGg3QzJ1LTdpMWFvTWI3WFVXWTU0dmNTSWlTeGE5b2ZmRDlhYWNaY2dFSkhlV29leXVLSDJn?oc=5",
+   "source": "Total Football Analysis",
+   "published": "2026-12-16T08:00+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "pokemoncardpacks2026wheretobuypokemoncardsonline",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "MASSIVE POKEMON DRAWING BEFORE CHRISTMAS",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZBcjhMajRsSm1oaGwzWF9wYUVaNUt4Q092ckZxSkk4WGI1WTY5NjQyOE0tR3RqWVg3bVZKZGMyajRPZUstOU5lbThQX2wwUzQ0clJXaEpOVTZIWTU2TzdQT1RxWFF2dVBvMXJnMnVROGtCNFRIYXpIcDd2TUwyRDRwczctRXcxTHNxV3FCQnpiNkpWeDhHdl9INWs?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-16T05:27+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "",
+   "key": "massivepokemondrawingbeforechristmas",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
+  },
+  {
+   "title": "COSTCO UPC BUNDLE LIVE",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXN2aG1xVTJSNVUzaGhEb3RkdmtnbnA2MEhZUHNuemZ3bW9US1M2QVNSY3VtZ1BId3B1c3lVeHFfR2dMVDU4WTNjM2sxcnl2Q2hFcFFpSWhYZ0poTHZYWjF5cXZsQ05wVFZURjdsQndGR2g1TEpBSDBwNmhjdmdmTVRYMXo?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-15T23:05+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Costco",
+   "key": "costcoupcbundlelive",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
+  },
+  {
+   "title": "SAMSCLUB FIRST DRAWING 30th minitins",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-15T23:02+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Sam's Club",
+   "key": "samsclubfirstdrawing30thminitins",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
+  },
+  {
+   "title": "NEWEST TARGET LOTTERIES",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-15T22:30+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Target",
+   "key": "newesttargetlotteries",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "China Enters the MEGA Era with “Soaring Above the Rest” Set Featuring Exclusive Mega Mawile ex!",
@@ -1233,6 +1692,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "chinaentersthemegaerawithsoaringabovetherestsetfeaturingexclusivemegam",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1244,6 +1706,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "pokmon30thcelebrationmewtwofigurecollectionhitsamazonbeforechristmas",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1255,6 +1720,9 @@
    "via": "TCGplayer",
    "store": "",
    "key": "pricetrendspokmoncardsclimbinginprice12152026",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1262,11 +1730,28 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1VEbzh3Y3ZOdWY3eDE5MWNGTGE0S3c1Sml6UklOaTlfajZDVWpCanBnR1VhTjVHcjBpWi1LVTlWdGkzSVNvaThKQXBZSm1vWUF1RXlneG1hVmZaeENRNVk1TFRCcUlTbEY1Z1BVZy1uZ1lUMVpwWElLcEx4RWw5WWFIZWYtSkJ6U3p6VA?oc=5",
    "source": "Wargamer",
    "published": "2026-12-15T14:22+00:00",
-   "kind": "deal",
+   "kind": "news",
    "via": "Google News",
    "store": "",
    "key": "pokmonsflowingfistsetbssoldoutinthreehoursbutdontdespairhereswheretoge",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "30TH ETB AND BOOSTER BUNDLE COMBO ON COSTCO LIVE NOW",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQktKeGNxRXQzMHp0R002OFROQXpyWkMzT3VRbVpYU1RHWlRDM190ZDdQWVBBdDJQQ29SRnYtaVlCWlNaQlExeUo4dlFCUy13azYxOWJ0RnZxUGNKckd4X3h0M0lpRnRmLWpDZUNWSkdlTHNYOEJvcnUtMEFrenBEZHRsVHlTY2NCeG01SlN0NVZsSDh0clI3cXdMZzlDYWN1RDdyUU9WTQ?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-15T00:20+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Costco",
+   "key": "30thetbandboosterbundlecombooncostcolivenow",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "Flowing Fists Preorders Drop on Pokémon Center with 12-Hour Wait",
@@ -1277,6 +1762,9 @@
    "via": "Google News",
    "store": "Pokémon Center",
    "key": "flowingfistspreordersdroponpokmoncenterwith12hourwait",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1288,7 +1776,24 @@
    "via": "Google News",
    "store": "Pokémon Center",
    "key": "pokmoncenterofficiallybeginspreordersforhyped2027lucariotcgset",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Pokemon Center Queue!",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5",
+   "source": "Reddit",
+   "published": "2026-12-14T17:09+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Pokémon Center",
+   "key": "pokemoncenterqueue",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2026-12-19T05:13+00:00"
   },
   {
    "title": "“Pokemon: Wild Card” TCG Movie to Release in Summer 2027, New Trailer Released!",
@@ -1299,6 +1804,9 @@
    "via": "PokéBeach",
    "store": "",
    "key": "pokemonwildcardtcgmovietoreleaseinsummer2027newtrailerreleased",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1310,6 +1818,9 @@
    "via": "Google News",
    "store": "Amazon",
    "key": "thepokmontcg30thcelebrationultrapremiumcollectionisbackinstockatamazon",
+   "price": 454.99,
+   "msrp_tag": "over_msrp",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
@@ -1321,6 +1832,9 @@
    "via": "Google News",
    "store": "",
    "key": "pokmonsrarestcardsof2026areworththousandsandmewtakesthetopthreespots",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
   }
  ]

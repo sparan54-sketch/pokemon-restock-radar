@@ -9,13 +9,14 @@ import csv
 from datetime import date, timedelta
 from pathlib import Path
 
-from .market import is_multi
+from .market import is_international, is_multi
 
 
 def write_snapshot(index: dict, folder: Path, day: date) -> Path:
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"{day.isoformat()}.csv"
-    rows = [p for p in index.get("products", []) if p.get("main_set") and not is_multi(p["name"])]
+    rows = [p for p in index.get("products", [])
+            if p.get("main_set") and not is_multi(p["name"]) and not is_international(p["name"])]
     with path.open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["id", "set", "name", "price"])
@@ -58,6 +59,18 @@ class Trends:
         if old_m <= 0:
             return None
         return (now_m - old_m) / old_m * 100
+
+    def sparkline(self, product_ids: list[int], days: int = 30) -> list[float | None]:
+        """Median market price for these ids on each of the last `days` days, oldest first."""
+        out: list[float | None] = []
+        for back in range(days, -1, -1):
+            prices = load_day(self.folder, self.today - timedelta(days=back), search_back=1)
+            vals = sorted(prices[i] for i in product_ids if i in prices)
+            if not vals:
+                out.append(None)
+            else:
+                out.append(vals[len(vals) // 2])
+        return out
 
     def label(self, product_ids: list[int], now_prices: list[float]) -> str:
         parts = []
