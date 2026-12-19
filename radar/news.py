@@ -58,6 +58,14 @@ RETAIL_LIVE_RE = re.compile(
     r"\blive\b.{0,48}(?:costco|walmart|target|sam'?s club|samsclub|best buy|pok[eé]mon center)",
     re.I)
 GUIDE_RE = re.compile(r"\bguide\b|where to visit|travel guide", re.I)
+INVEST_KEEP_RE = re.compile(
+    r"price|worth|value|market|spike|hold|sealed|stash|graded|psa|cgc|bgs|\bpop\b|"
+    r"msrp|print|allocat|invest|etb|booster|\btin\b|slab|under market|below msrp",
+    re.I)
+INVEST_DROP_RE = re.compile(
+    r"mail day|what did you pick|addicted|localized rip|best card i got|"
+    r"callouts|in over my head|biggest buy|this or that",
+    re.I)
 
 
 def is_drop_event(title: str) -> bool:
@@ -272,6 +280,14 @@ def is_noise(title: str) -> bool:
     return bool(NOISE_RE.search(title or ""))
 
 
+def keep_investing(title: str) -> bool:
+    """Keep r/PokeInvesting posts about prices, sealed holds, and grading; drop pull photos."""
+    t = title or ""
+    if INVEST_DROP_RE.search(t) and not re.search(r"stash|hold|sealed|price|worth|value|market", t, re.I):
+        return False
+    return bool(INVEST_KEEP_RE.search(t) or DEAL_RE.search(t) or MARKET_RE.search(t) or SEALED_RE.search(t))
+
+
 def has_retail_context(title: str) -> bool:
     return bool(store_of(title) or SEALED_RE.search(title or ""))
 
@@ -452,6 +468,8 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
                 continue
             if is_noise(title):
                 continue
+            if feed.get("source_badge") == "r/PokeInvesting" and not keep_investing(title):
+                continue
             if feed.get("name") == "Serebii" and not SEREBII_TCG_RE.search(title):
                 continue
             item = {"title": title, "link": r["link"], "source": source, "published": r["published"],
@@ -519,9 +537,12 @@ def _cap(items: list[dict]) -> list[dict]:
     for it in items:
         if len(picked) >= MAX_ITEMS:
             break
-        if it["key"] not in seen:
-            picked.append(it)
-            seen.add(it["key"])
+        if it["key"] in seen:
+            continue
+        if it.get("source") == "r/PokeInvesting" and sum(1 for p in picked if p.get("source") == "r/PokeInvesting") >= RESERVE["pokeinvesting"]:
+            continue
+        picked.append(it)
+        seen.add(it["key"])
     picked.sort(key=_when, reverse=True)
     return picked[:MAX_ITEMS]
 
@@ -548,7 +569,8 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
         if not _is_dup(p, kept):
             kept.append(p)
     cutoff = now - timedelta(days=KEEP_DAYS)
-    kept = [i for i in kept if _when(i) >= cutoff and not is_noise(i.get("title", ""))]
+    kept = [i for i in kept if _when(i) >= cutoff and not is_noise(i.get("title", ""))
+            and (i.get("source") != "r/PokeInvesting" or keep_investing(i.get("title", "")))]
     return _cap(kept), new
 
 

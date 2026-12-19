@@ -308,6 +308,9 @@ INVEST_RSS = """<?xml version="1.0"?><rss><channel>
 <item><title>Flowing Fists Booster Boxes UNDER msrp - Reddit</title>
 <link>https://news.google.com/rss/articles/invest2</link>
 <pubDate>Thu, 17 Dec 2026 03:26:04 GMT</pubDate><source url="https://reddit.com">Reddit</source></item>
+<item><title>Localized Rip - Reddit</title>
+<link>https://news.google.com/rss/articles/invest3</link>
+<pubDate>Thu, 17 Dec 2026 04:26:04 GMT</pubDate><source url="https://reddit.com">Reddit</source></item>
 </channel></rss>"""
 
 
@@ -329,8 +332,14 @@ def test_pokeinvesting_feed_stays_market_unless_retail_deal():
     assert spike["kind"] == "market"
     deal = by_title["Flowing Fists Booster Boxes UNDER msrp"]
     assert deal["kind"] == "deal"
+    assert "Localized Rip" not in by_title
     assert news.classify("Need advice on insanely lucky pull!", "market", reddit=False) == "market"
     assert news.classify("WALMART LOTTERY DECEMBER 21ST", "deal", reddit=True) == "deal"
+    assert news.keep_investing("Is a 30th anniversary etb worth holding sealed?")
+    assert news.keep_investing("The Biggest Price Spikes in Pokemon This Week!")
+    assert not news.keep_investing("Hi I'm nobody I'm addicted to Pokemon")
+    assert not news.keep_investing("Localized Rip")
+    assert not news.keep_investing("Mail Day! What Did You Pick Up This Week?")
 
 
 def test_icv2_parser_keeps_short_product_names():

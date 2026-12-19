@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T08:51+00:00",
- "feeds_ok": 15,
+ "updated": "2026-12-19T09:22+00:00",
+ "feeds_ok": 16,
  "errors": [],
  "items": [
   {
@@ -128,6 +128,20 @@
    "msrp_tag": "over_msrp",
    "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Hold or trade Charizard EX Box?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjNxdDVyN3FZQjJERmhRaGdjM1poWm9YR1pHZUJoTXBXcHRkOE01eXlVdXlwU19BQmtPZ0hhWk5xZWgwVmJ1NXFuVkxSZmtWdlJWQnpMbEIzaVVGYkhsMjdqRjhLRWN3Y095UUN5c2F6aFN2WEJVY3JwcWhWVWozenZ4dmJmOHN1US1uWGJoRnA?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-19T06:36+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "holdortradecharizardexbox",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "Friends in high places and roping in relatives: Inside Norfolk's Pokémon card battle",
@@ -385,9 +399,23 @@
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
+   "title": "What to rip, what to stash?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGZncjMzbTZ1cWlmWE5xeXk2ckpPMjMzU0JkejN2R0hIeWtUTC1hQU9pd3M4QVB0eng1UDcwSV9HOVpsYkhQX1VITF9FRmR2aGplYy1aOFcxbFhoemFpTzdfaEc2SDhVd3N3b0tfZG1MYXNzVVc2MXJfUEt5S1MtWlE2c1dLNGRLM0E?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T22:04+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "whattoripwhattostash",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
    "title": "WALMART LOTTERY DECEMBER 21ST",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-18T21:59+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -400,7 +428,7 @@
   },
   {
    "title": "✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97 https://t.co/",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNm5ET1dhWUtuMVRBLWwzVk1nVTRucUQtVjFVQ214Ti1XNDYzR055Rm1VWUhUN1d1Y25sbVZRdFJwb1VoOFhuc05UcUZoRFp1UzFua2xyVEpFV1VLUENKVDQzQVZFVWs?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbk1uWnhaUmFwLUhfOGJxTjk5QzBMcTJxbnU1amJjRGw1VWRQd3A1UllqVWV6NHhVWURpUk5GbGRYZ29FRmlzQ1drYklpV3FjNEwzb1JqR21wZF9mbExLdmU1LUpzUUVabFlBczI1Tm9rQQ?oc=5",
    "source": "X · @PokemonRestockr",
    "published": "2026-12-18T21:55+00:00",
    "kind": "deal",
@@ -427,6 +455,35 @@
    "msrp_tag": "at_msrp",
    "drop": false,
    "first_seen": "2026-12-19T08:47+00:00"
+  },
+  {
+   "title": "How much is this worth?",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmdFOGFzbHVfZ3o5MGJTcllKMmxPRklDZkUxZFpVQ0tNekhlVTBSeTQ0STd4VkFXS2xONWl0MmtpMC1wOTRXWXhCa2ZjTnNIQzcyN3BfSjFKcjRzd2JwdFFpbmpIUGRXMjFXQklSQmNKZTllcnoxYUJzOS1aalpfOWFBeUlvdw?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T21:16+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "howmuchisthisworth",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
+   "title": "Pokemon Delta Reign Booster Box is available at eBay https://t.co/hbizL6GjSc #Pokemon #ad",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVXc1VkdhLUJiS3FBZmNubU9Kdk51Vm9VdFMxT0xZM0ZNX3VqZEVjN012WFNWcjBnbDlDa205bTJBSTN2bGdvVGphSGhmMXhRU1d2U3VSX0oxb2YxQy1MZGN3cl8?oc=5",
+   "source": "X · @PokemonDealsX",
+   "published": "2026-12-18T20:59+00:00",
+   "kind": "deal",
+   "via": "X",
+   "store": "eBay",
+   "key": "pokemondeltareignboosterboxisavailableatebayhttpstcohbizl6gjscpokemona",
+   "handle": "PokemonDealsX",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "Best Pokémon TCG deal: Grab the Lumiose City Mini Tins at market price",
@@ -541,6 +598,20 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T03:32+00:00"
+  },
+  {
+   "title": "Would you get sealed product graded? A company is now offering that.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDhnVjRray1taktTSjdaOUM4a1hpbWl1VkhDSmhDR19mdVdfSXJjTzV5NnVuNll1VFlKNUJJWmZRQy13eHN0TG9aS2xLQkFrTS0zZmRlSWRGc19NSmdoVXdYZFY3WDlScEJ3eE5Tb2RXa0Nud2Ntb3RQa3gzQjZ2YnFqdUFuNmxyMXBJMHhMQjFnU19jckVZdUxDcWxxY0o5MTdIVkVySmQ?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T17:58+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "wouldyougetsealedproductgradedacompanyisnowofferingthat",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "The Pokémon TCG Charizard ex Special Collection is close to market price on Amazon — save over $10",
@@ -714,7 +785,7 @@
   },
   {
    "title": "Pokemon TCG Scarlet & Violet 3.5 Pokemon 151 Binder Collection is now available at Amazon ➡️ https://t.co/QtqAHBTjS7 ➡️ Other Sellers: https://t.co/xt3vMHibTH #Pokemon #ad",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GVmJGVkw1SzdCWDRUeWNlMW40UXVid3VzWU16eXR6amFOMnhsQWRScjNMVGhjeGxCSk1FeHpXYkxpTXFEVzk3UGUyWk8wd2ZSeGZ4WEhZbHhjVVYyLXhBVFdGdF9FYW5KWWxVTUNSRQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nU1pRVDhEQXI0dWNnVFE0VmZ0THVCTGlJcms0QUNxZmVFdWoyb2ZDa1F0bW5EcnRQalJzTTczWVl4TDBlbTJPUm5YM2FQTHVYb3RFNVhXUTZ6dE8xSjhJZGgzSU0?oc=5",
    "source": "X · @PokemonDealsX",
    "published": "2026-12-18T13:33+00:00",
    "kind": "deal",
@@ -741,6 +812,20 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T08:51+00:00"
+  },
+  {
+   "title": "I’d like to consolidate some of my cards into a larger grail / long term hold.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDNKWjFFQWJJX3EwTGZHc25hTUxMTnpweDc1Z3A5Q1ZaX1hFcmN2WHFTS3FyTnNNaU94R0t6cDVOcXJYVjJuZGR6bWpTVk82aFJia1JvakRXX1dkU2k3Ujl2TGRDZnhCNDhqdk1zRUxjZllpVUpoSFo1aWFBMGd5VWJCMUkwR3RnUW5Gd0d5ODhLOHM3NVkzU1FDcnVhdUtOaU9CenpR?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T13:27+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "idliketoconsolidatesomeofmycardsintoalargergraillongtermhold",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "First look at Exclusive Flaaffy Art Rare from Chinese Gem Pack Vol. 8 Releasing January 15th! ✨ #Pokemon #PokemonTCG",
@@ -902,6 +987,20 @@
    "first_seen": "2026-12-19T08:51+00:00"
   },
   {
+   "title": "Is a 30th anniversary etb worth holding sealed ?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDBPNi1kN1hyVmxQM3BsRVFlVTFyUEl5OXpSWFpDOUNLd3JiMnI3Z2NXcTF4T3F3U0FYb0MyekZ1ZjBVSUZablN5ZW5INjg1UGhqc1J1WVVDUDhTRlVacXlvVEo3ZGtQNlhjSVVCclFVQ2M5QkJYNXM3OHIxNXJ6dllsbnlheFFwMXhVUmZtZUtIUUp0STQyUnZqVmV1Y3RGLWpGYk5n?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T07:41+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "isa30thanniversaryetbworthholdingsealed",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
    "title": "Bangkok Pokémon Center Guide (2027): Exclusive Merchandise & Events",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWnZjUHhBSUxqOTFLQ0VqOFNPZjZDTi1iZE9ORjhOWnZkRkNZeUZyUTROdXVaSnRXLVdlT3JfVF9KMzZYSnE5RGtza1E0M0RMU0dyZ1RmdkYwclR2ZV8xT0dTLWgwbEV2dWlKSw?oc=5",
    "source": "Funliday",
@@ -931,6 +1030,34 @@
    "first_seen": "2026-12-19T08:47+00:00"
   },
   {
+   "title": "If PSA collapsed as a company, who would be the next card grader to take their place?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbjh2bVA5RTZQbjN5Rks3TElTRXNaYTQtdzdSSlpyZzEzN3JTekFyazJDSHZFUDB0a1l3R0JCaTdwd2NiZkdlVFQyalZYRnF5blk2Yk54WWNndlVzbkxSSEl2bGJpWXhZanZhT1NibTBQOVpPaFB0NHFIS1k3bENDS2tsb2g1Wlk1bld5Y3Vuc2hhNUJJQ211bUlmdUhsMWZJOE5Sc3JB?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T04:34+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "ifpsacollapsedasacompanywhowouldbethenextcardgradertotaketheirplace",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
+   "title": "Bulk cards worth something?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNko3NC00UlVZM29jcDRHRnpZNmxoREJXd2FxUllKV2gzYVp5Mnk5UDJ1eWFrcWEwZzBNdHVsdmJrSHVDaUhqSUR3bzNHN2gyeDFMbmkzR1pLdC1CSlJDeWNWaVNfSTkyMml6cmZVSEV4M194N2J2MmZsNHR3MjFNdlBDaENjcWZtbEcw?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T04:27+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "bulkcardsworthsomething",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
    "title": "10 Most Valuable Pokémon Cards From the Sword & Shield Era, Ranked by Price",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xR2YxN1pMcmNBOWxNYTEteVI0OGJBZTlUV3gzQ1l5YkI4T24waFRKX19nUUtza280WVFaeU9CRzdzeklYcEdsRzcxSVF3d0IydDZQRGI2YTBXZHFqRGdCaDBtSFJFR050WVA4UDNtVl90NnM?oc=5",
    "source": "Comic Book Resources",
@@ -958,6 +1085,20 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T08:47+00:00"
+  },
+  {
+   "title": "Which 30th Pikachu Actually Holds Value?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaHJ1SXFSMzRFWlRqMjZHd2p4Rm5nRV81enVlbzdhU01VaU50bE9mYjZ4dDFEa3J0V3dJS1VyNVh6UG9OREcwc2dFLVAzZ2dBY3otLXFMaU1ablVGaEZWbnhCZm9teTFEcE9QQ0xmSV9VZWNFZmpTeXBWdy1fUEVGNmF1bHE5eEp4d1I2NmZNWHMzazR4UzBZX3dleGU?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T02:49+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "which30thpikachuactuallyholdsvalue",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "4 New 2027 Pokémon TCG Releases Confirmed: Wonderful Waters Tins, Mega Lucario Z ex Premium Collection & More",
@@ -1001,6 +1142,20 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T08:47+00:00"
+  },
+  {
+   "title": "Deoxys Delta Series pop 4",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWk0xdjJZNXlBMUN5ak14Uk1XR200MDBIVHlCRk50eUpwcGtFcDRvZk5HeV8yVmF3M3llM3kybGZ4emczc2ZtUVhRRWFkN2ctWGNhbnBMRDBlY0cybzVPU2UxQklNeFN5WG1rRHFnT1FqWFJQdUxSaEotZEhlN29mSGRSZDlwYmlwcGc?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-18T01:43+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "deoxysdeltaseriespop4",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "Pokemon Mega Evolution Flowing Fists Booster 6 Box Case Sealed Presale 2/6 US $999.95 or $166 per booster box almost MSRP! 7 cases left! https://t.co/xdQn4XRMy1 #PokemonTCG #Pokemon #ad",
@@ -1184,7 +1339,7 @@
   {
    "title": "COSTCO ASCENDED TINS BUNDLE LIVE",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY3TURqU2c2R01ramh1aC1nSEE5RUItMXRoQjdhQTFENnRIMVliTTJCQ1Ria3Y4Q0RnRHl0SkpJVXBOSmZUVk5RM1R3a0RnaWRmc3BfWFU1T2VHUUJ1RGM4QmRxcS1pQ0ZuQUdfc2NBVjhORG5FMmhnajRIVWlILUV0Tl9EamVSWGJZbzlWZ1FsZw?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-17T23:23+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -1224,6 +1379,34 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T08:51+00:00"
+  },
+  {
+   "title": "Crack or hold",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVFg3cDlqQ1hrYjdXcXdxYnpBUVRnWFhwVjVnU1QwcnYxVG95aXdTSGx3T3lMVmRMYmhDY0Iyb25BT3FXOVplQmJlY3V4X2FjNUVmU3I1aGlwTFMwUHV5YUIwQ3lIWVdfZFltbDBUdmZxQ3FXZF9BSW1n?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-17T23:09+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "crackorhold",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
+  },
+  {
+   "title": "Which would you take for more of a medium term hold the SIR or IR and GG",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTF0YTFfSXJvOWJLWEJNSHZXQnVfRDdjZUdwVmEyZGdxNzN6NXY2T2dWYWhJUFNkU0RyTVBXREJqRzFvcDVtcDl2NGdhX3JkQkwtWlZjNmZKYjVHSndHZTFzZVhUR3N3Y01UVTFjeEJTTFRSOTltczdyNWZOa2hxN3ExNkNKNzZWMFhweEl3U1I0UmNMbWkwRWVYMEdqb0NMNXhHYk1R?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-17T22:20+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "whichwouldyoutakeformoreofamediumtermholdthesirorirandgg",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:21+00:00"
   },
   {
    "title": "✨ COSTCO POKÉMON SHIPPING REFUND UPDATE Costco support confirmed that shipping fees were mistakenly added to some of last night’s Pokémon orders. Refunds are expected to process automatically once your order ships, and Costco is preparing t",
@@ -1829,7 +2012,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "@miguel_lito054 Totally fair! Glad you were still able to score a 30th booster bundle regardless!",
@@ -1844,7 +2027,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "@OmegaTeemoTime Nice!! Glad you could grab a few! 🔥",
@@ -1859,7 +2042,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "@acincotta15 Glad to hear you scored the 30th Ditto Collection! 🎉",
@@ -1874,7 +2057,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "✨️Wins from Yesterday's Walmart Draws Are Starting to Go Out! Keep an Eye on Your Emails! Wins Likely To Go Out Over the Next Few Hours! Check Here: https://t.co/5b4Af7w7hQ #Pokemon #ad",
@@ -1889,7 +2072,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "@koozkoooz Confirmations should still go out over the next few days, so there’s still time!",
@@ -1904,7 +2087,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "30th Celebration UPC, Ascended Heroes & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 See Order History: https://t.co/TNptpxjmLw Drawing Page: https://t.co/kCI4ujgbeg 30th Celebration UPC: https://t.co/8W1mlxvJbq 30th Cel",
@@ -1919,7 +2102,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": true,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Pokemon 30th Celebration Ultra Premium Collection Night and more Pokemon is available at Walmart 30th Celebration UPC: https://t.co/7Kmt36Qx0n Unova Poster Collection: https://t.co/Fgvdqkj3kU Flowing Fists Booster Display Box: https://t.co/V9YoZ0mDL",
@@ -1934,7 +2117,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Prismatic Evolutions Super Premium Collection and more Pokemon TCG are available at Walmart ➡️ Prismatic Evolutions SPC: https://t.co/b8pJ0kwPwV ➡️ Unova Heavy Hitters Premium Collection: https://t.co/xVnHqdYcO1 ➡️ Delta Reign Elite Trainer Box:",
@@ -1949,7 +2132,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "✨️ Sam's Club Draw Wins Going Out! Keep an eye on your emails and your purchase history! Should be a lot of wins to go around! I never won Walmart but I won Sam’s back to back 😭 Check Purchase History: https://t.co/UJFjKZSJy4 So many draws and drop",
@@ -1964,7 +2147,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": true,
-   "first_seen": "2026-12-19T08:47+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Machamp, Blastoise, and More Pokémon Cards Revealed for Flowing Fists",
@@ -1978,7 +2161,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "PSA Reveals Monster Hits for 'Godzilla CG,' 'Pokémon,' 'Magic,' and More",
@@ -1992,7 +2175,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Best last-minute Pokémon deals 2026: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
@@ -2006,7 +2189,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Three new Pokémon cards revealed ahead of Flowing Fists TCG launch",
@@ -2020,7 +2203,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Pokémon TCG Flowing Fists: Exclusive Squirtle, Wartortle, and Blastoise Card Reveal",
@@ -2034,21 +2217,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T05:13+00:00"
-  },
-  {
-   "title": "Exclusive: First Look at the New Squirtle, Wartortle, and Blastoise Cards in Pokémon TCG’s Flowing Fists Expansion",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWR2M3B1N2MzY3U4eDBDNFU2VVNYMHNjbEU0elNsUnlFXzc3ZVZ3Vy1vZ1JBb2dWLWxhNWJoLVFUakNwYS1HUXk3UHpEMmdhSFhuX0d6bGprUWlpcEN4THNjMU1KYmI2TllQUW5IYlNRRHRZWG5pN2xIZFpCMTRJdThGMThFbmJORHV4ZzNQX3JhakU3X1JfVW4zcw?oc=5",
-   "source": "IGN",
-   "published": "2026-12-17T10:03+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "exclusivefirstlookatthenewsquirtlewartortleandblastoisecardsinpokmontc",
-   "first_seen": "2026-12-19T03:32+00:00",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
@@ -2062,7 +2231,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Exclusive First Look At Two New Cards From Pokemon's Next Mega Evolution Set",
@@ -2076,7 +2245,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "McDonald’s x Pokémon Happy Meal Launches With Trading Cards, Mini Charms And More",
@@ -2090,7 +2259,7 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Back in Stock on Amazon! Pokémon TCG: 30th Celebration Poster Collection - $19.99 https://t.co/tBG5N3ULpp #Pokemon #ad",
@@ -2105,21 +2274,7 @@
    "price": 19.99,
    "msrp_tag": "at_msrp",
    "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
-  },
-  {
-   "title": "Pokemon Mystery Boxes: Which Sites Are Worth It?",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wdHhITXdiNWFlSFAyZzFpT0Q4UklfakQ5TjAzRkpOOVhfUnRDNTU4azJ3bGpvcEsxTFRZb0FBdmNFdzc3Yk9zUnA4VVZkaW9zTjNpV1ROb0hGUDhjWHFkTmtTTnZ0Zw?oc=5",
-   "source": "GamesHub",
-   "published": "2026-12-17T08:00+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "pokemonmysteryboxeswhichsitesareworthit",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "Complete Pokémon Flowing Fists Set List Revealed",
@@ -2133,7 +2288,21 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
+  },
+  {
+   "title": "Pokemon Mystery Boxes: Which Sites Are Worth It?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wdHhITXdiNWFlSFAyZzFpT0Q4UklfakQ5TjAzRkpOOVhfUnRDNTU4azJ3bGpvcEsxTFRZb0FBdmNFdzc3Yk9zUnA4VVZkaW9zTjNpV1ROb0hGUDhjWHFkTmtTTnZ0Zw?oc=5",
+   "source": "GamesHub",
+   "published": "2026-12-17T08:00+00:00",
+   "kind": "market",
+   "via": "Google News",
+   "store": "",
+   "key": "pokemonmysteryboxeswhichsitesareworthit",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "EUIC 2027 in London: spectator tickets, prices, Pokémon Center and how to get there from Paris",
@@ -2147,97 +2316,12 @@
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "[PSA 10]Charmander AR[SV2a 168/165](Enhanced Expansion Pack \"Pokemon Card 151\")",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJbjBrd0dhYThJNXoycHY2bWpIcVdtX2JGbGZvZV96RHgwci1rTDBIaGs5NkJiN2h1RkFFdFBVc192QUp0Ti1IcXViOXdJQVpaZzJ2ckpKQlpNdFpiZDJoVQ?oc=5",
-   "source": "SNKRDUNK",
-   "published": "2026-12-17T07:58+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "psa10charmanderarsv2a168165enhancedexpansionpackpokemoncard151",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Pokemon TCG: 30th Celebration Poster Collection is on Amazon ➡️ https://t.co/aPkK1oiM0V ➡️ Other Sellers: https://t.co/cddEzpKHvS #Pokemon #PokemonTCG #ad",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16eE5mNUhVQ1B5UFdLZGE4V1BIbEs1UU9oaUdwQ2FmWTJyNS1sWTd6QkEzQ0J0bHY5VE5ZOFV6OVVMdzRxbG1NZFpDdnMyd3VhUm83ejljWjJMcnZmMXBtUHFRTjQ?oc=5",
-   "source": "X · @PokemonDealsX",
-   "published": "2026-12-17T07:21+00:00",
-   "kind": "deal",
-   "via": "X",
-   "store": "Amazon",
-   "key": "pokemontcg30thcelebrationpostercollectionisonamazonhttpstcoapkk1oim0vo",
-   "handle": "PokemonDealsX",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
-  },
-  {
-   "title": "Five plead guilty to high-value Pokémon card burglary",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc051S0hZelRLaW9uTGR0Zm93VEQ4VzVib2w5UUxUa0VjU0prcFUxSlBuMk44bjJ6UGZmcmxZOXVBSElMVjBHN3VwVmk0UlZsQjNQOVhRX3hlaVJSZ1NkU3hPTkFIdlQ0ajlDMk5xS1czVkpvNXV5SEp4UTR3eXRyTF9tQ0I1NkJNUjIzbQ?oc=5",
-   "source": "West Bridgford Wire",
-   "published": "2026-12-17T06:42+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "fivepleadguiltytohighvaluepokmoncardburglary",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "[PSA 10]Slowpoke P [M-P 070](Pokemon Card Game MEGA \"Promo Card Pack Vol.3\")",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWxqWm05OWJTc2V0Xzg4RFRvRmxfd1IyZV9BYk1nQ3ctalFmN2d4M2VaNGhvWXJOYmdfXzljQWd0MXhMZ296Z0N3bzRCNkJoLW93NThtTm84WkRHSEl0cVFmanZvbHJGYlV6cGdUYm1kNjdmWWo3ZHhuS01xZHBPOWFlZUk?oc=5",
-   "source": "SNKRDUNK",
-   "published": "2026-12-17T06:34+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "psa10slowpokepmp070pokemoncardgamemegapromocardpackvol3",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Pokémon enthusiast turns hobby to career with new shop",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHlwbERHX3p2dDFJb0FoRlVSWi13OHQzQVh2endTeGZPdHJmc3h3WWVwSlRJcmxxTURWSFM1MUZZTEcxVmJXODlENEh4Y0I3QXdYVUlGeVpWaGNPU2gyVDBNdlQxaHVhNi0xeUxlYkgxeFpsbGRXZlpWYXp4ei1KY2VsZTBFSUg0dkxEeVdCUTNENnFR?oc=5",
-   "source": "EDP24",
-   "published": "2026-12-17T06:20+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "pokmonenthusiastturnshobbytocareerwithnewshop",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Lost Origin Elite Trainer Box Pack Opening! (Part 377) Channel Profit/Loss Series #pokemontcg #pokemon #pokemoncards",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNXy1aZy1VTzM4bXBVOEFBZm1rVUVueW5xdWhkVDhwWTZLOFFoTEFvTHJtRm5OaDVKWmhwSlhWYzZ3MlNoTndsMUpyeGJqRllDMU5XMHZhZ1o2WXotbFMycTlhSDlFcEQ4MFpNV0dhTWxhVDBud3pBX0Q3MkpyRTU1T1lhRTNzMG03MXo5VlQ5VG9ZRERqTWpnNE4yVHRhMXZMaEhDT3ctNFJPVndhempuYjJET1ZLRmFhNjFIYmo3dmlwVjRlNGdsNll1c1ptTjQzVjlVbUwzbTRGRnVuU3RFN0xTR3NHTER6ai1sWVA4aERYZG90dUN5SGIyVTRvNnFEMUUxZTRB?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "published": "2026-12-17T03:50+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "lostoriginelitetrainerboxpackopeningpart377channelprofitlossseriespoke",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
+   "first_seen": "2026-12-19T09:22+00:00"
   },
   {
    "title": "COSTCO ASCENDED IS LIVE",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0pDNl9XdGJLd3hyaDVoaVVrbkRBQ0xIZjZaNzFONFpEZ3prVXZhazdEUXZxRFFmbVJRVVh1VUtuOGs2aDlKaWxhYUZzNlZwUjlTODg4UmhvZjF0eFVFb0FtdWp1NERaLWhvM3pvbzFMWkpqYnZZdlRidWwwdEhkc0dqTmYyZw?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-17T02:26+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2251,7 +2335,7 @@
   {
    "title": "walmart has another big wave of drops live!",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDdaMnVuZnJGRHRyQlRiRXpsSXFsb09lU1RpM19lUnVLUWNrWlg3T2VIRVZHbVdVWEZ3OVdsc0tuMC1uSENmbEdPT1VjMDZlc1o2YzVmdjVtSVBIQklrYUp1OUpiTFB2RzZJZGhnMkkza2Q3QW5iMGJJdjZoSlJKNmVPWjd2am9NT1BwYnY3TnRVOVJ5NXhVNUdqUVN2VGM?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-17T02:07+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2265,7 +2349,7 @@
   {
    "title": "COSTCO 30TH BUNDLE LIVE!",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGk1WXBGSzZRUEpMOC12X0dnbmFuaUJHY3doeWI2alJrQ1pEZVIyU0lRel9DVnBRY2VhamtuREJKaFBhZWVBLWdmSWZTWUxyQ1kzdTZGdjhDeDZGN2RzRnF3NC1SalVUSk91NExYVE5EQXpHeEEtWm14UkdRR1VoS1phNDYxUQ?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-16T23:10+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2279,7 +2363,7 @@
   {
    "title": "WALMART LOTTERY LIVE NEEDOH AND POKEMON",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hwN1BYVFBxZHBMNWZSQXl2MWtKSlJzblRHZnFLVHZfR2wwclhuZVRxUUJ3aEV4MGtkMEFUSDNYeFhEQUhPbENmZTZ0aWFSNFZpRkJMNWFOTE91VFVBaDNPUU1EaUxrTUdVLVhhUlhSck5fc1psQW4xOWVKV29FOV9pZ0lqcVdYYjVJVjVBd2RPLWc5amxEZExlSQ?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-16T21:58+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2293,7 +2377,7 @@
   {
    "title": "Samsclub 30th lottery live",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0dmSklmdEtCdUVUSGJ0Y1JTenl4QlZqVWdmMmNSNFBoUVV4QjI2NGFvNlRZelE3U01UVFZxTGdqMFBaLS1Qd0ZhZHQxeEk3V3VXanB5cGZQWlFqWk9tbmN3ZDN2OGVhelZCNlltYVBSWjFXZHhaSzRJeTNSLU5BcmdDLUJsbHF1YUE?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-16T21:11+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2319,37 +2403,9 @@
    "first_seen": "2026-12-19T08:47+00:00"
   },
   {
-   "title": "10 Most Expensive Pokémon Cards Ever Sold (2026 List)",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qTTlMai04NEZHbFRFSnVzMmlMcGQxZS1LTHpZRkhvUmdoaVFGZVNxRjZieFdtSlNzbkNkMVkyZ0VqTG15Nk1WUkxQbWdzV3ZZRFBWS0FSSXFFSmhhS1RWSjJZc3c?oc=5",
-   "source": "theoptimist.news",
-   "published": "2026-12-16T09:44+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "10mostexpensivepokmoncardseversold2026list",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "The 15 Most Expensive 30th Celebration Pokémon Cards",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUXVZT3N5TEV6S1FvTkJjTVBIT0VidzREazJkV2hHaE96VURieXRFRmpOQ3dBV1pxS254cEFOaTZxazZKVVhWcU0ybkUwV3RDQ3h5YTIybmxBSlNaNHlHUnZtV3lzY3dYN0RNZTdQNGNKa0p0Ym9zbFg1V2hjTFFmRGR1Vmh2eWFVSmw1dkl2NDRhd0Q4eC00RER3?oc=5",
-   "source": "Joseph Writer Anderson",
-   "published": "2026-12-16T08:00+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "the15mostexpensive30thcelebrationpokmoncards",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
    "title": "MASSIVE POKEMON DRAWING BEFORE CHRISTMAS",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZBcjhMajRsSm1oaGwzWF9wYUVaNUt4Q092ckZxSkk4WGI1WTY5NjQyOE0tR3RqWVg3bVZKZGMyajRPZUstOU5lbThQX2wwUzQ0clJXaEpOVTZIWTU2TzdQT1RxWFF2dVBvMXJnMnVROGtCNFRIYXpIcDd2TUwyRDRwczctRXcxTHNxV3FCQnpiNkpWeDhHdl9INWs?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-16T05:27+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2361,24 +2417,9 @@
    "first_seen": "2026-12-19T05:13+00:00"
   },
   {
-   "title": "Beckett is joining PSA in not grading Mega Hyper Rares✨ BGS says the gold surface on English, German and Italian Mega Hyper Rares may deteriorate over time, so it will no longer accept them Cards already sent in come back ungraded with fees refunded #",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92RlIwX3dGWG1QemQ5VWszQm9hNFo2WnNvQkNkUm5ocTZ6RWtNQjBha2QxUnZudWlXb0c0UENQNldxUVp4bHI1ZU9vcFczLVFzSFphaFJWQTNOYWxQbVVwNktJMVhVUms?oc=5",
-   "source": "X · @PokemonRestockr",
-   "published": "2026-12-16T00:52+00:00",
-   "kind": "market",
-   "via": "X",
-   "store": "",
-   "key": "beckettisjoiningpsainnotgradingmegahyperraresbgssaysthegoldsurfaceonen",
-   "handle": "PokemonRestockr",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T08:47+00:00"
-  },
-  {
    "title": "COSTCO UPC BUNDLE LIVE",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXN2aG1xVTJSNVUzaGhEb3RkdmtnbnA2MEhZUHNuemZ3bW9US1M2QVNSY3VtZ1BId3B1c3lVeHFfR2dMVDU4WTNjM2sxcnl2Q2hFcFFpSWhYZ0poTHZYWjF5cXZsQ05wVFZURjdsQndGR2g1TEpBSDBwNmhjdmdmTVRYMXo?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-15T23:05+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2392,7 +2433,7 @@
   {
    "title": "SAMSCLUB FIRST DRAWING 30th minitins",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJjZjZMX2dtajVoVkdvaWduZEl4RmM5UGJROG5lUUx6MHFrYlZDRDVRVWJuZTNCZzYtMUhGSHhhdEVOSVlVM3FRZWJpSXp5Mk9UdGpsdHBnYUd2ZFo3TkV1VmppRDhIckpoT2hRdGRxTDRZUlIzZEd4bFMwREZhRzJEWjFtVjRZei1Ia1FGWjgyOHc0Rl84?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-15T23:02+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2406,7 +2447,7 @@
   {
    "title": "NEWEST TARGET LOTTERIES",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHdldXZSTWMzOV85b1hHblJobzVhWVRUWGJ6Rk9NTVRaRnJObURfZC1SWjBQcjFEN25EWXJvV05pYlJVV3psWWRrdEFIZDRFT0xfLWc5TFV2RnR1WHFIWER3V2d1SWloZll6RHpKbXlmQUVCWUJEUkEyQWIySVZrR094cS1pdw?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-15T22:30+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2432,37 +2473,9 @@
    "first_seen": "2026-12-19T08:47+00:00"
   },
   {
-   "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHN5RkVTQ1ZLV2oyd09TQWJaa3hPLVZtUXB3SXU0eE5NRXdhV182MFNtQ3NVeVFHMjl2X19PaEVGMWlERUUyRkFIS3NIems0aFV3OGdIeEJsXzRMeklONHFZaUxhWU1zSk9nTnNrTkJ4b1BRUWNMU3FZb0t3RG5iOWpRQVg2M0ZjbEt0bEdvNnpGUk43NFE1bkZ1RmJqN09DTkU2LUlib0tkQjRWZXM2YnZIZUx3Tlk?oc=5",
-   "source": "Joseph Writer Anderson",
-   "published": "2026-12-15T16:33+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "Amazon",
-   "key": "pokmon30thcelebrationmewtwofigurecollectionhitsamazonbeforechristmas",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
-   "title": "Price Trends: Pokémon Cards Climbing in Price - 12/15/2026",
-   "link": "https://seller.tcgplayer.com/blog/price-trends-pok%C3%A9mon-cards-climbing-in-price-12-15-2026",
-   "source": "TCGplayer",
-   "published": "2026-12-15T15:53+00:00",
-   "kind": "market",
-   "via": "TCGplayer",
-   "store": "",
-   "key": "pricetrendspokmoncardsclimbinginprice12152026",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
    "title": "30TH ETB AND BOOSTER BUNDLE COMBO ON COSTCO LIVE NOW",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQktKeGNxRXQzMHp0R002OFROQXpyWkMzT3VRbVpYU1RHWlRDM190ZDdQWVBBdDJQQ29SRnYtaVlCWlNaQlExeUo4dlFCUy13azYxOWJ0RnZxUGNKckd4X3h0M0lpRnRmLWpDZUNWSkdlTHNYOEJvcnUtMEFrenBEZHRsVHlTY2NCeG01SlN0NVZsSDh0clI3cXdMZzlDYWN1RDdyUU9WTQ?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-15T00:20+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2490,7 +2503,7 @@
   {
    "title": "Pokemon Center Queue!",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEdndEVwZ3djN01qeWMxb21QSDBuOUxVbXhmbFZ2YmZJMThFZG1SLWdkZndtZWJLME5PZDJ1ZHZiamVOMGF4RXFNcEV2SGVWd0pfTVVkeGhNOWhSTnNWOWRQY2MxNWY3Y2VXU2VmcDc0T3AtbThDcjhKdmJENk1mQjVn?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-14T17:09+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2502,23 +2515,9 @@
    "first_seen": "2026-12-19T05:13+00:00"
   },
   {
-   "title": "Pokémon’s Rarest Cards of 2026 Are Worth Thousands, and Mew Takes the Top Three Spots",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UQ2tRTC1meVNjSVhVUXNMT2lBWjNhcTktb3ZGbE5LWlV6d2E0a0gwQzdHZG42Z1ZPZWhJRmZLb1E5Nl9sZGc0RHFVZXRaNlk5LWMwX1p1VFdUNElralg2bjdiUFRsY3NTZ1VBTUhpcUNhWnM?oc=5",
-   "source": "IGN",
-   "published": "2026-12-14T11:07+00:00",
-   "kind": "market",
-   "via": "Google News",
-   "store": "",
-   "key": "pokmonsrarestcardsof2026areworththousandsandmewtakesthetopthreespots",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T03:32+00:00"
-  },
-  {
    "title": "Sunday Updated list of Target Lotteries",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZKOUE0ckRZcGhTeWhyUl9kTFFHRm5Kcmh4NjZhZE9pby1GY1VQbEtvYzhmM21Kam45ZzVwQmt5U1lpdW9mRVktT0JwbWxmQjU4WGdjaXRpbV9xTzFwdWhwWFBBcXF3UEFuQzFSZ3d2ajBEU2JXWF9hekI3bVRFcVBNVkx4UmFVQlRRUVYwOTlEeEpiMlVDYjF1VQ?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-13T22:06+00:00",
    "kind": "deal",
    "via": "Reddit",
@@ -2532,7 +2531,7 @@
   {
    "title": "Shrouded fable up on amazon",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDd2aGY5Vzhfb0FRQ2lhMlFzY0lVa3dEb09LekF2dHh0b1A5S21MLVJDQmVsRk4xR1NmTFVzTWlTVmYyNU5BU3hXZEx6UDg3MTgweUxtUmd4S0h1M2pSbEgtcGpzeU0wMnRZcE8zc29QMThzZHBwUkdPTHEzMzBhYl9RN2hCa3JnQjZz?oc=5",
-   "source": "Reddit",
+   "source": "r/PKMNTCGDeals",
    "published": "2026-12-13T21:06+00:00",
    "kind": "deal",
    "via": "Reddit",
