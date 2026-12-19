@@ -218,6 +218,27 @@
   .shop .stores a:focus-visible { outline: 3px solid var(--blip); }
   .shop small { display: block; margin-top: 10px; color: #4a5d80; }
 
+
+  /* Live feed */
+  .feed { background: #fff; border-radius: 6px; padding: 24px 24px 18px; margin-top: 30px; }
+  .feed-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+  .feed-head p { margin: 0; color: #4a5d80; font-size: .9rem; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
+  .filters button { font: inherit; font-size: .92rem; padding: 6px 12px; border-radius: 4px; border: 2px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .news { list-style: none; padding: 0; margin: 0; }
+  .news li { padding: 12px 0; border-bottom: 1px solid #e3e7ee; display: grid; grid-template-columns: 74px 1fr; gap: 2px 14px; }
+  .news .when { font-size: .82rem; color: #4a5d80; padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .news a { font-weight: 700; text-decoration: none; color: var(--ink); line-height: 1.35; }
+  .news a:hover, .news a:focus-visible { text-decoration: underline; }
+  .news .meta { grid-column: 2; font-size: .85rem; color: #4a5d80; }
+  .chip { display: inline-block; font-size: .75rem; padding: 1px 7px; border-radius: 3px; margin-right: 6px; vertical-align: 1px; }
+  .chip.deal { background: #ffe8a3; color: #5a4300; }
+  .chip.news { background: #dfe7f5; color: #1b2840; }
+  .chip.market { background: #d9f0dc; color: #14532d; }
+  .more-btn { font: inherit; margin-top: 12px; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: var(--ink); font-weight: 700; }
+  @media (max-width: 560px) { .feed { padding: 20px 16px 14px; } .news li { grid-template-columns: 1fr; } .news .meta { grid-column: 1; } .news .when { padding: 0; } }
+
   footer { color: #b7c3d6; font-size: .88rem; margin-top: 30px; max-width: 70ch; }
 
   @media (max-width: 820px) {
@@ -262,6 +283,22 @@
     <div class="screen-foot"><span>Checks Best Buy every 5 minutes</span><span class="pips" aria-hidden="true"><span></span><span></span></span></div>
   </section>
 
+
+
+  <section class="feed" aria-labelledby="feed-title" id="feed-sec" hidden>
+    <div class="feed-head">
+      <h2 id="feed-title">Latest news and deals</h2>
+      <p id="feed-updated"></p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter the feed">
+      <button type="button" data-kind="all" aria-pressed="true">All</button>
+      <button type="button" data-kind="deal" aria-pressed="false">Deals and restocks</button>
+      <button type="button" data-kind="news" aria-pressed="false">News</button>
+      <button type="button" data-kind="market" aria-pressed="false">Market</button>
+    </div>
+    <ul class="news" id="news"></ul>
+    <button type="button" class="more-btn" id="news-more" hidden>Show more</button>
+  </section>
 
   <section class="report" aria-labelledby="report-title" id="report" hidden>
     <div class="report-main">
@@ -578,6 +615,37 @@
     const b = ev.target.closest("#ceilings button");
     if (b) shopFor(b.dataset.type, Number(b.dataset.max));
   });
+
+  // Live feed: PokéBeach, ICv2, TCGplayer blog and Google News, refreshed hourly
+  const ago = (iso) => {
+    const m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000));
+    if (m < 60) return m + " min ago";
+    const h = Math.round(m / 60);
+    return h < 24 ? h + " hr ago" : Math.round(h / 24) + " d ago";
+  };
+  let feed = [], feedKind = "all", feedShown = 15;
+  const KIND_LABEL = { deal: "Deal", news: "News", market: "Market" };
+  function drawFeed() {
+    const list = feed.filter((i) => feedKind === "all" || i.kind === feedKind);
+    $("news").innerHTML = list.slice(0, feedShown).map((i) => `<li>
+      <span class="when">${esc(ago(i.published || i.first_seen))}</span>
+      <a href="${esc(i.link)}" rel="noopener">${esc(i.title)}</a>
+      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`).join("")
+      || "<li>Nothing here in the last few days.</li>";
+    $("news-more").hidden = list.length <= feedShown;
+  }
+  document.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
+    feedKind = b.dataset.kind; feedShown = 15;
+    document.querySelectorAll(".filters button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    drawFeed();
+  }));
+  $("news-more").addEventListener("click", () => { feedShown += 20; drawFeed(); });
+  fetch("data/news.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
+    feed = d.items || [];
+    $("feed-updated").textContent = "Updated " + ago(d.updated) + ". Checks PokéBeach, ICv2, TCGplayer and news sites every hour.";
+    drawFeed();
+    $("feed-sec").hidden = false;
+  }).catch(() => {});
 })();
 </script>
 </body>

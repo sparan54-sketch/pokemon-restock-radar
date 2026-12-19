@@ -86,6 +86,39 @@ market:
   digest_months: 12          # only compare sets released in the last 12 months
   digest_top: 10
 
+# Live news and deals, checked every hour. Headlines and links only.
+# Reddit, X, Discord and TrackaLacker block automated readers, so they aren't here.
+news:
+  ping_deals: true     # phone ping when a new deal or restock post appears (batched)
+  feeds:
+    - name: PokéBeach
+      url: https://www.pokebeach.com/forums/forums/-/index.rss
+      category: Front Page News
+      kind: news
+    - name: ICv2
+      url: https://icv2.com/rss.php
+      pokemon_only: true
+      kind: news
+    - name: TCGplayer
+      url: https://seller.tcgplayer.com/blog/rss.xml
+      pokemon_only: true
+      kind: market
+    - name: Google News
+      google: "pokemon tcg when:3d"
+      kind: news
+    - name: Google News
+      google: "pokemon tcg (restock OR \"in stock\" OR \"price cut\" OR \"under market\" OR preorder) when:3d"
+      kind: deal
+    - name: Google News
+      google: "\"pokemon center\" (drop OR queue OR restock OR exclusive) when:7d"
+      kind: deal
+    - name: Google News
+      google: "pokemon cards (target OR walmart OR costco OR \"best buy\" OR gamestop OR \"sam's club\") when:3d"
+      kind: deal
+    - name: Google News
+      google: "pokemon card prices (market OR sales OR graded OR psa) when:7d"
+      kind: market
+
 stores:
   bestbuy:
     enabled: true

@@ -1,0 +1,40 @@
+name: News and deals
+
+# Checks PokéBeach, ICv2, the TCGplayer blog and Google News every hour, updates the
+# page's news feed, and pings phones when a new deal or restock post appears.
+on:
+  schedule:
+    - cron: "11 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check feeds
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python -m radar.news
+      - name: Commit feed
+        run: |
+          git config user.name "radar-news"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/news.json
+          git commit -m "News feed $(date -u +%FT%H:%M)" || exit 0
+          git pull --rebase
+          git push

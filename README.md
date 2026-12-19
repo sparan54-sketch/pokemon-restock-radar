@@ -24,6 +24,10 @@ gouge-check price list, and how to get alerts; refreshed daily).
 - Sends a **daily market check** around 9 am Eastern: recent sets' sealed products ranked by how far
   TCGplayer market sits above retail, so you know what's worth hunting. This part works even before
   you set up a store key.
+- **Live news and deals feed**, checked every hour: PokéBeach front-page news, ICv2, the TCGplayer
+  seller blog, and Google News searches that pick up deal and restock posts (Mashable, ComicBook,
+  IGN and others). New deal posts also ping your phone. Reddit, X, Discord and TrackaLacker block
+  automated readers, so they're linked on the page instead.
 - Saves a **daily price snapshot** of sealed products (`history/sealed/`, about 20 KB a day), so
   alerts and the daily check show trends like "up 12% in 30d". Trends start showing after a week
   of snapshots (30-day trends after a month).
@@ -134,6 +138,7 @@ PokéPrice and Pokémon Wizard for a second opinion.
 - `radar/` — the checker (`bestbuy.py`, `walmart.py`, `market.py`, `history.py`, `snapshot.py`, `site.py`, `cards.py`, `msrp.py`, `notify.py`, `main.py`)
 - `config.yaml` — your settings
 - `.github/workflows/radar.yml` — the 5-minute schedule
+- `.github/workflows/news.yml` — the hourly news and deals feed
 - `.github/workflows/snapshot.yml` — the daily price snapshot (its daily commit also keeps the schedule active)
 - `.github/workflows/keepalive.yml` — a monthly backup commit so GitHub never pauses the schedule
 - `history/sealed/` — one CSV of sealed-product market prices per day

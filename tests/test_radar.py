@@ -326,3 +326,48 @@ def test_cards_build_with_fake_data():
     assert d["risers"][0]["name"] == "Mega Charizard X ex"
     assert d["fallers"] == []  # Oddish is under $15, so not a mover
     assert d["index"]["points"][-1][1] == round(100 * ((200 / 100) + (10 / 20)) / 2, 1)
+
+
+# ---------- news feed ----------
+
+from radar import news  # noqa: E402
+
+RSS = """<?xml version="1.0"?><rss><channel>
+<item><title>Pokémon TCG ETB is back in stock at Walmart: $54.99 - Mashable</title><link>https://n/1</link>
+<pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate><source url="https://mashable.com">Mashable</source></item>
+<item><title>New headphones preorder - Mashable</title><link>https://n/2</link><pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate></item>
+<item><title>Price Trends: Pokémon Cards Climbing in Price - CNN</title><link>https://n/3</link><pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+PB = """<?xml version="1.0"?><rss><channel>
+<item><title>Mega Lucario Z ex Premium Collection Revealed!</title><link>https://pb/1</link><category>Front Page News</category>
+<pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate></item>
+<item><title>Best card in standard</title><link>https://pb/2</link><category>Pokemon TCG Discussion</category>
+<pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate></item>
+</channel></rss>"""
+
+
+def test_news_collect_merge_and_alerts():
+    cfg = {"news": {"feeds": [{"name": "Google News", "google": "pokemon tcg", "kind": "news"},
+                              {"name": "PokéBeach", "url": "https://pb", "category": "Front Page News", "kind": "news"},
+                              {"name": "Dead", "url": "https://dead"}]}}
+    def fetch(url):
+        if url.startswith("https://news.google.com"):
+            return RSS
+        if url == "https://pb":
+            return PB
+        raise RuntimeError("timeout")
+    items, errors = news.collect(cfg, fetch=fetch)
+    titles = {i["title"]: i for i in items}
+    assert "New headphones preorder" not in titles  # not Pokémon
+    deal = titles["Pokémon TCG ETB is back in stock at Walmart: $54.99"]
+    assert deal["kind"] == "deal" and deal["source"] == "Mashable" and deal["store"] == "Walmart"
+    assert titles["Price Trends: Pokémon Cards Climbing in Price"]["kind"] == "market"
+    assert "Mega Lucario Z ex Premium Collection Revealed!" in titles and "Best card in standard" not in titles
+    assert errors == ["Dead: timeout"]
+    now = datetime(2026, 12, 19, 3, 0, tzinfo=timezone.utc)
+    kept, new = news.merge([], items, now)
+    assert len(new) == 3 and news.alert_items(new, now, first_run=True) == []
+    kept2, new2 = news.merge(kept, items, now)
+    assert new2 == [] and len(kept2) == 3  # nothing new the second time
+    assert [a["title"] for a in news.alert_items(new, now, first_run=False)] == [deal["title"]]
