@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:51+00:00",
+ "updated": "2026-12-20T07:59+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
@@ -8,6 +8,14 @@
    "date": "2026-12-20",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
+  {
+   "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
+   "store": "Walmart",
+   "price": 62.0,
+   "date": "2026-12-20",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg"
   },
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
@@ -24,14 +32,6 @@
    "date": "2026-12-19",
    "source": "Restockd",
    "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
-   "store": "Amazon",
-   "price": 119.99,
-   "date": "2026-12-19",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
   }
  ],
  "pokedata": [
@@ -144,8 +144,8 @@
   {
    "name": "Mew R/RGB",
    "set": "30th Celebration",
-   "ungraded": 3329.24,
-   "psa10": 6833.37,
+   "ungraded": 3206.25,
+   "psa10": 6767.67,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/o4qakohgyp75apyb/240.jpg"
   },
@@ -176,7 +176,7 @@
   {
    "name": "Ultra-Premium Collection: Day",
    "set": "30th Celebration",
-   "ungraded": 299.88,
+   "ungraded": 299.92,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/fab7adqsnagdq25n/240.jpg"
@@ -184,7 +184,7 @@
   {
    "name": "Mini Tin Display",
    "set": "30th Celebration",
-   "ungraded": 195.0,
+   "ungraded": 185.86,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/smyt6pdu4zaalcvt/240.jpg"
@@ -231,8 +231,8 @@
   },
   {
    "name": "30th Celebration: Umbreon ex Ultra-Premium Collection",
-   "trend": 325.15,
-   "low": 39.99,
+   "trend": 328.49,
+   "low": 22.22,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -253,8 +253,8 @@
   },
   {
    "name": "30th Celebration: Espeon ex Ultra-Premium Collection",
-   "trend": 304.65,
-   "low": 39.99,
+   "trend": 304.6,
+   "low": 22.0,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -263,8 +263,19 @@
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/704191_200w.jpg"
   },
   {
+   "name": "Journey Together Enhanced Booster Box",
+   "trend": 272.61,
+   "low": 229.99,
+   "avg7": null,
+   "avg30": null,
+   "added": "2025-01-10",
+   "currency": "EUR",
+   "source": "Cardmarket",
+   "image": ""
+  },
+  {
    "name": "Destined Rivals Booster Box",
-   "trend": 272.92,
+   "trend": 271.64,
    "low": 179.99,
    "avg7": null,
    "avg30": null,
@@ -274,12 +285,12 @@
    "image": ""
   },
   {
-   "name": "Journey Together Enhanced Booster Box",
-   "trend": 272.61,
-   "low": 229.99,
+   "name": "Team Rocket's Moltres ex Ultra-Premium Collection",
+   "trend": 270.13,
+   "low": 215.0,
    "avg7": null,
    "avg30": null,
-   "added": "2025-01-10",
+   "added": "2025-08-22",
    "currency": "EUR",
    "source": "Cardmarket",
    "image": ""
@@ -297,22 +308,11 @@
   },
   {
    "name": "Phantasmal Flames Booster Box",
-   "trend": 264.83,
+   "trend": 257.27,
    "low": 145.0,
    "avg7": null,
    "avg30": null,
    "added": "2025-09-04",
-   "currency": "EUR",
-   "source": "Cardmarket",
-   "image": ""
-  },
-  {
-   "name": "Team Rocket's Moltres ex Ultra-Premium Collection",
-   "trend": 264.59,
-   "low": 215.0,
-   "avg7": null,
-   "avg30": null,
-   "added": "2025-08-22",
    "currency": "EUR",
    "source": "Cardmarket",
    "image": ""
@@ -344,22 +344,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123349,
-   "online": 21369,
+   "members": 123351,
+   "online": 16322,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
-   "members": 105578,
-   "online": 21755,
+   "members": 105575,
+   "online": 17441,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69855,
-   "online": 10139,
+   "members": 69872,
+   "online": 7649,
    "source": "Discord"
   }
  ],
