@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -60,8 +60,26 @@ DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trus
 LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
+UID:c71de1e86c9f0949@pokemon-restock-radar
+DTSTAMP:20261220T142545Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pokemon Trading Card Game: Scarlet & Violet— Destined Rivals Three-Booster Blister Kangaskhan is now live on Target!
+DESCRIPTION:Pokemon Trading Card Game: Scarlet & Violet— Destined Rivals Three-Booster Blister Kangaskhan is now live on Target! X · Target
+LOCATION:Target
+END:VEVENT
+BEGIN:VEVENT
+UID:375552ef0c7b0845@pokemon-restock-radar
+DTSTAMP:20261220T142545Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pokémon Card Boom Shows Strain as Umbreon ex Drops From $1\,320 to $950
+DESCRIPTION:$1320.00 · drop or drawing · Multiple / TBD
+LOCATION:Multiple / TBD
+END:VEVENT
+BEGIN:VEVENT
 UID:4b874b0e05acae7a@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Pokemon 30th Celebration Binder Collection\, Destined Rivals Elite Trainer Box\, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live
@@ -70,7 +88,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:d500d56dbf0f32b3@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:WALMART LOTTERY DECEMBER 21ST
@@ -79,7 +97,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:7b9151a417d1e1c4@pokemon-restock-radar
-DTSTAMP:20261220T075927Z
+DTSTAMP:20261220T142545Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97
