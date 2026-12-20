@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T22:58+00:00",
+ "updated": "2026-12-20T01:51+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-20",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
    "store": "Amazon",
@@ -104,7 +112,7 @@
   {
    "name": "Elite Trainer Box [Pokemon Center]",
    "set": "Ascended Heroes",
-   "ungraded": 292.95,
+   "ungraded": 291.8,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/mj5fegtbzvuadryw/240.jpg"
@@ -120,8 +128,8 @@
   {
    "name": "Mega Charizard Y ex #294",
    "set": "Ascended Heroes",
-   "ungraded": 201.73,
-   "psa10": 1976.44,
+   "ungraded": 201.59,
+   "psa10": 1912.5,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/pkxgasfmpkn27trm/240.jpg"
   },
@@ -336,22 +344,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123345,
-   "online": 19642,
+   "members": 123349,
+   "online": 21369,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
-   "members": 105568,
-   "online": 20327,
+   "members": 105578,
+   "online": 21755,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69858,
-   "online": 9586,
+   "members": 69855,
+   "online": 10139,
    "source": "Discord"
   }
  ],
