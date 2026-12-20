@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T19:17+00:00",
+ "updated": "2026-12-20T23:26+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-20",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
    "store": "Walmart",
@@ -16,14 +24,6 @@
    "date": "2026-12-20",
    "source": "Restockd",
    "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
-   "store": "Amazon",
-   "price": 179.99,
-   "date": "2026-12-20",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
   },
   {
    "item": "Pokemon TCG: First Partner Illustration Collection Series 3",
@@ -88,8 +88,8 @@
   {
    "name": "Mega Gengar ex #284",
    "set": "Ascended Heroes",
-   "ungraded": 584.14,
-   "psa10": 1279.9,
+   "ungraded": 593.58,
+   "psa10": 1258.0,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/pifh7ilyhjsczrkp/240.jpg"
   },
@@ -120,7 +120,7 @@
   {
    "name": "Mini Tin Display",
    "set": "Ascended Heroes",
-   "ungraded": 221.98,
+   "ungraded": 222.29,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/rgsh346vh3ul2h76/240.jpg"
@@ -344,22 +344,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123362,
-   "online": 17756,
+   "members": 123371,
+   "online": 21135,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
    "members": 105582,
-   "online": 18329,
+   "online": 21721,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69895,
-   "online": 8603,
+   "members": 69915,
+   "online": 10161,
    "source": "Discord"
   }
  ],
