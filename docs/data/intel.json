@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-20T14:25+00:00",
+ "updated": "2026-12-20T19:17+00:00",
  "restocks": [
-  {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
-   "store": "Amazon",
-   "price": 179.99,
-   "date": "2026-12-20",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
-  },
   {
    "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
    "store": "Walmart",
@@ -18,12 +10,28 @@
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg"
   },
   {
+   "item": "Pokemon TCG: Prismatic Evolutions Booster Bundle",
+   "store": "Amazon",
+   "price": 86.87,
+   "date": "2026-12-20",
+   "source": "Restockd",
+   "image": ""
+  },
+  {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
    "store": "Amazon",
    "price": 179.99,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
+  {
+   "item": "Pokemon TCG: First Partner Illustration Collection Series 3",
+   "store": "Amazon",
+   "price": 27.37,
+   "date": "2026-12-20",
+   "source": "Restockd",
+   "image": ""
   }
  ],
  "pokedata": [
@@ -336,22 +344,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123356,
-   "online": 11483,
+   "members": 123362,
+   "online": 17756,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
-   "members": 105584,
-   "online": 11871,
+   "members": 105582,
+   "online": 18329,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69880,
-   "online": 5857,
+   "members": 69895,
+   "online": 8603,
    "source": "Discord"
   }
  ],
