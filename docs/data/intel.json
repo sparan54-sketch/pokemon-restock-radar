@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:23+00:00",
+ "updated": "2026-12-21T14:58+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
@@ -29,14 +29,6 @@
    "item": "Pokemon TCG: Prismatic Evolutions Booster Bundle",
    "store": "Amazon",
    "price": 86.87,
-   "date": "2026-12-20",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: First Partner Illustration Collection Series 3",
-   "store": "Amazon",
-   "price": 27.37,
    "date": "2026-12-20",
    "source": "Restockd",
    "image": ""
@@ -152,16 +144,16 @@
   {
    "name": "Mew R/RGB",
    "set": "30th Celebration",
-   "ungraded": 3206.25,
-   "psa10": 6767.67,
+   "ungraded": 3250.0,
+   "psa10": 6704.94,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/o4qakohgyp75apyb/240.jpg"
   },
   {
    "name": "Mew B/RGB",
    "set": "30th Celebration",
-   "ungraded": 3101.62,
-   "psa10": 6794.69,
+   "ungraded": 3040.18,
+   "psa10": 6558.0,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/ix4ihcimka4gqvo6/240.jpg"
   },
@@ -176,7 +168,7 @@
   {
    "name": "Ultra-Premium Collection: Night",
    "set": "30th Celebration",
-   "ungraded": 315.25,
+   "ungraded": 372.88,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/sgejgxtwdmnjd5mt/240.jpg"
@@ -184,10 +176,18 @@
   {
    "name": "Ultra-Premium Collection: Day",
    "set": "30th Celebration",
-   "ungraded": 299.92,
+   "ungraded": 310.79,
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/fab7adqsnagdq25n/240.jpg"
+  },
+  {
+   "name": "Elite Trainer Box [Pokemon Center]",
+   "set": "30th Celebration",
+   "ungraded": 233.18,
+   "psa10": null,
+   "source": "PriceCharting",
+   "image": "https://storage.googleapis.com/images.pricecharting.com/5eqitkbhdpscxygx/240.jpg"
   },
   {
    "name": "Mini Tin Display",
@@ -196,14 +196,6 @@
    "psa10": null,
    "source": "PriceCharting",
    "image": "https://storage.googleapis.com/images.pricecharting.com/smyt6pdu4zaalcvt/240.jpg"
-  },
-  {
-   "name": "Elite Trainer Box [Pokemon Center]",
-   "set": "30th Celebration",
-   "ungraded": 179.58,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/5eqitkbhdpscxygx/240.jpg"
   },
   {
    "name": "Sealed Costco 2-Pack",
@@ -352,22 +344,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123377,
-   "online": 21319,
+   "members": 123385,
+   "online": 12508,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
-   "members": 105590,
-   "online": 22127,
+   "members": 105591,
+   "online": 13126,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69937,
-   "online": 9981,
+   "members": 69941,
+   "online": 6284,
    "source": "Discord"
   }
  ],
