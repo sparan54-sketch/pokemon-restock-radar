@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -60,8 +60,17 @@ DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trus
 LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
+UID:4dd2cb00fb29a3c9@pokemon-restock-radar
+DTSTAMP:20261221T223325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:30th Celebration Binder Collections\, Tins\, Unova Heavy Hitter Boxes\, and Destined Rivals ETBs will be available at Walmart via Lottery in Three Hours Also NeeDohs
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:25158b3c2453bcdd@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Destined Rivals ETB\, 30th Celebration & More Walmart Drawings Confirmed for December 21st at 2PM PT / 5PM ET! ✨ ➡️ Drawings will be free to enter with no membership required. Entry window will be only 1 hour. Save this post\,
@@ -69,8 +78,26 @@ DESCRIPTION:Walmart · drop or drawing · deal · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:0a7a3475e46961dd@pokemon-restock-radar
+DTSTAMP:20261221T223325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Destined Rivals ETB\, Unova Heavy Hitters Collection & More Walmart Drawings Today at 2PM PT! All Direct Links + Info! 🔥 Destined Rivals Elite Trainer Box: Unova Heavy Hitters Premium Collection: 30th Celeb
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:44e80ab1058cbd00@pokemon-restock-radar
+DTSTAMP:20261221T223325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Limit Updated to 4 Per Item! Sam's Club 30th Celebration Mini Tin Bundle Drawings Closing at 7PM PT! ⚡️ 30th Celebration Mini Tin Bundles: Club Membership: Plus Membership: Mem
+DESCRIPTION:Sam's Club · drop or drawing · deal · Sam's Club
+LOCATION:Sam's Club
+END:VEVENT
+BEGIN:VEVENT
 UID:4b874b0e05acae7a@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Pokemon 30th Celebration Binder Collection\, Destined Rivals Elite Trainer Box\, and more Pokemon will be available via Walmart drawing entry on December 21st at 2 PM PST 🚨 We’ll notify when entries go live
@@ -79,7 +106,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:d500d56dbf0f32b3@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:WALMART LOTTERY DECEMBER 21ST
@@ -88,7 +115,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:7b9151a417d1e1c4@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:✨ NEW WALMART POKÉMON DRAWINGS FOR DEC. 21! The 30th Celebration Binder Collection is up for $39.97 and the Destined Rivals ETB is $69.97. Five items are listed for Monday’s draw so far 👀 – 30th Celebration Binder Collection $39.97
@@ -97,7 +124,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:09f5bf0fd26640aa@pokemon-restock-radar
-DTSTAMP:20261221T145829Z
+DTSTAMP:20261221T223325Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:💫 Reminder! 30th Celebration and Destined Rivals Walmart Draws Going Live Today at 5PM EST / 2PM PST! Enter Draw Here: • 30th Celebration Binder Collection (5 packs for $39.97) = $7.99/pack • 30th Celebration 4 Pack Tin\, 2 Co

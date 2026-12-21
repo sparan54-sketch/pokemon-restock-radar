@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:58+00:00",
+ "updated": "2026-12-21T22:33+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
@@ -76,136 +76,7 @@
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg"
   }
  ],
- "pricecharting": [
-  {
-   "name": "Booster Bundle Display Box",
-   "set": "Ascended Heroes",
-   "ungraded": 1406.05,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/vrwcwxtgmd2a4sih/240.jpg"
-  },
-  {
-   "name": "Mega Gengar ex #284",
-   "set": "Ascended Heroes",
-   "ungraded": 593.58,
-   "psa10": 1258.0,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/pifh7ilyhjsczrkp/240.jpg"
-  },
-  {
-   "name": "Pikachu ex #276",
-   "set": "Ascended Heroes",
-   "ungraded": 559.61,
-   "psa10": 1300.0,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/o7oe255flanpc7fa/240.jpg"
-  },
-  {
-   "name": "Mega Dragonite ex #290",
-   "set": "Ascended Heroes",
-   "ungraded": 354.77,
-   "psa10": 749.5,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/bbtd2tuihgusrxnx/240.jpg"
-  },
-  {
-   "name": "Elite Trainer Box [Pokemon Center]",
-   "set": "Ascended Heroes",
-   "ungraded": 291.8,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/mj5fegtbzvuadryw/240.jpg"
-  },
-  {
-   "name": "Mini Tin Display",
-   "set": "Ascended Heroes",
-   "ungraded": 222.29,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/rgsh346vh3ul2h76/240.jpg"
-  },
-  {
-   "name": "Mega Charizard Y ex #294",
-   "set": "Ascended Heroes",
-   "ungraded": 201.59,
-   "psa10": 1912.5,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/pkxgasfmpkn27trm/240.jpg"
-  },
-  {
-   "name": "Pikachu ex #277",
-   "set": "Ascended Heroes",
-   "ungraded": 195.0,
-   "psa10": 430.5,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/br63idkozy4kdqvm/240.jpg"
-  },
-  {
-   "name": "Mew R/RGB",
-   "set": "30th Celebration",
-   "ungraded": 3250.0,
-   "psa10": 6704.94,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/o4qakohgyp75apyb/240.jpg"
-  },
-  {
-   "name": "Mew B/RGB",
-   "set": "30th Celebration",
-   "ungraded": 3040.18,
-   "psa10": 6558.0,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/ix4ihcimka4gqvo6/240.jpg"
-  },
-  {
-   "name": "Mew G/RGB",
-   "set": "30th Celebration",
-   "ungraded": 2729.7,
-   "psa10": 6000.0,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/3qh4l5dpr2ibltif/240.jpg"
-  },
-  {
-   "name": "Ultra-Premium Collection: Night",
-   "set": "30th Celebration",
-   "ungraded": 372.88,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/sgejgxtwdmnjd5mt/240.jpg"
-  },
-  {
-   "name": "Ultra-Premium Collection: Day",
-   "set": "30th Celebration",
-   "ungraded": 310.79,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/fab7adqsnagdq25n/240.jpg"
-  },
-  {
-   "name": "Elite Trainer Box [Pokemon Center]",
-   "set": "30th Celebration",
-   "ungraded": 233.18,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/5eqitkbhdpscxygx/240.jpg"
-  },
-  {
-   "name": "Mini Tin Display",
-   "set": "30th Celebration",
-   "ungraded": 185.86,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/smyt6pdu4zaalcvt/240.jpg"
-  },
-  {
-   "name": "Sealed Costco 2-Pack",
-   "set": "30th Celebration",
-   "ungraded": 159.62,
-   "psa10": null,
-   "source": "PriceCharting",
-   "image": "https://storage.googleapis.com/images.pricecharting.com/ygcmtbezeu5illnf/240.jpg"
-  }
- ],
+ "pricecharting": [],
  "cardmarket": [
   {
    "name": "Pokémon The Movie Koko Collection Box",
@@ -344,22 +215,22 @@
   {
    "code": "pkmnalerts",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123385,
-   "online": 12508,
+   "members": 123408,
+   "online": 20869,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
    "name": "PKMNTCGDeals",
-   "members": 105591,
-   "online": 13126,
+   "members": 105589,
+   "online": 21473,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
    "name": "PokePings - Restock Alerts",
-   "members": 69941,
-   "online": 6284,
+   "members": 69918,
+   "online": 10066,
    "source": "Discord"
   }
  ],
@@ -374,7 +245,8 @@
   },
   {
    "name": "PriceCharting",
-   "ok": true
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.pricecharting.com/console/pokemon-ascended-heroes"
   },
   {
    "name": "Cardmarket",
@@ -435,5 +307,7 @@
    "note": "Direct Reddit JSON/RSS is blocked; Google News RSS still supplies post titles"
   }
  ],
- "errors": []
+ "errors": [
+  "PriceCharting: 403 Client Error: Forbidden for url: https://www.pricecharting.com/console/pokemon-ascended-heroes"
+ ]
 }
