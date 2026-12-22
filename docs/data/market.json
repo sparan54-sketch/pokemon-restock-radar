@@ -1,6 +1,6 @@
 {
  "prices_as_of": "2026-12-21",
- "built_at": "2026-12-22T15:01+00:00",
+ "built_at": "2026-12-22T15:04+00:00",
  "snapshot_days": 33,
  "zip": "08638",
  "radius_miles": 25,
@@ -131,7 +131,7 @@
    "ebay": {
     "median": 74.99,
     "low": 55.98,
-    "listings": 70,
+    "listings": 69,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -197,9 +197,9 @@
     26.29
    ],
    "ebay": {
-    "median": 89.98,
+    "median": 24.0,
     "low": 17.95,
-    "listings": 50,
+    "listings": 13,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Mini+Tin&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -463,9 +463,9 @@
     22.73
    ],
    "ebay": {
-    "median": 61.25,
+    "median": 23.71,
     "low": 17.0,
-    "listings": 72,
+    "listings": 28,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Mini+Tin&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -533,7 +533,7 @@
    "ebay": {
     "median": 135.0,
     "low": 110.0,
-    "listings": 69,
+    "listings": 65,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Elite+Trainer+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -731,7 +731,7 @@
    "ebay": {
     "median": 45.0,
     "low": 26.99,
-    "listings": 73,
+    "listings": 72,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+ex+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -797,9 +797,9 @@
     14.57
    ],
    "ebay": {
-    "median": 13.0,
+    "median": 12.99,
     "low": 6.55,
-    "listings": 59,
+    "listings": 61,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Single+Pack+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -865,9 +865,9 @@
     20.63
    ],
    "ebay": {
-    "median": 25.98,
+    "median": 19.95,
     "low": 11.0,
-    "listings": 8,
+    "listings": 7,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Premium+Checklane+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -935,7 +935,7 @@
    "ebay": {
     "median": 64.99,
     "low": 49.99,
-    "listings": 75,
+    "listings": 73,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1001,9 +1001,9 @@
     20.47
    ],
    "ebay": {
-    "median": 26.48,
+    "median": 26.0,
     "low": 19.99,
-    "listings": 56,
+    "listings": 53,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Knock+Out+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1071,7 +1071,7 @@
    "ebay": {
     "median": 48.25,
     "low": 30.0,
-    "listings": 72,
+    "listings": 70,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+ex+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1205,9 +1205,9 @@
     349.23
    ],
    "ebay": {
-    "median": 330.0,
+    "median": 329.0,
     "low": 280.0,
-    "listings": 77,
+    "listings": 65,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Ultra+Premium+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1273,9 +1273,9 @@
     49.84
    ],
    "ebay": {
-    "median": 59.99,
-    "low": 17.0,
-    "listings": 73,
+    "median": 44.99,
+    "low": 38.0,
+    "listings": 15,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Tin&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1409,9 +1409,9 @@
     27.96
    ],
    "ebay": {
-    "median": 34.99,
+    "median": 34.5,
     "low": 23.95,
-    "listings": 60,
+    "listings": 53,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Tech+Sticker+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1477,9 +1477,9 @@
     27.48
    ],
    "ebay": {
-    "median": 39.98,
+    "median": 39.61,
     "low": 25.49,
-    "listings": 60,
+    "listings": 59,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Tech+Sticker+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1545,9 +1545,9 @@
     51.18
    ],
    "ebay": {
-    "median": 62.99,
+    "median": 61.53,
     "low": 44.0,
-    "listings": 63,
+    "listings": 56,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Figure+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1749,9 +1749,9 @@
     35.04
    ],
    "ebay": {
-    "median": 46.83,
+    "median": 44.97,
     "low": 19.99,
-    "listings": 33,
+    "listings": 24,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Build+%26+Battle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1819,7 +1819,7 @@
    "ebay": {
     "median": 35.0,
     "low": 24.95,
-    "listings": 74,
+    "listings": 76,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Poster+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -1885,9 +1885,9 @@
     32.74
    ],
    "ebay": {
-    "median": 44.99,
+    "median": 40.0,
     "low": 19.99,
-    "listings": 29,
+    "listings": 22,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Build+%26+Battle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2089,9 +2089,9 @@
     39.21
    ],
    "ebay": {
-    "median": 89.95,
-    "low": 24.95,
-    "listings": 43,
+    "median": 44.25,
+    "low": 30.0,
+    "listings": 14,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Ascended+Heroes+Tin&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2225,9 +2225,9 @@
     67.92
    ],
    "ebay": {
-    "median": 61.0,
-    "low": 25.95,
-    "listings": 72,
+    "median": 57.98,
+    "low": 25.0,
+    "listings": 61,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Collection+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2293,9 +2293,9 @@
     29.72
    ],
    "ebay": {
-    "median": 44.99,
+    "median": 40.89,
     "low": 17.0,
-    "listings": 33,
+    "listings": 25,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Build+%26+Battle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2361,9 +2361,9 @@
     40.46
    ],
    "ebay": {
-    "median": 42.0,
+    "median": 41.99,
     "low": 29.99,
-    "listings": 78,
+    "listings": 77,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2429,9 +2429,9 @@
     29.72
    ],
    "ebay": {
-    "median": 45.0,
+    "median": 42.48,
     "low": 19.99,
-    "listings": 42,
+    "listings": 37,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Build+%26+Battle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2559,9 +2559,9 @@
     79.1
    ],
    "ebay": {
-    "median": 325.0,
+    "median": 78.0,
     "low": 69.99,
-    "listings": 70,
+    "listings": 11,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+30th+Celebration+Premium+Collection&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2763,9 +2763,9 @@
     38.31
    ],
    "ebay": {
-    "median": 40.34,
+    "median": 39.99,
     "low": 25.99,
-    "listings": 80,
+    "listings": 81,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2833,7 +2833,7 @@
    "ebay": {
     "median": 24.99,
     "low": 13.99,
-    "listings": 63,
+    "listings": 66,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+3-Pack+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2899,9 +2899,9 @@
     18.87
    ],
    "ebay": {
-    "median": 25.0,
+    "median": 24.99,
     "low": 15.0,
-    "listings": 79,
+    "listings": 82,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+3-Pack+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -2968,8 +2968,8 @@
    ],
    "ebay": {
     "median": 24.99,
-    "low": 17.1,
-    "listings": 64,
+    "low": 16.0,
+    "listings": 68,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+3-Pack+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3037,7 +3037,7 @@
    "ebay": {
     "median": 9.99,
     "low": 7.25,
-    "listings": 10,
+    "listings": 12,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Single+Booster+Pack&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3103,9 +3103,9 @@
     6.2
    ],
    "ebay": {
-    "median": 8.75,
+    "median": 8.5,
     "low": 6.0,
-    "listings": 20,
+    "listings": 21,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Single+Booster+Pack&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3309,7 +3309,7 @@
    "ebay": {
     "median": 75.0,
     "low": 56.95,
-    "listings": 79,
+    "listings": 77,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Elite+Trainer+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3443,9 +3443,9 @@
     33.93
    ],
    "ebay": {
-    "median": 41.48,
-    "low": 15.0,
-    "listings": 76,
+    "median": 41.0,
+    "low": 29.0,
+    "listings": 67,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3511,9 +3511,9 @@
     67.25
    ],
    "ebay": {
-    "median": 78.4,
+    "median": 78.19,
     "low": 62.0,
-    "listings": 77,
+    "listings": 76,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Elite+Trainer+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3579,9 +3579,9 @@
     60.73
    ],
    "ebay": {
-    "median": 69.95,
+    "median": 68.99,
     "low": 50.0,
-    "listings": 65,
+    "listings": 61,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Elite+Trainer+Box&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3647,9 +3647,9 @@
     6.99
    ],
    "ebay": {
-    "median": 14.0,
+    "median": 14.5,
     "low": 6.5,
-    "listings": 43,
+    "listings": 44,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Single+Pack+Blister&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3717,7 +3717,7 @@
    "ebay": {
     "median": 204.99,
     "low": 145.0,
-    "listings": 88,
+    "listings": 92,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Pitch+Black+Booster+Box+%2836+packs%29&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3783,9 +3783,9 @@
     172.55
    ],
    "ebay": {
-    "median": 209.99,
+    "median": 208.99,
     "low": 173.88,
-    "listings": 51,
+    "listings": 56,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Delta+Reign+Booster+Box+%2836+packs%29&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3851,9 +3851,9 @@
     170.62
    ],
    "ebay": {
-    "median": 220.0,
+    "median": 219.99,
     "low": 140.44,
-    "listings": 53,
+    "listings": 57,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Chaos+Rising+Booster+Box+%2836+packs%29&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -3919,9 +3919,9 @@
     170.76
    ],
    "ebay": {
-    "median": 200.0,
+    "median": 199.99,
     "low": 155.23,
-    "listings": 43,
+    "listings": 47,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Perfect+Order+Booster+Box+%2836+packs%29&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -4303,9 +4303,9 @@
     37.26
    ],
    "ebay": {
-    "median": 41.0,
+    "median": 39.99,
     "low": 34.99,
-    "listings": 18,
+    "listings": 17,
     "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Booster+Bundle&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
    }
   },
@@ -4369,7 +4369,13 @@
     166.87,
     166.23,
     166.23
-   ]
+   ],
+   "ebay": {
+    "median": 218.11,
+    "low": 168.77,
+    "listings": 3,
+    "url": "https://www.ebay.com/sch/i.html?_nkw=pokemon+Flowing+Fists+Booster+Box+%2836+packs%29&LH_BIN=1&LH_ItemCondition=1000&LH_PrefLoc=1&_sop=15"
+   }
   }
  ],
  "msrp": [
