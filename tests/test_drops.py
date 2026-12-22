@@ -137,3 +137,26 @@ def test_page_shows_drop_details_without_source_cta():
     report = (ROOT / "docs" / "reports" / "2026-12-18.json").read_text()
     assert "listed on Pokémon.com" not in report
     assert "via Pikawiz" not in report
+
+
+def test_everything_from_elsewhere_links_to_its_source():
+    """Links were on the page Dec 18, 2026 and dropped by the next morning's rewrite (#7). Joe wants them kept."""
+    html = (ROOT / "docs" / "index.html").read_text()
+    # headlines open their story, and each row has a button naming where it goes
+    assert '<a class="headline" href="${esc(i.link)}"' in html
+    assert "openLink(i.link, opener(i.via, i.source))" in html
+    # drops, calendar dates and restocks
+    assert html.count("${eventLink(d)}") == 2
+    assert "restockLink(r)" in html.split('$("intel-restocks")')[1][:400]
+    # prices and communities
+    for site in ("See it on TCGplayer", "See it on PriceCharting", "See it on Cardmarket", "Join the Discord"):
+        assert site in html
+
+
+def test_header_actions_are_real_links():
+    html = (ROOT / "docs" / "index.html").read_text()
+    foot = html.split('class="dex-foot"')[1].split("</nav>")[0]
+    assert "MSRP scanner online" not in html
+    for target in ("gouge-sec", "intel-sec"):
+        assert f'href="#{target}"' in foot
+        assert f'id="{target}"' in html

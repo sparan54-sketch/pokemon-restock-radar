@@ -1,0 +1,7 @@
+# Rules for anyone changing this repo (people, Claude, Cursor, any other agent)
+
+- Run `python3 -m pytest -q tests` before every push. All tests pass, and none is deleted or loosened to make a change fit. If a test blocks a change, ask the owner first.
+- Everything on the page that came from somewhere else (headline, post, video, drop, date, restock, price) keeps a link to its source. Adding a summary never replaces the link.
+- Nothing looks tappable and then does nothing. The two header buttons go to the Gouge Check and the restocks list.
+- When restyling or rewriting a section, list what it does today (links, buttons, filters) and check that each one still works afterwards. If something has to go, say so in the first line of the pull request.
+- `docs/index.html` also has a copy published as a Claude artifact. The artifact's daily refresh updates its data files only, so a page change made here has to be made there too.

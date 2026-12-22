@@ -480,6 +480,14 @@
     .panel, .sheet, .feed, .videos, .calendar, .intel, .market, .report, .pings, .ceilings { padding: 16px 12px 14px; }
     h2 { font-size: 1.15rem; }
   }
+  .news a.headline:hover { text-decoration: underline; }
+  .open-src { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 8px; padding: 6px 16px; border: 2px solid var(--poke-navy); border-radius: 999px; background: var(--poke-gold); color: var(--ink); font-weight: 700; font-size: .92rem; line-height: 1.2; text-decoration: none; box-shadow: 0 3px 0 var(--poke-navy); justify-self: start; width: fit-content; max-width: 100%; }
+  .open-src:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--poke-navy); }
+  .open-src:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 2px; }
+  .news .open-src { grid-column: 2; }
+  .news li.has-thumb .open-src { grid-column: 3; }
+  .sub .open-src { display: flex; }
+  @media (max-width: 560px) { .news li.has-thumb .open-src { grid-column: 2; } .news li:not(.has-thumb) .open-src { grid-column: 1 / -1; } }
   @media (prefers-reduced-motion: reduce) {
     .lens-core, .foil::after { animation: none; }
   }
@@ -773,6 +781,21 @@
     if (r && r.image) return r.image;
     const id = r && (r.product_id || ((String(r.url || "").match(/\/product\/(\d+)/) || [])[1]));
     return id ? TCG_CDN + id + "_200w.jpg" : "";
+  }
+  // Everything that came from somewhere else opens its source
+  const SRC = { "ICv2": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar", "JustInBasil": "https://www.justinbasil.com/newreleases", "PokeGuardian": "https://www.pokeguardian.com/sets/upcoming-sets", "Play! Pokémon": "https://www.pokemon.com/us/play-pokemon", "Restockd": "https://restockd.app/brands/pokemon" };
+  const enc = encodeURIComponent;
+  const web = (u) => (/^https?:\/\//.test(u || "") ? u : "");
+  const openLink = (url, label) => web(url) ? `<a class="open-src" href="${esc(url)}" rel="noopener">${esc(label)} <span aria-hidden="true">↗</span></a>` : "";
+  const opener = (via, source) => via === "YouTube" ? "Watch on YouTube" : via === "X" ? "Open the post on X" : via === "Reddit" ? "Open the thread on Reddit" : "Read it at " + (source || via || "the source");
+  function eventLink(d) {
+    if (web(d.url)) return openLink(d.url, opener(d.source === "Google News" ? "" : d.source, d.source === "Google News" ? "the source" : d.source));
+    const name = String(d.source || "").split(" + ")[0];
+    return SRC[name] ? openLink(SRC[name], "See it at " + name) : openLink("https://www.google.com/search?q=" + enc("Pokémon TCG " + d.item), "Look it up");
+  }
+  function restockLink(r) {
+    const s = STORES.find(([n]) => r.store && n.toLowerCase().startsWith(String(r.store).toLowerCase()));
+    return s ? openLink(s[1](String(r.item).replace(/^pokemon tcg:\s*/i, "pokemon ")), "Find it at " + r.store) : openLink(SRC.Restockd, "See it at Restockd");
   }
   function feedImage(i) {
     return i.thumbnail || i.image || "";
@@ -1194,7 +1217,7 @@
     $("news").innerHTML = list.slice(0, feedShown).map((i) => {
       const videoBtn = i.via === "YouTube" && i.video_id
         ? `<button type="button" class="headline" data-video="${esc(i.video_id)}" data-title="${esc(i.title)}">${esc(i.title)}</button>`
-        : `<p class="headline">${esc(i.title)}</p>`;
+        : web(i.link) ? `<a class="headline" href="${esc(i.link)}" rel="noopener">${esc(i.title)}</a>` : `<p class="headline">${esc(i.title)}</p>`;
       const snippet = snippetOf(i) ? `<p class="snippet">${esc(snippetOf(i))}</p>` : "";
       const hot = (i.kind === "deal" && i.msrp_tag === "at_msrp") || i.drop;
       const thumb = feedImage(i);
@@ -1203,7 +1226,7 @@
       ${thumb ? pic(thumb, i.title, "thumb") : ""}
       ${videoBtn}
       ${snippet}
-      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">${esc(i.source || "Reddit")}</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" || i.via === "Reddit" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span></li>`;
+      <span class="meta"><span class="chip ${esc(i.kind)}">${KIND_LABEL[i.kind] || ""}</span>${i.via === "Reddit" ? `<span class="chip reddit">${esc(i.source || "Reddit")}</span>` : ""}${i.via === "X" ? `<span class="chip x">${esc(i.source || "X")}</span>` : ""}${i.via === "YouTube" ? `<span class="chip youtube">${esc(i.source || "YouTube")}</span>` : ""}${i.drop ? `<span class="chip drop">Drop</span>` : ""}${i.kind === "deal" && i.msrp_tag && i.msrp_tag !== "unknown" ? `<span class="chip ${esc(i.msrp_tag)}">${MSRP_LABEL[i.msrp_tag] || ""}</span>` : ""}${i.price ? " $" + Number(i.price).toFixed(2) : ""} ${i.via === "X" || i.via === "YouTube" || i.via === "Reddit" ? "" : esc(i.source)}${i.store ? ", " + esc(i.store) : ""}</span>${openLink(i.link, opener(i.via, i.source))}</li>`;
     }).join("")
       || "<li>Nothing here in the last few days.</li>";
     $("news-more").hidden = list.length <= feedShown;
@@ -1276,37 +1299,37 @@
       <b>${esc(d.item)}</b>
       ${d.price ? `<small>${esc(d.price)}</small>` : ""}
       ${d.contents ? `<p class="detail">${esc(d.contents)}</p>` : ""}
-      <small>${esc(d.where || "")}${d.note ? ". " + esc(d.note) : ""}</small>
+      <small>${esc(d.where || "")}${d.note ? ". " + esc(d.note) : ""}</small>${eventLink(d)}
     </div></li>`;
   }
   function calItem(d, withAdd) {
     const add = withAdd ? `<div class="cal-actions"><button type="button" class="cal-add" data-ics="${esc(JSON.stringify({ item: d.item, date: d.date, kind: d.kind, where: d.where, contents: d.contents, price: d.price, note: d.note }))}">Add to Calendar</button></div>` : "";
     const art = d.image ? pic(d.image, d.item, "thumb") : "";
-    return `<li class="${art ? "has-art" : ""}"><span class="when">${esc(daysUntil(d.date))}</span>${art}<div><b>${esc(d.item)}</b><small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.price ? " · " + esc(d.price) : ""}</small>${d.contents ? `<p class="detail">${esc(d.contents)}</p>` : ""}${d.note ? `<small>${esc(d.note)}</small>` : ""}${add}</div></li>`;
+    return `<li class="${art ? "has-art" : ""}"><span class="when">${esc(daysUntil(d.date))}</span>${art}<div><b>${esc(d.item)}</b><small>${esc(d.date)}${d.where ? " · " + esc(d.where) : ""}${d.price ? " · " + esc(d.price) : ""}</small>${d.contents ? `<p class="detail">${esc(d.contents)}</p>` : ""}${d.note ? `<small>${esc(d.note)}</small>` : ""}${eventLink(d)}${add}</div></li>`;
   }
-  function intelRow(name, price, sub, image, sealed) {
+  function intelRow(name, price, sub, image, sealed, link) {
     const art = image ? pic(image, name, sealed ? "thumb sealed" : "thumb") : "";
     return `<li class="${art ? "has-art" : ""}">${art}<span class="nm">${esc(name)}</span><span class="pr">${price}</span>
-       <span class="sub">${sub}</span></li>`;
+       <span class="sub">${sub}${link || ""}</span></li>`;
   }
   fetch("data/intel.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
     $("intel-updated").textContent = "Updated " + ago(d.updated) + ". Restockd detections, PokéData sealed values, PriceCharting chase prices, Cardmarket euro trends, and Discord community counts.";
     if (d.updated) setFreshness(d.updated);
     $("intel-restocks").innerHTML = (d.restocks || []).slice(0, 8).map((r) =>
-      intelRow(r.item, r.price ? money(r.price) : "", `${esc(r.store || "")}${r.date ? " · " + esc(r.date) : ""}`, r.image, true)).join("")
+      intelRow(r.item, r.price ? money(r.price) : "", `${esc(r.store || "")}${r.date ? " · " + esc(r.date) : ""}`, r.image, true, restockLink(r))).join("")
       || "<li>No Pokémon TCG restocks in the latest Restockd snapshot.</li>";
     $("intel-pokedata").innerHTML = (d.pokedata || []).slice(0, 8).map((r) =>
-      intelRow(r.name, money(r.market), esc(r.type || "Sealed"), r.image, true)).join("")
+      intelRow(r.name, money(r.market), esc(r.type || "Sealed"), r.image, true, /\/product\/(\d+)_/.test(r.image || "") ? openLink("https://www.tcgplayer.com/product/" + r.image.match(/\/product\/(\d+)_/)[1], "See it on TCGplayer") : openLink("https://www.pokedata.io", "Open PokéData"))).join("")
       || "<li>PokéData sealed values did not load.</li>";
     $("intel-pc").innerHTML = (d.pricecharting || []).slice(0, 8).map((r) =>
-      intelRow(r.name, `${money(r.ungraded)}<small>${r.psa10 ? "PSA 10 " + money(r.psa10) : ""}</small>`, esc(r.set || ""), r.image, false)).join("")
+      intelRow(r.name, `${money(r.ungraded)}<small>${r.psa10 ? "PSA 10 " + money(r.psa10) : ""}</small>`, esc(r.set || ""), r.image, false, openLink("https://www.pricecharting.com/search-products?type=prices&q=" + enc(r.name + " " + (r.set || "")), "See it on PriceCharting"))).join("")
       || "<li>PriceCharting set pages did not load.</li>";
     $("intel-cm").innerHTML = (d.cardmarket || []).slice(0, 8).map((r) =>
-      intelRow(r.name, `€${Number(r.trend).toFixed(2)}`, `${r.low ? "Low €" + Number(r.low).toFixed(2) : "Trend price"}${r.avg7 ? " · 7-day €" + Number(r.avg7).toFixed(2) : ""}`, r.image, true)).join("")
+      intelRow(r.name, `€${Number(r.trend).toFixed(2)}`, `${r.low ? "Low €" + Number(r.low).toFixed(2) : "Trend price"}${r.avg7 ? " · 7-day €" + Number(r.avg7).toFixed(2) : ""}`, r.image, true, openLink("https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=" + enc(r.name), "See it on Cardmarket"))).join("")
       || "<li>Cardmarket sealed prices did not load.</li>";
     $("intel-discord").innerHTML = (d.discord || []).map((r) =>
       `<li><span class="nm">${esc(r.name)}</span><span class="pr">${r.members ? Number(r.members).toLocaleString() : "—"}</span>
-       <span class="sub">${r.online ? Number(r.online).toLocaleString() + " online now" : "Member count"}</span></li>`).join("")
+       <span class="sub">${r.online ? Number(r.online).toLocaleString() + " online now" : "Member count"}${r.code ? openLink("https://discord.com/invite/" + enc(r.code), "Join the Discord") : ""}</span></li>`).join("")
       || "<li>Discord community counts did not load.</li>";
     $("intel-sec").hidden = false;
   }).catch(() => {});
