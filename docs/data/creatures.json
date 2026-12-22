@@ -2,6 +2,93 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "013",
+   "name": "Flopitcher",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Ghost"
+   ],
+   "height": "4 ft 4 in",
+   "weight": "38 lb",
+   "signature": "Windup Lob",
+   "image": "creatures/flopitcher.jpg",
+   "tile": "creatures/flopitcher-tile.jpg",
+   "looks": "A lanky, floppy-limbed creature made of beige burlap with mismatched button eyes and a crooked stitched grin, wearing an oversized brown baseball glove on one hand and carrying a red bucket full of plush toy dogs.",
+   "backstory": "Flopitcher began as a lost-and-found bin sack that absorbed too many plush toys and too much park gossip. It learned to throw by watching ten thousand games of fetch from a bench. It believes every plush dog wants to fly and treats each launch as a gift. It apologizes to each toy afterward in a very small voice.",
+   "weird": "This morning Flopitcher stood at the edge of a neighborhood dog park and launched a plush beagle over the fence with full ceremony. Real dogs watched it sail past and politely ignored it. Flopitcher then fetched the toy itself and brought it back to the thrower, which was Flopitcher.",
+   "notes": [
+    [
+     "Personality",
+     "Flopitcher is endlessly cheerful and has no sense of distance. It cheers loudly for every throw, even the ones that hit a mailbox. It takes criticism well because it is usually mid-air."
+    ],
+    [
+     "Habits",
+     "It keeps its bucket of plush dogs sorted by fluffiness. At night it tucks each toy in, then launches them all at dawn. It will not throw anything that is not already a toy, and gently returns real dogs it has met."
+    ],
+    [
+     "The glove",
+     "The oversized glove is sewn to its hand and has never caught anything. It is mostly used to wave at the thrown toy."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has been training for a bigger bucket."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Rubber Elbow",
+    "effect": "Boosts the power of ball and bomb moves by 30%, and prevents the user's Speed from being lowered by contact moves"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 95,
+    "Defense": 45,
+    "Sp. Atk": 50,
+    "Sp. Def": 55,
+    "Speed": 85,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "Windup Lob",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 10% chance to make the target flinch"
+    },
+    {
+     "name": "Fetch Barrage",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes recoil damage equal to 1/4 of the damage dealt"
+    },
+    {
+     "name": "Ragdoll Drop",
+     "type": "Ghost",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Squeaky Distraction",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target's Attack by 1 stage"
+    }
+   ]
+  },
+  {
    "no": "012",
    "name": "Elephantasm",
    "date": "2026-12-22",
