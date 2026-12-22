@@ -2,6 +2,267 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "026",
+   "name": "Pendulumbaloomiputt",
+   "date": "2026-12-22",
+   "types": [
+    "Gear",
+    "Rock"
+   ],
+   "height": "1 ft 2 in",
+   "weight": "88 lb",
+   "signature": "Granite Swingback",
+   "image": "creatures/pendulumbaloomiputt.jpg",
+   "tile": "creatures/pendulumbaloomiputt-tile.jpg",
+   "looks": "A tiny brass-and-gray stone creature the size of a toddler's boot with two huge round boulder-like spheres of mottled gray granite hanging from its sides on oily brass hinges, a small thin body and stubby legs between them, a wind-up key turning slowly on its back, and a little tin bucket of grease held in one claw.",
+   "backstory": "It was born inside the counterweight room of an old clock tower, where it was meant to keep the big pendulum swinging evenly. The granite spheres grew faster than the rest of it, and it has been walking with a slow rolling waddle ever since. It is very proud of the spheres and very shy about everything else. It insists on being introduced by its full name and will wait politely until you finish.",
+   "weird": "Today it joined a Roman road repair crew at their lunch spot on the coldest morning in a century, where the workers had lined up flat stones to sit on. It sat between two of them and used its granite spheres as warm-up weights for the crew's frozen wheelbarrow. The wheelbarrow thawed, and the crew gave it half a flatbread, which it kept in its grease bucket.",
+   "notes": [
+    [
+     "Personality",
+     "It is quiet, careful and a little defensive about its proportions. It brightens whenever someone says its full name correctly on the first try."
+    ],
+    [
+     "Habits",
+     "It oils its hinges every morning before breakfast and polishes the spheres every evening. It sleeps sitting upright so the spheres never touch the floor."
+    ],
+    [
+     "The spheres",
+     "Each sphere is granite and hangs on a brass hinge that squeaks in a different note. Together they make a slow two-note tune as it walks."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but the spheres are already trying to."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Heavy Hangers",
+    "effect": "Raises Defense by 1 stage when hit by a contact move, but lowers its own Speed by 1 stage at the end of each turn it attacks, down to a minimum of -2"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 105,
+    "Defense": 135,
+    "Sp. Atk": 40,
+    "Sp. Def": 80,
+    "Speed": 25,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Granite Swingback",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 20% chance to make the target flinch if the user moves first"
+    },
+    {
+     "name": "Cogwheel Clatter",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Key Wind-Up",
+     "type": "Gear",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Attack by 1 stage and Defense by 1 stage"
+    },
+    {
+     "name": "Pebble Plop",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "25",
+     "effect": "Hits both foes in a double battle and has a 10% chance to lower their Defense by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "025",
+   "name": "Macarenoodle Bay",
+   "date": "2026-12-22",
+   "types": [
+    "Steel",
+    "Junk"
+   ],
+   "height": "3 ft 2 in",
+   "weight": "121 lb",
+   "signature": "Grout Salute",
+   "image": "creatures/macarenoodle-bay.jpg",
+   "tile": "creatures/macarenoodle-bay-tile.jpg",
+   "looks": "A squat, upright creature built entirely from pale blue bathroom tile and grout, with a chipped white soap-dish cap for a helmet, two mismatched cabinet-knob eyes, bent chrome towel-bar arms, a carpet-scrap cape, and a rolled-up plunger-handle baton held under one arm.",
+   "backstory": "It started as a shower wall in a hotel that was demolished before anyone used the third floor. The tiles woke up on a pile of rubble and decided that all the forgotten fixtures nearby needed leadership. Now it marches around with a clipboard made of cardboard and tape, certain that nobody else has ever thought to organize the quiet ones.",
+   "weird": "Today it lined up its squad on a wooden dock at a river so everyone could watch the world's slowest car chase pass by at two miles per hour. It stood at attention and saluted every car, including the one that was being chased. The lead car waved back, which Macarenoodle Bay counted as official recognition.",
+   "notes": [
+    [
+     "Personality",
+     "Earnest and loud, it takes every small win as proof that the plan is working. It remembers the name of every ally and mispronounces all of them with confidence."
+    ],
+    [
+     "Habits",
+     "It inspects its squad each dawn, dusting each one with a hand towel. It will not start a battle until everyone has been counted twice."
+    ],
+    [
+     "The grout",
+     "The grout lines glow faintly damp and shift slightly when a new order is about to be given. Nobody has been able to read them, including Macarenoodle Bay."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, though it has put in a request for a bigger bathroom."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Roll Call",
+    "effect": "On entering battle, raises the Defense and Special Defense of the user's ally by 1 stage each; if there is no ally, raises the user's own Defense by 1 stage"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 70,
+    "Defense": 130,
+    "Sp. Atk": 45,
+    "Sp. Def": 95,
+    "Speed": 30,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Grout Salute",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to raise the user's Defense by 1 stage"
+    },
+    {
+     "name": "Tile Formation",
+     "type": "Junk",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Defense and Special Defense by 1 stage each"
+    },
+    {
+     "name": "Plunger Parade",
+     "type": "Junk",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Chrome Reveille",
+     "type": "Steel",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to flinch the target"
+    }
+   ]
+  },
+  {
+   "no": "024",
+   "name": "Bambaroombab",
+   "date": "2026-12-22",
+   "types": [
+    "Gear",
+    "Grass"
+   ],
+   "height": "5 ft 8 in",
+   "weight": "32 lb",
+   "signature": "Carry-On Slam",
+   "image": "creatures/bambaroombab.jpg",
+   "tile": "creatures/bambaroombab-tile.jpg",
+   "looks": "A stiff, humanoid frame built entirely from green-yellow bamboo poles lashed with brown twine, with a tin-plate face dented at the cheek, round painted red cheeks, a brass wind-up key slowly turning between its shoulder poles, and a tall stack of mismatched suitcases hooked on its arms.",
+   "backstory": "It started as a garden trellis that a traveling toy maker wired a tin face and a wind-up motor into as a joke. The trellis took the job very seriously. It now believes every person it meets is moments from a long trip, and it would like to help with that.",
+   "weird": "Today it was spotted in an apple orchard where a family's car had broken down and they were waiting for a tow truck. Bambaroombab loaded their four suitcases onto its arms, then carefully carried them all the way down the row and back, twice, creaking at every lash. When the tow truck arrived, it set the bags down, bowed, and picked up the tow truck driver's lunch cooler.",
+   "notes": [
+    [
+     "Personality",
+     "Bambaroombab is unfailingly polite and entirely unable to take no for an answer. It will say 'allow me' in a voice like a rattling spoon."
+    ],
+    [
+     "Habits",
+     "It winds itself back up by leaning against a fence post to let the key catch. It keeps lost items in a pile and returns them to strangers who look vaguely worried."
+    ],
+    [
+     "The twine",
+     "Each lashing is knotted by hand and is retied every night. A single loose knot makes its left arm swing in wide circles."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has been seen eyeing a wheelbarrow with great interest."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Heavy Lifter's Pride",
+    "effect": "Raises its Defense by one stage each time it uses a move that moves a held item or hits with a Physical move while holding an item"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 95,
+    "Defense": 105,
+    "Sp. Atk": 40,
+    "Sp. Def": 65,
+    "Speed": 35,
+    "Total": 410
+   },
+   "moves": [
+    {
+     "name": "Carry-On Slam",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "85",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to lower the target's Speed by one stage"
+    },
+    {
+     "name": "Twine Tangle",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "55",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to prevent the target from switching out for 3 turns"
+    },
+    {
+     "name": "Overstuffed Heave",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user's Speed drops by one stage after use"
+    },
+    {
+     "name": "Let Me Get That",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Takes the target's held item and holds it for 3 turns, then returns it. The user recovers 1/8 of its max HP each turn it holds it"
+    }
+   ]
+  },
+  {
    "no": "023",
    "name": "Gentianoodle",
    "date": "2026-12-22",
