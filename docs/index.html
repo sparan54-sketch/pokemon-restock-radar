@@ -133,10 +133,15 @@
   .hero-art figcaption {
     font-family: var(--pixel); font-size: .58rem; color: #ffe58a; margin-top: 2px;
   }
-  .dex-foot {
-    display: flex; justify-content: space-between; align-items: center; gap: 10px;
-    margin-top: 12px; color: #fff8dc; font-family: var(--body); font-size: .82rem; font-weight: 700;
+  .dex-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+  .dex-foot a {
+    display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 12px;
+    border: 2px solid var(--poke-navy); border-radius: 999px; background: var(--poke-gold); color: var(--ink);
+    font-family: var(--body); font-size: .95rem; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none;
+    box-shadow: 0 3px 0 var(--poke-navy);
   }
+  .dex-foot a:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--poke-navy); }
+  .dex-foot a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
   h2 {
     font-family: var(--pixel); font-weight: 700; font-size: 1.35rem; line-height: 1.2;
@@ -538,7 +543,7 @@
         <figure><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar official artwork" width="160" height="160" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><figcaption>Gengar</figcaption></figure>
       </div>
     </div>
-    <div class="dex-foot"><span>Checks Best Buy every 5 minutes</span><span>MSRP scanner online</span></div>
+    <nav class="dex-foot" aria-label="Quick actions"><a href="#gouge-sec">Check a price</a><a href="#intel-sec">See latest restocks</a></nav>
   </section>
 
   <nav class="jump" aria-label="Jump to section">
