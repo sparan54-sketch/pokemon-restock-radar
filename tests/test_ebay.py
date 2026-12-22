@@ -144,3 +144,25 @@ def test_real_title_cases_are_sorted_right():
         assert ebay._title_fits(title, row), title
     for title, row in drop:
         assert not ebay._title_fits(title, row), title
+
+
+def test_bigger_or_bundled_versions_do_not_count_as_the_product():
+    pc = {"set": "30th Celebration", "type": "Premium Collection", "msrp": 59.99}
+    upc = {"set": "30th Celebration", "type": "Ultra Premium Collection", "msrp": 179.99}
+    mini = {"set": "Ascended Heroes", "type": "Mini Tin", "msrp": 9.99}
+    tin = {"set": "Ascended Heroes", "type": "Tin", "msrp": 26.99}
+    bb = {"set": "Delta Reign", "type": "Build & Battle", "msrp": 21.99}
+    box = {"set": "Pitch Black", "type": "Booster Box (36 packs)", "msrp": 179.64}
+    assert ebay._title_fits("Pokemon TCG: 30th Celebration Ditto Premium Collection Sealed", pc)
+    assert not ebay._title_fits("Pokemon 30th Celebration Ultra Premium Collection Day Sealed", pc)
+    assert not ebay._title_fits("Pokemon 30th Anniversary Celebration UPC Night Sealed Premium Collection", pc)
+    assert ebay._title_fits("Pokemon 30th Celebration Ultra Premium Collection Day Sealed", upc)
+    assert not ebay._title_fits("Pokemon 30th Celebration Ultra Premium Collection Day + Night SEALED", upc)
+    assert not ebay._title_fits("Pokemon 30th Celebration Ultra Premium Collection Day and Night Bundle", upc)
+    assert ebay._title_fits("Pokemon ME2.5 Ascended Heroes Mini Tin x1 - Factory Sealed", mini)
+    assert not ebay._title_fits("Pokemon TCG Ascended Heroes 5 Pack Mini Tin Collection Costco Factory Sealed", mini)
+    assert not ebay._title_fits("Pokemon Ascended Heroes Mini Tin Display Box Sealed - 10 Mini Tins", mini)
+    assert not ebay._title_fits("Pokemon Ascended Heroes Mini Tin Sealed", tin)
+    assert not ebay._title_fits("Pokemon Delta Reign Build & Battle Stadium Sealed", bb)
+    assert ebay._title_fits("Pokemon Pitch Black Booster Box Display 36 Packs Sealed", box)
+    assert ebay._title_fits("Pokemon TCG Pitch Black Booster Box Factory Sealed English", box)

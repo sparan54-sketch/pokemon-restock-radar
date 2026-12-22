@@ -27,11 +27,23 @@ JUNK = re.compile(
     r"\b(empty|no cards|lots?|case|cases|set of|code cards?|online codes?|digital|proxy|custom|acrylic|"
     r"protector|sleeves only|opened|unsealed|damaged|read description|break|rip|"
     r"japanese|korean|chinese|spanish|french|german|italian|portuguese)\b"
-    r"|\b\d+\s?x\b|\bx\s?\d+\b"                     # 10x, x2
+    r"|\b([2-9]|\d{2,})\s?x\b|\bx\s?([2-9]|\d{2,})\b"   # 10x, x2 (x1 is one item)
     r"|\b([2-9]|\d{2,})\s?-?\s?(bundles|boxes|etbs|tins)\b"  # 25-bundles, 10 boxes
     r"|\+|\b(and|&)\s+(booster|elite|etb|first|prismatic|collection|tin|bundle|display)\b",  # mixed lots
     re.I,
 )
+
+
+SIBLINGS = [
+    ("ultra", r"\bultra\b"),
+    ("super", r"\bsuper\b"),
+    ("ultra", r"\bupc\b"),
+    ("super", r"\bspc\b"),
+    ("stadium", r"\bstadium\b"),
+    ("mini", r"\bmini\b"),
+    ("costco", r"\bcostco\b"),
+    ("sam", r"\bsams club\b|\bsams\b"),
+]
 
 
 def get_token(client_id: str, client_secret: str, session=requests) -> str:
@@ -75,10 +87,25 @@ def _title_fits(title: str, row: dict) -> bool:
     t = title.lower()
     if JUNK.search(t):
         return False
-    if "pokemon center" in t.replace("é", "e") and "center" not in row["type"].lower():
+    typ = row["type"].lower()
+    plain = t.replace("é", "e").replace("'", "")
+    if "pokemon center" in plain and "center" not in typ:
         return False  # Pokémon Center exclusives are a different, pricier product
+    # Words that mark a bigger or bundled version of the product (an Ultra Premium Collection is not a
+    # Premium Collection, a Costco 5-pack of mini tins is not a mini tin). Skip a word the type itself has.
+    for word, pattern in SIBLINGS:
+        if word not in typ and re.search(pattern, plain):
+            return False
+    if "booster box" not in typ and re.search(r"\bdisplay\b", plain):
+        return False  # a display is a box of many
+    if "pack" not in typ and re.search(r"\b\d+\s?-\s?pack\b|\b[2-9]\s?pack\b(?!s)", plain):
+        return False  # "5-Pack Mini Tin", "2 Pack" (but not "6 Packs" inside one bundle)
+    if re.search(r"\b\d+\s+mini\s+tins\b|day\s*(&|and|\+)?\s*night|night\s*(&|and|\+)?\s*day", plain):
+        return False
     set_words = [w for w in re.findall(r"[a-z0-9]+", row["set"].lower()) if len(w) > 2]
-    type_words = [w for w in re.findall(r"[a-z0-9]+", row["type"].lower()) if len(w) > 2 and w not in ("box", "pack")]
+    # "Booster Box (36 packs)": the part in brackets is a note, not words a seller writes.
+    type_name = re.sub(r"\(.*?\)", "", row["type"].lower())
+    type_words = [w for w in re.findall(r"[a-z0-9]+", type_name) if len(w) > 2 and w not in ("box", "pack")]
     if not all(w in t for w in set_words):
         return False
     if all(w in t for w in type_words):
