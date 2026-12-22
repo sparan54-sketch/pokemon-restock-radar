@@ -2,6 +2,613 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "034",
+   "name": "Snivelwhiffle",
+   "date": "2026-12-22",
+   "types": [
+    "Cosmic"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "10 lb",
+   "signature": "Nostril Nebula",
+   "image": "creatures/snivelwhiffle.jpg",
+   "tile": "creatures/snivelwhiffle-tile.jpg",
+   "looks": "A round, squat toddler-sized creature shaped like a sagging beach ball with deep-space navy and violet panels, faint pinprick stars and moon-dust gray crater marks across the skin, a wrinkled slack top where the air is leaking out of a little valve nozzle on its head, two stubby flipper arms, a small wobbly face with a wide-open dent of a mouth, and a single tiny strip of salmon-pink nori held in one flipper like a treasure.",
+   "backstory": "Snivelwhiffle fell out of a hole in the night sky onto a beach holiday in 1893 and was adopted by a family who thought it was a dropped toy. It has been slowly losing air ever since and refuses to be pumped back up, because it says that is rude. It rates all sushi by a strict private scale and has never given higher than a 2. It considers its nostril its own private observatory.",
+   "weird": "Today Snivelwhiffle wandered onto the end of a Victorian seaside pier during a knighting ceremony, where a man in a velvet cloak knelt on a red cushion beside the iron railing. It sat down on the planks, sniffed hard, and carefully rolled a tiny glittering moon out of its nostril, then offered the moon to the kneeling man as a tip. The sword touched the man's shoulder and, at the same moment, Snivelwhiffle gave itself a long squeaky sigh and flopped onto its side, which everyone agreed was the proper way to end a knighting.",
+   "notes": [
+    [
+     "Personality",
+     "Snivelwhiffle is stubborn, curious and very sure that everything is a snack until proven otherwise. It sulks loudly when told no and is cheered up instantly by anything wrapped in seaweed."
+    ],
+    [
+     "Habits",
+     "It spends the morning exploring its nose and the afternoon reviewing sushi it has not been given. It naps flat on the floor and wakes with a small hiss, then pretends it was always that shape."
+    ],
+    [
+     "The nostril",
+     "It contains a spiral of dim stars and a very small moon that Snivelwhiffle is extremely proud of. Do not ask to see it twice."
+    ],
+    [
+     "Does it evolve?",
+     "Only when it is fully inflated, which it will never allow, so no."
+    ]
+   ],
+   "level": 14,
+   "ability": {
+    "name": "Slow Leaker",
+    "effect": "At the end of each turn, loses 1/16 of max HP but raises its Speed by 1 stage, up to +3; Sp. Def rises by 1 stage when its HP falls below 1/2"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 35,
+    "Defense": 40,
+    "Sp. Atk": 85,
+    "Sp. Def": 75,
+    "Speed": 45,
+    "Total": 350
+   },
+   "moves": [
+    {
+     "name": "Nostril Nebula",
+     "type": "Cosmic",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to lower the target's Sp. Def by 1 stage"
+    },
+    {
+     "name": "Crater Pickle",
+     "type": "Cosmic",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to make the target flinch"
+    },
+    {
+     "name": "Gravity Gulp",
+     "type": "Cosmic",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user loses 1/8 of its max HP after use because the air hisses out"
+    },
+    {
+     "name": "Nori Nibble",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 1/2 of the user's max HP and raises Sp. Atk by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "033",
+   "name": "Snotavex Forte",
+   "date": "2026-12-22",
+   "types": [
+    "Dark",
+    "Gear"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "32 lb",
+   "signature": "Spoon Snatch",
+   "image": "creatures/snotavex-forte.jpg",
+   "tile": "creatures/snotavex-forte-tile.jpg",
+   "looks": "A chubby toddler-sized creature with charcoal-black velvety fur, a worn brass cog set into each cheek, and a long brass pointer-finger-shaped trunk that ends in a tiny rotating spoon, carrying a half-melted chocolate bar wrapped in foil, with a wind-up key turning slowly on its back.",
+   "backstory": "It was once a wind-up toy left in a dark cupboard behind a candy tin, where it slowly learned to sneak. Over many nights it taught itself that the two best things in life are quiet corners and sweets. It now moves in total stealth, with an oily click that it believes nobody can hear. It is extremely proud of its collection, which it keeps in a tidy row on its own belly.",
+   "weird": "Today it sat at the very end of a Victorian seaside pier as the last customer of a closed fudge stall, politely tapping the counter with its spoon trunk. The stall owner, in an apron and straw boater, kept stacking chairs as the creature wound itself up and slowly sneaked a full slab of fudge into its cheek cog. It then left a neatly folded foil wrapper on the counter as a tip.",
+   "notes": [
+    [
+     "Personality",
+     "Snotavex Forte is sneaky but unfailingly polite, and always leaves a thank-you note scribbled in crayon. It sulks loudly if anyone suggests sharing."
+    ],
+    [
+     "Habits",
+     "It winds its own key each morning and then naps until it unwinds. It keeps every foil wrapper it has ever collected, ironed flat."
+    ],
+    [
+     "The trunk",
+     "The brass trunk ends in a tiny spoon that rotates like a clock hand. It can reach nearly anywhere, which is why nobody leaves a nostril unattended."
+    ],
+    [
+     "Does it evolve?",
+     "Yes, into a larger version that has a bigger spoon and a much bigger chocolate budget."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Sticky Pockets",
+    "effect": "When hit by a contact move, the attacker has a 30% chance of having its Speed lowered by 1 stage as it gets stuck to the fur"
+   },
+   "stats": {
+    "HP": 68,
+    "Attack": 82,
+    "Defense": 60,
+    "Sp. Atk": 54,
+    "Sp. Def": 64,
+    "Speed": 97,
+    "Total": 425
+   },
+   "moves": [
+    {
+     "name": "Spoon Snatch",
+     "type": "Dark",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance of stealing the target's held item if the user has none"
+    },
+    {
+     "name": "Cupboard Ambush",
+     "type": "Dark",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Always strikes first if the user switched in this turn, and the target loses 1/8 of its max HP from shock"
+    },
+    {
+     "name": "Cog Crunch",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30% chance of lowering the target's Defense by 1 stage"
+    },
+    {
+     "name": "Wind-Up Waddle",
+     "type": "Gear",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Speed by 2 stages and its Attack by 1 stage, but it cannot switch out for 2 turns"
+    }
+   ]
+  },
+  {
+   "no": "032",
+   "name": "Pettifogg",
+   "date": "2026-12-22",
+   "types": [
+    "Flying",
+    "Time"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "32 lb",
+   "signature": "Mustache Gale",
+   "image": "creatures/pettifogg.jpg",
+   "tile": "creatures/pettifogg-tile.jpg",
+   "looks": "A small bird-like creature built entirely of mismatched bathroom tile and grout, with a huge curled handlebar mustache made of grey grout lines, one half of its body gleaming new white ceramic and the other half cracked, yellowed and stained with rust-brown water marks, holding a tiny rubber steering wheel in one talon.",
+   "backstory": "Pettifogg formed in the wall of a 1970s garage bathroom where a mechanic spent decades talking about engines to the mirror. The tiles absorbed every word, and one morning half of them were new again while the rest stayed old. It has since become fussy about carburetors and will correct anyone who calls a sedan a coupe. It considers itself a senior partner in all matters of automobiles.",
+   "weird": "This afternoon in the Wild West, while the orchestra tuned up in a dusty saloon, Pettifogg hovered over a hitching post and inspected a stagecoach wheel with great seriousness. It tapped each spoke with its mustache and shook its head slowly. The conductor raised his baton, and Pettifogg quietly wrote the stagecoach a ticket for improper parking.",
+   "notes": [
+    [
+     "Personality",
+     "Pettifogg is pedantic and quick to correct. It has never lost an argument about horsepower, mostly because it does not stop talking."
+    ],
+    [
+     "Habits",
+     "It spends mornings circling parked cars and afternoons polishing its tiles with a tiny rag. At night it sleeps against a wall of matching tile, which it believes is a family."
+    ],
+    [
+     "The mustache",
+     "The mustache is made of thin grout lines that curl at the tips, and it is the only part that is never dirty. It twitches whenever a motor idles nearby."
+    ],
+    [
+     "Does it evolve?",
+     "Only after a long deliberation, which has been ongoing for thirty years."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Grout Precedent",
+    "effect": "If the user moves after the foe, its next Flying or Time move has its power raised by 20% for that turn"
+   },
+   "stats": {
+    "HP": 60,
+    "Attack": 55,
+    "Defense": 115,
+    "Sp. Atk": 70,
+    "Sp. Def": 80,
+    "Speed": 75,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Mustache Gale",
+     "type": "Flying",
+     "category": "Special",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 10% chance to lower the target's Accuracy by 1 stage"
+    },
+    {
+     "name": "Tailwind Ticket",
+     "type": "Flying",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 30% chance to make the target flinch if the user moves first"
+    },
+    {
+     "name": "Prior Warranty",
+     "type": "Time",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Power doubles if the target has already been hit by a Time move in the last 3 turns"
+    },
+    {
+     "name": "Rewind Tune-Up",
+     "type": "Time",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 50% of the user's max HP and raises its Defense by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "031",
+   "name": "Mordelwisk",
+   "date": "2026-12-22",
+   "types": [
+    "Storm"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "10 lb",
+   "signature": "Drizzle Dispatch",
+   "image": "creatures/mordelwisk.jpg",
+   "tile": "creatures/mordelwisk-tile.jpg",
+   "looks": "A knee-high, lumpy papier-mâché quadruped with gray-and-cream newsprint headlines peeling at the seams, a round paste-smoothed face with two button-sized eyes, a small dark rain cloud hovering over its back, and four oversized flat feet that it carries a tiny dripping umbrella made of a bent paper cup beside.",
+   "backstory": "Mordelwisk was first noted when a stack of old classified ads got caught in a storm and refused to dry out. It has since learned to keep moving so no single part stays wet long enough to fall off. It reads its own sides aloud and is quietly proud of the sports section. It treats every puddle as a personal appointment it forgot.",
+   "weird": "Today it entered a llama beauty pageant during a surprise inspection by a panel of clipboard-carrying officials. It stood on the judging mat while its cloud rained steadily on the llama beside it, and the llama's ribbon went soft. The inspectors scored the cloud as a hairstyle and gave it a seven.",
+   "notes": [
+    [
+     "Personality",
+     "Mordelwisk is deadpan and slow to anger, mostly because anger makes it sweat. It keeps a polite distance from fireplaces and says nothing about it."
+    ],
+    [
+     "Habits",
+     "It dries itself on sunny windowsills, rotating every ten minutes so the headlines fade evenly. It collects bus tickets and stores them inside its own chest."
+    ],
+    [
+     "The cloud",
+     "The small cloud follows at exactly the height of its ears and rains only when the creature is being photographed. Nobody has solved this."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, though it has been laminated twice by well-meaning trainers."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Damp Edition",
+    "effect": "When hit by a Water-type move, restores 1/8 of max HP at the end of each turn for 3 turns, but its Speed drops by 1 stage the first time this happens"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 45,
+    "Defense": 40,
+    "Sp. Atk": 90,
+    "Sp. Def": 60,
+    "Speed": 75,
+    "Total": 380
+   },
+   "moves": [
+    {
+     "name": "Drizzle Dispatch",
+     "type": "Storm",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Gale Gazette",
+     "type": "Storm",
+     "category": "Special",
+     "power": "95",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Has a 30% chance to confuse the target"
+    },
+    {
+     "name": "Sideways Squall",
+     "type": "Storm",
+     "category": "Special",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Lowers the user's Special Attack by 2 stages after use"
+    },
+    {
+     "name": "Paste Up",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Restores 1/2 of the user's max HP, but the user's Speed drops by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "030",
+   "name": "Spongle-Bunk",
+   "date": "2026-12-22",
+   "types": [
+    "Grass",
+    "Spore"
+   ],
+   "height": "2 ft 6 in",
+   "weight": "64 lb",
+   "signature": "Moss Slump",
+   "image": "creatures/spongle-bunk.jpg",
+   "tile": "creatures/spongle-bunk-tile.jpg",
+   "looks": "A queen-size mattress folded in half like a taco, with quilted green moss-covered ticking, a velvety row of pale brown mushroom caps sprouting along the fold, two button eyes sewn into the upper flap, a drifting haze of fine spores, and a waffle-patterned grid pressed deep into its forehead, carrying a single damp pillow under one corner.",
+   "backstory": "Spongle-Bunk began as an ordinary mattress left on a porch through one very damp spring. The moss moved in first, then the mushrooms, and eventually something behind the buttons began paying attention. It folds itself in half whenever it is nervous, and it is nervous most of the time. It still believes someone will come back and lie down on it.",
+   "weird": "Today it climbed a looping staircase in a municipal library annex while the floor was still wet from mopping, and it reached the landing nine times without noticing it was the same landing. Each trip left a damp, spore-dusted outline of a mattress on the steps. A janitor with a yellow wet-floor sign walked past on the fourth loop and simply moved the sign to the side.",
+   "notes": [
+    [
+     "Personality",
+     "Spongle-Bunk is gentle and clingy and prefers to stay near anyone who looks tired. It apologizes for the mushrooms by sneezing quietly."
+    ],
+    [
+     "Habits",
+     "It dries itself on sunny fences and refuses to be flipped. It rotates itself once every season, as recommended."
+    ],
+    [
+     "The waffle forehead",
+     "Each square of the grid collects a small pool of rainwater, and the creature gets visibly upset if anyone pours syrup in them."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but a bunk bed version has been rumored since the first sighting."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Damp Nap",
+    "effect": "When hit by a contact move, it has a 30% chance to put the attacker to sleep; if the weather is rain, it restores 1/16 of its max HP each turn"
+   },
+   "stats": {
+    "HP": 105,
+    "Attack": 55,
+    "Defense": 115,
+    "Sp. Atk": 70,
+    "Sp. Def": 85,
+    "Speed": 25,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Moss Slump",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Lawn Fold",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user folds shut on the target; the user's Defense rises by 1 stage after use"
+    },
+    {
+     "name": "Gill Puff",
+     "type": "Spore",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to poison the target"
+    },
+    {
+     "name": "Bedtime Dust",
+     "type": "Spore",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Puts the target to sleep for 1 to 3 turns"
+    }
+   ]
+  },
+  {
+   "no": "029",
+   "name": "Quackerbarkle Pie",
+   "date": "2026-12-22",
+   "types": [
+    "Sound",
+    "Fighting"
+   ],
+   "height": "5 ft 8 in",
+   "weight": "95 lb",
+   "signature": "Bill Drum Solo",
+   "image": "creatures/quackerbarkle-pie.jpg",
+   "tile": "creatures/quackerbarkle-pie-tile.jpg",
+   "looks": "A horse-shaped creature built entirely from pale green bamboo poles lashed with brown twine, with a big yellow duck head made of lacquered bamboo shoots on a long neck, a flat orange bill that trembles like a drum skin, and a hollow bamboo ribcage that it thumps with its hooves, holding a dented coffee tin tied to its tail.",
+   "backstory": "It began as a clothes-drying rack and a bundle of garden stakes that a retired boxing coach lashed together to make a pretend pony for a grandchild. The grandchild moved away, but the coach kept tapping the rack while training, and one day it tapped back. Now it believes every noise is a challenge to a match. It is very polite about it and always bows before the first kick.",
+   "weird": "At the end of a 1960s yard sale outside a surf shack, it walked up to a table of unsold records and barked at each one until the table hummed. Then it sparred with a rolled-up beach umbrella, losing in the third round. It still quacked the umpire's count, and the umbrella stayed down for ten.",
+   "notes": [
+    [
+     "Personality",
+     "Quackerbarkle Pie is a ceremonial fighter. It bows, barks the rules, and quacks the score after every round. It takes losses well and asks for a rematch with a very serious face."
+    ],
+    [
+     "Habits",
+     "It paces the edge of any gathering, thumping its ribcage to check the sound. It collects unsold wooden spoons and tambourines and lines them up for a crowd that never arrives."
+    ],
+    [
+     "The duck head",
+     "The bill is stretched like a drum skin and trembles when it barks, which makes every bark come with a small quack on the end. It cannot turn this off, even when it wants to sound threatening."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, though it practices on a big drum in case a promotion comes through."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Hollow Verdict",
+    "effect": "When hit by a sound-based move, raises Attack by 1 stage and takes no damage from it"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 105,
+    "Defense": 55,
+    "Sp. Atk": 60,
+    "Sp. Def": 65,
+    "Speed": 95,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Bill Drum Solo",
+     "type": "Sound",
+     "category": "Special",
+     "power": "85",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Has a 20% chance to lower the target's Special Defense by 1 stage"
+    },
+    {
+     "name": "Yard Bark Bellow",
+     "type": "Sound",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Hits all adjacent foes. The user's Speed falls by 1 stage afterward"
+    },
+    {
+     "name": "Bamboo Hoof Jab",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 10% chance to flinch the target"
+    },
+    {
+     "name": "Twine Tight Counter",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "15",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Goes last. Returns double the physical damage the user took that turn"
+    }
+   ]
+  },
+  {
+   "no": "028",
+   "name": "Tuckatut",
+   "date": "2026-12-22",
+   "types": [
+    "Junk",
+    "Ground"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "58 lb",
+   "signature": "Tin Can Tumble",
+   "image": "creatures/tuckatut.jpg",
+   "tile": "creatures/tuckatut-tile.jpg",
+   "looks": "A stout armadillo-shaped creature with banded armor made of flattened soup cans, scraps of brown carpet and silver duct tape, a pale pink snout, and a long orange extension cord that always trails out of the gap at the back of its shell.",
+   "backstory": "Tuckatut was once an ordinary digger that curled up in a junkyard and woke to find a fridge door, some carpet and a spool of cord wrapped around it. It has worn the outfit ever since and calls it formalwear. It is deeply embarrassed by the cord and tucks it back in every few minutes. The cord pops out again each time, and Tuckatut pretends it was never there.",
+   "weird": "Today Tuckatut rolled across the packing floor of a seaside snow globe factory just as the tide came through the loading doors far too fast. It curled up to float, and the cord got caught in a conveyor belt that carried it past forty workers and into the gift shop. It was shelved between two snow globes and sold within the hour as a display piece.",
+   "notes": [
+    [
+     "Personality",
+     "Tuckatut is shy, polite and quick to apologize. It says sorry to anything it bumps into, including walls. When complimented on its armor, it blushes and tucks the cord in again."
+    ],
+    [
+     "Habits",
+     "It sleeps rolled up under a pile of old rugs and checks the cord three times before closing its eyes. It collects bottle caps but only the dented ones, because it says they have stories."
+    ],
+    [
+     "The cord",
+     "The orange cord is four feet long and has a plug at the end that Tuckatut guards carefully. It has never once been plugged in."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has been seen reading a catalog about longer cords."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Loose End",
+    "effect": "When hit by a contact move, there is a 30% chance the attacker gets tangled in the trailing cord and has its Speed lowered by 1 stage"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 80,
+    "Defense": 120,
+    "Sp. Atk": 35,
+    "Sp. Def": 65,
+    "Speed": 30,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "Tin Can Tumble",
+     "type": "Junk",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to make the target flinch"
+    },
+    {
+     "name": "Gaffer Slam",
+     "type": "Junk",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "The user's Defense is lowered by 1 stage as the tape peels off"
+    },
+    {
+     "name": "Dust Roll",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to lower the target's accuracy by 1 stage"
+    },
+    {
+     "name": "Duct Tape Wrap",
+     "type": "Junk",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target's Speed by 1 stage"
+    }
+   ]
+  },
+  {
    "no": "027",
    "name": "Shortsail",
    "date": "2026-12-22",
