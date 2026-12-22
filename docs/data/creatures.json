@@ -2,6 +2,526 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "040",
+   "name": "Skedaddlyx",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Light"
+   ],
+   "height": "1 ft 7 in",
+   "weight": "14 lb",
+   "signature": "Lid Flash",
+   "image": "creatures/skedaddlyx.jpg",
+   "tile": "creatures/skedaddlyx-tile.jpg",
+   "looks": "A knee-high, pot-bellied ginger-furred stoat creature standing upright with a mossy green chin ruff, a soft gold glow showing under the thin fur of its belly and ears, and the top of its skull formed as a hinged cast-iron pot lid with warm light leaking from the seam, clutching one bent copper coin.",
+   "backstory": "The idea asked for a leprechaun in a rude and unwell state, so only the general spirit survives here: a tiny luck creature with far too much pep. Skedaddlyx hatched inside a lost stew pot at the foot of a waterfall and came out already running. It has never finished a sentence, a meal or a lap in the direction it started. It believes every puddle is a clue.",
+   "weird": "This morning, on the boardwalk behind a rainforest moth-counting hut, four field biologists held a candlelit séance around an upturned bucket for the station goldfish, Admiral Bubbles. Skedaddlyx ran fourteen laps around the circle, blew out every tea light with the draft, relit the scene by popping its lid, and knocked twice on the bucket each time a question was asked. The official notes now read: \"Admiral Bubbles is at peace and owes someone nine coins.\"",
+   "notes": [
+    [
+     "Personality",
+     "Cheerful, loud and completely certain about things it made up one second ago. It greets everyone as an old friend, including ferns. It has never once held a grudge because it cannot hold anything that long."
+    ],
+    [
+     "Habits",
+     "It buries its single copper coin at dawn and spends the day digging 40 wrong holes looking for it. At dusk it finds the coin in its own fist and celebrates as if this were new."
+    ],
+    [
+     "The lid",
+     "The cast-iron lid is part of its skull and clanks when it has an idea, which is constantly. Trainers use the glow underneath as a reading lamp, though it only stays still for half a page."
+    ],
+    [
+     "Does it evolve?",
+     "It was scheduled to, but it ran past the appointment."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Third Wind",
+    "effect": "Speed rises 1 stage at the end of each turn; on reaching +6 Speed, the creature becomes confused"
+   },
+   "stats": {
+    "HP": 55,
+    "Attack": 70,
+    "Defense": 40,
+    "Sp. Atk": 95,
+    "Sp. Def": 50,
+    "Speed": 140,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Lid Flash",
+     "type": "Light",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "30% chance to lower the target's accuracy by 1 stage"
+    },
+    {
+     "name": "End of Rainbeam",
+     "type": "Light",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Lowers the user's Sp. Atk by 2 stages after use"
+    },
+    {
+     "name": "Jig Jab",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "25",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits 2 to 5 times in one turn"
+    },
+    {
+     "name": "Fourteen Laps",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Speed by 2 stages"
+    }
+   ]
+  },
+  {
+   "no": "039",
+   "name": "Rookabye",
+   "date": "2026-12-22",
+   "types": [
+    "Fairy",
+    "Slime"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "31 lb",
+   "signature": "Spanish Ooze",
+   "image": "creatures/rookabye.jpg",
+   "tile": "creatures/rookabye-tile.jpg",
+   "looks": "A plump salamander-shaped creature with a wet, translucent rose-pink gel body full of trapped air bubbles and half-sunk chess pawns, moist speckled amphibian skin on its face and paws, a crenellated castle turret growing from the top of its head, two small gossamer fairy wings, and a white bishop held in one paw.",
+   "backstory": "The first Rookabye formed when a fairy ring grew around a chess set left out in the rain for a full tournament season. It absorbed the pieces, the scoresheet and a strong opinion about bishops. He met his boyfriend across a board and they have been adjourned on move thirteen ever since. He is courteous, unhurried and has never knowingly finished a game.",
+   "weird": "Today, in a pharaoh's furniture storeroom, while the captain of the guard slept against a gilded chair, he and his boyfriend set up the Ruy Lopez on a senet board. On move three the bishop was due on b5, and a senet board has three rows. The game was entered in the records as a draw by insufficient board.",
+   "notes": [
+    [
+     "Personality",
+     "Polite, patient and completely certain of the first twelve moves. After that he looks at his boyfriend, who is also looking at him."
+    ],
+    [
+     "Habits",
+     "He stores captured pieces inside his own body and retrieves them by leaning. The pair share one burrow and one clock, which neither of them presses."
+    ],
+    [
+     "The turret",
+     "The castle turret on his head is solid gel and slides to the other side of his body when he castles. It takes about four minutes and he considers this one move."
+    ],
+    [
+     "Does it evolve?",
+     "Only on reaching the far side of the board, which it has not yet done."
+    ]
+   ],
+   "level": 32,
+   "ability": {
+    "name": "Book Opening",
+    "effect": "For its first 3 turns on the field, its Sp. Atk and Sp. Def are multiplied by 1.5; the boost ends on turn 4"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 45,
+    "Defense": 70,
+    "Sp. Atk": 100,
+    "Sp. Def": 105,
+    "Speed": 60,
+    "Total": 475
+   },
+   "moves": [
+    {
+     "name": "Spanish Ooze",
+     "type": "Slime",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Gambit Glob",
+     "type": "Slime",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "The user loses 1/8 of its max HP; if the move hits, the user's Sp. Atk rises by 1 stage"
+    },
+    {
+     "name": "Sparkle Fork",
+     "type": "Fairy",
+     "category": "Special",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Hits both adjacent opponents at once"
+    },
+    {
+     "name": "Pixie Promotion",
+     "type": "Fairy",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Sp. Atk and Sp. Def by 1 stage each"
+    }
+   ]
+  },
+  {
+   "no": "038",
+   "name": "Deuces McSprocket",
+   "date": "2026-12-22",
+   "types": [
+    "Gear"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "41 lb",
+   "signature": "Lever Yank",
+   "image": "creatures/deuces-mcsprocket.jpg",
+   "tile": "creatures/deuces-mcsprocket-tile.jpg",
+   "looks": "A lanky sandy-brown rabbit with real soft fur, oily brass cog joints at its knees and elbows, a slowly turning wind-up key between its shoulder blades, a glass belly window showing three brass slot reels, a left ear that is a pull lever with a chipped red knob, and a cog-shaped brass ankle tag on one hind leg, holding two worn dice.",
+   "backstory": "A rabbit fell asleep inside a broken fruit machine at the back of a bowling alley, and by league night the two had come to an arrangement. It has since wagered on raindrops, elevator arrival order and which sock a stranger would put on first. It is polite to every officer it meets and knows most of them by shoe size. It has never once bet on itself, which it calls 'just good sense.'",
+   "weird": "This afternoon it ducked into a costume contest at the bus stop halfway up Mount Cindergrin to hide from a traffic warden, standing very still between a cardboard lighthouse and a papier-mache pineapple. The judges gave it first place for 'Most Convincing Runaway Slot Machine.' It bet the blue rosette on the 4:15 bus being on time and had lost it by 4:16.",
+   "notes": [
+    [
+     "Personality",
+     "Cheerful, confident and wrong about odds in a way that takes real commitment. It greets every warden with a handshake and an opening wager. It has never held a grudge, mainly because it bet the grudge away."
+    ],
+    [
+     "Habits",
+     "It winds its own key each morning, then bets on how many turns it took. It keeps its citations in numbered order in a shoebox and is trying to collect the full set."
+    ],
+    [
+     "The lever ear",
+     "Pulling the left ear spins the belly reels, and it flinches every time as though it did not see that coming. The result is almost always two carrots and a parking ticket."
+    ],
+    [
+     "Does it evolve?",
+     "It was due to at level 36, but it put the evolution up as collateral."
+    ]
+   ],
+   "level": 32,
+   "ability": {
+    "name": "Out on Bail",
+    "effect": "The first time its HP drops below 1/2 in a battle, its Speed rises by 1 stage"
+   },
+   "stats": {
+    "HP": 65,
+    "Attack": 85,
+    "Defense": 60,
+    "Sp. Atk": 50,
+    "Sp. Def": 60,
+    "Speed": 120,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Lever Yank",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to raise the user's Speed by 1 stage"
+    },
+    {
+     "name": "Triple Reel",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "25",
+     "accuracy": "90%",
+     "pp": "20",
+     "effect": "Hits 3 times; if all three hits land, the third is a guaranteed critical hit"
+    },
+    {
+     "name": "Bail Hop",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "The user switches out and the incoming ally's Speed rises by 1 stage"
+    },
+    {
+     "name": "All-In Jackpot",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "If this move misses, the user loses 1/4 of its max HP"
+    }
+   ]
+  },
+  {
+   "no": "037",
+   "name": "Blemishelle",
+   "date": "2026-12-22",
+   "types": [
+    "Crystal"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "32 lb",
+   "signature": "Quartz Quilting",
+   "image": "creatures/blemishelle.jpg",
+   "tile": "creatures/blemishelle-tile.jpg",
+   "looks": "A squat, round creature made of baby-blue quilted puffer jacket fabric with stitched diamond panels, cloudy quartz crystals poking out of the seams like chipped teeth, two button-sized black eyes, a tiny zipper for a mouth, and a bicycle pump hooked under one arm.",
+   "backstory": "Blemishelle began as a lost winter coat left on a riverbank beside a quartz deposit. Over many wet springs, the crystals worked their way into the down and the coat woke up with opinions. It is extremely proud of its seams and gets cranky when anyone calls the sparkly parts 'lumps.' It believes every puddle is a swimming lane that someone forgot to reserve.",
+   "weird": "Today Blemishelle showed up at a witch's community garden plot wearing a full pirate captain costume, complete with a felt hat that kept sliding over its eyes. It stood solemnly in the tomato bed for an hour, and every time the watering can tipped, it unzipped its mouth and said 'Arr' to a zucchini. The witch next door just handed it a trowel.",
+   "notes": [
+    [
+     "Personality",
+     "Blemishelle is dramatic about weather and modest about everything else. It will tell you its seams are 'fine, really' for twenty minutes."
+    ],
+    [
+     "Habits",
+     "It rides a tiny bicycle through shallow streams and keeps the pump handy for flat tires and flat moods. It dries out on fence posts with its zipper facing the sun."
+    ],
+    [
+     "The seams",
+     "Quartz grows along each stitched line, so the whole body glitters in diamond shapes. A fully grown one clinks softly when it hugs you."
+    ],
+    [
+     "Does it evolve?",
+     "Only into a heavier coat, which it says is a lateral move."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Seam Ripple",
+    "effect": "When hit by a damaging move, 30% chance to raise the user's own Defense by one stage as crystals shift into place; takes 25% less damage from Water moves"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 50,
+    "Defense": 120,
+    "Sp. Atk": 75,
+    "Sp. Def": 95,
+    "Speed": 30,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Quartz Quilting",
+     "type": "Crystal",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "10% chance to raise the user's Defense by one stage"
+    },
+    {
+     "name": "Cloudy Facet",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to lower the target's Accuracy by one stage as light bends through the quartz"
+    },
+    {
+     "name": "Puff Up",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Defense and Special Defense by one stage each"
+    },
+    {
+     "name": "Geode Gala",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user cannot move on the next turn while it admires itself"
+    }
+   ]
+  },
+  {
+   "no": "036",
+   "name": "Tirewick",
+   "date": "2026-12-22",
+   "types": [
+    "Rock",
+    "Gear"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "187 lb",
+   "signature": "Tread Shove",
+   "image": "creatures/tirewick.jpg",
+   "tile": "creatures/tirewick-tile.jpg",
+   "looks": "A tardigrade-shaped creature built from eight stacked grey-black spare tires, with chalky stone dust ground into the rubber, a stubby round head made from one small donut spare with two tiny blinking eyes in the hub hole, four pairs of short tire-tread legs, brass cogs showing in the wheel wells, a wind-up key turning slowly on its back, and a paper numbered ticket stuck to its side.",
+   "backstory": "Tirewick began as a pile of spare tires left behind in a gravel lot beside a closed rest stop. Rain filled the hubs, grit packed into the treads, and one tire eventually opened its eyes. Since then it has tried to be first at everything, and it has been second, third or fourth to arrive at all of it. It remains hopeful, and it keeps every ticket stub.",
+   "weird": "At 4:55 p.m. in the lobby of a space elevator, five minutes before closing, Tirewick took a numbered ticket from the dispenser and joined the queue behind a single traveler holding a rolled-up carpet. When the clerk called for the next person, Tirewick's wind-up key had just reached the top of a turn and it slowly rolled forward, and then the clerk announced that the last car was departing. Tirewick stood at the empty window holding ticket number 1, which it had taken from the wrong dispenser, labeled 'Cargo, Return Trips.'",
+   "notes": [
+    [
+     "Personality",
+     "Tirewick is endlessly patient and takes every second-place finish as a sign the next one will be better. It thanks whoever is first in line, sincerely, every time."
+    ],
+    [
+     "Habits",
+     "It collects numbered tickets, and it stores them in the hollow of its middle tire, sorted by date. It arrives at places hours early and then falls asleep in the parking area."
+    ],
+    [
+     "The tire stack",
+     "Each of the eight tires has a different tread pattern, and it can tell the age of a road by what is stuck in them. The top tire is the smallest and is the only one that blinks."
+    ],
+    [
+     "Does it evolve?",
+     "Eventually it becomes a bigger stack, which is still last in line but now takes up more of it."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Slow Lane Grit",
+    "effect": "If the user moves last in a turn, its Defense and Sp. Def rise by 1 stage at the end of that turn"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 70,
+    "Defense": 135,
+    "Sp. Atk": 30,
+    "Sp. Def": 95,
+    "Speed": 20,
+    "Total": 435
+   },
+   "moves": [
+    {
+     "name": "Tread Shove",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Gravel Hubcap",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "The user's Speed falls by 1 stage after the attack hits"
+    },
+    {
+     "name": "Brass Wind-Up",
+     "type": "Gear",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Attack by 1 stage and Defense by 1 stage, but the user moves last for the next 2 turns"
+    },
+    {
+     "name": "Cog Roll",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Hits for 2 to 5 turns in a row, and each hit has a 10% chance to lower the target's Defense by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "035",
+   "name": "Poodelumifluffinaroo",
+   "date": "2026-12-22",
+   "types": [
+    "Light",
+    "Fairy"
+   ],
+   "height": "1 ft 8 in",
+   "weight": "0.4 lb",
+   "signature": "Pom-Pom Glimmerbeam",
+   "image": "creatures/poodelumifluffinaroo.jpg",
+   "tile": "creatures/poodelumifluffinaroo-tile.jpg",
+   "looks": "A knee-high round puffball creature made of sunrise fog in bands of peach, pink, mint and lilac, with bouncy pom-pom puffs on its head, chest and tail tip that only loosely suggest a poodle, a soft steady glow under its mist skin that lights up whatever stands next to it, two big sparkling dot eyes, a wide open grin, a tiny pink collar, and a three-legged stance that wobbles because the fourth stubby leg keeps drifting off into a wisp, with a small tripod camera stand it carries in its grin.",
+   "backstory": "It began as a puddle of sunrise-colored dawn mist that settled over a grooming salon and was accidentally clipped into a round shape that is only sort of a poodle. It has been delighted ever since and refuses to go outside unless the weather is exactly as foggy as it is. It is very proud of having only three working legs and calls the missing one 'the surprise leg'. It follows people happily but drifts apart a little whenever it gets excited.",
+   "weird": "Today it wandered into a teleporter repair school while the paint on the new arrival pads was still drying and stood very still, grinning, on a pad marked 'WET PAINT, DO NOT STEP'. The fog of its fourth leg drifted off and left a perfect pink leg-shaped smudge on the fresh yellow paint. A technician in a tool apron calmly painted a small number 4 next to the smudge and went back to work.",
+   "notes": [
+    [
+     "Personality",
+     "Cheerful, eager and a little clingy. It sits when asked, then sits again to be safe, then slightly leaks into the carpet in four pastel colors."
+    ],
+    [
+     "Habits",
+     "It circles three times before lying down, which turns into a small indoor rainbow cloud. It collects dropped tennis balls and fogs them until they glow pink."
+    ],
+    [
+     "The missing leg",
+     "The fourth leg returns around lunchtime, only to leave again by dinner."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but its groomer is planning a much longer name."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Dawnfluff Hush",
+    "effect": "When hit by a physical move, the attacker's Speed falls by 1 stage, and the first Light move used each battle has its accuracy raised to never miss"
+   },
+   "stats": {
+    "HP": 65,
+    "Attack": 30,
+    "Defense": 45,
+    "Sp. Atk": 105,
+    "Sp. Def": 90,
+    "Speed": 70,
+    "Total": 405
+   },
+   "moves": [
+    {
+     "name": "Pom-Pom Glimmerbeam",
+     "type": "Light",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to lower the target's Special Defense by 1 stage"
+    },
+    {
+     "name": "Gentle Lamp Fetch",
+     "type": "Light",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits first in the turn if the user has not taken damage yet"
+    },
+    {
+     "name": "Fuzzy Good Boy Wish",
+     "type": "Fairy",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 50% of the user's max HP and removes any status condition"
+    },
+    {
+     "name": "Three-Legged Dazzle Wobble",
+     "type": "Fairy",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "95%",
+     "pp": "10",
+     "effect": "30% chance to confuse the target for 1 to 4 turns"
+    }
+   ]
+  },
+  {
    "no": "034",
    "name": "Snivelwhiffle",
    "date": "2026-12-22",
