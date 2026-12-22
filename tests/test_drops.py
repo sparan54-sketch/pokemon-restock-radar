@@ -200,3 +200,10 @@ def test_creatures_sent_from_the_machine():
     # what a stranger wrote is only ever set as text
     for part in ("name", "looks", "weird"):
         assert f'$("poki-gift-{part}").innerHTML' not in html
+
+
+def test_suggestion_box_has_no_name_field():
+    """The owner wants names to be random: anyone who wants a certain one writes it in the idea (Dec 22, 2026)."""
+    html = (ROOT / "docs" / "index.html").read_text()
+    assert 'id="poki-name"' not in html and '$("poki-name")' not in html
+    assert "If you want a certain one, put it in your idea." in html

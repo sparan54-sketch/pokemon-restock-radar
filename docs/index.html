@@ -547,13 +547,13 @@
   .poki-box input, .poki-box textarea { font: inherit; font-size: 16px; width: 100%; padding: 10px 12px; min-height: 44px; border: 2px solid #6d7a94; border-radius: 8px; background: #fff; color: var(--ink); margin: 0 0 4px; }
   .poki-box textarea { min-height: 116px; resize: vertical; display: block; }
   .poki-box input:focus-visible, .poki-box textarea:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 1px; }
-  .poki-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .poki-tip { margin: 6px 0 12px !important; }
   .poki-err { color: #a3102a; font-weight: 700; font-size: .9rem; min-height: 1.4em; margin: 0 0 6px !important; }
   .poki-count { font-size: .84rem; color: var(--muted); }
   .poki-trap { position: absolute; left: -9999px; }
   .poki-done { font-weight: 700; color: #0b5c2e; }
   @media (max-width: 900px) { .poki-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (max-width: 560px) { .poki { padding: 16px 12px 14px; } .poki-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .poki-two { grid-template-columns: 1fr; } .poki-send { width: 100%; } }
+  @media (max-width: 560px) { .poki { padding: 16px 12px 14px; } .poki-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .poki-send { width: 100%; } }
 </style>
 </head>
 <body>
@@ -699,13 +699,11 @@
       <div class="poki-in">
       <p>Got an idea? The creator reads every one, and the best ones get made. Suggestions are private. Please leave out real names, links and contact details.</p>
       <form id="poki-form" novalidate>
-        <div class="poki-two">
-          <div><label for="poki-name">Creature name <small>(optional)</small></label><input id="poki-name" maxlength="40" autocomplete="off"></div>
-          <div><label for="poki-nick">Your nickname <small>(optional, not your real name)</small></label><input id="poki-nick" maxlength="24" autocomplete="off"></div>
-        </div>
         <label for="poki-idea">Your idea</label>
         <textarea id="poki-idea" maxlength="500" aria-describedby="poki-count poki-err" placeholder="What does it look like, and what weird thing does it do?"></textarea>
         <span class="poki-count" id="poki-count">0 of 500</span>
+        <p class="poki-tip">Names are a surprise. If you want a certain one, put it in your idea.</p>
+        <label for="poki-nick">Your nickname <small>(optional, not your real name)</small></label><input id="poki-nick" maxlength="24" autocomplete="off">
         <div class="poki-trap" aria-hidden="true"><label for="poki-site">Website</label><input id="poki-site" tabindex="-1" autocomplete="off"></div>
         <p class="poki-err" id="poki-err" role="alert"></p>
         <button type="submit" class="poki-send" id="poki-send">Send my idea</button>
@@ -1554,7 +1552,7 @@
     pokiSending = true; $("poki-send").disabled = true; $("poki-send").textContent = "Sending…"; $("poki-err").textContent = ""; $("poki-done").hidden = true;
     const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 15000);
     fetch(POKI_API, { method: "POST", signal: stop.signal, headers: { apikey: POKI_KEY, "Content-Type": "application/json" },
-      body: JSON.stringify({ p_name: $("poki-name").value, p_idea: idea, p_nickname: $("poki-nick").value, p_site: $("poki-site").value }) })
+      body: JSON.stringify({ p_name: "", p_idea: idea, p_nickname: $("poki-nick").value, p_site: $("poki-site").value }) })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((d) => {
         if (!d.ok) return fail(d.msg, d.field);
