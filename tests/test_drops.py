@@ -189,3 +189,14 @@ def test_suggestion_box_is_a_fold_above_the_creatures():
     assert '<details class="poki-box" id="poki-suggest">' in html
     assert html.index('id="poki-suggest"') < html.index('id="poki-grid"')
     assert '$("poki-suggest").open = true' in html
+
+
+def test_creatures_sent_from_the_machine():
+    """Guests of the creature machine send a finished creature through a #poki-send link (Dec 22, 2026)."""
+    html = (ROOT / "docs" / "index.html").read_text()
+    for token in ('id="poki-gift"', 'id="poki-gift-x"', '"poki_send_creature"', '"#poki-send="', 'addEventListener("hashchange", openGift)'):
+        assert token in html
+    assert html.index('id="poki-gift"') < html.index('id="poki-suggest"')
+    # what a stranger wrote is only ever set as text
+    for part in ("name", "looks", "weird"):
+        assert f'$("poki-gift-{part}").innerHTML' not in html

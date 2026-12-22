@@ -537,6 +537,9 @@
   .poki-box summary:active { background: #e4d8f5; }
   .poki-box summary:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 2px; }
   .poki-in { padding: 4px 16px 16px; }
+  .poki-gift .poki-bar { position: static; border-radius: 9px 9px 0 0; }
+  .poki-gift .poki-in { padding-top: 14px; }
+  .poki-gift p { overflow-wrap: anywhere; }
   .poki-box h3 { font-family: var(--pixel); font-size: 1.05rem; margin: 0; }
   .poki-box p { margin: 0 0 12px; max-width: 62ch; }
   .poki-box label { display: block; font-weight: 700; margin: 0 0 4px; }
@@ -677,6 +680,20 @@
     <h2 id="poki-title"><img src="creatures/ladlemander-tile.jpg" alt="" width="42" height="42" decoding="async" onerror="this.remove()">Poki Multi Versal Creatures</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>Original creatures from across the multiverse, each with a backstory and one weird thing it did that day. Not Pokémon. Tap one for its full story and battle stats.</p>
+    <div class="poki-box poki-gift" id="poki-gift" role="region" aria-labelledby="poki-gift-name" hidden>
+      <div class="poki-bar"><strong id="poki-gift-name"></strong><button type="button" class="poki-x" id="poki-gift-x">Close</button></div>
+      <form class="poki-in" id="poki-gift-form" novalidate>
+        <p><b>Your creature is ready to send.</b> The creator picks which ones get a picture, and those join the creatures below. Please don't send real names or contact details.</p>
+        <p id="poki-gift-types"></p>
+        <p id="poki-gift-looks"></p>
+        <p id="poki-gift-weird"></p>
+        <label for="poki-gift-nick">Your nickname <small>(optional, not your real name)</small></label><input id="poki-gift-nick" maxlength="24" autocomplete="off">
+        <div class="poki-trap" aria-hidden="true"><label for="poki-gift-site">Website</label><input id="poki-gift-site" tabindex="-1" autocomplete="off"></div>
+        <p class="poki-err" id="poki-gift-err" role="alert"></p>
+        <button type="submit" class="poki-send" id="poki-gift-send">Send this creature</button>
+      </form>
+      <p class="poki-done poki-in" id="poki-gift-done" role="status" hidden></p>
+    </div>
     <details class="poki-box" id="poki-suggest">
       <summary><h3>Suggest a creature</h3></summary>
       <div class="poki-in">
@@ -1547,6 +1564,56 @@
       .catch(() => fail("That didn't send. Your idea is still here, so check your connection and try again."))
       .finally(() => { clearTimeout(timer); pokiSending = false; $("poki-send").disabled = false; $("poki-send").textContent = "Send my idea"; });
   });
+  // A creature from the creature machine arrives inside the link (#poki-send=...), because guests there can't save to it.
+  // Everything in it is shown as plain text, and the database checks it again.
+  let gift = null, giftSending = false;
+  const giftText = async (kind, b64) => {
+    const bytes = Uint8Array.from(atob(b64.replace(/-/g, "+").replace(/_/g, "/")), (ch) => ch.charCodeAt(0));
+    if (kind === "j") return new TextDecoder().decode(bytes);
+    return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+  };
+  const dropGiftLink = () => { if (location.hash.startsWith("#poki-send=")) history.replaceState(null, "", location.pathname + location.search); };
+  async function openGift() {
+    if (!location.hash.startsWith("#poki-send=")) return;
+    $("poki-gift-err").textContent = ""; $("poki-gift-done").hidden = true; $("poki-gift-form").hidden = false; gift = null;
+    try {
+      const m = /^#poki-send=([zj])\.([\w-]{20,24000})$/.exec(location.hash);
+      const c = JSON.parse(await giftText(m[1], m[2]));
+      if (typeof c.name !== "string" || typeof c.looksLike !== "string" || typeof c.weird !== "string" || !Array.isArray(c.types)) throw new Error("not a creature");
+      gift = c;
+      $("poki-gift-name").textContent = c.name.slice(0, 40);
+      $("poki-gift-types").innerHTML = ptypes({ types: c.types.slice(0, 2) });
+      $("poki-gift-looks").textContent = c.looksLike;
+      $("poki-gift-weird").textContent = c.weird;
+    } catch (e) {
+      $("poki-gift-name").textContent = "That creature got lost on the way";
+      $("poki-gift-form").hidden = true;
+      $("poki-gift-done").textContent = "The link was cut short. Go back to the creature machine, open the creature and tap Send again."; $("poki-gift-done").hidden = false;
+    }
+    $("poki-gift").hidden = false; $("poki-sec").hidden = false;
+    settle("#poki-gift", [0, 400, 1200, 2500]); // the sections above fill in a moment later
+  }
+  $("poki-gift-x").addEventListener("click", () => { $("poki-gift").hidden = true; gift = null; dropGiftLink(); });
+  $("poki-gift-form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    if (giftSending || !gift) return;
+    const fail = (msg, field) => { $("poki-gift-err").textContent = msg; if (field === "nick") $("poki-gift-nick").focus(); };
+    const btn = $("poki-gift-send"), name = $("poki-gift-name").textContent;
+    giftSending = true; btn.disabled = true; btn.textContent = "Sending…"; $("poki-gift-err").textContent = "";
+    const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 15000);
+    fetch(POKI_API.replace("poki_suggest", "poki_send_creature"), { method: "POST", signal: stop.signal, headers: { apikey: POKI_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_creature: gift, p_nickname: $("poki-gift-nick").value, p_site: $("poki-gift-site").value }) })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => {
+        if (!d.ok) return fail(d.msg, d.field);
+        gift = null; $("poki-gift-form").hidden = true; dropGiftLink();
+        $("poki-gift-done").textContent = "Sent! " + name + " is in the queue. If it gets a picture, it'll show up in the creatures below."; $("poki-gift-done").hidden = false;
+      })
+      .catch(() => fail("That didn't send. Your creature is still here, so check your connection and try again."))
+      .finally(() => { clearTimeout(timer); giftSending = false; btn.disabled = false; btn.textContent = "Send this creature"; });
+  });
+  window.addEventListener("hashchange", openGift);
+  openGift();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }

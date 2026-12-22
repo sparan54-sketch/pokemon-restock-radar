@@ -2,6 +2,267 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "016",
+   "name": "Aproniddle",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Candy"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "58 lb",
+   "signature": "Spoon Smack",
+   "image": "creatures/aproniddle.jpg",
+   "tile": "creatures/aproniddle-tile.jpg",
+   "looks": "A plump, round, pale-pink creature with a hard-boiled sugar shine and sticky fingerprints all over its belly, a perfectly circular bald patch on top of its head ringed by tufts of brown fur, and a crinkled candy-wrapper apron tied around its middle, holding a wooden spoon.",
+   "backstory": "Aproniddle was once a wild creature that lived on the edge of a candy-maker's village, where it learned that a tidy nest attracts the best berries. It gave up the wild life the day it found a discarded apron and has not taken it off since. It worries constantly about whether the household has enough napkins. Its bald patch is said to come from years of nervously rubbing its head while counting casserole dishes.",
+   "weird": "Today Aproniddle stood at the starting line of a race it never entered, in the middle of a Bronze Age pottery kiln, calmly stirring a bowl of something with its wooden spoon. When the starting signal came, it did not run, but instead checked each racer for sticky hands and handed out tiny wrapped candies. It then lost the race by four hours because it stopped to wipe down the finish line.",
+   "notes": [
+    [
+     "Personality",
+     "Aproniddle is gentle, fussy and endlessly patient. It will hum a cheerful tune while scrubbing the same spot for an hour. It takes any mess personally."
+    ],
+    [
+     "Habits",
+     "It wakes before everyone else to arrange the breakfast table. It keeps a spare wrapper in its apron pocket in case of emergencies. It has never been seen sitting down."
+    ],
+    [
+     "The bald circle",
+     "The perfectly round patch on its head gleams like a polished lid. Trainers say it is warm to the touch, like a freshly baked pie tin."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has asked the household twice if anyone needs a promotion."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Chore Spree",
+    "effect": "Each turn this creature stays in battle without attacking, its Defense and Sp. Def rise by one stage, up to +3"
+   },
+   "stats": {
+    "HP": 105,
+    "Attack": 60,
+    "Defense": 95,
+    "Sp. Atk": 55,
+    "Sp. Def": 85,
+    "Speed": 30,
+    "Total": 430
+   },
+   "moves": [
+    {
+     "name": "Spoon Smack",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to make the target flinch"
+    },
+    {
+     "name": "Sticky Hug",
+     "type": "Candy",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Speed by one stage"
+    },
+    {
+     "name": "Hard Candy Casserole",
+     "type": "Candy",
+     "category": "Special",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 30% chance to lower the target's Sp. Def by one stage"
+    },
+    {
+     "name": "Fold the Laundry",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores half of the user's max HP and raises its Defense by one stage"
+    }
+   ]
+  },
+  {
+   "no": "015",
+   "name": "Wafflunk",
+   "date": "2026-12-22",
+   "types": [
+    "Spore",
+    "Fire"
+   ],
+   "height": "2 ft 0 in",
+   "weight": "32 lb",
+   "signature": "Drowsy Puff",
+   "image": "creatures/wafflunk.jpg",
+   "tile": "creatures/wafflunk-tile.jpg",
+   "looks": "A round, slouching creature the size of a beanbag with a golden-brown grid-patterned body like a waffle, a velvety mushroom cap slumped over its droopy eyes, pale gills under the cap, a fine drifting dust of spores around it, and a tiny smoldering ember at the tip of a rolled leaf it holds like a cigar, with a small puddle of syrup on one shoulder.",
+   "backstory": "Wafflunk began as a patch of mushrooms growing on a forgotten griddle behind a roadside diner. A faint ember from a dropped match gave it the warm, toasty shape it has today. It is gentle and agreeable, and agrees with nearly everything, including things nobody said. It has strong opinions about only one subject, which is how many squares a waffle should have.",
+   "weird": "Today Wafflunk wandered into a very long meeting at a post-apocalyptic lemonade stand and sat down in the chair marked Chairperson. It nodded slowly through forty minutes of the agenda, then moved to adjourn the meeting in favor of second breakfast. The motion passed unanimously, mostly because everyone was hungry and one person was already asleep.",
+   "notes": [
+    [
+     "Personality",
+     "Wafflunk is relaxed to the point of being nearly horizontal. It agrees with whoever spoke last and compliments everyone's shoes. It gets quietly sad only when the syrup runs out."
+    ],
+    [
+     "Habits",
+     "It sleeps on warm griddles and wakes up with a fresh grid pattern on its back. It collects bottle caps and sorts them by flavor it imagines they once held. It hums in a key best described as soft."
+    ],
+    [
+     "The cap",
+     "The mushroom cap droops lower the more relaxed Wafflunk gets, and on very calm days it covers both eyes entirely. Trainers can read its mood by how much forehead is showing."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has said it will get around to it after one more waffle."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Syrup Haze",
+    "effect": "When hit by a contact move, 30% chance to lower the attacker's Speed by 1 stage as the sticky spores coat it"
+   },
+   "stats": {
+    "HP": 90,
+    "Attack": 55,
+    "Defense": 75,
+    "Sp. Atk": 95,
+    "Sp. Def": 80,
+    "Speed": 25,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "Drowsy Puff",
+     "type": "Spore",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "20% chance to put the target to sleep"
+    },
+    {
+     "name": "Gill Gust",
+     "type": "Spore",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Lowers the target's Special Attack by 1 stage 30% of the time"
+    },
+    {
+     "name": "Griddle Press",
+     "type": "Fire",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to burn the target"
+    },
+    {
+     "name": "Second Breakfast",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "5",
+     "effect": "Restores 50% of the user's max HP and raises its Defense by 1 stage, but the user falls asleep unless it holds a berry"
+    }
+   ]
+  },
+  {
+   "no": "014",
+   "name": "Lazyrichie",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Fire"
+   ],
+   "height": "2 ft 6 in",
+   "weight": "149 lb",
+   "signature": "Ember Nap",
+   "image": "creatures/lazyrichie.jpg",
+   "tile": "creatures/lazyrichie-tile.jpg",
+   "looks": "A round, sleepy, chubby tan creature shaped like a lawn chair cushion with stubby legs, a smoldering orange ember patch on its belly like a charcoal briquette, a flat chef-hat-shaped tuft on its head, and a paper plate balanced on its stomach.",
+   "backstory": "Lazyrichie was born under a folding chair at a family cookout when a dropped hot dog rolled onto a warm charcoal briquette. It decided right then that standing was optional. It says its own name at every gathering in a slow, pleased voice, like it is introducing itself to the potato salad. It has never lost an argument because it falls asleep before the other side finishes.",
+   "weird": "Today Lazyrichie rolled itself across a neighborhood block party in a cul-de-sac, stopping only at the grill to say its name at the burgers. Three separate dads handed it a plate. It ate all three and then asked, in its way, whether there was a fourth.",
+   "notes": [
+    [
+     "Personality",
+     "Lazyrichie is friendly, slow, and deeply content. It greets everyone by saying its own name, then waits for them to say it back."
+    ],
+    [
+     "Habits",
+     "It follows the smell of charcoal across entire neighborhoods at a speed best described as a roll. It always arrives after the first round of burgers and before the cleanup."
+    ],
+    [
+     "The belly ember",
+     "The glowing patch keeps nearby paper plates warm and is used by campers as a snack heater, though Lazyrichie charges one compliment per use."
+    ],
+    [
+     "Does it evolve?",
+     "Not until someone brings a bigger chair."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Couch Potluck",
+    "effect": "Restores 1/8 of its max HP at the end of each turn if it did not switch in that turn, and its Speed is never raised by any effect"
+   },
+   "stats": {
+    "HP": 135,
+    "Attack": 80,
+    "Defense": 85,
+    "Sp. Atk": 55,
+    "Sp. Def": 70,
+    "Speed": 25,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Ember Nap",
+     "type": "Fire",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to burn the target"
+    },
+    {
+     "name": "Grill Mark",
+     "type": "Fire",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "30% chance to burn the target"
+    },
+    {
+     "name": "Belly Flop Lounge",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Lazyrichie must rest on the next turn"
+    },
+    {
+     "name": "Say My Name",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Sp. Def by 1 stage and lowers the target's Attack by 1 stage"
+    }
+   ]
+  },
+  {
    "no": "013",
    "name": "Flopitcher",
    "date": "2026-12-22",
@@ -172,6 +433,146 @@
      "accuracy": "95%",
      "pp": "10",
      "effect": "Has a 20% chance to lower the target's Special Defense by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "011",
+   "name": "Hushcicle",
+   "date": "2026-12-22",
+   "types": [
+    "Ice",
+    "Psychic"
+   ],
+   "height": "4 ft 10 in",
+   "weight": "19 lb",
+   "signature": "Frozen Shush",
+   "image": "creatures/hushcicle.jpg",
+   "tile": "creatures/hushcicle-tile.jpg",
+   "looks": "A tall, thin frost-blue heron on long stilt legs, with a beak made of one clear icicle, a white feather bun on top of its head, half-moon reading glasses glazed with frost, and a library card hanging from a lanyard around its neck.",
+   "backstory": "In the winter of 1962, a librarian in an unheated reading room said “shh” so firmly that the word froze in midair. It hung above the reference desk for sixty years, getting colder and stricter, until a crack between universes opened behind the desk and let in just enough warm air for it to step out on two long legs. He believes all noise is a misunderstanding he can fix. He has never raised his voice, and he has never lost an argument.",
+   "weird": "Hushcicle got a free ticket to a monster truck rally and spent the whole first half shushing the engines. At halftime he gave one long, frosty “shhh” from the top row, and three trucks froze solid in midair over a row of crushed cars. The crowd finished the night in whispers, and the announcer called the last race in sign language.",
+   "notes": [],
+   "level": 41,
+   "ability": {
+    "name": "Quiet Zone",
+    "effect": "sound-based moves fail while he is on the field"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 40,
+    "Defense": 60,
+    "Sp. Atk": 105,
+    "Sp. Def": 95,
+    "Speed": 70,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Frozen Shush",
+     "type": "Ice",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to freeze the target mid-sentence"
+    },
+    {
+     "name": "Overdue Notice",
+     "type": "Psychic",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Power doubles if the target has been on the field for 3 or more turns"
+    },
+    {
+     "name": "Indoor Voice",
+     "type": "Psychic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target’s Sp. Atk 2 stages; he asked nicely"
+    },
+    {
+     "name": "Cold Shoulder",
+     "type": "Ice",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "He turns away mid-hit; 30% chance to lower the target’s Speed 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "010",
+   "name": "Kegglebun",
+   "date": "2026-12-22",
+   "types": [
+    "Bug",
+    "Rock"
+   ],
+   "height": "1 ft 8 in",
+   "weight": "16 lb",
+   "signature": "Accidental Strike",
+   "image": "creatures/kegglebun.jpg",
+   "tile": "creatures/kegglebun-tile.jpg",
+   "looks": "A gray-blue pill bug the size of a bowling ball, with glossy armored back plates banded red and white like a bowling pin, fourteen tiny pink legs, two short curling antennae, a shy blushing face, and a tiny bowling shoe on each of its two back feet.",
+   "backstory": "It was an ordinary pill bug living in a jar of marbles on a toy store shelf until the jar tipped over and it rolled straight through a crack between universes. It came out the other side the size of a bowling ball and weighing exactly 16 pounds. It is so shy that it curls into a perfect ball whenever anyone looks at it, says hello or compliments its shoes. It has spent most of its life being picked up by strangers.",
+   "weird": "Kegglebun wandered into a bowling alley on league night and curled up on the ball return the moment a bowler said “nice shoes.” The bowler picked it up and threw ten frames with it, and every frame was a strike. It uncurled at the end of the lane, stood all the pins back up as an apology, and now holds the alley record for a perfect game it still thinks was just very bad hiding.",
+   "notes": [],
+   "level": 18,
+   "ability": {
+    "name": "Don’t Look at Me",
+    "effect": "the first status move used on it each battle fails as it curls up, and its Defense rises 1 stage"
+   },
+   "stats": {
+    "HP": 60,
+    "Attack": 70,
+    "Defense": 110,
+    "Sp. Atk": 30,
+    "Sp. Def": 75,
+    "Speed": 45,
+    "Total": 390
+   },
+   "moves": [
+    {
+     "name": "Accidental Strike",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Rolls down the field without meaning to and hits every opponent; 20% chance to make each one flinch"
+    },
+    {
+     "name": "Ball Return",
+     "type": "Bug",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "After it hits, it rolls back and switches out with a party member"
+    },
+    {
+     "name": "Bashful Curl",
+     "type": "Bug",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises its Defense 2 stages; it can’t switch out next turn because it won’t come out"
+    },
+    {
+     "name": "Pin Reset",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 1/2 of its max HP while it politely stands the pins back up"
     }
    ]
   },
