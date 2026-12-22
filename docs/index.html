@@ -207,6 +207,8 @@
   .card h3 { font-family: var(--pixel); font-weight: 400; font-size: 1.02rem; line-height: 1.2; margin: 0; }
   .card .price { font-size: 2rem; font-weight: 700; line-height: 1; margin: 6px 0 0; font-variant-numeric: tabular-nums; }
   .card .vs { margin: 0; font-size: .92rem; }
+  .card .ebay { margin: 4px 0 0; font-size: .88rem; }
+  .card .ebay a, td .ebay-link { font-weight: 700; }
   .meter { height: 10px; background: #efe4c4; border-radius: 99px; overflow: hidden; margin-top: 4px; }
   .meter i { display: block; height: 100%; background: repeating-linear-gradient(90deg, var(--poke-red) 0 8px, var(--poke-red-hot) 8px 10px); }
   .trend { font-size: .88rem; margin: 0; color: var(--muted); }
@@ -725,7 +727,7 @@
   <section class="sheet" aria-labelledby="hunt" id="hunt-sec">
     <h2 id="hunt"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Worth hunting today</h2>
     <div class="seam" aria-hidden="true"></div>
-    <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Preorders sit below so unreleased sets don't crowd out what's actually on shelves. Star a product, set, or type to build a phone watchlist.</p>
+    <p>Released sealed products from the last 12 months, ranked by how far TCGplayer's market price sits above store price. Where eBay has enough live listings, each one also shows eBay's median asking price for new, Buy It Now, US listings, linked to those listings. That's what sellers are asking, not what things sell for. Preorders sit below so unreleased sets don't crowd out what's actually on shelves. Star a product, set, or type to build a phone watchlist.</p>
     <div class="filter-bar" id="hunt-filters">
       <label><input type="checkbox" id="near-msrp"> At/Near MSRP only</label>
       <label>Product type
@@ -748,7 +750,7 @@
       <summary>See every product</summary>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Product</th><th class="num">Market</th><th class="num">Store</th><th class="num">Times store</th><th class="num">% over store</th><th>30-day</th><th>Trend</th><th>Compare</th></tr></thead>
+          <thead><tr><th>Product</th><th class="num">Market</th><th class="num">eBay asking</th><th class="num">Store</th><th class="num">Times store</th><th class="num">% over store</th><th>30-day</th><th>Trend</th><th>Compare</th></tr></thead>
           <tbody id="all"></tbody>
         </table>
       </div>
@@ -1015,12 +1017,25 @@
       ${r.preorder ? `<span class="tag">Preorder, out ${esc(r.released)}</span>` : ""}
       <p class="price">${money(r.market)}</p>
       <p class="vs">Store ${money(r.msrp)}, ${r.ratio.toFixed(1)}x${r.versions > 1 ? ` (median of ${r.versions})` : ""}${overTxt ? " · " + overTxt : ""}</p>
+      ${ebayLine(r)}
       <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div>
       ${sparkSvg(r.spark)}
       ${trendHtml(r) ? `<p class="trend">${trendHtml(r)}</p>` : ""}
       ${shopLinks(r)}
       <p class="compare">${compareLinks(r)}</p>
     </article></div>`;
+  }
+
+  // eBay: median asking price of live Buy It Now listings (new, US), not a sale price.
+  function ebayLine(r) {
+    const e = r.ebay;
+    if (!e) return "";
+    return `<p class="ebay">eBay asking <a href="${esc(e.url)}" rel="noopener">${money(e.median)}</a> median of ${e.listings} live listings, from ${money(e.low)}</p>`;
+  }
+  function ebayCell(r) {
+    const e = r.ebay;
+    if (!e) return "Not yet";
+    return `<a class="ebay-link" href="${esc(e.url)}" rel="noopener">${money(e.median)}</a><br><small>${e.listings} listings, from ${money(e.low)}</small>`;
   }
 
   function sparkSvg(values) {
@@ -1094,13 +1109,13 @@
           const art = productImage(r);
           return `<tr>
         <td class="prod">${art ? pic(art, productName(r), "thumb sealed") : ""}${starBtn(r)}${esc(productName(r))}${r.preorder ? " (preorder)" : ""} ${catchBadge(r.ratio)}</td>
-        <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
+        <td class="num" data-label="Market">${money(r.market)}</td><td class="num" data-label="eBay asking">${ebayCell(r)}</td><td class="num" data-label="Store">${money(r.msrp)}</td>
         <td class="num" data-label="Times store">${r.ratio.toFixed(1)}x</td>
         <td class="num" data-label="% over store"><span class="over ${cls}">${overTxt}</span></td>
         <td data-label="30-day">${sparkSvg(r.spark) || "Not yet"}</td>
         <td data-label="Trend">${trendHtml(r) || "Not yet"}</td>
         <td class="compare" data-label="Compare">${shopLinks(r)}${compareLinks(r)}</td></tr>`;
-        }).join("") || `<tr><td colspan="8">No products match those filters.</td></tr>`;
+        }).join("") || `<tr><td colspan="9">No products match those filters.</td></tr>`;
       };
       const redraw = () => { drawHunt(); drawTable(); };
       ["near-msrp", "type-filter", "set-filter", "watch-only"].forEach((id) => { $(id).onchange = redraw; });

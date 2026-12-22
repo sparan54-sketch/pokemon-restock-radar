@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from . import calendar, cards, history, market
+from . import calendar, cards, ebay, history, market
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -36,6 +36,37 @@ def build(index: dict, cfg: dict, now: datetime) -> dict:
     }
 
 
+def add_ebay(data: dict, out: Path, env=None, session=None) -> None:
+    """Add eBay asking prices. If eBay can't be reached today, keep yesterday's with their date."""
+    import os
+
+    import requests
+
+    env = os.environ if env is None else env
+    session = requests if session is None else session
+    try:
+        filled = ebay.enrich(data["rows"], env=env, session=session)
+    except Exception as exc:  # noqa: BLE001 - eBay down or keys wrong: fall back below
+        print(f"eBay prices not updated: {exc}")
+        filled = 0
+    if filled:
+        data["ebay_as_of"] = data["built_at"][:10]
+        print(f"eBay asking prices for {filled} of {len(data['rows'])} products")
+        return
+    if not (env.get("EBAY_CLIENT_ID") and env.get("EBAY_CLIENT_SECRET")) or not out.exists():
+        return
+    try:
+        prev = json.loads(out.read_text())
+    except ValueError:
+        return
+    old = {(r["set"], r["type"]): r["ebay"] for r in prev.get("rows", []) if r.get("ebay")}
+    for r in data["rows"]:
+        if (r["set"], r["type"]) in old:
+            r["ebay"] = old[(r["set"], r["type"])]
+    if old and prev.get("ebay_as_of"):
+        data["ebay_as_of"] = prev["ebay_as_of"]
+
+
 def main() -> int:
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     years = float(cfg.get("market", {}).get("sets_lookback_years", 2.5))
@@ -48,6 +79,7 @@ def main() -> int:
     data = build(index, cfg, datetime.now(timezone.utc))
     out = ROOT / "docs" / "data" / "market.json"
     out.parent.mkdir(parents=True, exist_ok=True)
+    add_ebay(data, out)
     out.write_text(json.dumps(data, indent=1))
     print(f"Wrote {out.relative_to(ROOT)} with {len(data['rows'])} rows")
     try:

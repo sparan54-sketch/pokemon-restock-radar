@@ -27,7 +27,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m radar.snapshot
-      - run: python -m radar.site      # refresh the web page's data and calendar
+      - run: python -m radar.site      # refresh the web page's data, calendar and eBay asking prices
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
       - name: Commit snapshot
         run: |
           git config user.name "radar-snapshot"
