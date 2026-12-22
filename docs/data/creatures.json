@@ -2,6 +2,424 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "021",
+   "name": "Mumpkinrollo",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Fighting"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "32 lb",
+   "signature": "Sausage Jab",
+   "image": "creatures/mumpkinrollo.jpg",
+   "tile": "creatures/mumpkinrollo-tile.jpg",
+   "looks": "A knee-high kangaroo built entirely from pale golden bread dough still rising, with a plump rounded belly pouch, tiny stubby legs, long floury ears, and five enormous sausage-thick fingers on each hand that look like proofing dinner rolls, holding a damp checkered tea towel.",
+   "backstory": "Mumpkinrollo began as a bowl of dough left on a warm radiator by a baker who got distracted by a long phone call. By the time the baker returned, it had hopped out of the bowl and landed a punch on the cooling rack. It is a proud, determined fighter who is perpetually offended that its fingers will not fit into its own pouch pocket. It thinks everyone is secretly poking its belly to see if it is done.",
+   "weird": "Today it entered the alligator farm snack bar the night before the grand opening and tried to buy a hot dog by pointing at the menu. All five of its fingers covered the entire menu board at once, so the cashier kept handing it every item in order. It left with eleven hot dogs and has now doubled in size.",
+   "notes": [
+    [
+     "Personality",
+     "Mumpkinrollo is confident to the point of puffing up. It takes every poke as a challenge and every compliment as proof it is rising nicely."
+    ],
+    [
+     "Habits",
+     "It sleeps near ovens and warm radiators, and sometimes near people who have just had hot tea. It carries a damp tea towel everywhere to keep its crust from drying out."
+    ],
+    [
+     "The fingers",
+     "Each finger is as thick as a bread roll and can fold over like a soft pillow. It holds a spoon like someone wearing oven mitts at a fancy dinner."
+    ],
+    [
+     "Does it evolve?",
+     "Yes, into a bigger loaf, but only after a long nap and a very patient owner."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Slow Proof",
+    "effect": "At the end of each turn it stays in battle, its Attack rises by one stage, up to a maximum of +3, unless it is hit by a Water-type move, which resets the boost"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 105,
+    "Defense": 70,
+    "Sp. Atk": 30,
+    "Sp. Def": 55,
+    "Speed": 45,
+    "Total": 390
+   },
+   "moves": [
+    {
+     "name": "Sausage Jab",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20 percent chance to make the target flinch because the finger is simply too wide to dodge"
+    },
+    {
+     "name": "Rolling Pin Roundhouse",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Lowers the user's Speed by one stage after use"
+    },
+    {
+     "name": "Pouch Pantry",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 1/2 of the user's maximum HP by eating something from its pouch"
+    },
+    {
+     "name": "Belly Bounce",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30 percent chance to lower the target's Defense by one stage"
+    }
+   ]
+  },
+  {
+   "no": "020",
+   "name": "Snorevald",
+   "date": "2026-12-22",
+   "types": [
+    "Dream",
+    "Dragon"
+   ],
+   "height": "9 ft 10 in",
+   "weight": "62 lb",
+   "signature": "Lullaby Longship",
+   "image": "creatures/snorevald.jpg",
+   "tile": "creatures/snorevald-tile.jpg",
+   "looks": "A long, shaggy, cream-white serpent with fog-soft edges that blur into the air, a small dented bronze horned helmet worn like a nightcap, and one oversized left front paw the size of a beanbag cushion, drifting low with a mug of warm milk balanced on its snout.",
+   "backstory": "Long ago, Snorevald's whole clan sailed off to raid distant coasts, and it volunteered to guard the hearth. It has been guarding the hearth ever since, mostly with its eyes closed. It has strong opinions about draughts and none about glory. Its helmet is purely for sleeping in.",
+   "weird": "Today Snorevald drifted onto the stage of a basement robot comedy club during open mic night, just as every robot in the room dropped to their knees to search for the emcee's lost contact lens. It curled up on the performer's stool and fell asleep at once. When the lens was finally found, it was sitting in the little cup of the helmet, and Snorevald got the biggest laugh of the night by snoring on the beat.",
+   "notes": [
+    [
+     "Personality",
+     "Snorevald is patient, soft-spoken and extremely content. It will gladly listen to your whole story and fall asleep before the ending, which it considers a compliment."
+    ],
+    [
+     "Habits",
+     "It rearranges the same three pillows every morning until they are exactly where they already were. Visitors are always offered milk, whether or not they asked for it."
+    ],
+    [
+     "The left paw",
+     "Its left front paw is far larger than the rest of it, and Snorevald uses it as a footstool, a pillow and a door stop. It has never been seen to use it for anything heroic."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has said it will think about it once it is done thinking about lunch."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Homebody",
+    "effect": "Cannot be forced to switch out, and its Sp. Def rises by 1 stage after it stays in for 3 consecutive turns"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 60,
+    "Defense": 80,
+    "Sp. Atk": 90,
+    "Sp. Def": 85,
+    "Speed": 40,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Lullaby Longship",
+     "type": "Dream",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "30% chance to lower the target's Sp. Atk by 1 stage"
+    },
+    {
+     "name": "Hearthside Haze",
+     "type": "Dream",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "50% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Woolgale Wyrmrush",
+     "type": "Dragon",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user must rest on the next turn"
+    },
+    {
+     "name": "Stay Home Order",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Defense and Sp. Def by 1 stage each. Fails if used on consecutive turns"
+    }
+   ]
+  },
+  {
+   "no": "019",
+   "name": "Carrotundo Slamboni",
+   "date": "2026-12-22",
+   "types": [
+    "Grass",
+    "Storm"
+   ],
+   "height": "2 ft 4 in",
+   "weight": "42 lb",
+   "signature": "Root Drop Suplex",
+   "image": "creatures/carrotundo-slamboni.jpg",
+   "tile": "creatures/carrotundo-slamboni-tile.jpg",
+   "looks": "A stout, orange, ridged carrot body with a scarred bald-looking crown of wilted green fronds, two beefy stubby arms, and a small low gray rain cloud hovering over its head, clutching a tiny knitted baby bootie in one fist like a lucky charm.",
+   "backstory": "Carrotundo Slamboni once wrestled in a vegetable-patch ring and was undefeated until one rainy afternoon when an apple dropped from a tree onto its crown while a baby giggled nearby. It has never been the same since. It still wears a championship belt made of twine, but it will not discuss that afternoon. It tells everyone it retired for its knees.",
+   "weird": "This morning Carrotundo Slamboni walked into a roadside farm stand, set its twine belt on the counter, and stood perfectly still beside a crate of apples for forty minutes. A toddler in a stroller waved at it, and it quietly lay down in the carrot bin and pulled the lid shut. The farmer charged it as a carrot, and it paid.",
+   "notes": [
+    [
+     "Personality",
+     "Booming, proud, and dramatic about everything, including lunch. Underneath, it is a very nervous root who just wants a quiet, dry afternoon."
+    ],
+    [
+     "Habits",
+     "Does stretches every morning that it calls its training camp. Counts every apple tree it passes and then walks the long way around."
+    ],
+    [
+     "The bootie",
+     "The knitted baby bootie in its fist was a gift from a fan and is its most prized possession. It also reminds it of the worst day of its career."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it says it has a big comeback announcement coming, and has said so for six years."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Cloud Nine Count",
+    "effect": "When hit by a Grass or Water move, raises Defense by 1 stage and summons light rain for 3 turns"
+   },
+   "stats": {
+    "HP": 90,
+    "Attack": 105,
+    "Defense": 95,
+    "Sp. Atk": 40,
+    "Sp. Def": 60,
+    "Speed": 35,
+    "Total": 425
+   },
+   "moves": [
+    {
+     "name": "Root Drop Suplex",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 20% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Fronds of Fury",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits one target; has a 10% chance to raise the user's Attack by 1 stage"
+    },
+    {
+     "name": "Drizzle Elbow",
+     "type": "Storm",
+     "category": "Physical",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Retirement Speech",
+     "type": "Storm",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 1/2 of the user's max HP and lowers its Speed by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "018",
+   "name": "Ambarrassed",
+   "date": "2026-12-22",
+   "types": [
+    "Bug",
+    "Rock"
+   ],
+   "height": "1 ft 8 in",
+   "weight": "19 lb",
+   "signature": "Sticky Situation",
+   "image": "creatures/ambarrassed.jpg",
+   "tile": "creatures/ambarrassed-tile.jpg",
+   "looks": "A knee-high, rounded lump of glossy honey-orange amber with stubby beetle legs and a tiny fossilized gnat visible inside its chest, which wears a miniature sweatband, and it carries a small sticky note that reads \"hi\" clutched in one stubby claw.",
+   "backstory": "Long ago a shy beetle wandered under a pine tree to avoid a party and got stuck in dripping sap. The sap hardened, but the beetle's awkwardness somehow hardened with it. Ambarrassed now travels with the gnat, which has been its only roommate. It wants to say hello to everyone and has never once finished the sentence.",
+   "weird": "Today at a bus shelter in Tallow Bay, someone complimented its glow. It turned deep orange, froze mid-wave, and was mistaken for a lost paperweight. A commuter set it on a timetable to keep it from blowing away, and it stayed there all afternoon, because leaving would have meant talking.",
+   "notes": [],
+   "level": 24,
+   "ability": {
+    "name": "Preserved Dignity",
+    "effect": "Prevents the user's stats from being lowered by the effects of opposing moves"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 55,
+    "Defense": 120,
+    "Sp. Atk": 60,
+    "Sp. Def": 85,
+    "Speed": 25,
+    "Total": 415
+   },
+   "moves": [
+    {
+     "name": "Sticky Situation",
+     "type": "Bug",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target's Speed by 1 stage"
+    },
+    {
+     "name": "Gnat Parade",
+     "type": "Bug",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Has a 30% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Fossil Fumble",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 10% chance to make the target flinch"
+    },
+    {
+     "name": "Hardened Blush",
+     "type": "Rock",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Defense by 2 stages"
+    }
+   ]
+  },
+  {
+   "no": "017",
+   "name": "Salesbatto",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Fighting"
+   ],
+   "height": "4 ft 4 in",
+   "weight": "161 lb",
+   "signature": "Warranty Swing",
+   "image": "creatures/salesbatto.jpg",
+   "tile": "creatures/salesbatto-tile.jpg",
+   "looks": "A stocky, round-bellied creature with olive-tan skin, a slicked-back crest of black fur, a gold horn-shaped charm on a chain around its thick neck, and a striped baseball-style jersey with a pinstriped tie, gripping a wooden bat in one paw and a glossy brochure in the other.",
+   "backstory": "Salesbatto was once a promising minor-league batter whose swing was great but whose real talent was talking the umpire into a second strike. After a knee injury it moved to door-to-door sales, where it learned that a firm handshake and a loud 'Ciao, bello!' work on almost anyone. It is born under a sign of the archer and still aims every sentence at a target. It insists every customer is 'practically family' within forty seconds.",
+   "weird": "Today Salesbatto stood on the deck of a mermaid lagoon tour boat as the start horn blew for a race it never entered. It sold three travel mugs and an extended warranty to the other racers before the first buoy. Then it was somehow declared the winner for 'best closing speed'.",
+   "notes": [
+    [
+     "Personality",
+     "Salesbatto is warm, loud and relentlessly optimistic. It calls everyone 'my friend' and means it, right up until the contract is signed."
+    ],
+    [
+     "Habits",
+     "It practices its swing every morning in front of a mirror while rehearsing a pitch. It keeps every receipt in its jersey pocket, sorted by inning."
+    ],
+    [
+     "The charm",
+     "The gold horn charm is rubbed for luck before each sale, and has worn smooth on one side from nine hundred pitches."
+    ],
+    [
+     "Does it evolve?",
+     "It was promoted to regional manager once, but it turned the title down because the desk had no batter's box."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Hard Sell",
+    "effect": "When an opposing Pokémon-style creature switches in, lowers its Attack by 1 stage; if it holds a berry, Salesbatto trades it for its own held item"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 105,
+    "Defense": 75,
+    "Sp. Atk": 50,
+    "Sp. Def": 70,
+    "Speed": 60,
+    "Total": 445
+   },
+   "moves": [
+    {
+     "name": "Warranty Swing",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Has a 10% chance to raise the user's Defense by 1 stage"
+    },
+    {
+     "name": "Pinstripe Slam",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/4 of the damage dealt as recoil"
+    },
+    {
+     "name": "Limited Offer",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Attack by 2 stages but the user can only use this move once per battle"
+    },
+    {
+     "name": "Brochure Barrage",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "40",
+     "accuracy": "100%",
+     "pp": "25",
+     "effect": "Hits 2 to 5 times in a row"
+    }
+   ]
+  },
+  {
    "no": "016",
    "name": "Aproniddle",
    "date": "2026-12-22",
