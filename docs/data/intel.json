@@ -214,23 +214,74 @@
  "discord": [
   {
    "code": "pkmnalerts",
+   "kind": "restock",
+   "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123408,
-   "online": 20869,
+   "members": 123421,
+   "online": 24271,
    "source": "Discord"
   },
   {
    "code": "pkmntcgdeals",
+   "kind": "restock",
+   "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105589,
-   "online": 21473,
+   "members": 105580,
+   "online": 25115,
    "source": "Discord"
   },
   {
    "code": "pokemonrestocks",
+   "kind": "restock",
+   "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69918,
-   "online": 10066,
+   "members": 69911,
+   "online": 11379,
+   "source": "Discord"
+  },
+  {
+   "code": "lowpopping",
+   "kind": "trade",
+   "note": "The biggest of these.",
+   "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
+   "members": 22529,
+   "online": 4659,
+   "source": "Discord"
+  },
+  {
+   "code": "pkmntcgtrades",
+   "kind": "trade",
+   "note": "Reddit's trading group. Tracks each person's completed trades.",
+   "name": "r/PKMNTCGTrades",
+   "members": 7099,
+   "online": 1819,
+   "source": "Discord"
+  },
+  {
+   "code": "fastbreakcards",
+   "kind": "trade",
+   "note": "Also has free restock alerts.",
+   "name": "FastBreakCards",
+   "members": 4835,
+   "online": 922,
+   "source": "Discord"
+  },
+  {
+   "code": "pokemon-card-community-780218725705056257",
+   "kind": "trade",
+   "note": "Also has a free restock bot.",
+   "name": "Pokémon Card Community",
+   "members": 3628,
+   "online": 590,
+   "source": "Discord"
+  },
+  {
+   "code": "pokexchange-tcg-marketplace-1242348592547496046",
+   "kind": "trade",
+   "note": "Based in the Pacific Northwest. Needs a verified phone.",
+   "name": "PxC | Pokemon TCG Buy Sell Trade",
+   "members": 2626,
+   "online": 377,
    "source": "Discord"
   }
  ],

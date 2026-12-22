@@ -318,6 +318,7 @@
   .rows li.has-art img.thumb.sealed { height: 52px; }
   .rows li:last-child { border-bottom: 0; }
   .rows .nm { font-weight: 700; }
+  .trade-tip { font-size: .92rem; margin: 0 0 6px; color: var(--muted); }
   .rows .sub { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); }
   .rows li.has-art .sub { grid-column: 2 / -1; }
   .rows .pr { text-align: right; font-variant-numeric: tabular-nums; }
@@ -716,6 +717,9 @@
       <div class="board"><h3>Cardmarket EU sealed</h3><ul class="rows" id="intel-cm"></ul></div>
     </div>
     <div class="board" style="margin-top:18px"><h3>Discord restock communities</h3><ul class="rows" id="intel-discord"></ul></div>
+    <div class="board" style="margin-top:18px"><h3>Discords to buy, sell and trade</h3>
+      <p class="trade-tip">Collectors sell to each other here, so nobody protects the sale but you. Pay with PayPal Goods &amp; Services, never Friends &amp; Family. Check past trades and ask for a photo with today's date.</p>
+      <ul class="rows" id="intel-trade"></ul></div>
   </section>
 
   <section class="sheet" aria-labelledby="hunt" id="hunt-sec">
@@ -831,6 +835,12 @@
         <li><a href="https://discord.com/invite/pkmnalerts" rel="noopener">Pokémon Restocks and Alerts</a></li>
         <li><a href="https://discord.com/invite/pkmntcgdeals" rel="noopener">PKMNTCGDeals Discord</a></li>
         <li><a href="https://discord.com/invite/pokemonrestocks" rel="noopener">PokePings</a></li>
+        <li><a href="https://discord.com/invite/lowpopping" rel="noopener">Lowpopping buy, sell and trade Discord</a></li>
+        <li><a href="https://discord.com/invite/pkmntcgtrades" rel="noopener">r/PKMNTCGTrades Discord</a></li>
+        <li><a href="https://discord.com/invite/fastbreakcards" rel="noopener">FastBreakCards Discord</a></li>
+        <li><a href="https://discord.com/invite/pokemon-card-community-780218725705056257" rel="noopener">Pokémon Card Community Discord</a></li>
+        <li><a href="https://discord.com/invite/pokexchange-tcg-marketplace-1242348592547496046" rel="noopener">PxC Marketplace Discord</a></li>
+        <li><a href="https://dexcompare.io/us" rel="noopener">DexCompare store prices</a></li>
         <li><a href="https://x.com/PokemonRestocks" rel="noopener">@PokemonRestocks</a></li>
         <li><a href="https://x.com/PokemonTCGIntel" rel="noopener">@PokemonTCGIntel</a></li>
         <li><a href="https://x.com/PokemonRestockr" rel="noopener">@PokemonRestockr</a></li>
@@ -1413,10 +1423,13 @@
     $("intel-cm").innerHTML = (d.cardmarket || []).slice(0, 8).map((r) =>
       intelRow(r.name, `€${Number(r.trend).toFixed(2)}`, `${r.low ? "Low €" + Number(r.low).toFixed(2) : "Trend price"}${r.avg7 ? " · 7-day €" + Number(r.avg7).toFixed(2) : ""}`, r.image, true, openLink("https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=" + enc(r.name), "See it on Cardmarket"))).join("")
       || "<li>Cardmarket sealed prices did not load.</li>";
-    $("intel-discord").innerHTML = (d.discord || []).map((r) =>
-      `<li><span class="nm">${esc(r.name)}</span><span class="pr">${r.members ? Number(r.members).toLocaleString() : "—"}</span>
-       <span class="sub">${r.online ? Number(r.online).toLocaleString() + " online now" : "Member count"}${r.code ? openLink("https://discord.com/invite/" + enc(r.code), "Join the Discord") : ""}</span></li>`).join("")
+    const server = (r) =>
+      `<li><span class="nm">${esc(r.name)}</span><span class="pr">${r.members ? Number(r.members).toLocaleString() : "—"}<small>members</small></span>
+       <span class="sub">${esc(r.note || "")} ${r.online ? Number(r.online).toLocaleString() + " online now" : ""}${r.code ? openLink("https://discord.com/invite/" + enc(r.code), "Join the Discord") : ""}</span></li>`;
+    const servers = (kind) => (d.discord || []).filter((r) => (r.kind || "restock") === kind).sort((a, b) => (b.members || 0) - (a.members || 0)).map(server).join("")
       || "<li>Discord community counts did not load.</li>";
+    $("intel-discord").innerHTML = servers("restock");
+    $("intel-trade").innerHTML = servers("trade");
     $("intel-sec").hidden = false;
   }).catch(() => {});
 

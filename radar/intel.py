@@ -34,6 +34,15 @@ DISCORD_INVITES = (
     ("pkmntcgdeals", "PKMNTCGDeals Discord"),
     ("pokemonrestocks", "PokePings"),
 )
+# Servers for buying, selling and trading between collectors: (invite code, what to know before joining).
+# Keep the invite in the static list in docs/index.html too.
+DISCORD_TRADE_INVITES = (
+    ("lowpopping", "The biggest of these."),
+    ("pkmntcgtrades", "Reddit's trading group. Tracks each person's completed trades."),
+    ("fastbreakcards", "Also has free restock alerts."),
+    ("pokemon-card-community-780218725705056257", "Also has a free restock bot."),
+    ("pokexchange-tcg-marketplace-1242348592547496046", "Based in the Pacific Northwest. Needs a verified phone."),
+)
 CM_PRODUCTS = "https://downloads.s3.cardmarket.com/productCatalog/productList/products_nonsingles_6.json"
 CM_PRICES = "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_6.json"
 
@@ -273,10 +282,12 @@ def join_cardmarket(products: list[dict], prices: list[dict], since: str = "2025
     return out[:12]
 
 
-def parse_discord(payload: dict, code: str) -> dict:
+def parse_discord(payload: dict, code: str, kind: str = "restock", note: str = "") -> dict:
     guild = payload.get("guild") or {}
     return {
         "code": code,
+        "kind": kind,
+        "note": note,
         "name": guild.get("name") or code,
         "members": payload.get("approximate_member_count"),
         "online": payload.get("approximate_presence_count"),
@@ -356,12 +367,20 @@ def build(fetch=None, sets: list[str] | None = None) -> dict:
     cardmarket = run("Cardmarket", load_cardmarket) or []
 
     def load_discord():
-        rows = []
-        for code, _label in DISCORD_INVITES:
-            payload = get(f"https://discord.com/api/v10/invites/{code}?with_counts=true", as_json=True)
-            if isinstance(payload, str):
-                payload = json.loads(payload)
-            rows.append(parse_discord(payload, code))
+        rows, dead = [], []
+        wanted = [(code, "restock", "") for code, _label in DISCORD_INVITES]
+        wanted += [(code, "trade", note) for code, note in DISCORD_TRADE_INVITES]
+        for code, kind, note in wanted:
+            try:
+                payload = get(f"https://discord.com/api/v10/invites/{code}?with_counts=true", as_json=True)
+                if isinstance(payload, str):
+                    payload = json.loads(payload)
+                rows.append(parse_discord(payload, code, kind, note))
+            except Exception as exc:  # noqa: BLE001 - an expired invite must not hide the servers that still work
+                dead.append(f"{code} ({exc})")
+        if not rows:
+            raise RuntimeError("no invite answered: " + "; ".join(dead))
+        errors.extend(f"Discord invite {d}" for d in dead)
         return rows
 
     discord = run("Discord", load_discord) or []

@@ -1,6 +1,8 @@
 """Parsers for live intel pulled from the old Sources directory."""
 from __future__ import annotations
 
+from pathlib import Path
+
 from radar import intel
 
 
@@ -93,3 +95,26 @@ def test_intel_build_records_per_source_errors_without_failing():
     assert data["discord"]
     assert any(s["name"] == "Restockd" and s["ok"] for s in data["sources"])
     assert data["errors"] == [] or isinstance(data["errors"], list)
+
+
+def test_one_dead_discord_invite_keeps_the_others():
+    def fetch(url):
+        if "invites/lowpopping" in url:
+            raise RuntimeError("404 Not Found")
+        if "discord.com" in url:
+            return DISCORD_JSON
+        raise RuntimeError("blocked")
+
+    data = intel.build(fetch=fetch, sets=[])
+    codes = {r["code"]: r for r in data["discord"]}
+    assert len(codes) == len(intel.DISCORD_INVITES) + len(intel.DISCORD_TRADE_INVITES) - 1
+    assert codes["pkmnalerts"]["kind"] == "restock"
+    assert codes["pkmntcgtrades"]["kind"] == "trade"
+    assert any("lowpopping" in e for e in data["errors"])
+
+
+def test_every_discord_is_on_the_page_with_a_join_link():
+    html = (Path(__file__).resolve().parents[1] / "docs" / "index.html").read_text(encoding="utf-8")
+    for code, _ in intel.DISCORD_INVITES + intel.DISCORD_TRADE_INVITES:
+        assert f'href="https://discord.com/invite/{code}"' in html
+    assert 'servers("trade")' in html and 'id="intel-trade"' in html
