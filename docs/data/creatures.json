@@ -803,7 +803,7 @@
     ],
     [
      "The ski lift soup stand",
-     "His chalkboard reads “Hot Soup, Warm Up, Top of the Lift.” He painted his own portrait on the front of the counter because the sign didn’t say “Ladlemander” enough. By noon the chairlift was empty: everyone got off at the top and stayed in line."
+     "His chalkboard reads “Hot Soup, Warm Up, Top of the Lift.” He painted his name on the front of the counter too, because the sign didn’t say “Ladlemander” enough. By noon the chairlift was empty: everyone got off at the top and stayed in line."
     ],
     [
      "Does he evolve?",
@@ -876,7 +876,7 @@
    "signature": "Strongly Worded Gust",
    "image": "creatures/grumbloon.jpg",
    "tile": "creatures/grumbloon-tile.jpg",
-   "looks": "A wrinkled, gray, half-deflated weather balloon, still knotted at the top. He has a long droopy snout, two heavy-lidded eyes that look permanently unimpressed, and a torn flap of balloon hanging off one side. He says the flap is “from the incident” and won’t say which incident.",
+   "looks": "A wrinkled, gray, half-deflated weather balloon slumped into the shape of a very tired bird. He has a hooked gray beak, two heavy-lidded eyes that look permanently unimpressed, a few scruffy tufts of feather, one ragged wing, and a frayed rope still knotted at his side. He says the rope is “from the incident” and won’t say which incident.",
    "backstory": "A weather station’s balloon got stuck in an oak tree for eleven years and soaked up every complaint people shouted at the local forecast. It came down convinced it personally causes all weather. It reads rain reviews online and takes them very hard. It carries a clipboard of grievances and keeps adding to it.",
    "weird": "Grumbloon filed a small claims lawsuit against a thunderstorm for “excessive volume after 10 p.m.” It is representing itself, wearing a tiny powdered wig, and has already been told to stop objecting to the lightning.",
    "notes": [
