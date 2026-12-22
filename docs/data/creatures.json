@@ -2,6 +2,93 @@
  "updated": "2026-12-21",
  "creatures": [
   {
+   "no": "008",
+   "name": "Tyadicktil",
+   "date": "2026-12-21",
+   "types": [
+    "Dragon",
+    "Flying"
+   ],
+   "height": "6 ft 2 in",
+   "weight": "95 lb",
+   "signature": "Extinct-ish Dive",
+   "image": "creatures/tyadicktil.jpg",
+   "tile": "creatures/tyadicktil-tile.jpg",
+   "looks": "A huge flying dinosaur that is mostly chicken: a long feathered neck, a pale face with round dark eyes, a bright red comb and wattles, a small yellow beak, and enormous brown wings with feathers layered like scales, 19 feet from tip to tip.",
+   "backstory": "He was a dinosaur, and he was about halfway through turning into a chicken when a crack between universes opened under his nest. He fell through and skipped the last 66 million years. Nobody has told him how things turned out for the others. He keeps asking where everyone went, and people keep changing the subject.",
+   "weird": "Tyadicktil joined a flock of geese heading south and worked his way up to the front of the V. He doesn’t know where south is. He led them in a circle over the same car wash for five hours, and the geese were too polite to say anything. At sunset he announced that they had arrived.",
+   "notes": [
+    [
+     "Personality",
+     "Enormous confidence, no sense of direction. He introduces himself as “apex” and then flinches at a leaf blower. He is very kind to chickens and calls all of them “nephew.”"
+    ],
+    [
+     "Habits",
+     "He crows at sunrise in every time zone he can remember, so about nine times a day. He roosts on water towers. He will not go near a museum, because he thinks the skeletons are staring."
+    ],
+    [
+     "The comb",
+     "He believes it’s a crown. Nobody has corrected him, and at this point it would be cruel to."
+    ],
+    [
+     "Does he evolve?",
+     "He was in the middle of it when he got here, and he’s lost his place."
+    ]
+   ],
+   "level": 37,
+   "ability": {
+    "name": "Technically Poultry",
+    "effect": "the first super effective hit he takes each battle does normal damage while everyone argues about what he is"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 100,
+    "Defense": 70,
+    "Sp. Atk": 50,
+    "Sp. Def": 65,
+    "Speed": 80,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Extinct-ish Dive",
+     "type": "Flying",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "95%",
+     "pp": "10",
+     "effect": "Comes down like a meteor; if he misses, he loses 1/8 of his HP"
+    },
+    {
+     "name": "Bawk of Ages",
+     "type": "Dragon",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Starts as a roar and ends as a cluck; 20% chance to make the target flinch"
+    },
+    {
+     "name": "Peck and Order",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Power doubles if the target is a lower level than he is"
+    },
+    {
+     "name": "Wrong Way South",
+     "type": "Flying",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises his Speed 2 stages and lowers his accuracy 1 stage"
+    }
+   ]
+  },
+  {
    "no": "007",
    "name": "Gossijocy",
    "date": "2026-12-21",
