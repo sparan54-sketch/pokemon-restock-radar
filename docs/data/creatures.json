@@ -2,6 +2,93 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "027",
+   "name": "Shortsail",
+   "date": "2026-12-22",
+   "types": [
+    "Fighting",
+    "Flying"
+   ],
+   "height": "1 ft 2 in",
+   "weight": "1 lb",
+   "signature": "Hemline Hoof",
+   "image": "creatures/shortsail.jpg",
+   "tile": "creatures/shortsail-tile.jpg",
+   "looks": "A pair of light-wash denim shorts with no legs below the hems, a white rope drawstring, two buttoned flap pockets that each hold one wide blue eye, and a brass zipper turned sideways into a smile, floating with its empty leg holes billowing in the wind.",
+   "backstory": "Shortsail began as a pair of shorts left on a dock railing to dry after a very long fishing trip. A strong gust lifted them, and they simply never came back down. It remains confident that it has legs and is offended when anyone checks.",
+   "weird": "Today it entered a seaside boat auction and tried to kick the auctioneer's podium over to prove it was a serious bidder. The podium did not move, so Shortsail bid on a rowboat by flapping its pocket. It won the rowboat and then could not figure out how to sit in it.",
+   "notes": [
+    [
+     "Personality",
+     "Shortsail is proud, sunny and extremely sure it can run. It gets a little embarrassed when asked where its knees went, and then kicks something to cover for it."
+    ],
+    [
+     "Habits",
+     "It hangs itself on fences at sunset to air out. It will only start a fight after it has fully dried."
+    ],
+    [
+     "The zipper",
+     "When Shortsail is happy, the zipper turns sideways and curves into a smile. A sideways zipper that is also frowning is a sign it has snagged something."
+    ],
+    [
+     "Does it evolve?",
+     "Only into long pants, and it says that is a rumor started by trousers."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Breezy Seams",
+    "effect": "Raises Speed by 1 stage whenever it is hit by a Flying-type or wind move, and it is immune to Ground-type moves"
+   },
+   "stats": {
+    "HP": 50,
+    "Attack": 105,
+    "Defense": 40,
+    "Sp. Atk": 35,
+    "Sp. Def": 55,
+    "Speed": 95,
+    "Total": 380
+   },
+   "moves": [
+    {
+     "name": "Hemline Hoof",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 10% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Cuff Kick Combo",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Raises the user's Speed by 1 stage but lowers its own Defense by 1 stage"
+    },
+    {
+     "name": "Clothesline Glide",
+     "type": "Flying",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Always strikes first if the user is at full HP"
+    },
+    {
+     "name": "Drawstring Tuck",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Attack and Speed by 1 stage each"
+    }
+   ]
+  },
+  {
    "no": "026",
    "name": "Pendulumbaloomiputt",
    "date": "2026-12-22",
