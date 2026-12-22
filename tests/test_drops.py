@@ -181,3 +181,11 @@ def test_creatures_and_suggestion_box():
         assert sum(v for k, v in c["stats"].items() if k != "Total") == c["stats"]["Total"], c["name"]
         for pic in (c["image"], c["tile"]):
             assert (ROOT / "docs" / pic).exists(), pic
+
+
+def test_suggestion_box_is_a_fold_above_the_creatures():
+    """The owner asked for this on Dec 22, 2026: closed by default, above the grid, opened by a #poki-suggest link."""
+    html = (ROOT / "docs" / "index.html").read_text()
+    assert '<details class="poki-box" id="poki-suggest">' in html
+    assert html.index('id="poki-suggest"') < html.index('id="poki-grid"')
+    assert '$("poki-suggest").open = true' in html

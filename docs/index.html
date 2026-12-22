@@ -529,8 +529,15 @@
   .poki-moves li { padding: 9px 0; border-bottom: 1px solid var(--line); }
   .poki-moves li:last-child { border-bottom: 0; }
   .poki-moves small { display: block; color: var(--muted); }
-  .poki-box { margin-top: 20px; background: #f3edfb; border: 2px solid #7B4BB3; border-radius: 12px; padding: 16px; scroll-margin-top: 72px; }
-  .poki-box h3 { font-family: var(--pixel); font-size: 1.05rem; margin: 0 0 6px; }
+  .poki-box { margin: 0 0 18px; background: #f3edfb; border: 2px solid #7B4BB3; border-radius: 12px; scroll-margin-top: 72px; }
+  .poki-box summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 8px 18px 8px 16px; border-radius: 10px; cursor: pointer; }
+  .poki-box summary::-webkit-details-marker { display: none; }
+  .poki-box summary::after { content: ""; flex: 0 0 auto; width: 10px; height: 10px; border: solid #7B4BB3; border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); }
+  .poki-box[open] summary::after { transform: translateY(3px) rotate(225deg); }
+  .poki-box summary:active { background: #e4d8f5; }
+  .poki-box summary:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 2px; }
+  .poki-in { padding: 4px 16px 16px; }
+  .poki-box h3 { font-family: var(--pixel); font-size: 1.05rem; margin: 0; }
   .poki-box p { margin: 0 0 12px; max-width: 62ch; }
   .poki-box label { display: block; font-weight: 700; margin: 0 0 4px; }
   .poki-box label small { font-weight: 400; color: var(--muted); }
@@ -670,9 +677,9 @@
     <h2 id="poki-title"><img src="creatures/ladlemander-tile.jpg" alt="" width="42" height="42" decoding="async" onerror="this.remove()">Poki Multi Versal Creatures</h2>
     <div class="seam" aria-hidden="true"></div>
     <p>Original creatures from across the multiverse, each with a backstory and one weird thing it did that day. Not Pokémon. Tap one for its full story and battle stats.</p>
-    <ul class="poki-grid" id="poki-grid"></ul>
-    <div class="poki-box" id="poki-suggest">
-      <h3>Suggest a creature</h3>
+    <details class="poki-box" id="poki-suggest">
+      <summary><h3>Suggest a creature</h3></summary>
+      <div class="poki-in">
       <p>Got an idea? The creator reads every one, and the best ones get made. Suggestions are private. Please leave out real names, links and contact details.</p>
       <form id="poki-form" novalidate>
         <div class="poki-two">
@@ -687,7 +694,9 @@
         <button type="submit" class="poki-send" id="poki-send">Send my idea</button>
       </form>
       <p class="poki-done" id="poki-done" role="status" hidden></p>
-    </div>
+      </div>
+    </details>
+    <ul class="poki-grid" id="poki-grid"></ul>
   </section>
   <dialog class="poki-card" id="poki-card" aria-labelledby="poki-card-name">
     <div class="poki-bar"><strong id="poki-card-name"></strong><button type="button" class="poki-x" id="poki-x">Close</button></div>
@@ -1478,7 +1487,8 @@
   let poki = [];
   const pokiImg = (src, alt, cls, lazy) => `<img${cls ? ` class="${cls}"` : ""} src="${esc(src)}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ""} decoding="async" onerror="this.outerHTML='<span class=poki-noimg></span>'">`;
   const ptypes = (c) => c.types.map((t) => `<span class="ptype">${esc(t)}</span>`).join("");
-  const firstSentence = (t) => (String(t).match(/^.+?[.!?](?=\s|$)/) || [t])[0];
+  // "10:42 a.m. waiting" is mid-sentence, so those dots are hidden while looking for the end
+  const firstSentence = (t) => { const s = String(t).replace(/\b([ap])\.m\.(?=\s+[a-z])/g, "$1\u0001m\u0001"); return (s.match(/^.+?[.!?](?=\s|$)/) || [s])[0].replace(/\u0001/g, "."); };
   function openPoki(no) {
     const c = poki.find((x) => x.no === no);
     if (!c) return;
@@ -1509,6 +1519,7 @@
     $("poki-grid").innerHTML = poki.map((c) => `<li><button type="button" class="poki-tile" data-poki="${esc(c.no)}">${pokiImg(c.tile, "", "", true)}
       <span class="no">No. ${esc(c.no)}</span><b>${esc(c.name)}</b><span class="types">${ptypes(c)}</span><span class="did">${esc(firstSentence(c.weird))}</span></button></li>`).join("");
     $("poki-sec").hidden = false;
+    if (location.hash === "#poki-suggest") $("poki-suggest").open = true;
     if (location.hash === "#poki-suggest" || location.hash === "#poki-sec") {
       settle(location.hash, [0, 400, 1200, 2500]); // the sections above fill in a moment later
     }
@@ -1531,7 +1542,7 @@
       .then((d) => {
         if (!d.ok) return fail(d.msg, d.field);
         $("poki-form").reset(); $("poki-count").textContent = "0 of 500";
-        $("poki-done").textContent = "Sent. Thanks! If it gets made, it'll show up in the creatures above."; $("poki-done").hidden = false;
+        $("poki-done").textContent = "Sent. Thanks! If it gets made, it'll show up in the creatures below."; $("poki-done").hidden = false;
       })
       .catch(() => fail("That didn't send. Your idea is still here, so check your connection and try again."))
       .finally(() => { clearTimeout(timer); pokiSending = false; $("poki-send").disabled = false; $("poki-send").textContent = "Send my idea"; });
