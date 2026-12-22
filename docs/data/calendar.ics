@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -61,7 +61,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:04b97eb0720d45bf@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:@Jobenw88 You can join the queue by using the direct links in the post or navigating to the main Collectibles Drops page and clicking any products from there!
@@ -70,7 +70,7 @@ LOCATION:Multiple / TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:3c866b31ac72651e@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:@bojuh_man Dang! What kind of issues? Sometimes it can take a few tries to get through checkout on the queue drops!
@@ -79,7 +79,7 @@ LOCATION:Multiple / TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:cbede99e7ce1ca62@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Any luck with the Walmart Queues?
@@ -87,8 +87,26 @@ DESCRIPTION:Walmart · drop or drawing · deal · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:bde6994a1d0dd0cf@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Collectibles Queue drop is now live at Walmart. ➡️ Full drop page
+DESCRIPTION:Collectibles Queue drop is now live at Walmart. ➡️ Full drop page: X · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:77d2e1ae02de1bc8@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Destined Rivals ETB & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 : Destined Rivals Elite Trainer Box: Unova Heavy Hitte
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:95ee5552d34109eb@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:EXTREMELY MID WALMART QUEUE GOING UP TONIGHT🚨 Perfect Order\, Pitch Black\, a Topps Neon Marvel Mega Box\, and the PS5 Pro will be dropping on Walmart at 6PM PT / 9PM ET. Queue Page: 2 TCG Items: -Perfect Order Elite
@@ -96,8 +114,26 @@ DESCRIPTION:Walmart · drop or drawing · deal · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:703f20da259f69ea@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Join the Walmart Queue for Perfect Order ETBs\, Pitch Black Booster Bundles\, and Topps Neon Marvel Mega Boxes
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:cacd238c699128f1@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Less than 30 MINUTES LEFT! Sam’s Club Pokémon 30th Celebration Mini Tin drawings close at 7 PM PT / 10 PM ET tonight! Enter: ✨ 4 Mini Tins + promo cards for $34.98 ✨ Limit 4 per listing Enter before the cutoff 👀 Need a Sam’s Club
+DESCRIPTION:$34.98 · drop or drawing · above the store ceiling · deal · $34.98 · Multiple / TBD
+LOCATION:Multiple / TBD
+END:VEVENT
+BEGIN:VEVENT
 UID:93cd488941ea68c0@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:New Pokemon TCG Queue Drops Live! Pitch Black Booster Bundle\, Perfect Order ETB & More! 🔥 All Pokemon TCG Queue Drops: ➡️ Perfect Order Elite Trainer Box: Pitch Black Booster Bundle
@@ -106,7 +142,7 @@ LOCATION:Multiple / TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:f85fb8aaa2b95322@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:PS5 Pro available at Walmart via Queue $899
@@ -115,7 +151,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:98018254fa8ff2fc@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Perfect order and Pitch black walmart queue
@@ -123,8 +159,26 @@ DESCRIPTION:Walmart · drop or drawing · collector-reported deal · deal · Wal
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:717de1821b9e971e@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:View ALL Walmart Wednesday Queue items at once!
+DESCRIPTION:View ALL Walmart Wednesday Queue items at once! X · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:edf3b2c6192fb829@pokemon-restock-radar
+DTSTAMP:20261222T191413Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Walmart Lottery wins are being sent out! Check your Walmart Account and Email for Lottery Results! Order History: Lottery Page
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:e70bf747cc9a968d@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:⚡ Back in stock! [QUEUE] Pokémon TCG: Pitch Black Booster Bundle (9:00 PM ET)
@@ -133,7 +187,7 @@ LOCATION:Multiple / TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:2e962fb027d7d818@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:⚡ Back up [QUEUE] 2026 Topps Neon Marvel Mega Box Trading Cards (9:00 PM ET)
@@ -142,7 +196,7 @@ LOCATION:Multiple / TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:bf5a69df18cd9a41@pokemon-restock-radar
-DTSTAMP:20261222T150552Z
+DTSTAMP:20261222T191413Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🚨 Just went live [QUEUE] Pokemon TCG: Perfect Order Elite Trainer Box (9:00 PM ET)
