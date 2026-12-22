@@ -2,6 +2,93 @@
  "updated": "2026-12-21",
  "creatures": [
   {
+   "no": "009",
+   "name": "Aa-ronnieloo",
+   "date": "2026-12-21",
+   "types": [
+    "Ghost",
+    "Water"
+   ],
+   "height": "4 ft 4 in",
+   "weight": "260 lb",
+   "signature": "Drain Serenade",
+   "image": "creatures/aa-ronnieloo.jpg",
+   "tile": "creatures/aa-ronnieloo-tile.jpg",
+   "looks": "A huge, lumpy sewer toad, sunk to the chin in dark water, with bulging white eyes that point in two directions, warty brown skin, a few stray whiskers, and an enormous wet red grin full of crooked yellow teeth with gaps between them.",
+   "backstory": "He was an ordinary toad until a book of dark arts washed down a storm drain and came apart on top of him. He taught himself from the pages, out of order, and the first spell he tried was one for a nice smile. The page that explains how to stop is missing. He has been grinning ever since, and he hopes it puts people at ease.",
+   "weird": "Aa-ronnieloo held a one-toad concert in the sewer under a quiet street, and his singing came up through every bathtub drain on the block. By midnight, two houses had moved into a hotel, and one had called a priest. The fourth house yelled down a request.",
+   "notes": [
+    [
+     "Personality",
+     "Painfully friendly. All he wants is to say hello, and he has never once pulled it off without screaming, mostly not his. He sends an apology afterward, through the same drain."
+    ],
+    [
+     "Habits",
+     "He floats with only his face showing, because he read that eye contact is polite. He collects the rings people drop down sinks and returns them, always to the wrong house. He practices spells at 3 a.m. so he won’t bother anyone."
+    ],
+    [
+     "The dark arts",
+     "He knows four and a half spells. The half is the one he uses most."
+    ],
+    [
+     "Does he evolve?",
+     "No. The instructions were on a page he used as a napkin."
+    ]
+   ],
+   "level": 33,
+   "ability": {
+    "name": "Just Saying Hi",
+    "effect": "when he enters battle, he pops up much too close and lowers every opponent’s accuracy 1 stage"
+   },
+   "stats": {
+    "HP": 110,
+    "Attack": 55,
+    "Defense": 75,
+    "Sp. Atk": 95,
+    "Sp. Def": 80,
+    "Speed": 40,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Drain Serenade",
+     "type": "Ghost",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to confuse the target, who can’t tell where the singing is coming from"
+    },
+    {
+     "name": "Bathtub Ambush",
+     "type": "Water",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to make the target flinch"
+    },
+    {
+     "name": "Half a Hex",
+     "type": "Ghost",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "The target loses 1/8 of its HP each turn for 3 turns; he can’t read the rest of the page"
+    },
+    {
+     "name": "Toothy Hello",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target’s Defense 2 stages; it can’t stop looking at the teeth"
+    }
+   ]
+  },
+  {
    "no": "008",
    "name": "Tyadicktil",
    "date": "2026-12-21",
