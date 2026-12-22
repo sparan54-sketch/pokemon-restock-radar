@@ -2,6 +2,180 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "023",
+   "name": "Gentianoodle",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Gear"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "48 lb",
+   "signature": "Twenty-Step Trot",
+   "image": "creatures/gentianoodle.jpg",
+   "tile": "creatures/gentianoodle-tile.jpg",
+   "looks": "A stocky beagle-sized dog with a cream and tan coat and floppy brass-colored ears, standing on twenty legs in two tidy rows of ten, with oily joints at every knee, a slowly turning wind-up key on its back, and a small tin dinner bowl hanging from its collar.",
+   "backstory": "Long ago a clockmaker built a dog that could never be left behind on walks, so he kept adding legs until it matched his own pace. The legs outnumbered the clockmaker's ideas, and the dog became far too fast for him. Now it is polite and tidy, but it counts its legs out loud before every nap in case one has wandered off.",
+   "weird": "Today Gentianoodle entered a samurai-era tea house five minutes before closing and lined up all twenty legs along the wall to take off its sandals. It only owned ten sandals, so it politely took turns, and the host closed up around it.",
+   "notes": [
+    [
+     "Personality",
+     "Gentianoodle is dutiful and fussy, and it hates to be hurried even though it is very fast. It apologizes to the floor when it steps on it."
+    ],
+    [
+     "Habits",
+     "It keeps a tiny logbook of every step it has taken and gets upset if anyone borrows a pencil. It sleeps in a spiral so all twenty legs have somewhere to be."
+    ],
+    [
+     "The legs",
+     "All twenty legs move in a wave, and the last pair always arrives a moment after the first pair has left. Nobody has seen them argue, but the back ones sometimes look smug."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but its trainer has already bought a larger bowl just in case it adds more legs."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Footwork Rota",
+    "effect": "Each turn the user stays in battle, its Speed rises by 1 stage, up to a maximum of +3, but its Attack drops by 1 stage if it uses the same move twice in a row"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 85,
+    "Defense": 75,
+    "Sp. Atk": 40,
+    "Sp. Def": 65,
+    "Speed": 110,
+    "Total": 445
+   },
+   "moves": [
+    {
+     "name": "Twenty-Step Trot",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits twice in a row, with each hit having a 10% chance to raise the user's Speed by 1 stage"
+    },
+    {
+     "name": "Cog Scramble",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage as gears jam in its footing"
+    },
+    {
+     "name": "Full Winding",
+     "type": "Gear",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Attack and Speed by 1 stage each, and the user takes no recoil for 3 turns"
+    },
+    {
+     "name": "Centipaw Stampede",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user must recharge next turn unless it is at full HP when it uses this move"
+    }
+   ]
+  },
+  {
+   "no": "022",
+   "name": "Camphorca",
+   "date": "2026-12-22",
+   "types": [
+    "Ice",
+    "Storm"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "183 lb",
+   "signature": "Sleet Poultice",
+   "image": "creatures/camphorca.jpg",
+   "tile": "creatures/camphorca-tile.jpg",
+   "looks": "A stout, round, pale blue seal-shaped creature with rain-soaked fur blown sideways, a small gray cloud hovering above its head, a smear of minty green salve on its forehead, a neat round hole in its back with a fishing line dangling from it, and a little tin bucket clutched in its flippers.",
+   "backstory": "Long ago, a drizzle cloud got stuck above a frozen pond and a seal pup got stuck under it, and neither one left. The pup learned that sitting very still makes everything feel a little better, including colds. It now treats every problem as something that will pass if you wait by a hole long enough. It is almost always right, which is annoying.",
+   "weird": "Today it cut a perfect round hole in the frozen floor of a weather factory's Hail Hall, sat down, and dropped a line in while the factory's loose goat circled it twice. The goat ate the bait, then the line, then sat down next to it, and both of them stared into the hole for an hour. By closing time Camphorca had pulled up a single wet sock and looked extremely proud.",
+   "notes": [
+    [
+     "Personality",
+     "Calm to the point of being hard to read. It answers every question with a long pause, and usually the pause is the answer."
+    ],
+    [
+     "Habits",
+     "It rubs its forehead salve onto sick teammates without asking. It also keeps a tally of every fish it did not catch, and takes the number well."
+    ],
+    [
+     "The back hole",
+     "The round hole is always freshly iced over and always ready for a line. Nobody has ever seen it freeze shut by accident."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, it is still waiting for something to bite."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Patient Line",
+    "effect": "If the user moves last in a turn, its Sp. Def rises by 1 stage"
+   },
+   "stats": {
+    "HP": 110,
+    "Attack": 65,
+    "Defense": 85,
+    "Sp. Atk": 85,
+    "Sp. Def": 85,
+    "Speed": 40,
+    "Total": 470
+   },
+   "moves": [
+    {
+     "name": "Sleet Poultice",
+     "type": "Ice",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to freeze the target"
+    },
+    {
+     "name": "Slantwise Drizzle",
+     "type": "Storm",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Hole-Sitting",
+     "type": "Ice",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Defense by 1 stage and restores 1/16 of its max HP at the end of each turn for 3 turns"
+    },
+    {
+     "name": "Whole Jar of Camphor",
+     "type": "Storm",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Has a 30% chance to confuse the target. Lowers the user's Sp. Atk by 1 stage"
+    }
+   ]
+  },
+  {
    "no": "021",
    "name": "Mumpkinrollo",
    "date": "2026-12-22",
