@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "creatures": [
+  {
+   "no": "012",
+   "name": "Elephantasm",
+   "date": "2026-12-22",
+   "types": [
+    "Normal",
+    "Ghost"
+   ],
+   "height": "5 ft 9 in",
+   "weight": "4 lb",
+   "signature": "Trunk Tale",
+   "image": "creatures/elephantasm.jpg",
+   "tile": "creatures/elephantasm-tile.jpg",
+   "looks": "A tall, slim, pale gray ghostly figure shaped like a young man in a tucked-in button-up shirt, with a translucent baby elephant trunk for a nose, small floppy elephant ears, and a faint saddle blanket of marigold orange and magenta draped over its shoulders, holding a tiny lanyard badge.",
+   "backstory": "Long ago, a young trainer rode an elephant once and never stopped thinking about it. Over the years the memory grew so vivid that it became a creature of its own. It is very polite and has a steady office job, but it brings up the elephant ride in roughly one in four conversations, always as a casual aside. It denies this.",
+   "weird": "Today Elephantasm stood in a break room at 10:42 a.m. waiting for the microwave and began to sway gently from side to side. Within a minute, three coworkers by the coffee machine were swaying too, and the soup stayed in for an extra four minutes because nobody wanted to interrupt the rhythm. When the microwave finally beeped, Elephantasm said, 'Anyway, that reminds me of when I was young.'",
+   "notes": [
+    [
+     "Personality",
+     "Elephantasm is courteous, punctual and quietly proud. It listens carefully to everyone, then finds a way to bring the conversation back to the elephant. It always offers to share its snacks."
+    ],
+    [
+     "Habits",
+     "It arrives early, sways gently while waiting, and keeps a marigold garland in its desk drawer. It eats lunch at exactly 12:15 and tells the story only if asked twice."
+    ],
+    [
+     "The trunk",
+     "The translucent trunk twitches whenever someone says the word 'zoo.' It can lift a stapler but prefers not to."
+    ],
+    [
+     "Does it evolve?",
+     "Only if someone asks how big the elephant was, and then it just gets taller in the telling."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Sway Along",
+    "effect": "When this creature enters battle, all opposing creatures have their accuracy lowered by 1 stage as they begin swaying in time with it"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 55,
+    "Defense": 65,
+    "Sp. Atk": 80,
+    "Sp. Def": 90,
+    "Speed": 60,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "Trunk Tale",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Saddle Slam",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/4 of the damage dealt as recoil from the bumpy ride"
+    },
+    {
+     "name": "Remember When",
+     "type": "Ghost",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to confuse the target with a long story"
+    },
+    {
+     "name": "Haunting Hum",
+     "type": "Ghost",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "95%",
+     "pp": "10",
+     "effect": "Has a 20% chance to lower the target's Special Defense by 1 stage"
+    }
+   ]
+  },
   {
    "no": "009",
    "name": "Aa-ronnieloo",
