@@ -491,6 +491,56 @@
   @media (prefers-reduced-motion: reduce) {
     .lens-core, .foil::after { animation: none; }
   }
+  /* Poki Multi Versal Creatures */
+  .poki { background: var(--card); border-radius: 14px; padding: 22px 20px 18px; margin-top: 22px; border: 3px solid var(--poke-navy); box-shadow: 0 0 0 3px #7B4BB3, 6px 8px 0 rgba(8,16,36,.22); scroll-margin-top: 72px; }
+  .poki > p { margin: 0 0 16px; max-width: 64ch; }
+  .jump img.poki-icon { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+  .poki h2 img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid var(--poke-navy); flex: 0 0 auto; }
+  .poki-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .poki-tile { font: inherit; color: var(--ink); width: 100%; height: 100%; text-align: left; padding: 0 0 10px; cursor: pointer; background: #fff; border: 3px solid var(--poke-navy); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 0 var(--poke-navy); }
+  .poki-tile:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--poke-navy); }
+  .poki-tile:focus-visible, .poki-x:focus-visible, .poki-send:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 2px; }
+  .poki-tile img, .poki-noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; background: #10284f; }
+  .poki-tile .no { font-family: var(--pixel); font-size: .74rem; color: var(--muted); padding: 8px 10px 0; }
+  .poki-tile b { padding: 0 10px; line-height: 1.25; overflow-wrap: anywhere; }
+  .poki-tile .types { padding: 5px 10px 0; }
+  .poki-tile .did { padding: 5px 10px 0; font-size: .86rem; line-height: 1.35; color: #24344f; }
+  .ptype { display: inline-block; font-size: .75rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin: 0 4px 3px 0; background: #ece6f7; color: #3b1f7a; border: 1px solid #b9a5dd; }
+  dialog.poki-card { border: 3px solid var(--poke-navy); border-radius: 14px; padding: 0; width: min(680px, 94vw); max-height: 90vh; max-height: 90dvh; background: var(--card); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+  dialog.poki-card::backdrop { background: rgba(15,23,40,.72); }
+  .poki-bar { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 12px 8px 16px; background: var(--poke-navy); color: #fff; }
+  .poki-bar strong { font-family: var(--pixel); font-size: 1.05rem; overflow-wrap: anywhere; }
+  .poki-x, .poki-send { font: inherit; font-weight: 700; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--poke-navy); background: var(--poke-gold); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+  .poki-send { box-shadow: 0 3px 0 var(--poke-navy); }
+  .poki-send:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--poke-navy); }
+  .poki-send[disabled] { background: #d9dde6; color: #3a4458; cursor: default; }
+  .poki-pic { display: block; width: 100%; max-height: 56vh; object-fit: contain; background: #10182a; }
+  .poki-body { padding: 14px 16px 20px; }
+  .poki-body h3 { font-family: var(--pixel); font-size: 1rem; margin: 18px 0 4px; }
+  .poki-body p { margin: 0 0 8px; line-height: 1.55; }
+  .poki-facts { color: var(--muted); font-size: .92rem; }
+  .poki-stat { display: grid; grid-template-columns: 74px 34px 1fr; gap: 8px; align-items: center; font-size: .9rem; margin: 3px 0; font-variant-numeric: tabular-nums; }
+  .poki-stat i { display: block; height: 10px; border-radius: 99px; background: #7B4BB3; }
+  .poki-stat span:last-child { background: #e9e3d2; border-radius: 99px; }
+  .poki-moves { list-style: none; margin: 0; padding: 0; }
+  .poki-moves li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .poki-moves li:last-child { border-bottom: 0; }
+  .poki-moves small { display: block; color: var(--muted); }
+  .poki-box { margin-top: 20px; background: #f3edfb; border: 2px solid #7B4BB3; border-radius: 12px; padding: 16px; scroll-margin-top: 72px; }
+  .poki-box h3 { font-family: var(--pixel); font-size: 1.05rem; margin: 0 0 6px; }
+  .poki-box p { margin: 0 0 12px; max-width: 62ch; }
+  .poki-box label { display: block; font-weight: 700; margin: 0 0 4px; }
+  .poki-box label small { font-weight: 400; color: var(--muted); }
+  .poki-box input, .poki-box textarea { font: inherit; font-size: 16px; width: 100%; padding: 10px 12px; min-height: 44px; border: 2px solid #6d7a94; border-radius: 8px; background: #fff; color: var(--ink); margin: 0 0 4px; }
+  .poki-box textarea { min-height: 116px; resize: vertical; display: block; }
+  .poki-box input:focus-visible, .poki-box textarea:focus-visible { outline: 3px solid var(--poke-blue); outline-offset: 1px; }
+  .poki-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .poki-err { color: #a3102a; font-weight: 700; font-size: .9rem; min-height: 1.4em; margin: 0 0 6px !important; }
+  .poki-count { font-size: .84rem; color: var(--muted); }
+  .poki-trap { position: absolute; left: -9999px; }
+  .poki-done { font-weight: 700; color: #0b5c2e; }
+  @media (max-width: 900px) { .poki-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .poki { padding: 16px 12px 14px; } .poki-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .poki-two { grid-template-columns: 1fr; } .poki-send { width: 100%; } }
 </style>
 </head>
 <body>
@@ -557,6 +607,7 @@
   <nav class="jump" aria-label="Jump to section">
     <a href="#feed-sec" class="on" aria-current="true"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">News</a>
     <a href="#videos-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Videos</a>
+    <a href="#poki-sec"><img class="mini-sprite poki-icon" src="creatures/ladlemander-tile.jpg" alt="" width="24" height="24" decoding="async" onerror="this.remove()">Creatures</a>
     <a href="#cal-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Calendar</a>
     <a href="#intel-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Restocks</a>
     <a href="#hunt-sec"><img class="mini-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Hunting</a>
@@ -611,6 +662,34 @@
       <details class="archive" id="archive" hidden><summary>Past weeks</summary><ul id="archive-list"></ul></details>
     </aside>
   </section>
+
+  <section class="poki" aria-labelledby="poki-title" id="poki-sec" hidden>
+    <h2 id="poki-title"><img src="creatures/ladlemander-tile.jpg" alt="" width="42" height="42" decoding="async" onerror="this.remove()">Poki Multi Versal Creatures</h2>
+    <div class="seam" aria-hidden="true"></div>
+    <p>Original creatures from across the multiverse, each with a backstory and one weird thing it did that day. Not Pokémon. Tap one for its full story and battle stats.</p>
+    <ul class="poki-grid" id="poki-grid"></ul>
+    <div class="poki-box" id="poki-suggest">
+      <h3>Suggest a creature</h3>
+      <p>Got an idea? The creator reads every one, and the best ones get made. Suggestions are private. Please leave out real names, links and contact details.</p>
+      <form id="poki-form" novalidate>
+        <div class="poki-two">
+          <div><label for="poki-name">Creature name <small>(optional)</small></label><input id="poki-name" maxlength="40" autocomplete="off"></div>
+          <div><label for="poki-nick">Your nickname <small>(optional, not your real name)</small></label><input id="poki-nick" maxlength="24" autocomplete="off"></div>
+        </div>
+        <label for="poki-idea">Your idea</label>
+        <textarea id="poki-idea" maxlength="500" aria-describedby="poki-count poki-err" placeholder="What does it look like, and what weird thing does it do?"></textarea>
+        <span class="poki-count" id="poki-count">0 of 500</span>
+        <div class="poki-trap" aria-hidden="true"><label for="poki-site">Website</label><input id="poki-site" tabindex="-1" autocomplete="off"></div>
+        <p class="poki-err" id="poki-err" role="alert"></p>
+        <button type="submit" class="poki-send" id="poki-send">Send my idea</button>
+      </form>
+      <p class="poki-done" id="poki-done" role="status" hidden></p>
+    </div>
+  </section>
+  <dialog class="poki-card" id="poki-card" aria-labelledby="poki-card-name">
+    <div class="poki-bar"><strong id="poki-card-name"></strong><button type="button" class="poki-x" id="poki-x">Close</button></div>
+    <div id="poki-card-body"></div>
+  </dialog>
 
   <section class="calendar" aria-labelledby="cal-title" id="cal-sec" hidden>
     <h2 id="cal-title"><img class="mascot" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png" alt="" width="42" height="42" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">Release and drawing countdown</h2>
@@ -775,7 +854,7 @@
   function pic(src, alt, cls, lazy) {
     if (!src) return "";
     const load = lazy === false ? "" : ` loading="lazy"`;
-    return `<img class="${cls || "thumb"}" src="${esc(src)}" alt="${esc(alt || "")}"${load} decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;
+    return `<img class="${cls || "thumb"}" src="${esc(src)}" alt="${esc(alt || "")}"${load} decoding="async" referrerpolicy="no-referrer" onerror="var p=this.parentNode;if(p&&p.classList)p.classList.remove('has-art','has-thumb');this.remove()">`;
   }
   function productImage(r) {
     if (r && r.image) return r.image;
@@ -827,9 +906,16 @@
       if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
     });
   }
-  jumpLinks.forEach((a) => a.addEventListener("click", () => setJump(a.getAttribute("href"))));
+  // Pictures above a section can load or fail just after a jump and move it, so land on it again unless the visitor has started scrolling
+  function settle(hash, times) {
+    let moved = false;
+    const stop = () => { moved = true; };
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.addEventListener(e, stop, { once: true, passive: true }));
+    times.forEach((ms) => setTimeout(() => { const el = document.querySelector(hash); if (!moved && el) el.scrollIntoView(); }, ms));
+  }
+  jumpLinks.forEach((a) => a.addEventListener("click", () => { setJump(a.getAttribute("href")); settle(a.getAttribute("href"), [150, 450, 900]); }));
   function updateJumpFromScroll() {
-    const ids = ["feed-sec", "videos-sec", "cal-sec", "intel-sec", "hunt-sec", "cardmarket-sec", "gouge-sec"];
+    const ids = ["feed-sec", "videos-sec", "poki-sec", "cal-sec", "intel-sec", "hunt-sec", "cardmarket-sec", "gouge-sec"];
     let current = "#feed-sec";
     for (const id of ids) {
       const el = $(id);
@@ -1359,6 +1445,68 @@
     const btn = ev.target.closest(".cal-add");
     if (!btn) return;
     try { addToCalendar(JSON.parse(btn.dataset.ics)); } catch (e) {}
+  });
+  // Poki Multi Versal Creatures
+  let poki = [];
+  const pokiImg = (src, alt, cls, lazy) => `<img${cls ? ` class="${cls}"` : ""} src="${esc(src)}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ""} decoding="async" onerror="this.outerHTML='<span class=poki-noimg></span>'">`;
+  const ptypes = (c) => c.types.map((t) => `<span class="ptype">${esc(t)}</span>`).join("");
+  const firstSentence = (t) => (String(t).match(/^.+?[.!?](?=\s|$)/) || [t])[0];
+  function openPoki(no) {
+    const c = poki.find((x) => x.no === no);
+    if (!c) return;
+    $("poki-card-name").textContent = "No. " + c.no + " " + c.name;
+    const stats = Object.entries(c.stats).filter(([k]) => k !== "Total");
+    $("poki-card-body").innerHTML = `${pokiImg(c.image, c.name, "poki-pic")}
+      <div class="poki-body"><p>${ptypes(c)}</p>
+      <p class="poki-facts">${esc(c.height)}, ${esc(c.weight)}. Level ${esc(c.level)}. Arrived ${esc(fmtDate(c.date))}.</p>
+      <h3>Weird thing it did</h3><p>${esc(c.weird)}</p>
+      <h3>Looks like</h3><p>${esc(c.looks)}</p>
+      <h3>Backstory</h3><p>${esc(c.backstory)}</p>
+      ${c.notes.map(([k, v]) => `<h3>${esc(k)}</h3><p>${esc(v)}</p>`).join("")}
+      <h3>Battle stats</h3>
+      ${stats.map(([k, v]) => `<div class="poki-stat"><span>${esc(k)}</span><b>${esc(v)}</b><span><i style="width:${Math.min(100, Math.round(v / 1.5))}%"></i></span></div>`).join("")}
+      <div class="poki-stat"><span>Total</span><b>${esc(c.stats.Total)}</b></div>
+      <h3>Ability: ${esc(c.ability.name)}</h3><p>${esc(c.ability.effect.charAt(0).toUpperCase() + c.ability.effect.slice(1))}.</p>
+      <h3>Moves</h3><ul class="poki-moves">${c.moves.map((m) => `<li><b>${esc(m.name)}</b>${m.name === c.signature ? " <span class=\"ptype\">Signature</span>" : ""}<small>${esc(m.type)}, ${esc(m.category)}${m.power !== "—" ? ", power " + esc(m.power) : ""}${m.accuracy !== "—" ? ", accuracy " + esc(m.accuracy) : ""}, ${esc(m.pp)} PP</small>${esc(m.effect)}</li>`).join("")}</ul></div>`;
+    const d = $("poki-card");
+    d.showModal();
+    d.scrollTop = 0;
+  }
+  $("poki-grid").addEventListener("click", (ev) => { const b = ev.target.closest("[data-poki]"); if (b) openPoki(b.dataset.poki); });
+  $("poki-x").addEventListener("click", () => $("poki-card").close());
+  $("poki-card").addEventListener("click", (ev) => { if (ev.target === $("poki-card")) $("poki-card").close(); });
+  fetch("data/creatures.json?v=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((d) => {
+    poki = d.creatures || [];
+    if (!poki.length) return;
+    $("poki-grid").innerHTML = poki.map((c) => `<li><button type="button" class="poki-tile" data-poki="${esc(c.no)}">${pokiImg(c.tile, "", "", true)}
+      <span class="no">No. ${esc(c.no)}</span><b>${esc(c.name)}</b><span class="types">${ptypes(c)}</span><span class="did">${esc(firstSentence(c.weird))}</span></button></li>`).join("");
+    $("poki-sec").hidden = false;
+    if (location.hash === "#poki-suggest" || location.hash === "#poki-sec") {
+      settle(location.hash, [0, 400, 1200, 2500]); // the sections above fill in a moment later
+    }
+  }).catch(() => {});
+  const POKI_API = "https://hpxszzhgzmexgylwczis.supabase.co/rest/v1/rpc/poki_suggest";
+  const POKI_KEY = "sb_publishable_yicXB_HB1JbLBJpxvQ6AAw_4AAeVrS8"; // public by design: it can only add a suggestion, never read one
+  $("poki-idea").addEventListener("input", () => { $("poki-count").textContent = $("poki-idea").value.length + " of 500"; $("poki-err").textContent = ""; });
+  let pokiSending = false;
+  $("poki-form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    if (pokiSending) return;
+    const idea = $("poki-idea").value.trim();
+    const fail = (msg, field) => { $("poki-err").textContent = msg; const el = $("poki-" + (field || "idea")); if (el && el.focus) el.focus(); };
+    if (idea.length < 10) return fail("Tell us a little more: at least 10 characters.");
+    pokiSending = true; $("poki-send").disabled = true; $("poki-send").textContent = "Sending…"; $("poki-err").textContent = ""; $("poki-done").hidden = true;
+    const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 15000);
+    fetch(POKI_API, { method: "POST", signal: stop.signal, headers: { apikey: POKI_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_name: $("poki-name").value, p_idea: idea, p_nickname: $("poki-nick").value, p_site: $("poki-site").value }) })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => {
+        if (!d.ok) return fail(d.msg, d.field);
+        $("poki-form").reset(); $("poki-count").textContent = "0 of 500";
+        $("poki-done").textContent = "Sent. Thanks! If it gets made, it'll show up in the creatures above."; $("poki-done").hidden = false;
+      })
+      .catch(() => fail("That didn't send. Your idea is still here, so check your connection and try again."))
+      .finally(() => { clearTimeout(timer); pokiSending = false; $("poki-send").disabled = false; $("poki-send").textContent = "Send my idea"; });
   });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => {});

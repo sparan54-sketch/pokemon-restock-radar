@@ -160,3 +160,24 @@ def test_header_actions_are_real_links():
     for target in ("gouge-sec", "intel-sec"):
         assert f'href="#{target}"' in foot
         assert f'id="{target}"' in html
+
+
+def test_failed_pictures_do_not_squish_the_text():
+    """When a picture won't load, its row must drop the picture-sized column (Dec 19, 2026: one word per line)."""
+    html = (ROOT / "docs" / "index.html").read_text()
+    assert "p.classList.remove('has-art','has-thumb');this.remove()" in html
+
+
+def test_creatures_and_suggestion_box():
+    import json
+    html = (ROOT / "docs" / "index.html").read_text()
+    for token in ('id="poki-sec"', 'href="#poki-sec"', 'id="poki-form"', "data/creatures.json", "rpc/poki_suggest"):
+        assert token in html
+    creatures = json.loads((ROOT / "docs" / "data" / "creatures.json").read_text())["creatures"]
+    assert len(creatures) >= 7
+    numbers = [c["no"] for c in creatures]
+    assert numbers == sorted(set(numbers), reverse=True)
+    for c in creatures:
+        assert sum(v for k, v in c["stats"].items() if k != "Total") == c["stats"]["Total"], c["name"]
+        for pic in (c["image"], c["tile"]):
+            assert (ROOT / "docs" / pic).exists(), pic

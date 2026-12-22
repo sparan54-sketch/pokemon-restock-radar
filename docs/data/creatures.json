@@ -1,0 +1,602 @@
+{
+ "updated": "2026-12-21",
+ "creatures": [
+  {
+   "no": "007",
+   "name": "Gossijocy",
+   "date": "2026-12-21",
+   "types": [
+    "Poison",
+    "Fairy"
+   ],
+   "height": "2 ft 3 in",
+   "weight": "24 lb",
+   "signature": "Don’t Quote Me",
+   "image": "creatures/gossijocy.jpg",
+   "tile": "creatures/gossijocy-tile.jpg",
+   "looks": "A small lavender goblin with long dark purple hair, one curl standing straight up, huge pointed ears, sly yellow cat eyes with dark marks under them, tiny fangs, black claws and a little chalkboard sign on a chain with her name and a heart on it.",
+   "backstory": "She grew up under a footbridge where everyone stopped to talk, and she heard forty years of secrets before she said a word of her own. One day a rumor traveled so fast it tore a hole between universes. She jumped in after it to hear how it ended. She made the sign herself, so people would spell her name right when they talked about her.",
+   "weird": "Gossijocy sat on a rock and told a creek one small secret about a frog. Creeks repeat everything, and the story got better at every bend. By the time it reached the next town, the frog was married, bankrupt and wanted in two counties. The frog has asked for a correction, and she says she’s looking into who started it.",
+   "notes": [
+    [
+     "Personality",
+     "Charming, nosy and never sorry. She starts every sentence with “I’m not one to talk” and then talks for an hour. She has never told a lie. She just stops the story at the most interesting part."
+    ],
+    [
+     "Habits",
+     "She points at whoever she’s talking about, even when they’re standing right there. Her ears turn toward whispers from half a mile away. She remembers everyone’s birthday and exactly who didn’t come."
+    ],
+    [
+     "The curl",
+     "It stands up straight when someone nearby has news. It has never once lain flat."
+    ],
+    [
+     "Does she evolve?",
+     "She says she can’t discuss it, and then leans in closer."
+    ]
+   ],
+   "level": 26,
+   "ability": {
+    "name": "Heard It First",
+    "effect": "when she enters battle, she announces one of the opponent’s moves to everybody"
+   },
+   "stats": {
+    "HP": 60,
+    "Attack": 45,
+    "Defense": 50,
+    "Sp. Atk": 95,
+    "Sp. Def": 75,
+    "Speed": 110,
+    "Total": 435
+   },
+   "moves": [
+    {
+     "name": "Don’t Quote Me",
+     "type": "Poison",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "30% chance to badly poison the target; the rumor gets worse every turn"
+    },
+    {
+     "name": "Juicy Detail",
+     "type": "Fairy",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "20% chance to lower the target’s Sp. Def 1 stage"
+    },
+    {
+     "name": "Point and Cackle",
+     "type": "Dark",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target’s Attack and Sp. Atk 1 stage each"
+    },
+    {
+     "name": "Group Chat",
+     "type": "Fairy",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises her and her partner’s Speed 1 stage; now everyone’s caught up"
+    }
+   ]
+  },
+  {
+   "no": "006",
+   "name": "Truumkinite",
+   "date": "2026-12-21",
+   "types": [
+    "Ground",
+    "Electric"
+   ],
+   "height": "3 ft 6 in",
+   "weight": "61 lb",
+   "signature": "Return Policy",
+   "image": "creatures/truumkinite.jpg",
+   "tile": "creatures/truumkinite-tile.jpg",
+   "looks": "A small, pale-furred monkey with big round ears, amber eyes, a worried frown and a sweep of golden hair, dressed in a navy suit, a long red tie and polished black shoes, with both hands in his pockets.",
+   "backstory": "He was an ordinary canyon monkey until a suitcase fell out of another universe and landed on him. The suit inside fit perfectly, which he took as a sign. The static from the trip lifted his hair into one golden swoop, and no wind has moved it since. Now everyone assumes he works there, and he’s too polite to say he doesn’t.",
+   "weird": "Truumkinite went to the Grand Canyon gift shop and tried to return the canyon, because it had a hole in it. The clerk said he’d need a receipt. He has been standing at the rim with his hands in his pockets ever since, looking for it.",
+   "notes": [
+    [
+     "Personality",
+     "Serious, dignified and completely out of his depth. He answers every tourist’s question with “let me look into that” and then stares into the canyon. He has never gotten back to anyone."
+    ],
+    [
+     "Habits",
+     "He polishes his shoes with red dirt, which doesn’t help. He keeps snacks in every pocket and is surprised each time he finds one. He’s nervous around balloons, because they stick to his hair."
+    ],
+    [
+     "The suit",
+     "It has eleven pockets, and he has found nine of them. He’s sure the receipt is in one of the other two."
+    ],
+    [
+     "Does he evolve?",
+     "No. He asked for the form, and nobody had one."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Hands in Pockets",
+    "effect": "his held item can’t be stolen or knocked away; nobody can tell which pocket it’s in"
+   },
+   "stats": {
+    "HP": 75,
+    "Attack": 60,
+    "Defense": 70,
+    "Sp. Atk": 90,
+    "Sp. Def": 65,
+    "Speed": 80,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Return Policy",
+     "type": "Ground",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Sends the target back; its trainer has to swap in a different one"
+    },
+    {
+     "name": "Canyon Yell",
+     "type": "Ground",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance the echo comes back next turn and hits for a quarter of the damage"
+    },
+    {
+     "name": "Static Hairdo",
+     "type": "Electric",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises his Sp. Atk 1 stage; anything that touches him next turn has a 30% chance to be paralyzed"
+    },
+    {
+     "name": "Where’s My Receipt",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Digs through his pockets, finds a snack instead and gets back 1/3 of his HP"
+    }
+   ]
+  },
+  {
+   "no": "005",
+   "name": "Sneakazore",
+   "date": "2026-12-21",
+   "types": [
+    "Dark",
+    "Grass"
+   ],
+   "height": "3 ft 11 in",
+   "weight": "52 lb",
+   "signature": "Surprise It’s Me",
+   "image": "creatures/sneakazore.jpg",
+   "tile": "creatures/sneakazore-tile.jpg",
+   "looks": "A chunky, rain-soaked brown owl with a pale round face, enormous glossy black eyes, a beak stuck wide open in a gasp, one long feathery arm with black claws, and big fuzzy feet, usually seen peeking around the side of something.",
+   "backstory": "He hatched in a coat closet during a surprise party that got called off. Nobody told him. He practiced his surprised face for so many years that it stuck, and he has been waiting for the right moment to jump out ever since.",
+   "weird": "Sneakazore spent nine hours hiding behind a tree on a busy sidewalk, playing hide and seek with people who didn’t know they were playing. He gasped out loud every time someone walked by, and nobody looked. The only one who noticed him was a city tree inspector, who took him for part of the trunk and scheduled him for a trim in March.",
+   "notes": [
+    [
+     "Personality",
+     "Thrilled about everything and terrible at keeping it quiet. He believes he is the sneakiest creature in any universe. He has given away every hiding spot he’s ever had by gasping at how good it was."
+    ],
+    [
+     "Habits",
+     "He keeps confetti in his feathers, just in case. He whispers “they’re coming” to nobody. He loves rain, because everyone else is looking down at the puddles."
+    ],
+    [
+     "The arm",
+     "He thinks that if he’s holding the tree, he counts as the tree. So far the city agrees with him."
+    ],
+    [
+     "Does he evolve?",
+     "No. He says he already did, and he’s hurt that nobody was surprised."
+    ]
+   ],
+   "level": 21,
+   "ability": {
+    "name": "Party’s Still On",
+    "effect": "when he enters battle, he jumps out and lowers every opponent’s Speed 1 stage while they work out what just happened"
+   },
+   "stats": {
+    "HP": 65,
+    "Attack": 80,
+    "Defense": 55,
+    "Sp. Atk": 70,
+    "Sp. Def": 60,
+    "Speed": 100,
+    "Total": 430
+   },
+   "moves": [
+    {
+     "name": "Surprise It’s Me",
+     "type": "Dark",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Power doubles on his first turn in battle; after that they know it’s him"
+    },
+    {
+     "name": "Loud Gasp",
+     "type": "Normal",
+     "category": "Special",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to make the target flinch"
+    },
+    {
+     "name": "Trunk Hug Tackle",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "He won’t let go of the tree, so the tree comes too; he loses 1/8 of the damage he deals"
+    },
+    {
+     "name": "Bad Hiding Spot",
+     "type": "Grass",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises his evasion 2 stages, then he gasps and loses 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "004",
+   "name": "Butcherdicadoris",
+   "date": "2026-12-21",
+   "types": [
+    "Water",
+    "Fighting"
+   ],
+   "height": "5 ft 8 in",
+   "weight": "410 lb",
+   "signature": "Wrong Way Wallop",
+   "image": "creatures/butcherdicadoris.jpg",
+   "tile": "creatures/butcherdicadoris-tile.jpg",
+   "looks": "A tall, upright sea slug with leathery tan and purple skin, dark speckles, a bumpy back, two ribbed antennae, round black eyes, stubby arms he never seems to use, wide, stubby-toed feet, and a huge heavy tail that grew in on the front.",
+   "backstory": "He was a thumb-sized sea slug living in the lobster tank at a butcher shop called Doris & Sons. One night the tank sprang a leak between universes and he squeezed through it backward, so his tail came out the other side first and never moved around to the back. He also came out 410 pounds. He kept the shop’s name because it was the only word he had ever seen written down.",
+   "weird": "Butcherdicadoris went window shopping downtown. His tail reaches every store about four seconds before he does, so it kept setting off the automatic doors, and he kept backing up to apologize to them. By closing time one shoe store had counted him as eleven customers and given him a loyalty card.",
+   "notes": [
+    [
+     "Personality",
+     "Shy, courteous and always a little in the way. He says “excuse me” to mailboxes. He has never turned a corner without surprising someone, and he feels awful about it every time."
+    ],
+    [
+     "Habits",
+     "He smells with his antennae, which swivel toward the nearest deli on their own. He can’t see his own feet, so he counts his steps out loud. He sits only on benches with nobody across from them."
+    ],
+    [
+     "The tail",
+     "It has its own sense of direction and it’s usually right. When they disagree, he follows it, since it’s already there."
+    ],
+    [
+     "Does he evolve?",
+     "No. He tried once, and only the tail got bigger."
+    ]
+   ],
+   "level": 29,
+   "ability": {
+    "name": "Front Loaded",
+    "effect": "his first move in each battle always goes first, because the tail gets there early"
+   },
+   "stats": {
+    "HP": 110,
+    "Attack": 95,
+    "Defense": 75,
+    "Sp. Atk": 40,
+    "Sp. Def": 70,
+    "Speed": 35,
+    "Total": 425
+   },
+   "moves": [
+    {
+     "name": "Wrong Way Wallop",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "85",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Turns around to leave and flattens the target; 20% chance to make it flinch"
+    },
+    {
+     "name": "Sidewalk Slime Slip",
+     "type": "Water",
+     "category": "Special",
+     "power": "55",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to lower the target’s Speed 1 stage"
+    },
+    {
+     "name": "Window Shopper Stare",
+     "type": "Dark",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target’s Sp. Def 1 stage; it feels like it’s on sale"
+    },
+    {
+     "name": "Excuse Me Shuffle",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises his Speed and evasion 1 stage each as he squeezes past"
+    }
+   ]
+  },
+  {
+   "no": "003",
+   "name": "Brickeldoor",
+   "date": "2026-12-21",
+   "types": [
+    "Rock",
+    "Psychic"
+   ],
+   "height": "6 ft 1 in",
+   "weight": "1,180 lb",
+   "signature": "Open Door Policy",
+   "image": "creatures/brickeldoor.jpg",
+   "tile": "creatures/brickeldoor-tile.jpg",
+   "looks": "A blocky walking stack of old red brick with a square brick head set inside a weathered wooden door frame, a single brass doorknob in the middle of his face, a jacket made from two old wooden door panels with the hinges still on, and baggy gray shorts.",
+   "backstory": "He was the back door of a brick bakery until the owners bricked him over. He didn’t like being walled in, so one night he left and took the wall with him. The doorknob is his whole face: he can’t see, but he feels every footstep through the ground. Some say every Poki Multi Versal Creature arrived through him. He neither confirms nor denies it, since he has no mouth.",
+   "weird": "Brickeldoor went to the beach to get a tan and stood perfectly still for six hours. Brick does not tan, but beachgoers kept knocking on him to see if anyone was home. Around 3 p.m. he finally answered, and a seagull walked through him into another universe. It came back twenty minutes later wearing a tiny hat.",
+   "notes": [
+    [
+     "Personality",
+     "Polite, patient and very hard to move, in every sense. He takes knocking seriously and feels it would be rude not to answer eventually. He loves the beach even though sand gets in his mortar."
+    ],
+    [
+     "Habits",
+     "He holds doors open for strangers by standing in doorways, which mostly blocks them. He collects doorstops. He has never once been locked."
+    ],
+    [
+     "Does he evolve?",
+     "No. He says he’s “already a door, and that’s as far up as it goes.”"
+    ]
+   ],
+   "level": 31,
+   "ability": {
+    "name": "Knock Knock",
+    "effect": "the first contact move that hits him each battle does no damage; he just “answers the door”"
+   },
+   "stats": {
+    "HP": 90,
+    "Attack": 95,
+    "Defense": 135,
+    "Sp. Atk": 60,
+    "Sp. Def": 80,
+    "Speed": 15,
+    "Total": 475
+   },
+   "moves": [
+    {
+     "name": "Open Door Policy",
+     "type": "Psychic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "5",
+     "effect": "Opens a door to another universe: sets a random weather for 5 turns"
+    },
+    {
+     "name": "Mortar Slam",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "30% chance to lower the target’s Speed 1 stage; they’re stuck in mortar"
+    },
+    {
+     "name": "Hinge Swing",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Swings a jacket door into the target; 20% chance to make it flinch"
+    },
+    {
+     "name": "Stand Very Still",
+     "type": "Rock",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises his Defense and Sp. Def 1 stage each; he can’t move next turn"
+    }
+   ]
+  },
+  {
+   "no": "002",
+   "name": "Ladlemander",
+   "date": "2026-12-21",
+   "types": [
+    "Fire",
+    "Steel"
+   ],
+   "height": "2 ft 7 in",
+   "weight": "38 lb",
+   "signature": "Uninvited Bisque",
+   "image": "creatures/ladlemander.jpg",
+   "tile": "creatures/ladlemander-tile.jpg",
+   "looks": "A stocky orange salamander with a golden belly, big round amber eyes and a permanent friendly grin. Overlapping steel plates run down his back and cover his shoulders and legs like a knight’s armor. His tail curls up into a polished steel ladle he uses for stirring, serving, waving hello and blocking criticism.",
+   "backstory": "It hatched in the walk-in fridge of a 24-hour diner and was raised on the night cook’s leftovers. It cannot stand anyone being hungry. It shows up with soup uninvited, usually around 3 a.m., often somewhere soup does not belong. People who keep one say they wake up to a full bowl on the nightstand every single day.",
+   "weird": "Ladlemander set up a soup stand at the top of a ski lift and ladled minestrone into the cupped gloves of skiers as they rode past. It has been asked to leave by four separate ski patrollers and has served all four of them soup.",
+   "notes": [
+    [
+     "Personality",
+     "Relentlessly helpful, whether or not anyone asked. He shows up with soup around 3 a.m., often somewhere soup doesn’t belong. He doesn’t hear “I’m not hungry” as an answer. He hears it as a challenge."
+    ],
+    [
+     "The ski lift soup stand",
+     "His chalkboard reads “Hot Soup, Warm Up, Top of the Lift.” He painted his own portrait on the front of the counter because the sign didn’t say “Ladlemander” enough. By noon the chairlift was empty: everyone got off at the top and stayed in line."
+    ],
+    [
+     "Does he evolve?",
+     "No. He’ll consider it once everyone has eaten."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Always Room for Soup",
+    "effect": "when he enters battle, every creature on the field, opponents included, gets back 1/8 of its HP"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 85,
+    "Defense": 100,
+    "Sp. Atk": 75,
+    "Sp. Def": 70,
+    "Speed": 45,
+    "Total": 445
+   },
+   "moves": [
+    {
+     "name": "Uninvited Bisque",
+     "type": "Fire",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "10% chance to burn; the target then gets back 1/16 of its HP, oddly comforted"
+    },
+    {
+     "name": "Ladle Parry",
+     "type": "Steel",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Blocks one attack this turn and makes a loud gong; always goes first"
+    },
+    {
+     "name": "Simmer",
+     "type": "Fire",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises his Sp. Atk and Defense 1 stage each"
+    },
+    {
+     "name": "Second Helping",
+     "type": "Fire",
+     "category": "Physical",
+     "power": "40",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Hits twice if his last move landed"
+    }
+   ]
+  },
+  {
+   "no": "001",
+   "name": "Grumbloon",
+   "date": "2026-12-21",
+   "types": [
+    "Normal",
+    "Flying"
+   ],
+   "height": "4 ft 2 in",
+   "weight": "0.3 lb",
+   "signature": "Strongly Worded Gust",
+   "image": "creatures/grumbloon.jpg",
+   "tile": "creatures/grumbloon-tile.jpg",
+   "looks": "A wrinkled, gray, half-deflated weather balloon, still knotted at the top. He has a long droopy snout, two heavy-lidded eyes that look permanently unimpressed, and a torn flap of balloon hanging off one side. He says the flap is “from the incident” and won’t say which incident.",
+   "backstory": "A weather station’s balloon got stuck in an oak tree for eleven years and soaked up every complaint people shouted at the local forecast. It came down convinced it personally causes all weather. It reads rain reviews online and takes them very hard. It carries a clipboard of grievances and keeps adding to it.",
+   "weird": "Grumbloon filed a small claims lawsuit against a thunderstorm for “excessive volume after 10 p.m.” It is representing itself, wearing a tiny powdered wig, and has already been told to stop objecting to the lightning.",
+   "notes": [
+    [
+     "Personality",
+     "Not angry, disappointed, which is worse. He reads every online review that mentions rain and takes each one personally. He keeps a clipboard of grievances sorted by season. He gets along with fog but calls drizzle “passive-aggressive.”"
+    ],
+    [
+     "The lawsuit",
+     "He refused to sit at the plaintiff’s table, so he testified from the jury box, and no one has been brave enough to correct him. His evidence board is blurry storm photos joined with red string, most of them the same cloud. Every flash outside the window during his testimony, he logged as contempt of court."
+    ],
+    [
+     "Does he evolve?",
+     "No. He says he has “already peaked” and finds the question rude."
+    ]
+   ],
+   "level": 23,
+   "ability": {
+    "name": "Unimpressed",
+    "effect": "can’t be flinched or intimidated; nothing gets a reaction out of him"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 35,
+    "Defense": 40,
+    "Sp. Atk": 70,
+    "Sp. Def": 100,
+    "Speed": 30,
+    "Total": 370
+   },
+   "moves": [
+    {
+     "name": "Strongly Worded Gust",
+     "type": "Flying",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "95%",
+     "pp": "15",
+     "effect": "20% chance the target spends its next turn reading the complaint"
+    },
+    {
+     "name": "Sigh of Disapproval",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target’s Attack 1 stage out of guilt"
+    },
+    {
+     "name": "Slow Leak",
+     "type": "Flying",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises his evasion 1 stage; he loses 1/16 of his HP"
+    },
+    {
+     "name": "Formal Complaint",
+     "type": "Normal",
+     "category": "Special",
+     "power": "40",
+     "accuracy": "100%",
+     "pp": "5",
+     "effect": "Power doubles if he was hit last turn; he documents everything"
+    }
+   ]
+  }
+ ]
+}
