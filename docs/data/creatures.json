@@ -2,6 +2,267 @@
  "updated": "2026-12-23",
  "creatures": [
   {
+   "no": "046",
+   "name": "Klunkaplink",
+   "date": "2026-12-23",
+   "types": [
+    "Time",
+    "Steel"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "187 lb",
+   "signature": "Flap Clunk",
+   "image": "creatures/klunkaplink.jpg",
+   "tile": "creatures/klunkaplink-tile.jpg",
+   "looks": "A squat four-legged mailbox-shaped creature with a blue steel body that is brand new and glossy on its left half and rusted orange and flaking on its right half, a hinged mail-flap mouth, a tiny red flag growing from its back, and a rocky gray ridge of crumbling summit-shaped stone along its roof, carrying a single damp envelope in its mouth.",
+   "backstory": "Long ago a survey office measured a modest hill and wrote down the wrong category on the form. The hill woke up as a mailbox the next day and has never accepted the paperwork. It speaks to glaciers as old colleagues and expects to be addressed by elevation.",
+   "weird": "Today it wandered into the middle of a heist at an Antarctic research station, where thieves in orange parkas were quietly lowering a crate of frozen sample vials through a hatch. Klunkaplink stood beside the hatch and read out its own summit height to the ice, clunking its flap after every number. The thieves kept lowering the crate, and Klunkaplink asked the crate to sign for itself.",
+   "notes": [
+    [
+     "Personality",
+     "Klunkaplink is proud, formal and slightly wounded at all times. It corrects anyone who calls it small. It has never once been wrong in its own opinion."
+    ],
+    [
+     "Habits",
+     "It stands at the edge of snowfields facing the tallest nearby ridge and nods at it. It collects damp envelopes and will not open them. It clunks its flap three times before sleeping."
+    ],
+    [
+     "The roof ridge",
+     "The crumbling stone ridge on its roof is the part it considers the real Klunkaplink. It sheds a pebble whenever someone says the word hill."
+    ],
+    [
+     "Does it evolve?",
+     "Pending review by the Office of Geological Reclassification."
+    ]
+   ],
+   "level": 31,
+   "ability": {
+    "name": "Prior Elevation",
+    "effect": "When it enters battle, it raises its own Defense by 1 stage, and the first Rock-type move that hits it each battle does 50% less damage"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 70,
+    "Defense": 135,
+    "Sp. Atk": 45,
+    "Sp. Def": 90,
+    "Speed": 25,
+    "Total": 445
+   },
+   "moves": [
+    {
+     "name": "Flap Clunk",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to make the target flinch"
+    },
+    {
+     "name": "Former Summit",
+     "type": "Time",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Power doubles if the user has less than half its HP remaining"
+    },
+    {
+     "name": "Erosion Notice",
+     "type": "Time",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Defense by 1 stage and badly poisons nothing, but the target takes 1/16 of its max HP in damage at the end of each of the next 4 turns"
+    },
+    {
+     "name": "Return to Sender",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Deals damage, and the user takes 1/4 of the damage dealt as recoil if the target is not holding an item"
+    }
+   ]
+  },
+  {
+   "no": "045",
+   "name": "Bonkabonk",
+   "date": "2026-12-23",
+   "types": [
+    "Dream",
+    "Sound"
+   ],
+   "height": "3 ft 3 in",
+   "weight": "29 lb",
+   "signature": "Nosedisc Bonk",
+   "image": "creatures/bonkabonk.jpg",
+   "tile": "creatures/bonkabonk-tile.jpg",
+   "looks": "A gangly proboscis monkey with orange-tan fur and a pot belly, whose long drooping nose ends in a round white plastic smoke alarm disc with a tiny blinking red light, and whose left arm is slightly too big and foggy at the edges, holding a kazoo.",
+   "backstory": "Bonkabonk was left as a baby in a hallway beneath a ceiling smoke alarm, which raised it with patient chirps every 30 seconds. It learned to eat by waiting for the low battery warning and to sleep by waiting for it to stop. Now it treats the nose disc as a family heirloom and tests it every Sunday by bonking it with its own fist. It cries a little when anyone changes a battery.",
+   "weird": "During a surprise inspection at a kazoo factory tour, Bonkabonk climbed onto the assembly line and carefully sniffed every kazoo as it passed. It declared each one safe with a single beep, except one, which it adopted and tucked into its foggy oversized arm. The inspector's clipboard was found to have been signed by Bonkabonk, in beeps.",
+   "notes": [
+    [
+     "Personality",
+     "Bonkabonk is anxious, but kindly. It checks on everyone's safety, whether or not they asked, and gets offended when nobody thanks it for sniffing their lunch."
+    ],
+    [
+     "Habits",
+     "It beeps once every 30 seconds, even asleep. It tests its nose disc each Sunday by whacking it with its fist and then nodding solemnly."
+    ],
+    [
+     "The nose",
+     "The long nose ends in a smoke alarm disc with a red light that blinks faster as the monkey gets more worried. It cannot be removed, but it can be dusted."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but its trainers say it keeps asking about a carbon monoxide upgrade."
+    ]
+   ],
+   "level": 22,
+   "ability": {
+    "name": "Chirp Hush Lull",
+    "effect": "When this creature's HP drops below half, it emits a beep and the opponent's Speed falls by 1 stage; this only works once per battle"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 55,
+    "Defense": 50,
+    "Sp. Atk": 85,
+    "Sp. Def": 75,
+    "Speed": 65,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "Nosedisc Bonk",
+     "type": "Dream",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to make the target flinch"
+    },
+    {
+     "name": "Foggy Fist Fumble",
+     "type": "Dream",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Has a 30% chance to lower the target's Special Defense by 1 stage"
+    },
+    {
+     "name": "Low Battery Wail",
+     "type": "Sound",
+     "category": "Special",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "25",
+     "effect": "Hits through substitutes and lowers the target's Speed by 1 stage with a 10% chance"
+    },
+    {
+     "name": "Toast Alert",
+     "type": "Sound",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Special Attack by 1 stage and lowers its Defense by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "044",
+   "name": "Lathikarat",
+   "date": "2026-12-23",
+   "types": [
+    "Crystal",
+    "Water"
+   ],
+   "height": "2 ft 6 in",
+   "weight": "10 lb",
+   "signature": "Facet Gossip",
+   "image": "creatures/lathikarat.jpg",
+   "tile": "creatures/lathikarat-tile.jpg",
+   "looks": "A knee-high heap of white soap suds with a round foamy face, two oversized cloudy-quartz ears shaped like cupped funnels, small blue-tinted bubbles trapped in its body, and a squashed bar coaster it carries pressed to its cheek like a listening glass.",
+   "backstory": "It started as the suds left in a dish basin at a quiet pub, and the basin sat next to a thin wall. The quartz in its ears grew from the salt on the pretzel bowls. It decided long ago that every conversation in the room was also its business. It teases people by singing back their private chatter, and it thinks this makes it everyone's friend.",
+   "weird": "Today it stayed as the last customer in a seaside pub after closing and pressed its quartz ear to the bartender's phone call. Then it sang the whole call back to him, word for word. The call was about whether to buy the good mop.",
+   "notes": [
+    [
+     "Personality",
+     "Nosy, pushy and very pleased with itself. It teases by repeating things people said in private, and it never gets bored of doing it. It is sure it is being helpful."
+    ],
+    [
+     "Habits",
+     "It parks itself in the booth nearest the best conversation and refills its foam from the sink when it deflates. It keeps a bar coaster tucked in its suds to hold up to walls. It never leaves before the last chair is up."
+    ],
+    [
+     "The ears",
+     "The two cloudy quartz funnels sit on top of the foam and swivel toward the nearest whisper. They tremble when somebody says a secret."
+    ],
+    [
+     "Does it evolve?",
+     "No, but it does keep getting more foamy every time someone says 'don't tell anyone.'"
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Wall Glass",
+    "effect": "When a foe uses a sound-based or Status move, this creature's Sp. Atk rises by 1 stage once per battle"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 80,
+    "Defense": 55,
+    "Sp. Atk": 85,
+    "Sp. Def": 60,
+    "Speed": 60,
+    "Total": 410
+   },
+   "moves": [
+    {
+     "name": "Facet Gossip",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to lower the target's Sp. Def by 1 stage"
+    },
+    {
+     "name": "Quartz Earful",
+     "type": "Crystal",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "30% chance to make the target flinch if the user moves first"
+    },
+    {
+     "name": "Sudsy Slosh",
+     "type": "Water",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Coaster Listen",
+     "type": "Water",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Sp. Atk by 1 stage and shows the user which move the foe picked, with a 50% chance of working"
+    }
+   ]
+  },
+  {
    "no": "043",
    "name": "Orrvikka",
    "date": "2026-12-23",
