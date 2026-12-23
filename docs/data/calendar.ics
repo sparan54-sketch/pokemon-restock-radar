@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,11 +52,20 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261223T004452Z
+DTSTAMP:20261223T071012Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
 DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trust\, Adventure Lantern\, Mega Rayquaza Cap)\, 2 cards that form Legendary Summit Stadium\, 65 Dragon Shield sleeves\, a Dragon Shield deck box\, 1 plastic coin\, 8 booster packs\, and a Pokémon TCG Live code card. · $49.99 · Stores that sell Pokémon TCG products
 LOCATION:Stores that sell Pokémon TCG products
+END:VEVENT
+BEGIN:VEVENT
+UID:21d8e4b9e72183a2@pokemon-restock-radar
+DTSTAMP:20261223T071012Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎯 6 Pokémon TCG drawings are live at Target! The Night UPC\, Mew Figure Collection\, Hop’s Zacian ex\, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday\, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’
+DESCRIPTION:Target · $249.99 · drop or drawing · above the store ceiling · deal · $249.99 · Target
+LOCATION:Target
 END:VEVENT
 END:VCALENDAR
