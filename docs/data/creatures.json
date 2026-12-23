@@ -2,6 +2,180 @@
  "updated": "2026-12-22",
  "creatures": [
   {
+   "no": "042",
+   "name": "Garagodon",
+   "date": "2026-12-22",
+   "types": [
+    "Crystal",
+    "Electric"
+   ],
+   "height": "4 ft 10 in",
+   "weight": "413 lb",
+   "signature": "Outlet Nuzzle",
+   "image": "creatures/garagodon.jpg",
+   "tile": "creatures/garagodon-tile.jpg",
+   "looks": "A chubby manatee-shaped body with a flat duck-like bill, a paddle tail and overlapping feathers in the wrong colors (lime green, hot pink and traffic-cone orange) with cloudy quartz crystals sprouting along its back, holding a dented extension cord coiled in one flipper.",
+   "backstory": "Garagodon was discovered wedged between a lawnmower and a stack of old paint cans, and nobody can explain how it got in with the door shut. It spent its first week believing the garage door opener was its parent. It is gentle and slow, but it takes the job of charging things very seriously. It will not leave until every nearby battery has been topped up to a respectable level.",
+   "weird": "During a blackout at an alien airport's quiet lounge, with a single candle burning, Garagodon waddled to the candle and sat in front of it. It then tried to charge the flame, and the quartz on its back lit up in the candle's glow so that the whole lounge could see the departure board, which still read DELAYED. A traveler nearby simply moved their suitcase an inch to the left.",
+   "notes": [
+    [
+     "Personality",
+     "Garagodon is patient, a little dusty and fond of quiet corners. It gets embarrassed when its feathers clash with each other, which is always."
+    ],
+    [
+     "Habits",
+     "It sleeps beside the nearest power strip and hums along with the appliances. It keeps a pile of spare fuses and will not explain why."
+    ],
+    [
+     "The feathers",
+     "Each feather is the wrong color on purpose, or so it seems, because no two neighbors ever match. The quartz between them chips if anyone compliments the pattern too loudly."
+    ],
+    [
+     "Does it evolve?",
+     "Only into a larger garage, according to a man who is still looking for his wrench."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Trickle Charge",
+    "effect": "At the end of each turn, restores 1/16 of its max HP and has a 30% chance to raise its Sp. Atk by one stage"
+   },
+   "stats": {
+    "HP": 120,
+    "Attack": 60,
+    "Defense": 95,
+    "Sp. Atk": 100,
+    "Sp. Def": 85,
+    "Speed": 30,
+    "Total": 490
+   },
+   "moves": [
+    {
+     "name": "Outlet Nuzzle",
+     "type": "Electric",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to paralyze the target"
+    },
+    {
+     "name": "Cloudy Quartz Slam",
+     "type": "Crystal",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Has a 20% chance to lower the target's Defense by one stage"
+    },
+    {
+     "name": "Shard Spark Surge",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Has a 10% chance to paralyze the target; the user takes 1/8 of its max HP in recoil"
+    },
+    {
+     "name": "Extension Cord Wrap",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "90%",
+     "pp": "15",
+     "effect": "Traps the target for 4 to 5 turns, dealing 1/8 of its max HP each turn"
+    }
+   ]
+  },
+  {
+   "no": "041",
+   "name": "Driftworthy",
+   "date": "2026-12-22",
+   "types": [
+    "Dream",
+    "Electric"
+   ],
+   "height": "5 ft 8 in",
+   "weight": "143 lb",
+   "signature": "Barnacle Bluff",
+   "image": "creatures/driftworthy.jpg",
+   "tile": "creatures/driftworthy-tile.jpg",
+   "looks": "A broad-shouldered, upright creature built entirely from bleached driftwood planks and crusty white barnacles, with a fog-soft outline at its edges, one oversized left fist the size of a cooler, a crackling yellow spark running between two barnacle clusters on its chest, and a paper festival lantern-hat in pink and orange, holding a fan of playing cards in one hand and a dented tin cup in the other.",
+   "backstory": "Long ago a pier collapsed during a carnival, and its planks washed up on a beach where a lightning storm woke them up mid-nap. It never fully woke up, so it treats the shoreline as one long card table. It calls everyone 'friend' and then asks to borrow a small amount of something. It sincerely believes it is a god of luck, and it has never once been told otherwise by a winner.",
+   "weird": "Today it set up a folding table in the middle of a zero-gravity hair salon at the exact second the clock struck noon. It dealt a full round of war to three customers who were floating upside down under dryer hoods, and the cards drifted away in every direction. It declared itself the winner anyway, because it was holding the only card still in the room.",
+   "notes": [
+    [
+     "Personality",
+     "Warm, loud and wildly overconfident. It hugs strangers, and then it asks whether they brought any snacks to bet with."
+    ],
+    [
+     "Habits",
+     "It carries its tin cup everywhere and rattles it as a victory sound. It deals cards at sunrise to the tide, which has never once folded."
+    ],
+    [
+     "The left fist",
+     "It is far too big for the arm, and it is used for slamming cards down dramatically. When it opens, it usually holds sand."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has bet everything on it."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Lucky Tide Pool",
+    "effect": "When hit by a move that is not very effective, it has a 30% chance to raise its Sp. Atk by 1 stage"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 95,
+    "Defense": 90,
+    "Sp. Atk": 80,
+    "Sp. Def": 60,
+    "Speed": 30,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Barnacle Bluff",
+     "type": "Dream",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to make the target flinch"
+    },
+    {
+     "name": "Nap Ante",
+     "type": "Dream",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Has a 30% chance to put the target to sleep for 1 to 2 turns"
+    },
+    {
+     "name": "Static Shuffle",
+     "type": "Electric",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to paralyze the target"
+    },
+    {
+     "name": "Double Down Zap",
+     "type": "Electric",
+     "category": "Physical",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/4 of the damage it dealt as recoil"
+    }
+   ]
+  },
+  {
    "no": "040",
    "name": "Skedaddlyx",
    "date": "2026-12-22",
