@@ -13,6 +13,12 @@
    "signature": "Adieu Sneeze",
    "image": "creatures/hubert-the-adieu.jpg",
    "tile": "creatures/hubert-the-adieu-tile.jpg",
+   "box": [
+    15.0,
+    43.0,
+    68.0,
+    79.0
+   ],
    "looks": "A small round pig made entirely of pale yellow Swiss cheese with holes going clean through its body, worn brass cogs visible turning inside the holes, oily brass trotter joints, a cog-rimmed snout, and a brass wind-up key always turning on its back.",
    "backstory": "A clockmaker stored a wheel of cheese inside a grandfather clock for one winter, and by spring the cheese had hooves and opinions. Its sneeze has always come out as a polite French goodbye, which has ended many conversations it wanted to continue. It is intensely proud of its smallest cog, which is the size of a lentil and does nothing. It shows this cog to everyone, in order of arrival.",
    "weird": "At the mattress testing lab this morning, it climbed onto test mattress 14 to show a technician its smallest cog just as the intercom announced that the soup of the day was minestrone. It then sneezed \"adieu\", and three technicians waved and wished it safe travels. It stayed on mattress 14 for four more hours.",
@@ -100,6 +106,12 @@
    "signature": "Fourteen Horn Tally",
    "image": "creatures/knotholazuli.jpg",
    "tile": "creatures/knotholazuli-tile.jpg",
+   "box": [
+    22.0,
+    18.0,
+    80.0,
+    94.0
+   ],
    "looks": "A five-foot stick insect built like a young tree, with bark-brown chitin, six twiggy legs, a crown of exactly fourteen cloudy blue quartz horns tipped in orange, a small hinged knothole door in its chest, and a plain orange and blue ball cap hooked on horn number nine.",
    "backstory": "It hatched from an egg wedged in the upper deck of a ballpark during a rain delay, and quartz grew wherever the organ music hit it. It is autistic, a fact it states the way it states the starting lineup, and its field guide entry was approved only after it submitted eleven corrections. It has eaten the same lunch for 6,012 days: one hot dog bun, no hot dog, at 12:10. The Mets have rewarded this loyalty roughly as often as you would expect.",
    "weird": "During lost and found hours at St. Odwin's, it sorted the whole unclaimed box into a batting order, placing 41 single gloves along the front pew by fielding position and benching an umbrella for attitude. At 12:09 it shut its knothole on the last mitten and sprinted up the center aisle toward the parish hall. The church ladies already had the bun on a plate, because the bun has been on that plate at 12:10 since before the current roof.",
@@ -187,6 +199,12 @@
    "signature": "Moonlit Side Effects",
    "image": "creatures/follovexa.jpg",
    "tile": "creatures/follovexa-tile.jpg",
+   "box": [
+    1.0,
+    29.0,
+    99.0,
+    75.0
+   ],
    "looks": "A hovering stingray as wide as a dinner table, with velvety deep navy skin full of faint pinprick stars, dusty gray crater marks along its wings, two wide misty faraway eyes, a violet glassy stinger beaded with venom, a round chrome car mirror growing out of its left shoulder on a stalk of cartilage, and a frilly white paper parasol gripped in the curl of its tail.",
    "backstory": "It grew up on the sea floor, where nobody ever followed anybody. The first night it came up for air the moon was there, and when it swam a mile to the left the moon was still there. By morning it had grown a mirror. It has moved house eleven times since, and each time it whispers the new address to everyone except the sky.",
    "weird": "Follovexa went to a wedding held in the drained deep end of a town swimming pool, the one place it was sure the moon couldn't fit. At ten past four the moon came up over the diving board. When the officiant asked if anyone objected, it raised a wing and pointed, and the wedding went ahead anyway. The photos came back this week, and the moon is in every single one, standing right behind it.",
@@ -274,6 +292,12 @@
    "signature": "Nine Foot Flop",
    "image": "creatures/tallowreeve.jpg",
    "tile": "creatures/tallowreeve-tile.jpg",
+   "box": [
+    18.0,
+    30.0,
+    99.0,
+    96.0
+   ],
    "looks": "A squat, waist-high walrus made entirely of glossy white porcelain with hand-painted cobalt blue vines and hairline cracks, a round teapot belly, a small knobbed lid for the top of its head, two tusks that are steaming teapot spouts, bristly wire whiskers, and a big curved china handle on its back with a worn wooden yardstick tucked through it.",
    "backstory": "It began as a teapot on the top shelf of a village measuring office, where it spent ninety years looking down on everybody. When the shelf finally gave way, it grew flippers out of pure shock and discovered that it came up to most people's belts. It has not accepted this. It carries the office yardstick everywhere so that nobody else can use it.",
    "weird": "At the yearly block party in an orbiting greenhouse, Tallowreeve told all the neighbors it was nine feet tall. They were too polite to check, so they raised the string lights, moved the tomato vines and asked it to change a bulb in the ceiling. It has been standing under that bulb with both flippers up since lunch, telling people it just doesn't want to show off.",
@@ -361,6 +385,12 @@
    "signature": "Gravel Gabble",
    "image": "creatures/beadlehonk.jpg",
    "tile": "creatures/beadlehonk-tile.jpg",
+   "box": [
+    2.0,
+    20.0,
+    57.0,
+    78.0
+   ],
    "looks": "A goose-shaped body of see-through lime and orange gummy with gray gravel and pebbles visible inside its belly, wings patched with brown carpet and silver duct tape, a dented soup can worn as a helmet, a cable scarf, and a pair of tin-can binoculars in its feet.",
    "backstory": "Beadlehonk formed when a sticky puddle of melted gummy rolled across a gravel lot behind a drive-in cinema and collected pebbles, a soup can and a lot of tape. The cinema was showing a space adventure saga on a loop, and it has watched the whole saga from the back row so many times that it thinks of a faraway galaxy as its homeland. It is deeply anxious that it will say something it should not, so it says it very quietly, to everyone, all the time.",
    "weird": "Today it joined a silent retreat held in a cloud-seeding balloon basket, 3,000 feet above a wheat field. It could not speak, so it shook its belly to rattle its pebbles into a code and spent six hours tapping out news about the clouds on the next horizon. The retreat leader gave it a certificate for Most Peaceful Participant, and Beadlehonk has not stopped worrying about it.",
@@ -448,6 +478,12 @@
    "signature": "Smoochfall Sunbeam",
    "image": "creatures/catastrophoxx.jpg",
    "tile": "creatures/catastrophoxx-tile.jpg",
+   "box": [
+    5.0,
+    28.0,
+    89.0,
+    61.0
+   ],
    "looks": "A fox-shaped tangle of dry golden tumbleweed with a pointed, whiskered face of tight twigs, two amber eyes, a pair of sparse brass-cogged wings made of woven straw and tarnished gears, a sun-shaped brass wind-up key slowly turning in its back, and a tiny solar panel clipped to its tail like a hair bow.",
    "backstory": "Long ago it was an ordinary tumbleweed that rolled into a clockmaker's yard and got tangled in a box of spare gears. The clockmaker was so charmed by the result that she wound it up, and it has been grateful and affectionate ever since. It practices its kissing technique on fence posts and takes the results very seriously. It believes its name is a frightening title and is always a little confused when people smile at it.",
    "weird": "Today it landed on a glassy salt pond at sunset and tried to kiss its own reflection, which was lit orange by the last frame of a time-lapse camera. It missed, skidded across the salt crust on its straw wings, and left a long scratchy line that the camera recorded as a dramatic slash across the landscape. It then bowed to the camera as if the line had been on purpose.",
@@ -535,6 +571,12 @@
    "signature": "Slat Slam",
    "image": "creatures/clapperclack.jpg",
    "tile": "creatures/clapperclack-tile.jpg",
+   "box": [
+    20.0,
+    18.0,
+    70.0,
+    89.0
+   ],
    "looks": "A tall shoebill-shaped creature built entirely from weathered wooden window shutters, with flaking sage-green paint, rusty iron hinges for knees and neck joints, a huge clog-shaped beak made of two slatted shutters that clap open and shut, two round knothole eyes, and a small brass latch hook dangling from its chin like a pendant.",
    "backstory": "Long ago a barn's shutters banged through a thunderstorm every night until, one dawn, they stood up and walked off in a huff. They discovered that a loud clap makes any remark land harder. Since then Clapperclack has used its beak to announce names nobody asked for, and it is never satisfied until the target visibly winces.",
    "weird": "Today Clapperclack wandered into a horse stable just as the horses were giving a barn cat a standing ovation for catching a single moth. It joined the applause by clapping its beak in time, then loudly announced a new nickname for every horse in the row. The horses stayed on their hind legs and kept clapping, because nobody wanted to be the first to sit down.",
@@ -622,6 +664,12 @@
    "signature": "Flap Clunk",
    "image": "creatures/klunkaplink.jpg",
    "tile": "creatures/klunkaplink-tile.jpg",
+   "box": [
+    2.0,
+    31.0,
+    64.0,
+    75.0
+   ],
    "looks": "A squat four-legged mailbox-shaped creature with a blue steel body that is brand new and glossy on its left half and rusted orange and flaking on its right half, a hinged mail-flap mouth, a tiny red flag growing from its back, and a rocky gray ridge of crumbling summit-shaped stone along its roof, carrying a single damp envelope in its mouth.",
    "backstory": "Long ago a survey office measured a modest hill and wrote down the wrong category on the form. The hill woke up as a mailbox the next day and has never accepted the paperwork. It speaks to glaciers as old colleagues and expects to be addressed by elevation.",
    "weird": "Today it wandered into the middle of a heist at an Antarctic research station, where thieves in orange parkas were quietly lowering a crate of frozen sample vials through a hatch. Klunkaplink stood beside the hatch and read out its own summit height to the ice, clunking its flap after every number. The thieves kept lowering the crate, and Klunkaplink asked the crate to sign for itself.",
@@ -709,6 +757,12 @@
    "signature": "Nosedisc Bonk",
    "image": "creatures/bonkabonk.jpg",
    "tile": "creatures/bonkabonk-tile.jpg",
+   "box": [
+    7.0,
+    19.0,
+    70.0,
+    87.0
+   ],
    "looks": "A gangly proboscis monkey with orange-tan fur and a pot belly, whose long drooping nose ends in a round white plastic smoke alarm disc with a tiny blinking red light, and whose left arm is slightly too big and foggy at the edges, holding a kazoo.",
    "backstory": "Bonkabonk was left as a baby in a hallway beneath a ceiling smoke alarm, which raised it with patient chirps every 30 seconds. It learned to eat by waiting for the low battery warning and to sleep by waiting for it to stop. Now it treats the nose disc as a family heirloom and tests it every Sunday by bonking it with its own fist. It cries a little when anyone changes a battery.",
    "weird": "During a surprise inspection at a kazoo factory tour, Bonkabonk climbed onto the assembly line and carefully sniffed every kazoo as it passed. It declared each one safe with a single beep, except one, which it adopted and tucked into its foggy oversized arm. The inspector's clipboard was found to have been signed by Bonkabonk, in beeps.",
@@ -796,6 +850,12 @@
    "signature": "Facet Gossip",
    "image": "creatures/lathikarat.jpg",
    "tile": "creatures/lathikarat-tile.jpg",
+   "box": [
+    5.0,
+    34.0,
+    68.0,
+    76.0
+   ],
    "looks": "A knee-high heap of white soap suds with a round foamy face, two oversized cloudy-quartz ears shaped like cupped funnels, small blue-tinted bubbles trapped in its body, and a squashed bar coaster it carries pressed to its cheek like a listening glass.",
    "backstory": "It started as the suds left in a dish basin at a quiet pub, and the basin sat next to a thin wall. The quartz in its ears grew from the salt on the pretzel bowls. It decided long ago that every conversation in the room was also its business. It teases people by singing back their private chatter, and it thinks this makes it everyone's friend.",
    "weird": "Today it stayed as the last customer in a seaside pub after closing and pressed its quartz ear to the bartender's phone call. Then it sang the whole call back to him, word for word. The call was about whether to buy the good mop.",
@@ -883,6 +943,12 @@
    "signature": "Foldfall Fungus",
    "image": "creatures/orrvikka.jpg",
    "tile": "creatures/orrvikka-tile.jpg",
+   "box": [
+    26.0,
+    35.0,
+    90.0,
+    80.0
+   ],
    "looks": "A tiger-sized creature draped in loose, wrinkly skin two sizes too big, orange with black stripes that sag into folds and pool around its paws, with pale velvety mushroom caps sprouting along its spine, a faint drift of spores, a thin gray hooded cowl of extra skin pulled over its head, and a small wooden hourglass held in its mouth.",
    "backstory": "Orrvikka began as a mushroom colony that took shelter in the discarded coat of a large striped cat. The colony learned to foresee things because it spent a great deal of time sitting very still in damp corners. It is solemn and polite, and it is deeply concerned about being punctual. It has never actually harmed anyone, but it likes to stand nearby looking as if it might.",
    "weird": "This morning it stood in a hotel hallway during school picture day, in line behind a row of children in clip-on ties, with its hood up. A photographer asked it to tilt its chin and it did, and every fold of skin tilted a moment after. It was handed a comb and a ticket for the retake line, and it kept both.",
@@ -970,6 +1036,12 @@
    "signature": "Outlet Nuzzle",
    "image": "creatures/garagodon.jpg",
    "tile": "creatures/garagodon-tile.jpg",
+   "box": [
+    8.0,
+    38.0,
+    90.0,
+    84.0
+   ],
    "looks": "A chubby manatee-shaped body with a flat duck-like bill, a paddle tail and overlapping feathers in the wrong colors (lime green, hot pink and traffic-cone orange) with cloudy quartz crystals sprouting along its back, holding a dented extension cord coiled in one flipper.",
    "backstory": "Garagodon was discovered wedged between a lawnmower and a stack of old paint cans, and nobody can explain how it got in with the door shut. It spent its first week believing the garage door opener was its parent. It is gentle and slow, but it takes the job of charging things very seriously. It will not leave until every nearby battery has been topped up to a respectable level.",
    "weird": "During a blackout at an alien airport's quiet lounge, with a single candle burning, Garagodon waddled to the candle and sat in front of it. It then tried to charge the flame, and the quartz on its back lit up in the candle's glow so that the whole lounge could see the departure board, which still read DELAYED. A traveler nearby simply moved their suitcase an inch to the left.",
@@ -1057,6 +1129,12 @@
    "signature": "Barnacle Bluff",
    "image": "creatures/driftworthy.jpg",
    "tile": "creatures/driftworthy-tile.jpg",
+   "box": [
+    5.0,
+    20.0,
+    85.0,
+    88.0
+   ],
    "looks": "A broad-shouldered, upright creature built entirely from bleached driftwood planks and crusty white barnacles, with a fog-soft outline at its edges, one oversized left fist the size of a cooler, a crackling yellow spark running between two barnacle clusters on its chest, and a paper festival lantern-hat in pink and orange, holding a fan of playing cards in one hand and a dented tin cup in the other.",
    "backstory": "Long ago a pier collapsed during a carnival, and its planks washed up on a beach where a lightning storm woke them up mid-nap. It never fully woke up, so it treats the shoreline as one long card table. It calls everyone 'friend' and then asks to borrow a small amount of something. It sincerely believes it is a god of luck, and it has never once been told otherwise by a winner.",
    "weird": "Today it set up a folding table in the middle of a zero-gravity hair salon at the exact second the clock struck noon. It dealt a full round of war to three customers who were floating upside down under dryer hoods, and the cards drifted away in every direction. It declared itself the winner anyway, because it was holding the only card still in the room.",
@@ -1144,6 +1222,12 @@
    "signature": "Lid Flash",
    "image": "creatures/skedaddlyx.jpg",
    "tile": "creatures/skedaddlyx-tile.jpg",
+   "box": [
+    57.0,
+    23.0,
+    92.0,
+    72.0
+   ],
    "looks": "A knee-high, pot-bellied ginger-furred stoat creature standing upright with a mossy green chin ruff, a soft gold glow showing under the thin fur of its belly and ears, and the top of its skull formed as a hinged cast-iron pot lid with warm light leaking from the seam, clutching one bent copper coin.",
    "backstory": "The idea asked for a leprechaun in a rude and unwell state, so only the general spirit survives here: a tiny luck creature with far too much pep. Skedaddlyx hatched inside a lost stew pot at the foot of a waterfall and came out already running. It has never finished a sentence, a meal or a lap in the direction it started. It believes every puddle is a clue.",
    "weird": "This morning, on the boardwalk behind a rainforest moth-counting hut, four field biologists held a candlelit séance around an upturned bucket for the station goldfish, Admiral Bubbles. Skedaddlyx ran fourteen laps around the circle, blew out every tea light with the draft, relit the scene by popping its lid, and knocked twice on the bucket each time a question was asked. The official notes now read: \"Admiral Bubbles is at peace and owes someone nine coins.\"",
@@ -1231,6 +1315,12 @@
    "signature": "Spanish Ooze",
    "image": "creatures/rookabye.jpg",
    "tile": "creatures/rookabye-tile.jpg",
+   "box": [
+    14.0,
+    36.0,
+    89.0,
+    92.0
+   ],
    "looks": "A plump salamander-shaped creature with a wet, translucent rose-pink gel body full of trapped air bubbles and half-sunk chess pawns, moist speckled amphibian skin on its face and paws, a crenellated castle turret growing from the top of its head, two small gossamer fairy wings, and a white bishop held in one paw.",
    "backstory": "The first Rookabye formed when a fairy ring grew around a chess set left out in the rain for a full tournament season. It absorbed the pieces, the scoresheet and a strong opinion about bishops. He met his boyfriend across a board and they have been adjourned on move thirteen ever since. He is courteous, unhurried and has never knowingly finished a game.",
    "weird": "Today, in a pharaoh's furniture storeroom, while the captain of the guard slept against a gilded chair, he and his boyfriend set up the Ruy Lopez on a senet board. On move three the bishop was due on b5, and a senet board has three rows. The game was entered in the records as a draw by insufficient board.",
@@ -1317,6 +1407,12 @@
    "signature": "Lever Yank",
    "image": "creatures/deuces-mcsprocket.jpg",
    "tile": "creatures/deuces-mcsprocket-tile.jpg",
+   "box": [
+    27.0,
+    17.0,
+    62.0,
+    92.0
+   ],
    "looks": "A lanky sandy-brown rabbit with real soft fur, oily brass cog joints at its knees and elbows, a slowly turning wind-up key between its shoulder blades, a glass belly window showing three brass slot reels, a left ear that is a pull lever with a chipped red knob, and a cog-shaped brass ankle tag on one hind leg, holding two worn dice.",
    "backstory": "A rabbit fell asleep inside a broken fruit machine at the back of a bowling alley, and by league night the two had come to an arrangement. It has since wagered on raindrops, elevator arrival order and which sock a stranger would put on first. It is polite to every officer it meets and knows most of them by shoe size. It has never once bet on itself, which it calls 'just good sense.'",
    "weird": "This afternoon it ducked into a costume contest at the bus stop halfway up Mount Cindergrin to hide from a traffic warden, standing very still between a cardboard lighthouse and a papier-mache pineapple. The judges gave it first place for 'Most Convincing Runaway Slot Machine.' It bet the blue rosette on the 4:15 bus being on time and had lost it by 4:16.",
@@ -1403,6 +1499,12 @@
    "signature": "Quartz Quilting",
    "image": "creatures/blemishelle.jpg",
    "tile": "creatures/blemishelle-tile.jpg",
+   "box": [
+    9.0,
+    33.0,
+    62.0,
+    75.0
+   ],
    "looks": "A squat, round creature made of baby-blue quilted puffer jacket fabric with stitched diamond panels, cloudy quartz crystals poking out of the seams like chipped teeth, two button-sized black eyes, a tiny zipper for a mouth, and a bicycle pump hooked under one arm.",
    "backstory": "Blemishelle began as a lost winter coat left on a riverbank beside a quartz deposit. Over many wet springs, the crystals worked their way into the down and the coat woke up with opinions. It is extremely proud of its seams and gets cranky when anyone calls the sparkly parts 'lumps.' It believes every puddle is a swimming lane that someone forgot to reserve.",
    "weird": "Today Blemishelle showed up at a witch's community garden plot wearing a full pirate captain costume, complete with a felt hat that kept sliding over its eyes. It stood solemnly in the tomato bed for an hour, and every time the watering can tipped, it unzipped its mouth and said 'Arr' to a zucchini. The witch next door just handed it a trowel.",
@@ -1490,6 +1592,12 @@
    "signature": "Tread Shove",
    "image": "creatures/tirewick.jpg",
    "tile": "creatures/tirewick-tile.jpg",
+   "box": [
+    23.0,
+    25.0,
+    54.0,
+    88.0
+   ],
    "looks": "A tardigrade-shaped creature built from eight stacked grey-black spare tires, with chalky stone dust ground into the rubber, a stubby round head made from one small donut spare with two tiny blinking eyes in the hub hole, four pairs of short tire-tread legs, brass cogs showing in the wheel wells, a wind-up key turning slowly on its back, and a paper numbered ticket stuck to its side.",
    "backstory": "Tirewick began as a pile of spare tires left behind in a gravel lot beside a closed rest stop. Rain filled the hubs, grit packed into the treads, and one tire eventually opened its eyes. Since then it has tried to be first at everything, and it has been second, third or fourth to arrive at all of it. It remains hopeful, and it keeps every ticket stub.",
    "weird": "At 4:55 p.m. in the lobby of a space elevator, five minutes before closing, Tirewick took a numbered ticket from the dispenser and joined the queue behind a single traveler holding a rolled-up carpet. When the clerk called for the next person, Tirewick's wind-up key had just reached the top of a turn and it slowly rolled forward, and then the clerk announced that the last car was departing. Tirewick stood at the empty window holding ticket number 1, which it had taken from the wrong dispenser, labeled 'Cargo, Return Trips.'",
@@ -1577,6 +1685,12 @@
    "signature": "Pom-Pom Glimmerbeam",
    "image": "creatures/poodelumifluffinaroo.jpg",
    "tile": "creatures/poodelumifluffinaroo-tile.jpg",
+   "box": [
+    18.0,
+    26.0,
+    64.0,
+    80.0
+   ],
    "looks": "A knee-high round puffball creature made of sunrise fog in bands of peach, pink, mint and lilac, with bouncy pom-pom puffs on its head, chest and tail tip that only loosely suggest a poodle, a soft steady glow under its mist skin that lights up whatever stands next to it, two big sparkling dot eyes, a wide open grin, a tiny pink collar, and a three-legged stance that wobbles because the fourth stubby leg keeps drifting off into a wisp, with a small tripod camera stand it carries in its grin.",
    "backstory": "It began as a puddle of sunrise-colored dawn mist that settled over a grooming salon and was accidentally clipped into a round shape that is only sort of a poodle. It has been delighted ever since and refuses to go outside unless the weather is exactly as foggy as it is. It is very proud of having only three working legs and calls the missing one 'the surprise leg'. It follows people happily but drifts apart a little whenever it gets excited.",
    "weird": "Today it wandered into a teleporter repair school while the paint on the new arrival pads was still drying and stood very still, grinning, on a pad marked 'WET PAINT, DO NOT STEP'. The fog of its fourth leg drifted off and left a perfect pink leg-shaped smudge on the fresh yellow paint. A technician in a tool apron calmly painted a small number 4 next to the smudge and went back to work.",
@@ -1663,6 +1777,12 @@
    "signature": "Nostril Nebula",
    "image": "creatures/snivelwhiffle.jpg",
    "tile": "creatures/snivelwhiffle-tile.jpg",
+   "box": [
+    10.0,
+    46.0,
+    42.0,
+    90.0
+   ],
    "looks": "A round, squat toddler-sized creature shaped like a sagging beach ball with deep-space navy and violet panels, faint pinprick stars and moon-dust gray crater marks across the skin, a wrinkled slack top where the air is leaking out of a little valve nozzle on its head, two stubby flipper arms, a small wobbly face with a wide-open dent of a mouth, and a single tiny strip of salmon-pink nori held in one flipper like a treasure.",
    "backstory": "Snivelwhiffle fell out of a hole in the night sky onto a beach holiday in 1893 and was adopted by a family who thought it was a dropped toy. It has been slowly losing air ever since and refuses to be pumped back up, because it says that is rude. It rates all sushi by a strict private scale and has never given higher than a 2. It considers its nostril its own private observatory.",
    "weird": "Today Snivelwhiffle wandered onto the end of a Victorian seaside pier during a knighting ceremony, where a man in a velvet cloak knelt on a red cushion beside the iron railing. It sat down on the planks, sniffed hard, and carefully rolled a tiny glittering moon out of its nostril, then offered the moon to the kneeling man as a tip. The sword touched the man's shoulder and, at the same moment, Snivelwhiffle gave itself a long squeaky sigh and flopped onto its side, which everyone agreed was the proper way to end a knighting.",
@@ -1750,6 +1870,12 @@
    "signature": "Spoon Snatch",
    "image": "creatures/snotavex-forte.jpg",
    "tile": "creatures/snotavex-forte-tile.jpg",
+   "box": [
+    2.0,
+    26.0,
+    76.0,
+    80.0
+   ],
    "looks": "A chubby toddler-sized creature with charcoal-black velvety fur, a worn brass cog set into each cheek, and a long brass pointer-finger-shaped trunk that ends in a tiny rotating spoon, carrying a half-melted chocolate bar wrapped in foil, with a wind-up key turning slowly on its back.",
    "backstory": "It was once a wind-up toy left in a dark cupboard behind a candy tin, where it slowly learned to sneak. Over many nights it taught itself that the two best things in life are quiet corners and sweets. It now moves in total stealth, with an oily click that it believes nobody can hear. It is extremely proud of its collection, which it keeps in a tidy row on its own belly.",
    "weird": "Today it sat at the very end of a Victorian seaside pier as the last customer of a closed fudge stall, politely tapping the counter with its spoon trunk. The stall owner, in an apron and straw boater, kept stacking chairs as the creature wound itself up and slowly sneaked a full slab of fudge into its cheek cog. It then left a neatly folded foil wrapper on the counter as a tip.",
@@ -1837,6 +1963,12 @@
    "signature": "Mustache Gale",
    "image": "creatures/pettifogg.jpg",
    "tile": "creatures/pettifogg-tile.jpg",
+   "box": [
+    11.0,
+    22.0,
+    48.0,
+    77.0
+   ],
    "looks": "A small bird-like creature built entirely of mismatched bathroom tile and grout, with a huge curled handlebar mustache made of grey grout lines, one half of its body gleaming new white ceramic and the other half cracked, yellowed and stained with rust-brown water marks, holding a tiny rubber steering wheel in one talon.",
    "backstory": "Pettifogg formed in the wall of a 1970s garage bathroom where a mechanic spent decades talking about engines to the mirror. The tiles absorbed every word, and one morning half of them were new again while the rest stayed old. It has since become fussy about carburetors and will correct anyone who calls a sedan a coupe. It considers itself a senior partner in all matters of automobiles.",
    "weird": "This afternoon in the Wild West, while the orchestra tuned up in a dusty saloon, Pettifogg hovered over a hitching post and inspected a stagecoach wheel with great seriousness. It tapped each spoke with its mustache and shook its head slowly. The conductor raised his baton, and Pettifogg quietly wrote the stagecoach a ticket for improper parking.",
@@ -1923,6 +2055,12 @@
    "signature": "Drizzle Dispatch",
    "image": "creatures/mordelwisk.jpg",
    "tile": "creatures/mordelwisk-tile.jpg",
+   "box": [
+    22.0,
+    3.0,
+    51.0,
+    86.0
+   ],
    "looks": "A knee-high, lumpy papier-mâché quadruped with gray-and-cream newsprint headlines peeling at the seams, a round paste-smoothed face with two button-sized eyes, a small dark rain cloud hovering over its back, and four oversized flat feet that it carries a tiny dripping umbrella made of a bent paper cup beside.",
    "backstory": "Mordelwisk was first noted when a stack of old classified ads got caught in a storm and refused to dry out. It has since learned to keep moving so no single part stays wet long enough to fall off. It reads its own sides aloud and is quietly proud of the sports section. It treats every puddle as a personal appointment it forgot.",
    "weird": "Today it entered a llama beauty pageant during a surprise inspection by a panel of clipboard-carrying officials. It stood on the judging mat while its cloud rained steadily on the llama beside it, and the llama's ribbon went soft. The inspectors scored the cloud as a hairstyle and gave it a seven.",
@@ -2010,6 +2148,12 @@
    "signature": "Moss Slump",
    "image": "creatures/spongle-bunk.jpg",
    "tile": "creatures/spongle-bunk-tile.jpg",
+   "box": [
+    6.0,
+    21.0,
+    66.0,
+    78.0
+   ],
    "looks": "A queen-size mattress folded in half like a taco, with quilted green moss-covered ticking, a velvety row of pale brown mushroom caps sprouting along the fold, two button eyes sewn into the upper flap, a drifting haze of fine spores, and a waffle-patterned grid pressed deep into its forehead, carrying a single damp pillow under one corner.",
    "backstory": "Spongle-Bunk began as an ordinary mattress left on a porch through one very damp spring. The moss moved in first, then the mushrooms, and eventually something behind the buttons began paying attention. It folds itself in half whenever it is nervous, and it is nervous most of the time. It still believes someone will come back and lie down on it.",
    "weird": "Today it climbed a looping staircase in a municipal library annex while the floor was still wet from mopping, and it reached the landing nine times without noticing it was the same landing. Each trip left a damp, spore-dusted outline of a mattress on the steps. A janitor with a yellow wet-floor sign walked past on the fourth loop and simply moved the sign to the side.",
@@ -2097,6 +2241,12 @@
    "signature": "Bill Drum Solo",
    "image": "creatures/quackerbarkle-pie.jpg",
    "tile": "creatures/quackerbarkle-pie-tile.jpg",
+   "box": [
+    4.0,
+    15.0,
+    58.0,
+    94.0
+   ],
    "looks": "A horse-shaped creature built entirely from pale green bamboo poles lashed with brown twine, with a big yellow duck head made of lacquered bamboo shoots on a long neck, a flat orange bill that trembles like a drum skin, and a hollow bamboo ribcage that it thumps with its hooves, holding a dented coffee tin tied to its tail.",
    "backstory": "It began as a clothes-drying rack and a bundle of garden stakes that a retired boxing coach lashed together to make a pretend pony for a grandchild. The grandchild moved away, but the coach kept tapping the rack while training, and one day it tapped back. Now it believes every noise is a challenge to a match. It is very polite about it and always bows before the first kick.",
    "weird": "At the end of a 1960s yard sale outside a surf shack, it walked up to a table of unsold records and barked at each one until the table hummed. Then it sparred with a rolled-up beach umbrella, losing in the third round. It still quacked the umpire's count, and the umbrella stayed down for ten.",
@@ -2184,6 +2334,12 @@
    "signature": "Tin Can Tumble",
    "image": "creatures/tuckatut.jpg",
    "tile": "creatures/tuckatut-tile.jpg",
+   "box": [
+    21.0,
+    46.0,
+    65.0,
+    81.0
+   ],
    "looks": "A stout armadillo-shaped creature with banded armor made of flattened soup cans, scraps of brown carpet and silver duct tape, a pale pink snout, and a long orange extension cord that always trails out of the gap at the back of its shell.",
    "backstory": "Tuckatut was once an ordinary digger that curled up in a junkyard and woke to find a fridge door, some carpet and a spool of cord wrapped around it. It has worn the outfit ever since and calls it formalwear. It is deeply embarrassed by the cord and tucks it back in every few minutes. The cord pops out again each time, and Tuckatut pretends it was never there.",
    "weird": "Today Tuckatut rolled across the packing floor of a seaside snow globe factory just as the tide came through the loading doors far too fast. It curled up to float, and the cord got caught in a conveyor belt that carried it past forty workers and into the gift shop. It was shelved between two snow globes and sold within the hour as a display piece.",
@@ -2271,6 +2427,12 @@
    "signature": "Hemline Hoof",
    "image": "creatures/shortsail.jpg",
    "tile": "creatures/shortsail-tile.jpg",
+   "box": [
+    16.0,
+    20.0,
+    54.0,
+    71.0
+   ],
    "looks": "A pair of light-wash denim shorts with no legs below the hems, a white rope drawstring, two buttoned flap pockets that each hold one wide blue eye, and a brass zipper turned sideways into a smile, floating with its empty leg holes billowing in the wind.",
    "backstory": "Shortsail began as a pair of shorts left on a dock railing to dry after a very long fishing trip. A strong gust lifted them, and they simply never came back down. It remains confident that it has legs and is offended when anyone checks.",
    "weird": "Today it entered a seaside boat auction and tried to kick the auctioneer's podium over to prove it was a serious bidder. The podium did not move, so Shortsail bid on a rowboat by flapping its pocket. It won the rowboat and then could not figure out how to sit in it.",
@@ -2358,6 +2520,12 @@
    "signature": "Granite Swingback",
    "image": "creatures/pendulumbaloomiputt.jpg",
    "tile": "creatures/pendulumbaloomiputt-tile.jpg",
+   "box": [
+    12.0,
+    41.0,
+    48.0,
+    84.0
+   ],
    "looks": "A tiny brass-and-gray stone creature the size of a toddler's boot with two huge round boulder-like spheres of mottled gray granite hanging from its sides on oily brass hinges, a small thin body and stubby legs between them, a wind-up key turning slowly on its back, and a little tin bucket of grease held in one claw.",
    "backstory": "It was born inside the counterweight room of an old clock tower, where it was meant to keep the big pendulum swinging evenly. The granite spheres grew faster than the rest of it, and it has been walking with a slow rolling waddle ever since. It is very proud of the spheres and very shy about everything else. It insists on being introduced by its full name and will wait politely until you finish.",
    "weird": "Today it joined a Roman road repair crew at their lunch spot on the coldest morning in a century, where the workers had lined up flat stones to sit on. It sat between two of them and used its granite spheres as warm-up weights for the crew's frozen wheelbarrow. The wheelbarrow thawed, and the crew gave it half a flatbread, which it kept in its grease bucket.",
@@ -2445,6 +2613,12 @@
    "signature": "Grout Salute",
    "image": "creatures/macarenoodle-bay.jpg",
    "tile": "creatures/macarenoodle-bay-tile.jpg",
+   "box": [
+    6.0,
+    35.0,
+    62.0,
+    80.0
+   ],
    "looks": "A squat, upright creature built entirely from pale blue bathroom tile and grout, with a chipped white soap-dish cap for a helmet, two mismatched cabinet-knob eyes, bent chrome towel-bar arms, a carpet-scrap cape, and a rolled-up plunger-handle baton held under one arm.",
    "backstory": "It started as a shower wall in a hotel that was demolished before anyone used the third floor. The tiles woke up on a pile of rubble and decided that all the forgotten fixtures nearby needed leadership. Now it marches around with a clipboard made of cardboard and tape, certain that nobody else has ever thought to organize the quiet ones.",
    "weird": "Today it lined up its squad on a wooden dock at a river so everyone could watch the world's slowest car chase pass by at two miles per hour. It stood at attention and saluted every car, including the one that was being chased. The lead car waved back, which Macarenoodle Bay counted as official recognition.",
@@ -2532,6 +2706,12 @@
    "signature": "Carry-On Slam",
    "image": "creatures/bambaroombab.jpg",
    "tile": "creatures/bambaroombab-tile.jpg",
+   "box": [
+    3.0,
+    12.0,
+    85.0,
+    90.0
+   ],
    "looks": "A stiff, humanoid frame built entirely from green-yellow bamboo poles lashed with brown twine, with a tin-plate face dented at the cheek, round painted red cheeks, a brass wind-up key slowly turning between its shoulder poles, and a tall stack of mismatched suitcases hooked on its arms.",
    "backstory": "It started as a garden trellis that a traveling toy maker wired a tin face and a wind-up motor into as a joke. The trellis took the job very seriously. It now believes every person it meets is moments from a long trip, and it would like to help with that.",
    "weird": "Today it was spotted in an apple orchard where a family's car had broken down and they were waiting for a tow truck. Bambaroombab loaded their four suitcases onto its arms, then carefully carried them all the way down the row and back, twice, creaking at every lash. When the tow truck arrived, it set the bags down, bowed, and picked up the tow truck driver's lunch cooler.",
@@ -2619,6 +2799,12 @@
    "signature": "Twenty-Step Trot",
    "image": "creatures/gentianoodle.jpg",
    "tile": "creatures/gentianoodle-tile.jpg",
+   "box": [
+    12.0,
+    36.0,
+    52.0,
+    84.0
+   ],
    "looks": "A stocky beagle-sized dog with a cream and tan coat and floppy brass-colored ears, standing on twenty legs in two tidy rows of ten, with oily joints at every knee, a slowly turning wind-up key on its back, and a small tin dinner bowl hanging from its collar.",
    "backstory": "Long ago a clockmaker built a dog that could never be left behind on walks, so he kept adding legs until it matched his own pace. The legs outnumbered the clockmaker's ideas, and the dog became far too fast for him. Now it is polite and tidy, but it counts its legs out loud before every nap in case one has wandered off.",
    "weird": "Today Gentianoodle entered a samurai-era tea house five minutes before closing and lined up all twenty legs along the wall to take off its sandals. It only owned ten sandals, so it politely took turns, and the host closed up around it.",
@@ -2706,6 +2892,12 @@
    "signature": "Sleet Poultice",
    "image": "creatures/camphorca.jpg",
    "tile": "creatures/camphorca-tile.jpg",
+   "box": [
+    17.0,
+    15.0,
+    50.0,
+    86.0
+   ],
    "looks": "A stout, round, pale blue seal-shaped creature with rain-soaked fur blown sideways, a small gray cloud hovering above its head, a smear of minty green salve on its forehead, a neat round hole in its back with a fishing line dangling from it, and a little tin bucket clutched in its flippers.",
    "backstory": "Long ago, a drizzle cloud got stuck above a frozen pond and a seal pup got stuck under it, and neither one left. The pup learned that sitting very still makes everything feel a little better, including colds. It now treats every problem as something that will pass if you wait by a hole long enough. It is almost always right, which is annoying.",
    "weird": "Today it cut a perfect round hole in the frozen floor of a weather factory's Hail Hall, sat down, and dropped a line in while the factory's loose goat circled it twice. The goat ate the bait, then the line, then sat down next to it, and both of them stared into the hole for an hour. By closing time Camphorca had pulled up a single wet sock and looked extremely proud.",
@@ -2793,6 +2985,12 @@
    "signature": "Sausage Jab",
    "image": "creatures/mumpkinrollo.jpg",
    "tile": "creatures/mumpkinrollo-tile.jpg",
+   "box": [
+    5.0,
+    25.0,
+    50.0,
+    97.0
+   ],
    "looks": "A knee-high kangaroo built entirely from pale golden bread dough still rising, with a plump rounded belly pouch, tiny stubby legs, long floury ears, and five enormous sausage-thick fingers on each hand that look like proofing dinner rolls, holding a damp checkered tea towel.",
    "backstory": "Mumpkinrollo began as a bowl of dough left on a warm radiator by a baker who got distracted by a long phone call. By the time the baker returned, it had hopped out of the bowl and landed a punch on the cooling rack. It is a proud, determined fighter who is perpetually offended that its fingers will not fit into its own pouch pocket. It thinks everyone is secretly poking its belly to see if it is done.",
    "weird": "Today it entered the alligator farm snack bar the night before the grand opening and tried to buy a hot dog by pointing at the menu. All five of its fingers covered the entire menu board at once, so the cashier kept handing it every item in order. It left with eleven hot dogs and has now doubled in size.",
@@ -2880,6 +3078,12 @@
    "signature": "Lullaby Longship",
    "image": "creatures/snorevald.jpg",
    "tile": "creatures/snorevald-tile.jpg",
+   "box": [
+    28.0,
+    17.0,
+    83.0,
+    68.0
+   ],
    "looks": "A long, shaggy, cream-white serpent with fog-soft edges that blur into the air, a small dented bronze horned helmet worn like a nightcap, and one oversized left front paw the size of a beanbag cushion, drifting low with a mug of warm milk balanced on its snout.",
    "backstory": "Long ago, Snorevald's whole clan sailed off to raid distant coasts, and it volunteered to guard the hearth. It has been guarding the hearth ever since, mostly with its eyes closed. It has strong opinions about draughts and none about glory. Its helmet is purely for sleeping in.",
    "weird": "Today Snorevald drifted onto the stage of a basement robot comedy club during open mic night, just as every robot in the room dropped to their knees to search for the emcee's lost contact lens. It curled up on the performer's stool and fell asleep at once. When the lens was finally found, it was sitting in the little cup of the helmet, and Snorevald got the biggest laugh of the night by snoring on the beat.",
@@ -2967,6 +3171,12 @@
    "signature": "Root Drop Suplex",
    "image": "creatures/carrotundo-slamboni.jpg",
    "tile": "creatures/carrotundo-slamboni-tile.jpg",
+   "box": [
+    12.0,
+    5.0,
+    50.0,
+    88.0
+   ],
    "looks": "A stout, orange, ridged carrot body with a scarred bald-looking crown of wilted green fronds, two beefy stubby arms, and a small low gray rain cloud hovering over its head, clutching a tiny knitted baby bootie in one fist like a lucky charm.",
    "backstory": "Carrotundo Slamboni once wrestled in a vegetable-patch ring and was undefeated until one rainy afternoon when an apple dropped from a tree onto its crown while a baby giggled nearby. It has never been the same since. It still wears a championship belt made of twine, but it will not discuss that afternoon. It tells everyone it retired for its knees.",
    "weird": "This morning Carrotundo Slamboni walked into a roadside farm stand, set its twine belt on the counter, and stood perfectly still beside a crate of apples for forty minutes. A toddler in a stroller waved at it, and it quietly lay down in the carrot bin and pulled the lid shut. The farmer charged it as a carrot, and it paid.",
@@ -3054,6 +3264,12 @@
    "signature": "Sticky Situation",
    "image": "creatures/ambarrassed.jpg",
    "tile": "creatures/ambarrassed-tile.jpg",
+   "box": [
+    22.0,
+    22.0,
+    67.0,
+    90.0
+   ],
    "looks": "A knee-high, rounded lump of glossy honey-orange amber with stubby beetle legs and a tiny fossilized gnat visible inside its chest, which wears a miniature sweatband, and it carries a small sticky note that reads \"hi\" clutched in one stubby claw.",
    "backstory": "Long ago a shy beetle wandered under a pine tree to avoid a party and got stuck in dripping sap. The sap hardened, but the beetle's awkwardness somehow hardened with it. Ambarrassed now travels with the gnat, which has been its only roommate. It wants to say hello to everyone and has never once finished the sentence.",
    "weird": "Today at a bus shelter in Tallow Bay, someone complimented its glow. It turned deep orange, froze mid-wave, and was mistaken for a lost paperweight. A commuter set it on a timetable to keep it from blowing away, and it stayed there all afternoon, because leaving would have meant talking.",
@@ -3124,6 +3340,12 @@
    "signature": "Warranty Swing",
    "image": "creatures/salesbatto.jpg",
    "tile": "creatures/salesbatto-tile.jpg",
+   "box": [
+    2.0,
+    15.0,
+    62.0,
+    90.0
+   ],
    "looks": "A stocky, round-bellied creature with olive-tan skin, a slicked-back crest of black fur, a gold horn-shaped charm on a chain around its thick neck, and a striped baseball-style jersey with a pinstriped tie, gripping a wooden bat in one paw and a glossy brochure in the other.",
    "backstory": "Salesbatto was once a promising minor-league batter whose swing was great but whose real talent was talking the umpire into a second strike. After a knee injury it moved to door-to-door sales, where it learned that a firm handshake and a loud 'Ciao, bello!' work on almost anyone. It is born under a sign of the archer and still aims every sentence at a target. It insists every customer is 'practically family' within forty seconds.",
    "weird": "Today Salesbatto stood on the deck of a mermaid lagoon tour boat as the start horn blew for a race it never entered. It sold three travel mugs and an extended warranty to the other racers before the first buoy. Then it was somehow declared the winner for 'best closing speed'.",
@@ -3211,6 +3433,12 @@
    "signature": "Spoon Smack",
    "image": "creatures/aproniddle.jpg",
    "tile": "creatures/aproniddle-tile.jpg",
+   "box": [
+    29.0,
+    41.0,
+    60.0,
+    78.0
+   ],
    "looks": "A plump, round, pale-pink creature with a hard-boiled sugar shine and sticky fingerprints all over its belly, a perfectly circular bald patch on top of its head ringed by tufts of brown fur, and a crinkled candy-wrapper apron tied around its middle, holding a wooden spoon.",
    "backstory": "Aproniddle was once a wild creature that lived on the edge of a candy-maker's village, where it learned that a tidy nest attracts the best berries. It gave up the wild life the day it found a discarded apron and has not taken it off since. It worries constantly about whether the household has enough napkins. Its bald patch is said to come from years of nervously rubbing its head while counting casserole dishes.",
    "weird": "Today Aproniddle stood at the starting line of a race it never entered, in the middle of a Bronze Age pottery kiln, calmly stirring a bowl of something with its wooden spoon. When the starting signal came, it did not run, but instead checked each racer for sticky hands and handed out tiny wrapped candies. It then lost the race by four hours because it stopped to wipe down the finish line.",
@@ -3298,6 +3526,12 @@
    "signature": "Drowsy Puff",
    "image": "creatures/wafflunk.jpg",
    "tile": "creatures/wafflunk-tile.jpg",
+   "box": [
+    18.0,
+    23.0,
+    58.0,
+    62.0
+   ],
    "looks": "A round, slouching creature the size of a beanbag with a golden-brown grid-patterned body like a waffle, a velvety mushroom cap slumped over its droopy eyes, pale gills under the cap, a fine drifting dust of spores around it, and a tiny smoldering ember at the tip of a rolled leaf it holds like a cigar, with a small puddle of syrup on one shoulder.",
    "backstory": "Wafflunk began as a patch of mushrooms growing on a forgotten griddle behind a roadside diner. A faint ember from a dropped match gave it the warm, toasty shape it has today. It is gentle and agreeable, and agrees with nearly everything, including things nobody said. It has strong opinions about only one subject, which is how many squares a waffle should have.",
    "weird": "Today Wafflunk wandered into a very long meeting at a post-apocalyptic lemonade stand and sat down in the chair marked Chairperson. It nodded slowly through forty minutes of the agenda, then moved to adjourn the meeting in favor of second breakfast. The motion passed unanimously, mostly because everyone was hungry and one person was already asleep.",
@@ -3385,6 +3619,12 @@
    "signature": "Ember Nap",
    "image": "creatures/lazyrichie.jpg",
    "tile": "creatures/lazyrichie-tile.jpg",
+   "box": [
+    7.0,
+    27.0,
+    65.0,
+    88.0
+   ],
    "looks": "A round, sleepy, chubby tan creature shaped like a lawn chair cushion with stubby legs, a smoldering orange ember patch on its belly like a charcoal briquette, a flat chef-hat-shaped tuft on its head, and a paper plate balanced on its stomach.",
    "backstory": "Lazyrichie was born under a folding chair at a family cookout when a dropped hot dog rolled onto a warm charcoal briquette. It decided right then that standing was optional. It says its own name at every gathering in a slow, pleased voice, like it is introducing itself to the potato salad. It has never lost an argument because it falls asleep before the other side finishes.",
    "weird": "Today Lazyrichie rolled itself across a neighborhood block party in a cul-de-sac, stopping only at the grill to say its name at the burgers. Three separate dads handed it a plate. It ate all three and then asked, in its way, whether there was a fourth.",
@@ -3472,6 +3712,12 @@
    "signature": "Windup Lob",
    "image": "creatures/flopitcher.jpg",
    "tile": "creatures/flopitcher-tile.jpg",
+   "box": [
+    12.0,
+    30.0,
+    55.0,
+    86.0
+   ],
    "looks": "A lanky, floppy-limbed creature made of beige burlap with mismatched button eyes and a crooked stitched grin, wearing an oversized brown baseball glove on one hand and carrying a red bucket full of plush toy dogs.",
    "backstory": "Flopitcher began as a lost-and-found bin sack that absorbed too many plush toys and too much park gossip. It learned to throw by watching ten thousand games of fetch from a bench. It believes every plush dog wants to fly and treats each launch as a gift. It apologizes to each toy afterward in a very small voice.",
    "weird": "This morning Flopitcher stood at the edge of a neighborhood dog park and launched a plush beagle over the fence with full ceremony. Real dogs watched it sail past and politely ignored it. Flopitcher then fetched the toy itself and brought it back to the thrower, which was Flopitcher.",
@@ -3559,6 +3805,12 @@
    "signature": "Trunk Tale",
    "image": "creatures/elephantasm.jpg",
    "tile": "creatures/elephantasm-tile.jpg",
+   "box": [
+    3.0,
+    33.0,
+    45.0,
+    97.0
+   ],
    "looks": "A tall, slim, pale gray ghostly figure shaped like a young man in a tucked-in button-up shirt, with a translucent baby elephant trunk for a nose, small floppy elephant ears, and a faint saddle blanket of marigold orange and magenta draped over its shoulders, holding a tiny lanyard badge.",
    "backstory": "Long ago, a young trainer rode an elephant once and never stopped thinking about it. Over the years the memory grew so vivid that it became a creature of its own. It is very polite and has a steady office job, but it brings up the elephant ride in roughly one in four conversations, always as a casual aside. It denies this.",
    "weird": "Today Elephantasm stood in a break room at 10:42 a.m. waiting for the microwave and began to sway gently from side to side. Within a minute, three coworkers by the coffee machine were swaying too, and the soup stayed in for an extra four minutes because nobody wanted to interrupt the rhythm. When the microwave finally beeped, Elephantasm said, 'Anyway, that reminds me of when I was young.'",
@@ -3646,6 +3898,12 @@
    "signature": "Frozen Shush",
    "image": "creatures/hushcicle.jpg",
    "tile": "creatures/hushcicle-tile.jpg",
+   "box": [
+    10.0,
+    6.0,
+    50.0,
+    94.0
+   ],
    "looks": "A tall, thin frost-blue heron on long stilt legs, with a beak made of one clear icicle, a white feather bun on top of its head, half-moon reading glasses glazed with frost, and a library card hanging from a lanyard around its neck.",
    "backstory": "In the winter of 1962, a librarian in an unheated reading room said “shh” so firmly that the word froze in midair. It hung above the reference desk for sixty years, getting colder and stricter, until a crack between universes opened behind the desk and let in just enough warm air for it to step out on two long legs. He believes all noise is a misunderstanding he can fix. He has never raised his voice, and he has never lost an argument.",
    "weird": "Hushcicle got a free ticket to a monster truck rally and spent the whole first half shushing the engines. At halftime he gave one long, frosty “shhh” from the top row, and three trucks froze solid in midair over a row of crushed cars. The crowd finished the night in whispers, and the announcer called the last race in sign language.",
@@ -3716,6 +3974,12 @@
    "signature": "Accidental Strike",
    "image": "creatures/kegglebun.jpg",
    "tile": "creatures/kegglebun-tile.jpg",
+   "box": [
+    24.0,
+    31.0,
+    66.0,
+    71.0
+   ],
    "looks": "A gray-blue pill bug the size of a bowling ball, with glossy armored back plates banded red and white like a bowling pin, fourteen tiny pink legs, two short curling antennae, a shy blushing face, and a tiny bowling shoe on each of its two back feet.",
    "backstory": "It was an ordinary pill bug living in a jar of marbles on a toy store shelf until the jar tipped over and it rolled straight through a crack between universes. It came out the other side the size of a bowling ball and weighing exactly 16 pounds. It is so shy that it curls into a perfect ball whenever anyone looks at it, says hello or compliments its shoes. It has spent most of its life being picked up by strangers.",
    "weird": "Kegglebun wandered into a bowling alley on league night and curled up on the ball return the moment a bowler said “nice shoes.” The bowler picked it up and threw ten frames with it, and every frame was a strike. It uncurled at the end of the lane, stood all the pins back up as an apology, and now holds the alley record for a perfect game it still thinks was just very bad hiding.",
@@ -3786,6 +4050,12 @@
    "signature": "Drain Serenade",
    "image": "creatures/aa-ronnieloo.jpg",
    "tile": "creatures/aa-ronnieloo-tile.jpg",
+   "box": [
+    47.0,
+    18.0,
+    96.0,
+    88.0
+   ],
    "looks": "A huge, lumpy sewer toad, sunk to the chin in dark water, with bulging white eyes that point in two directions, warty brown skin, a few stray whiskers, and an enormous wet red grin full of crooked yellow teeth with gaps between them.",
    "backstory": "He was an ordinary toad until a book of dark arts washed down a storm drain and came apart on top of him. He taught himself from the pages, out of order, and the first spell he tried was one for a nice smile. The page that explains how to stop is missing. He has been grinning ever since, and he hopes it puts people at ease.",
    "weird": "Aa-ronnieloo held a one-toad concert in the sewer under a quiet street, and his singing came up through every bathtub drain on the block. By midnight, two houses had moved into a hotel, and one had called a priest. The fourth house yelled down a request.",
@@ -3873,6 +4143,12 @@
    "signature": "Extinct-ish Dive",
    "image": "creatures/tyadicktil.jpg",
    "tile": "creatures/tyadicktil-tile.jpg",
+   "box": [
+    2.0,
+    37.0,
+    91.0,
+    88.0
+   ],
    "looks": "A huge flying dinosaur that is mostly chicken: a long feathered neck, a pale face with round dark eyes, a bright red comb and wattles, a small yellow beak, and enormous brown wings with feathers layered like scales, 19 feet from tip to tip.",
    "backstory": "He was a dinosaur, and he was about halfway through turning into a chicken when a crack between universes opened under his nest. He fell through and skipped the last 66 million years. Nobody has told him how things turned out for the others. He keeps asking where everyone went, and people keep changing the subject.",
    "weird": "Tyadicktil joined a flock of geese heading south and worked his way up to the front of the V. He doesn’t know where south is. He led them in a circle over the same car wash for five hours, and the geese were too polite to say anything. At sunset he announced that they had arrived.",
@@ -3960,6 +4236,12 @@
    "signature": "Don’t Quote Me",
    "image": "creatures/gossijocy.jpg",
    "tile": "creatures/gossijocy-tile.jpg",
+   "box": [
+    3.0,
+    17.0,
+    77.0,
+    93.0
+   ],
    "looks": "A small lavender goblin with long dark purple hair, one curl standing straight up, huge pointed ears, sly yellow cat eyes with dark marks under them, tiny fangs, black claws and a little chalkboard sign on a chain with her name and a heart on it.",
    "backstory": "She grew up under a footbridge where everyone stopped to talk, and she heard forty years of secrets before she said a word of her own. One day a rumor traveled so fast it tore a hole between universes. She jumped in after it to hear how it ended. She made the sign herself, so people would spell her name right when they talked about her.",
    "weird": "Gossijocy sat on a rock and told a creek one small secret about a frog. Creeks repeat everything, and the story got better at every bend. By the time it reached the next town, the frog was married, bankrupt and wanted in two counties. The frog has asked for a correction, and she says she’s looking into who started it.",
@@ -4047,6 +4329,12 @@
    "signature": "Return Policy",
    "image": "creatures/truumkinite.jpg",
    "tile": "creatures/truumkinite-tile.jpg",
+   "box": [
+    15.0,
+    5.0,
+    42.0,
+    96.0
+   ],
    "looks": "A small, pale-furred monkey with big round ears, amber eyes, a worried frown and a sweep of golden hair, dressed in a navy suit, a long red tie and polished black shoes, with both hands in his pockets.",
    "backstory": "He was an ordinary canyon monkey until a suitcase fell out of another universe and landed on him. The suit inside fit perfectly, which he took as a sign. The static from the trip lifted his hair into one golden swoop, and no wind has moved it since. Now everyone assumes he works there, and he’s too polite to say he doesn’t.",
    "weird": "Truumkinite went to the Grand Canyon gift shop and tried to return the canyon, because it had a hole in it. The clerk said he’d need a receipt. He has been standing at the rim with his hands in his pockets ever since, looking for it.",
@@ -4134,6 +4422,12 @@
    "signature": "Surprise It’s Me",
    "image": "creatures/sneakazore.jpg",
    "tile": "creatures/sneakazore-tile.jpg",
+   "box": [
+    34.0,
+    31.0,
+    67.0,
+    90.0
+   ],
    "looks": "A chunky, rain-soaked brown owl with a pale round face, enormous glossy black eyes, a beak stuck wide open in a gasp, one long feathery arm with black claws, and big fuzzy feet, usually seen peeking around the side of something.",
    "backstory": "He hatched in a coat closet during a surprise party that got called off. Nobody told him. He practiced his surprised face for so many years that it stuck, and he has been waiting for the right moment to jump out ever since.",
    "weird": "Sneakazore spent nine hours hiding behind a tree on a busy sidewalk, playing hide and seek with people who didn’t know they were playing. He gasped out loud every time someone walked by, and nobody looked. The only one who noticed him was a city tree inspector, who took him for part of the trunk and scheduled him for a trim in March.",
@@ -4308,6 +4602,12 @@
    "signature": "Open Door Policy",
    "image": "creatures/brickeldoor.jpg",
    "tile": "creatures/brickeldoor-tile.jpg",
+   "box": [
+    16.0,
+    2.0,
+    49.0,
+    97.0
+   ],
    "looks": "A blocky walking stack of old red brick with a square brick head set inside a weathered wooden door frame, a single brass doorknob in the middle of his face, a jacket made from two old wooden door panels with the hinges still on, and baggy gray shorts.",
    "backstory": "He was the back door of a brick bakery until the owners bricked him over. He didn’t like being walled in, so one night he left and took the wall with him. The doorknob is his whole face: he can’t see, but he feels every footstep through the ground. Some say every Poki Multi Versal Creature arrived through him. He neither confirms nor denies it, since he has no mouth.",
    "weird": "Brickeldoor went to the beach to get a tan and stood perfectly still for six hours. Brick does not tan, but beachgoers kept knocking on him to see if anyone was home. Around 3 p.m. he finally answered, and a seagull walked through him into another universe. It came back twenty minutes later wearing a tiny hat.",
@@ -4391,6 +4691,12 @@
    "signature": "Uninvited Bisque",
    "image": "creatures/ladlemander.jpg",
    "tile": "creatures/ladlemander-tile.jpg",
+   "box": [
+    52.0,
+    26.0,
+    86.0,
+    61.0
+   ],
    "looks": "A stocky orange salamander with a golden belly, big round amber eyes and a permanent friendly grin. Overlapping steel plates run down his back and cover his shoulders and legs like a knight’s armor. His tail curls up into a polished steel ladle he uses for stirring, serving, waving hello and blocking criticism.",
    "backstory": "It hatched in the walk-in fridge of a 24-hour diner and was raised on the night cook’s leftovers. It cannot stand anyone being hungry. It shows up with soup uninvited, usually around 3 a.m., often somewhere soup does not belong. People who keep one say they wake up to a full bowl on the nightstand every single day.",
    "weird": "Ladlemander set up a soup stand at the top of a ski lift and ladled minestrone into the cupped gloves of skiers as they rode past. It has been asked to leave by four separate ski patrollers and has served all four of them soup.",
@@ -4474,6 +4780,12 @@
    "signature": "Strongly Worded Gust",
    "image": "creatures/grumbloon.jpg",
    "tile": "creatures/grumbloon-tile.jpg",
+   "box": [
+    3.0,
+    28.0,
+    59.0,
+    100.0
+   ],
    "looks": "A wrinkled, gray, half-deflated weather balloon slumped into the shape of a very tired bird. He has a hooked gray beak, two heavy-lidded eyes that look permanently unimpressed, a few scruffy tufts of feather, one ragged wing, and a frayed rope still knotted at his side. He says the rope is “from the incident” and won’t say which incident.",
    "backstory": "A weather station’s balloon got stuck in an oak tree for eleven years and soaked up every complaint people shouted at the local forecast. It came down convinced it personally causes all weather. It reads rain reviews online and takes them very hard. It carries a clipboard of grievances and keeps adding to it.",
    "weird": "Grumbloon filed a small claims lawsuit against a thunderstorm for “excessive volume after 10 p.m.” It is representing itself, wearing a tiny powdered wig, and has already been told to stop objecting to the lightning.",

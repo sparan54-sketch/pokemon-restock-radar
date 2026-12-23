@@ -128,3 +128,28 @@ def test_page_shows_real_pokemon_artwork_and_tcg_images():
     assert "youtube-nocookie.com/embed" in html
     assert 'id="refs"' in html
     assert "Where to look" not in html
+
+
+def test_creature_thumbnails_are_framed_on_the_creature():
+    """Every square thumbnail is cut around the creature's box, not a fixed spot near the top (Dec 23, 2026: bodies and faces were cut off).
+
+    box = left, top, right, bottom of the creature in percent of its picture. Butcherdicadoris has none: his public pictures are cropped by hand."""
+    import json
+    from PIL import Image, ImageChops, ImageStat
+    docs = ROOT / "docs"
+    for c in json.loads((docs / "data" / "creatures.json").read_text())["creatures"]:
+        if c["name"] == "Butcherdicadoris":
+            continue
+        assert len(c.get("box") or []) == 4, f"{c['name']} has no box"
+        im = Image.open(docs / c["image"]).convert("RGB")
+        w, h = im.size
+        x0, y0, x1, y1 = c["box"][0] * w / 100, c["box"][1] * h / 100, c["box"][2] * w / 100, c["box"][3] * h / 100
+        most = min(w, h)
+        side = min(most, max((x1 - x0) * 1.16, (y1 - y0) * 1.16, most * .72))
+        left = min(max((x0 + x1 - side) / 2, 0), w - side)
+        top = min(max((y0 + y1 - side) / 2 if y1 - y0 <= side * .98 else y0 - side * .05, 0), h - side)
+        want = im.resize((60, 60), box=(left, top, left + side, top + side))
+        got = Image.open(docs / c["tile"]).convert("RGB")
+        assert got.size == (400, 400), c["tile"]
+        off = sum(ImageStat.Stat(ImageChops.difference(want, got.resize((60, 60)))).mean) / 3
+        assert off < 6, f"{c['name']}: thumbnail isn't framed on its box (off by {off:.1f})"
