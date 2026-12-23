@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -61,7 +61,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:4a936f7e11842555@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Best Buy Canada Begins Selling Pokémon Cards\, Starting With 30th Anniversary Drop
@@ -69,8 +69,26 @@ DESCRIPTION:Best Buy · drop or drawing · Best Buy
 LOCATION:Best Buy
 END:VEVENT
 BEGIN:VEVENT
+UID:7c2bd893fcb850a1@pokemon-restock-radar
+DTSTAMP:20261223T203759Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Enter the Pokémon Trading Card Game Charizard X ex Ultra-Premium Collection raffle at Target for $129.99🎯 ➡️ Hit the red “Enter Future Drawings” button
+DESCRIPTION:Enter the Pokémon Trading Card Game Charizard X ex Ultra-Premium Collection raffle at Target for $129.99🎯 ➡️ Hit the red “Enter Future Drawings” button X · $129.99 · Target
+LOCATION:Target
+END:VEVENT
+BEGIN:VEVENT
+UID:3605ec540a7b157d@pokemon-restock-radar
+DTSTAMP:20261223T203759Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Pokemon market has crashed 47% since October. Is this the bottom\, or will we see a bigger drop coming?
+DESCRIPTION:drop or drawing · sealed and market discussion · Multiple / TBD
+LOCATION:Multiple / TBD
+END:VEVENT
+BEGIN:VEVENT
 UID:21d8e4b9e72183a2@pokemon-restock-radar
-DTSTAMP:20261223T145137Z
+DTSTAMP:20261223T203759Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎯 6 Pokémon TCG drawings are live at Target! The Night UPC\, Mew Figure Collection\, Hop’s Zacian ex\, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday\, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’
