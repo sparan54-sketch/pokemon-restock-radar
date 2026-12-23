@@ -2,6 +2,93 @@
  "updated": "2026-12-23",
  "creatures": [
   {
+   "no": "054",
+   "name": "Knotholazuli",
+   "date": "2026-12-23",
+   "types": [
+    "Bug",
+    "Crystal"
+   ],
+   "height": "5 ft 2 in",
+   "weight": "88 lb",
+   "signature": "Fourteen Horn Tally",
+   "image": "creatures/knotholazuli.jpg",
+   "tile": "creatures/knotholazuli-tile.jpg",
+   "looks": "A five-foot stick insect built like a young tree, with bark-brown chitin, six twiggy legs, a crown of exactly fourteen cloudy blue quartz horns tipped in orange, a small hinged knothole door in its chest, and a plain orange and blue ball cap hooked on horn number nine.",
+   "backstory": "It hatched from an egg wedged in the upper deck of a ballpark during a rain delay, and quartz grew wherever the organ music hit it. It is autistic, a fact it states the way it states the starting lineup, and its field guide entry was approved only after it submitted eleven corrections. It has eaten the same lunch for 6,012 days: one hot dog bun, no hot dog, at 12:10. The Mets have rewarded this loyalty roughly as often as you would expect.",
+   "weird": "During lost and found hours at St. Odwin's, it sorted the whole unclaimed box into a batting order, placing 41 single gloves along the front pew by fielding position and benching an umbrella for attitude. At 12:09 it shut its knothole on the last mitten and sprinted up the center aisle toward the parish hall. The church ladies already had the bun on a plate, because the bun has been on that plate at 12:10 since before the current roof.",
+   "notes": [
+    [
+     "Personality",
+     "Direct, joyful and extremely precise. It does not do small talk, but it will happily do four hours of large talk about the 1986 season. Lunch makes its horns ring faintly."
+    ],
+    [
+     "Habits",
+     "It sits in the same pew seat, third row, aisle side, and keeps score of the hymns. It wears its cap on horn nine only. Horn ten is for away games."
+    ],
+    [
+     "The knothole",
+     "A small hinged door in its chest opens onto a dry filing space lined with quartz. It currently holds scorecards, one pencil and a mitten it has ruled a utility player."
+    ],
+    [
+     "Does it evolve?",
+     "It says wait till next year, and has said so every year."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Box Score Recall",
+    "effect": "If the foe uses the same move two turns in a row, the second use deals half damage to this creature"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 85,
+    "Defense": 110,
+    "Sp. Atk": 60,
+    "Sp. Def": 80,
+    "Speed": 55,
+    "Total": 460
+   },
+   "moves": [
+    {
+     "name": "Fourteen Horn Tally",
+     "type": "Bug",
+     "category": "Physical",
+     "power": "25",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits 2 to 5 times in one turn"
+    },
+    {
+     "name": "Quartz Curveball",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to lower the target's Sp. Def by 1 stage"
+    },
+    {
+     "name": "Seventh Inning Molt",
+     "type": "Bug",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Cures the user's status condition and raises its Defense by 1 stage"
+    },
+    {
+     "name": "Facet Grand Slam",
+     "type": "Crystal",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "User takes recoil equal to 1/4 of the damage dealt"
+    }
+   ]
+  },
+  {
    "no": "050",
    "name": "Beadlehonk",
    "date": "2026-12-23",
