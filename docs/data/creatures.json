@@ -2,6 +2,179 @@
  "updated": "2026-12-23",
  "creatures": [
   {
+   "no": "056",
+   "name": "Hubert the Adieu",
+   "date": "2026-12-23",
+   "types": [
+    "Gear"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "31 lb",
+   "signature": "Adieu Sneeze",
+   "image": "creatures/hubert-the-adieu.jpg",
+   "tile": "creatures/hubert-the-adieu-tile.jpg",
+   "looks": "A small round pig made entirely of pale yellow Swiss cheese with holes going clean through its body, worn brass cogs visible turning inside the holes, oily brass trotter joints, a cog-rimmed snout, and a brass wind-up key always turning on its back.",
+   "backstory": "A clockmaker stored a wheel of cheese inside a grandfather clock for one winter, and by spring the cheese had hooves and opinions. Its sneeze has always come out as a polite French goodbye, which has ended many conversations it wanted to continue. It is intensely proud of its smallest cog, which is the size of a lentil and does nothing. It shows this cog to everyone, in order of arrival.",
+   "weird": "At the mattress testing lab this morning, it climbed onto test mattress 14 to show a technician its smallest cog just as the intercom announced that the soup of the day was minestrone. It then sneezed \"adieu\", and three technicians waved and wished it safe travels. It stayed on mattress 14 for four more hours.",
+   "notes": [
+    [
+     "Personality",
+     "Cheerful, formal and convinced that its smallest cog is of public interest. It accepts compliments on the cog with a small bow. It has not noticed that the compliments are mostly about the bow."
+    ],
+    [
+     "Habits",
+     "It winds itself each morning by backing into a door frame. It keeps a count of how many people have said goodbye to it while it was still in the room, currently 412."
+    ],
+    [
+     "The smallest cog",
+     "Located in the third hole from the left, it is the size of a lentil and connects to nothing. Hubert polishes it twice a day."
+    ],
+    [
+     "Does it evolve?",
+     "It ages, which the label says is the same thing."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Ventilated",
+    "effect": "Contact moves used against this creature have their accuracy reduced to 80% as they may pass through a hole"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 60,
+    "Defense": 45,
+    "Sp. Atk": 90,
+    "Sp. Def": 70,
+    "Speed": 50,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "Adieu Sneeze",
+     "type": "Gear",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Deals damage, then the user switches out to another party member"
+    },
+    {
+     "name": "Key Crank",
+     "type": "Gear",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Sp. Atk and Speed by 1 stage each"
+    },
+    {
+     "name": "Clean Through",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "The user is protected from all moves this turn; likely to fail if used in succession"
+    },
+    {
+     "name": "Grand Cog Gust",
+     "type": "Gear",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "30% chance to lower the target's Sp. Def by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "055",
+   "name": "Whatthehammerrr",
+   "date": "2026-12-23",
+   "types": [
+    "Fighting",
+    "Time"
+   ],
+   "height": "5 ft 2 in",
+   "weight": "187 lb",
+   "signature": "Rimshot Wallop",
+   "image": "creatures/whatthehammerrr.jpg",
+   "tile": "creatures/whatthehammerrr-tile.jpg",
+   "looks": "A stocky, upright shark-shrimp about the size of a drummer, with a wide flat hammerhead whose left half is glossy new slate-blue and whose right half is rusted, faded gray, two spring-loaded club fists folded under its chin like a mantis shrimp's, and a fan of segmented tail plates, holding a pair of chewed wooden drumsticks.",
+   "backstory": "It was once a reef drummer that got stuck between two tempos when a tide clock broke, and one half of its body aged forward while the other stayed behind. Now it cannot hear a song without arguing about whether it is dragging or rushing. It carries drumsticks everywhere and corrects people's walking pace.",
+   "weird": "Today it walked into an android dating agency during a garage band rehearsal and stood in the doorway as the drummer, a lanky android with a clipboard-sized name tag, counted in the first song. It silently held up one club fist, tapped the beat on the front desk, and the whole band realized they had been playing at three different speeds. The android drummer then asked it for a date, and it said the date would have to be at 112 beats per minute.",
+   "notes": [
+    [
+     "Personality",
+     "It is stern, precise and always sure it is the only one keeping time. It says 'again from the top' even to strangers at bus stops."
+    ],
+    [
+     "Habits",
+     "It taps its club fists on every surface it passes and winces at anything that is off tempo. It rests only when a song has been played correctly twice in a row."
+    ],
+    [
+     "The hammerhead",
+     "The left half of the head is new and glossy while the right is rusted and faded, so it hears every beat twice, slightly apart. It uses the difference to catch anyone who is rushing."
+    ],
+    [
+     "Does it evolve?",
+     "Only when the band finally plays together, which the experts say is a long way off."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Backbeat Grudge",
+    "effect": "When hit by a move, its next Fighting-type move gets a 1.3x power boost and the user's Speed rises by 1 stage if it moves last that turn"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 135,
+    "Defense": 85,
+    "Sp. Atk": 40,
+    "Sp. Def": 65,
+    "Speed": 95,
+    "Total": 500
+   },
+   "moves": [
+    {
+     "name": "Rimshot Wallop",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Has a 20% chance to flinch the target; always hits first if the target used a Status move last turn"
+    },
+    {
+     "name": "Paradiddle Pummel",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "40",
+     "accuracy": "100%",
+     "pp": "25",
+     "effect": "Hits 2 to 5 times in a row"
+    },
+    {
+     "name": "Half-Rusted Beat",
+     "type": "Time",
+     "category": "Special",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Lag Behind",
+     "type": "Time",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Defense by 1 stage and makes it move last for the next 2 turns, but its next attack deals 1.5x damage"
+    }
+   ]
+  },
+  {
    "no": "054",
    "name": "Knotholazuli",
    "date": "2026-12-23",
@@ -85,6 +258,180 @@
      "accuracy": "85%",
      "pp": "5",
      "effect": "User takes recoil equal to 1/4 of the damage dealt"
+    }
+   ]
+  },
+  {
+   "no": "052",
+   "name": "Follovexa",
+   "date": "2026-12-23",
+   "types": [
+    "Poison",
+    "Cosmic"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "48 lb",
+   "signature": "Moonlit Side Effects",
+   "image": "creatures/follovexa.jpg",
+   "tile": "creatures/follovexa-tile.jpg",
+   "looks": "A hovering stingray as wide as a dinner table, with velvety deep navy skin full of faint pinprick stars, dusty gray crater marks along its wings, two wide misty faraway eyes, a violet glassy stinger beaded with venom, a round chrome car mirror growing out of its left shoulder on a stalk of cartilage, and a frilly white paper parasol gripped in the curl of its tail.",
+   "backstory": "It grew up on the sea floor, where nobody ever followed anybody. The first night it came up for air the moon was there, and when it swam a mile to the left the moon was still there. By morning it had grown a mirror. It has moved house eleven times since, and each time it whispers the new address to everyone except the sky.",
+   "weird": "Follovexa went to a wedding held in the drained deep end of a town swimming pool, the one place it was sure the moon couldn't fit. At ten past four the moon came up over the diving board. When the officiant asked if anyone objected, it raised a wing and pointed, and the wedding went ahead anyway. The photos came back this week, and the moon is in every single one, standing right behind it.",
+   "notes": [
+    [
+     "Personality",
+     "Follovexa is sweet, jumpy and very good at remembering birthdays. It only ever sits with its back to a wall, which is hard to arrange for something that is mostly back."
+    ],
+    [
+     "Habits",
+     "It takes three left turns on the way home every night to shake the moon off. On cloudy evenings it relaxes completely and tells people the matter has been dealt with."
+    ],
+    [
+     "The mirror",
+     "It grew in overnight, and it adjusts by itself. Everything in it looks closer than it is, which has not helped."
+    ],
+    [
+     "Does it evolve?",
+     "It was about to once, but it had the feeling somebody was watching."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Objects in Mirror",
+    "effect": "Moves with increased priority lose that priority when they are aimed at it, because it saw them coming"
+   },
+   "stats": {
+    "HP": 60,
+    "Attack": 50,
+    "Defense": 55,
+    "Sp. Atk": 95,
+    "Sp. Def": 80,
+    "Speed": 100,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Moonlit Side Effects",
+     "type": "Poison",
+     "category": "Special",
+     "power": "85",
+     "accuracy": "95%",
+     "pp": "10",
+     "effect": "30% chance to poison, paralyze or confuse the target, picked at random"
+    },
+    {
+     "name": "It's Behind Me",
+     "type": "Cosmic",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "30% chance to make the target turn around and flinch"
+    },
+    {
+     "name": "Venom Tailgate",
+     "type": "Poison",
+     "category": "Physical",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Hits before a target that is trying to switch out, and for double damage"
+    },
+    {
+     "name": "Parasol Duck",
+     "type": "Cosmic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Protects the user this turn and raises its Sp. Def by 1 stage; fails if used twice in a row"
+    }
+   ]
+  },
+  {
+   "no": "051",
+   "name": "Tallowreeve",
+   "date": "2026-12-23",
+   "types": [
+    "Ground",
+    "Water"
+   ],
+   "height": "3 ft 4 in",
+   "weight": "236 lb",
+   "signature": "Nine Foot Flop",
+   "image": "creatures/tallowreeve.jpg",
+   "tile": "creatures/tallowreeve-tile.jpg",
+   "looks": "A squat, waist-high walrus made entirely of glossy white porcelain with hand-painted cobalt blue vines and hairline cracks, a round teapot belly, a small knobbed lid for the top of its head, two tusks that are steaming teapot spouts, bristly wire whiskers, and a big curved china handle on its back with a worn wooden yardstick tucked through it.",
+   "backstory": "It began as a teapot on the top shelf of a village measuring office, where it spent ninety years looking down on everybody. When the shelf finally gave way, it grew flippers out of pure shock and discovered that it came up to most people's belts. It has not accepted this. It carries the office yardstick everywhere so that nobody else can use it.",
+   "weird": "At the yearly block party in an orbiting greenhouse, Tallowreeve told all the neighbors it was nine feet tall. They were too polite to check, so they raised the string lights, moved the tomato vines and asked it to change a bulb in the ceiling. It has been standing under that bulb with both flippers up since lunch, telling people it just doesn't want to show off.",
+   "notes": [
+    [
+     "Personality",
+     "Tallowreeve is jolly, generous with its tea and dishonest about exactly one subject. It compliments everyone on their height, then adds a foot and says it is a little more than that itself."
+    ],
+    [
+     "Habits",
+     "It stands on steps, crates and slightly thicker rugs whenever a camera comes out. It ducks under every doorway, including garage doors."
+    ],
+    [
+     "The yardstick",
+     "The numbers have been scratched off and repainted so that three inches count as a foot. It offers to measure other people for free and has never once been taken up on it twice."
+    ],
+    [
+     "Does it evolve?",
+     "It says it already did, and that you should have seen how short it was before."
+    ]
+   ],
+   "level": 33,
+   "ability": {
+    "name": "Rounding Up",
+    "effect": "Takes 25% less damage from any attacker that is taller than it, which is nearly all of them"
+   },
+   "stats": {
+    "HP": 100,
+    "Attack": 85,
+    "Defense": 55,
+    "Sp. Atk": 80,
+    "Sp. Def": 85,
+    "Speed": 25,
+    "Total": 430
+   },
+   "moves": [
+    {
+     "name": "Nine Foot Flop",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Falls over from the height it claims to be; the user takes 1/8 of its max HP in recoil"
+    },
+    {
+     "name": "Twin Spout Scald",
+     "type": "Water",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Pours from both tusks at once; 20% chance to burn the target"
+    },
+    {
+     "name": "Yardstick Whack",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Power doubles if the target is taller than the user"
+    },
+    {
+     "name": "Tippy Toe Tower",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Attack and Sp. Def by 1 stage each, but lowers its Speed by 1 stage"
     }
    ]
   },
