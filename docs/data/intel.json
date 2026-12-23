@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T19:14+00:00",
+ "updated": "2026-12-23T00:25+00:00",
  "restocks": [
   {
-   "item": "Pokemon TCG: 151 Binder Collection",
+   "item": "Pokemon TCG: Prismatic Evolutions Booster Bundle",
    "store": "Amazon",
-   "price": 24.99,
-   "date": "2026-12-22",
+   "price": 86.87,
+   "date": "2026-12-23",
    "source": "Restockd",
    "image": ""
   },
@@ -13,14 +13,6 @@
    "item": "Pokemon TCG: Charizard ex Special Collection",
    "store": "Amazon",
    "price": 42.19,
-   "date": "2026-12-22",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Paldean Fates Tech Sticker Collection",
-   "store": "Amazon",
-   "price": 32.03,
    "date": "2026-12-22",
    "source": "Restockd",
    "image": ""
@@ -34,7 +26,7 @@
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684456_200w.jpg"
   },
   {
-   "item": "Pokemon TCG: Valentine's Box",
+   "item": "Pokemon TCG: 151 Binder Collection",
    "store": "Amazon",
    "price": 24.99,
    "date": "2026-12-22",
@@ -42,28 +34,20 @@
    "image": ""
   },
   {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "item": "Pokemon TCG: Paldean Fates Tech Sticker Collection",
    "store": "Amazon",
-   "price": 179.99,
+   "price": 32.03,
    "date": "2026-12-22",
    "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+   "image": ""
   },
   {
-   "item": "Pokemon TCG: Perfect Order Elite Trainer Box",
-   "store": "Walmart",
-   "price": 69.0,
+   "item": "Pokemon TCG: Valentine's Box",
+   "store": "Amazon",
+   "price": 24.99,
    "date": "2026-12-22",
    "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/672401_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Pitch Black Booster Bundle",
-   "store": "Walmart",
-   "price": 34.88,
-   "date": "2026-12-22",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/692942_200w.jpg"
+   "image": ""
   }
  ],
  "pokedata": [
@@ -249,8 +233,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123430,
-   "online": 17860,
+   "members": 123440,
+   "online": 21582,
    "source": "Discord"
   },
   {
@@ -258,8 +242,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105562,
-   "online": 18320,
+   "members": 105565,
+   "online": 21764,
    "source": "Discord"
   },
   {
@@ -267,8 +251,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69928,
-   "online": 8571,
+   "members": 69916,
+   "online": 10203,
    "source": "Discord"
   },
   {
@@ -276,8 +260,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22529,
-   "online": 4252,
+   "members": 22534,
+   "online": 4489,
    "source": "Discord"
   },
   {
@@ -285,8 +269,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7101,
-   "online": 1483,
+   "members": 7107,
+   "online": 1688,
    "source": "Discord"
   },
   {
@@ -294,8 +278,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4841,
-   "online": 703,
+   "members": 4842,
+   "online": 792,
    "source": "Discord"
   },
   {
@@ -304,7 +288,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3628,
-   "online": 577,
+   "online": 627,
    "source": "Discord"
   },
   {
@@ -312,8 +296,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2627,
-   "online": 292,
+   "members": 2628,
+   "online": 355,
    "source": "Discord"
   }
  ],
