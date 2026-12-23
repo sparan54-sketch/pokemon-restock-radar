@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:09+00:00",
+ "updated": "2026-12-23T14:50+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -75,6 +75,17 @@
   }
  ],
  "drawings": [
+  {
+   "item": "Best Buy Canada Begins Selling Pokémon Cards, Starting With 30th Anniversary Drop",
+   "date": "2026-12-23",
+   "kind": "drawing",
+   "where": "Best Buy",
+   "source": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkFPUW9sTEZaeEtpd0NORGx2NHhlOVpIdUtxYXBDSEFkZmViU21zc1ZhSkp6WGN4LUFGYXhVa2kzTHg2LTRpazdpWWZndnpWR29tdUxXZ2dINWI3R254UFZNeVg1LWwtWU9QcDFqejBhc3gyc0IzMmRyMU5YTm9GSThtT0Y2ODNqNHhVOGo2SWxLeGc5VHNNVw?oc=5",
+   "contents": "Best Buy · drop or drawing",
+   "price": "",
+   "image": ""
+  },
   {
    "item": "🎯 6 Pokémon TCG drawings are live at Target! The Night UPC, Mew Figure Collection, Hop’s Zacian ex, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’",
    "date": "2026-12-23",
@@ -287,6 +298,17 @@
    "image": ""
   },
   {
+   "item": "30 Minutes Left to Enter Sam's Club 30th Celebration Mini Tin Bundle Drawings! Closes at 7PM PT!",
+   "date": "2026-12-22",
+   "kind": "drawing",
+   "where": "Sam's Club",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uRUpRVDI0U3c2dlNEX0RRYjBFMnNvMmwtSHdfNjF4dHN1bVRpSEpjNm1tUFFlcmVJakRwdXNITkxyOGQtMTgtNG1yY215eUdpMEJ1TGphcURSdEc1Y3pyQ3pUeVZhbW8?oc=5",
+   "contents": "Sam's Club · drop or drawing · deal",
+   "price": "",
+   "image": ""
+  },
+  {
    "item": "🚨 NEW POKÉMON PRODUCT LOADED AT COSTCO CANADA! 🇨🇦 The Ascended Heroes 5 Mini Tin + 5 Promo Card Collection has officially loaded on Costco's website! 👀 Join early queue: •5 Ascended Heroes Mini Tins •5 Pokémon",
    "date": "2026-12-21",
    "kind": "drawing",
@@ -339,17 +361,6 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BOWh3UmVaMHIxNlhVSHB1c0NOWHZPNjJhelJNREozRmp4MUI4UU1xSGM3X0FTejRqQ2tmZ1l3SENYbEdBRjlPOTlObUlGeGhHM1FSNktUb25HMVNDQk42V3FIdw?oc=5",
    "contents": "Walmart · $34.88 · drop or drawing · at or under the store ceiling · deal",
    "price": "$34.88",
-   "image": ""
-  },
-  {
-   "item": "💫 New Sam's Club 30th Celebration Draws Now Live! Entries Accepted Until 10PM EST / 7PM PST Tonight! Enter Draw Here: • 30th Celebration 4 Mini Tins Bundle, Both Versions (8 packs for $34.98) = $4.37/pack Club and Plus Mem",
-   "date": "2026-12-21",
-   "kind": "drawing",
-   "where": "Sam's Club",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82bkh5SXpXeWtGVTdONXJVaE1Va3ZzdzR0eG43WXpZeThlMTdlTFlWNUlMd21tX2w4YlVKTFgtZGtEZEc1dUJBdmIzc21VczRZYmRKRmlFNWQzN3NXdko2SnJvSQ?oc=5",
-   "contents": "Sam's Club · $4.37 · drop or drawing · at or under the store ceiling · deal",
-   "price": "$4.37",
    "image": ""
   },
   {
@@ -441,17 +452,6 @@
    "image": ""
   },
   {
-   "item": "New Sam’s Club Drawing LIVE! 🚨 This time BOTH variants of the 30th Celebration 4 Mini Tins + Promo Cards Bundle are up at the same time (Moltres/Umbreon/Mewtwo/Toxtricity & Espeon/Pika/Mew/Lapras)! ⬇️ Price b",
-   "date": "2026-12-21",
-   "kind": "drawing",
-   "where": "Multiple / TBD",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iTEstTG0wTVNFbUNCUlFFc2ZMTHI1R1JsVFVPVUR4eDRKU2FEaDd3NGtyZTNzNFhfRUIwVjV3S0s3NTFJV1ptVnM2ZVQ5cVVtOHNZdXdJZF9LdW02RDhBa3FPN2J4OUU?oc=5",
-   "contents": "drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
    "item": "More Pokémon Products available at Walmart via Queues Tonight at 9pm EST/6pm PST Including Perfect Order ETBs and Pitch Black Booster Bundles",
    "date": "2026-12-21",
    "kind": "drawing",
@@ -507,17 +507,6 @@
    "image": ""
   },
   {
-   "item": "Destined Rivals ETB, Unova Heavy Hitters Collection & More Walmart Drawings Today at 2PM PT! All Direct Links + Info! 🔥 Destined Rivals Elite Trainer Box: Unova Heavy Hitters Premium Collection: 30th Celeb",
-   "date": "2026-12-21",
-   "kind": "drawing",
-   "where": "Walmart",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJTUkzcVVmTHRxUks2Szl4d0VfN0I0azJiZWZmbUZtR2RPeWsyS1k2MmZYZzgxM2xpNDMxcnhVU2E0WnVhdGxoaDkzU2ZCSzVwM3BRODFnZUxndUFaYVUxQ2d2YW0xSm8?oc=5",
-   "contents": "Walmart · drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
    "item": "Destined Rivals ETB, Unova Heavy Hitters Collection & More Drops Going Live Soon at Walmart: Destined Rivals Elite Trainer Box: Unova Heavy Hitters Premium Collection: 30th Celebrat",
    "date": "2026-12-21",
    "kind": "drawing",
@@ -548,17 +537,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZmUzem1hbENlNE1qY1JUR29RVThzZVZSVm1nM2FMRi1EVHFnaTFCaHF3bng2TmdabzlMaWE1NzRnd1V4eDhYNE5iTzNldVNqZllBdUdJYnN5ZkZFTFpuMGFvVVhObkk?oc=5",
    "contents": "Walmart · $39.97 · drop or drawing · at or under the store ceiling · deal",
    "price": "$39.97",
-   "image": ""
-  },
-  {
-   "item": "30th Celebration Mini Tin 4-Pack Bundle Drawings Live at Sam's Club! Enter by 7PM PT! 🎉 Club Membership: Plus Membership: Membership Required. Limit 2. Results w",
-   "date": "2026-12-21",
-   "kind": "drawing",
-   "where": "Sam's Club",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UGVVamw2dWVVZUlRN19ydHpabEJsYUxtMmsxbUl3Wk93amVZSlI3cHBzSnltcVNIb1NCZVRPVElfS3RoZnZDWURXYzNWQXcySXhFNHc4RlZ2TmlUNndzWExnQ1pEVzA?oc=5",
-   "contents": "Sam's Club · drop or drawing · deal",
-   "price": "",
    "image": ""
   },
   {

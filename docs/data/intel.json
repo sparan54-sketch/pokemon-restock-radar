@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:10+00:00",
+ "updated": "2026-12-23T14:51+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Chaos Rising Booster Bundle",
@@ -37,14 +37,6 @@
    "item": "Pokemon TCG: 151 Binder Collection",
    "store": "Amazon",
    "price": 24.99,
-   "date": "2026-12-22",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Paldean Fates Tech Sticker Collection",
-   "store": "Amazon",
-   "price": 32.03,
    "date": "2026-12-22",
    "source": "Restockd",
    "image": ""
@@ -233,8 +225,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123465,
-   "online": 17527,
+   "members": 123483,
+   "online": 10909,
    "source": "Discord"
   },
   {
@@ -242,8 +234,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105556,
-   "online": 18318,
+   "members": 105552,
+   "online": 13081,
    "source": "Discord"
   },
   {
@@ -251,8 +243,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69914,
-   "online": 8521,
+   "members": 69920,
+   "online": 6225,
    "source": "Discord"
   },
   {
@@ -270,7 +262,7 @@
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
    "members": 7108,
-   "online": 1371,
+   "online": 1003,
    "source": "Discord"
   },
   {
@@ -278,8 +270,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4843,
-   "online": 673,
+   "members": 4845,
+   "online": 538,
    "source": "Discord"
   },
   {
@@ -288,7 +280,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3629,
-   "online": 346,
+   "online": 303,
    "source": "Discord"
   },
   {
