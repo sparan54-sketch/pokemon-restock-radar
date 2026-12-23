@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "creatures": [
+  {
+   "no": "043",
+   "name": "Orrvikka",
+   "date": "2026-12-23",
+   "types": [
+    "Spore",
+    "Psychic"
+   ],
+   "height": "3 ft 8 in",
+   "weight": "187 lb",
+   "signature": "Foldfall Fungus",
+   "image": "creatures/orrvikka.jpg",
+   "tile": "creatures/orrvikka-tile.jpg",
+   "looks": "A tiger-sized creature draped in loose, wrinkly skin two sizes too big, orange with black stripes that sag into folds and pool around its paws, with pale velvety mushroom caps sprouting along its spine, a faint drift of spores, a thin gray hooded cowl of extra skin pulled over its head, and a small wooden hourglass held in its mouth.",
+   "backstory": "Orrvikka began as a mushroom colony that took shelter in the discarded coat of a large striped cat. The colony learned to foresee things because it spent a great deal of time sitting very still in damp corners. It is solemn and polite, and it is deeply concerned about being punctual. It has never actually harmed anyone, but it likes to stand nearby looking as if it might.",
+   "weird": "This morning it stood in a hotel hallway during school picture day, in line behind a row of children in clip-on ties, with its hood up. A photographer asked it to tilt its chin and it did, and every fold of skin tilted a moment after. It was handed a comb and a ticket for the retake line, and it kept both.",
+   "notes": [
+    [
+     "Personality",
+     "Orrvikka is grave and well mannered, and it nods when spoken to as if it already knows what will be said. It apologizes in advance for anything it may do later."
+    ],
+    [
+     "Habits",
+     "It sleeps standing up in doorways so it can be early to whatever comes next. It folds its skin into neat pleats when it is nervous and unfolds it when it is proud."
+    ],
+    [
+     "The skin",
+     "The skin has room for two more of it, and small mushrooms grow in the deepest creases where nobody checks. Trainers use it as a spare tent."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, and it has been told it will fit into the evolution just fine."
+    ]
+   ],
+   "level": 38,
+   "ability": {
+    "name": "Sporeseer Hush",
+    "effect": "When it enters battle, it predicts the foe's last move: that move has its power lowered by 25% against it for 3 turns"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 70,
+    "Defense": 60,
+    "Sp. Atk": 125,
+    "Sp. Def": 90,
+    "Speed": 55,
+    "Total": 495
+   },
+   "moves": [
+    {
+     "name": "Foldfall Fungus",
+     "type": "Spore",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to lower the target's Special Defense by 1 stage"
+    },
+    {
+     "name": "Gill Gale",
+     "type": "Spore",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to make the target drowsy so it falls asleep next turn"
+    },
+    {
+     "name": "Last Tuesday Vision",
+     "type": "Psychic",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user cannot move on the next turn unless it wins a coin flip"
+    },
+    {
+     "name": "Sag and Pounce",
+     "type": "Psychic",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Raises the user's Defense by 1 stage 50% of the time"
+    }
+   ]
+  },
   {
    "no": "042",
    "name": "Garagodon",
