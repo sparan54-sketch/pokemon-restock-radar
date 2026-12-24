@@ -2,6 +2,99 @@
  "updated": "2026-12-24",
  "creatures": [
   {
+   "no": "064",
+   "name": "Thawmoo",
+   "date": "2026-12-23",
+   "types": [
+    "Time",
+    "Water"
+   ],
+   "height": "4 ft 4 in",
+   "weight": "640 lb",
+   "signature": "Meltwater Moo",
+   "image": "creatures/thawmoo.jpg",
+   "tile": "creatures/thawmoo-tile.jpg",
+   "box": [
+    3.2,
+    23.0,
+    50.2,
+    77.0
+   ],
+   "looks": "A stout cream-and-slate cow with a damp, glossy hide; its left side is fresh and bright with clean dewy fur, its right side is faded gray with a rust-orange patina along the flank; a round brass-rimmed water-clock dial sits where a cow's udder would be, with a glass face half full of slowly sloshing water and a tiny floating hand; it wears a small knitted scarf, smiles with heavy sleepy eyelids, and carries a tin milk pail on one hoof.",
+   "backstory": "Thawmoo was once an ordinary pasture herd's slowest member, until a spring snowfall melted onto a barn clock and the two became one. Since then it has lived half in the new year and half in the old one. It is deeply content and has never once checked whether it is late. It believes every moment is a good one to nap in.",
+   "weird": "Today it stood at the center of a planet-sized yard sale, beside a folding table of mismatched teacups, while a man in a tidy cardigan knelt to propose to his partner. Warm snow drifted down, the dial in its belly sloshed to the top, and Thawmoo gave its one moo of the season right on the word 'yes'. It then fell asleep on the sold sign and was priced at four dollars by mistake.",
+   "notes": [
+    [
+     "Personality",
+     "Thawmoo is warm, patient and permanently half asleep. It greets every visitor with the same slow smile, even if they arrived yesterday."
+    ],
+    [
+     "Habits",
+     "It naps standing up beside any clock that has stopped. It will only drink from a tin pail, and only after the water has finished sloshing."
+    ],
+    [
+     "The belly dial",
+     "The dial holds exactly one pint of water, and its tiny hand points to whichever season is about to start."
+    ],
+    [
+     "Does it evolve?",
+     "Eventually, but it says it will get around to it."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Slow Thaw",
+    "effect": "When hit by an Ice-type move, restores 1/8 of its max HP at the end of each of the next 3 turns"
+   },
+   "stats": {
+    "HP": 110,
+    "Attack": 65,
+    "Defense": 90,
+    "Sp. Atk": 85,
+    "Sp. Def": 95,
+    "Speed": 35,
+    "Total": 480
+   },
+   "moves": [
+    {
+     "name": "Meltwater Moo",
+     "type": "Water",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to lower the target's Special Defense by 1 stage"
+    },
+    {
+     "name": "Belly Dial Splash",
+     "type": "Water",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Power doubles if the user moved after the target this turn"
+    },
+    {
+     "name": "Old Hour Nudge",
+     "type": "Time",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to make the target flinch if the user moves last"
+    },
+    {
+     "name": "Second Spring",
+     "type": "Time",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 50% of the user's max HP and raises its Special Defense by 1 stage"
+    }
+   ]
+  },
+  {
    "no": "063",
    "name": "Stubbrick",
    "date": "2026-12-24",
@@ -463,6 +556,99 @@
      "accuracy": "90%",
      "pp": "10",
      "effect": "The target falls asleep at the end of its next turn; they are not brief"
+    }
+   ]
+  },
+  {
+   "no": "058",
+   "name": "Rumblonk",
+   "date": "2026-12-24",
+   "types": [
+    "Sound",
+    "Steel"
+   ],
+   "height": "1 ft 4 in",
+   "weight": "44 lb",
+   "signature": "Load Bearing Note",
+   "image": "creatures/rumblonk.jpg",
+   "tile": "creatures/rumblonk-tile.jpg",
+   "box": [
+    17.2,
+    34.6,
+    71.4,
+    61.8
+   ],
+   "looks": "A beach-ball-sized living bowling ball of chipped black lacquer with deep plum swirls, two finger holes for eyes with a warm glint inside, a thumb-hole mouth ringed with yellowed ivory piano keys for teeth, two round ears of taut drum skin that visibly tremble, four stubby wooden legs ending in worn red felt piano hammers, and a tail of coiled copper piano wire.",
+   "backstory": "A bowling ball fell off a moving truck and landed in an open piano that was headed for a school. Somebody shut the lid, and that was that for thirty-one years. The hammers raised it, so it has felt feet, lovely posture and a strong sense of rhythm. It still thinks every floor is a keyboard and tries not to step on the wrong part.",
+   "weird": "Two inspectors came to look over a beaver dam and stayed for the beavers' film about building it, shown at dusk on a bedsheet. The credits came up with no music, so Rumblonk rolled along the top of the dam and supplied some, one log for each note. It was a beautiful tune, right up to the last note, which was the log holding back the river.",
+   "notes": [
+    [
+     "Personality",
+     "Rumblonk is cheerful, well mannered and heavier than it realizes. It bows after everything it does, including crossing a room."
+    ],
+    [
+     "Habits",
+     "It takes the stairs whenever there are stairs, because they go down in order. Afterward it waits at the bottom for applause."
+    ],
+    [
+     "The finger holes",
+     "They are its eyes and its mouth, so it does not care for being picked up. People who try report a firm but musical bite."
+    ],
+    [
+     "Does it evolve?",
+     "It was hoping to become a grand, but nobody has a doorway that wide."
+    ]
+   ],
+   "level": 29,
+   "ability": {
+    "name": "Lid Down",
+    "effect": "Takes half damage from Sound moves, and its own Sound moves can't be blocked or muffled"
+   },
+   "stats": {
+    "HP": 65,
+    "Attack": 85,
+    "Defense": 115,
+    "Sp. Atk": 80,
+    "Sp. Def": 60,
+    "Speed": 50,
+    "Total": 455
+   },
+   "moves": [
+    {
+     "name": "Load Bearing Note",
+     "type": "Sound",
+     "category": "Special",
+     "power": "95",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Lowers the target's Defense by 1 stage, because that one was holding something up"
+    },
+    {
+     "name": "Gutter Waltz",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Curves in from the side; ignores any boost to the target's evasiveness"
+    },
+    {
+     "name": "Felt Foot Tiptoe",
+     "type": "Sound",
+     "category": "Physical",
+     "power": "40",
+     "accuracy": "100%",
+     "pp": "25",
+     "effect": "Usually goes first, and very politely"
+    },
+    {
+     "name": "Everyone Stay Seated",
+     "type": "Dark",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "The target can't switch out for 3 turns, in case there is a scene after the credits"
     }
    ]
   },
