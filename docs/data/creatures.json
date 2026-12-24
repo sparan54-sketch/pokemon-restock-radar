@@ -2,6 +2,98 @@
  "updated": "2026-12-24",
  "creatures": [
   {
+   "no": "065",
+   "name": "Fivemoreminnit",
+   "date": "2026-12-23",
+   "types": [
+    "Dream"
+   ],
+   "height": "2 ft 7 in",
+   "weight": "22 lb",
+   "signature": "Snooze Spiral",
+   "image": "creatures/fivemoreminnit.jpg",
+   "tile": "creatures/fivemoreminnit-tile.jpg",
+   "box": [
+    41.0,
+    33.0,
+    88.0,
+    82.0
+   ],
+   "looks": "A knee-high spiral stack of tan and green bamboo poles lashed with weathered twine into tapering coils like a soft-serve swirl, with fog-soft edges, an oversized top ring that is slightly too big for the rest, and a scowling face of knot-holes, clutching a small flat pillow.",
+   "backstory": "It began as a pile of bamboo set aside for a fence that nobody ever built. One night the pile dreamed of being a neat spiral, and in the morning it was one and would not take it back. It has since refused every alarm, rooster and polite cough.",
+   "weird": "Today it boarded a stagecoach in the high desert and claimed the last free seat by sitting in it before the horses were hitched. When the driver announced the stop, it tightened its twine, dug in and rode on to the next three towns. It got off only when asked to make room for a crate of lemons, and glared at the crate.",
+   "notes": [
+    [
+     "Personality",
+     "Fivemoreminnit is dazed but immovable. It will agree with everything you say in a sleepy murmur and then do nothing you suggested. Its scowl is permanent and sincere."
+    ],
+    [
+     "Habits",
+     "It rolls its pillow along with it from town to town and lines the pillow up with the nearest seat. It treats any request to move as a first offer."
+    ],
+    [
+     "The top ring",
+     "The highest coil is a little too large for the rest of the spiral, and it wobbles whenever the creature is told no."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, and it says it will think about it in five more minutes."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Stubborn Doze",
+    "effect": "Cannot be forced to switch out, and if it would flinch, it does not flinch and its Attack rises by 1 stage instead"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 60,
+    "Defense": 95,
+    "Sp. Atk": 70,
+    "Sp. Def": 85,
+    "Speed": 30,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "Snooze Spiral",
+     "type": "Dream",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Dozen Winks Slam",
+     "type": "Dream",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Lowers the user's Speed by 1 stage after hitting"
+    },
+    {
+     "name": "Twine Cinch",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "55",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Traps the target for 4 to 5 turns, dealing 1/16 of its max HP each turn"
+    },
+    {
+     "name": "Dig Heels In",
+     "type": "Dream",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Defense and Special Defense by 1 stage each"
+    }
+   ]
+  },
+  {
    "no": "064",
    "name": "Thawmoo",
    "date": "2026-12-23",
