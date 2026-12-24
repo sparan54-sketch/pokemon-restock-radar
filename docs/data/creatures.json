@@ -1,6 +1,471 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "creatures": [
+  {
+   "no": "063",
+   "name": "Stubbrick",
+   "date": "2026-12-24",
+   "types": [
+    "Rock",
+    "Slime"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "413 lb",
+   "signature": "Stone Stamp",
+   "image": "creatures/stubbrick.jpg",
+   "tile": "creatures/stubbrick-tile.jpg",
+   "box": [
+    8.6,
+    29.3,
+    99.4,
+    80.0
+   ],
+   "looks": "A round, boulder-sized creature with a gray granite shell streaked with wet green translucent gel that pools in its cracks and holds trapped air bubbles and a few half-sunk rubber erasers, with a thick iron-ringed chain-link tail ending in a heavy hook, a flat rubber stamp pad for a belly that leaves a purple inked circle wherever it sits, wearing a tiny knitted red wool scarf and a pair of orange earmuffs in summer, with a scowling heavy brow and a jutting lower lip.",
+   "backstory": "Stubbrick formed when a demolition ball was left overnight in a rubber stamp factory beside a vat of experimental stamp gel. The gel soaked into the stone and the ball woke up convinced it was already finished. It was told twice that it was July. It has been wearing a scarf since March and plans to stop in its own time.",
+   "weird": "Today it was found in the Hargrove Rubber Stamp Works, planted in front of the doorway of the Rush Order room as the experiment bubbled over and ran green across the floor. A foreman asked it to move so the cart could pass, and Stubbrick sat down harder and stamped the floor with a perfect purple circle reading APPROVED. The cart went around it, and the paperwork for that day is now filed under its belly.",
+   "notes": [
+    [
+     "Personality",
+     "Stubbrick has made up its mind and would like the record to show it. It scowls at suggestions, thermometers and anyone holding a calendar."
+    ],
+    [
+     "Habits",
+     "It sits in doorways and stamps whatever is nearest. It swaps its scarf for earmuffs only when the other one gets damp."
+    ],
+    [
+     "The belly pad",
+     "The pad stays slightly damp and prints a clean purple circle on anything it leans on. It cannot be turned off, only sat on."
+    ],
+    [
+     "Does it evolve?",
+     "It says it will think about it, which means no."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Hard Stamp",
+    "effect": "When hit by a contact move, the attacker has a 30% chance of being marked and losing 1 Speed stage"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 105,
+    "Defense": 130,
+    "Sp. Atk": 40,
+    "Sp. Def": 70,
+    "Speed": 25,
+    "Total": 465
+   },
+   "moves": [
+    {
+     "name": "Stone Stamp",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "85",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Gel Wallop",
+     "type": "Slime",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Demolish Ball",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/4 of the damage it deals as recoil"
+    },
+    {
+     "name": "Ink Ooze",
+     "type": "Slime",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 10% chance to lower the target's accuracy by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "062",
+   "name": "Jersey Ripe",
+   "date": "2026-12-24",
+   "types": [
+    "Time",
+    "Fire"
+   ],
+   "height": "2 ft 2 in",
+   "weight": "32 lb",
+   "signature": "Pepper Cob Chomp",
+   "image": "creatures/jersey-ripe.jpg",
+   "tile": "creatures/jersey-ripe-tile.jpg",
+   "box": [
+    5.5,
+    29.4,
+    59.2,
+    65.5
+   ],
+   "looks": "A round, plump tomato-bodied creature whose left half is glossy fresh red and whose right half is wrinkled, faded gray-brown like an ancient dried tomato, with a green leafy crown, a long extra hinged elbow-arm growing from its back that ends in a tiny brass kitchen timer face, short stubby legs, and a big grin, holding a half-eaten red hot pepper like corn on the cob, while a grumpy small gray-blue storm-cloud-colored badger-like roommate with a heavy brow and folded arms sits beside it.",
+   "backstory": "Jersey Ripe grew in a backyard garden where the same plant bloomed on a Tuesday and also in 1974. It has never once been bothered by this. It believes every pepper is a gift and every ballgame is the best ballgame. It lives with a badger-like roommate who sighs at it daily.",
+   "weird": "Today in the Amazon, during a duel that got postponed because both duelists were stuck waiting for a riverboat, Jersey Ripe set up a folding chair on a mossy dock and hummed while eating a ghost pepper cob. Its timer arm rewound the afternoon twice so it could watch the same imaginary inning again. The roommate was handed the scorecard and told to keep score of a game that was not happening.",
+   "notes": [
+    [
+     "Personality",
+     "Jersey Ripe is sweetly clueless and perfectly fine with it. It thinks every stranger came to cheer for the same team. It is always humming."
+    ],
+    [
+     "Habits",
+     "It eats one hot pepper per inning, rotating it like corn on the cob. It bobs its head to a tune only the timer arm knows. It keeps score on its roommate's back."
+    ],
+    [
+     "The timer arm",
+     "The brass timer face on its hinged back arm ticks louder when peppers are hot. It has been stuck at seven minutes since breakfast."
+    ],
+    [
+     "Does it evolve?",
+     "Only into sauce, and it is very happy about that."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Both Ripenesses",
+    "effect": "Each turn, randomly boosts either its Attack or its Defense by 1 stage and lowers the other by 1 stage, never going below -1"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 90,
+    "Defense": 70,
+    "Sp. Atk": 95,
+    "Sp. Def": 65,
+    "Speed": 55,
+    "Total": 460
+   },
+   "moves": [
+    {
+     "name": "Pepper Cob Chomp",
+     "type": "Fire",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to burn the target"
+    },
+    {
+     "name": "Overdue Harvest",
+     "type": "Time",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Power doubles if the target has a status condition"
+    },
+    {
+     "name": "Rewind Inning",
+     "type": "Time",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores 1/2 of the user's max HP and removes its own status conditions"
+    },
+    {
+     "name": "Salsa Sunset",
+     "type": "Fire",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "20% chance to lower the target's Sp. Def by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "061",
+   "name": "Dillowhaler",
+   "date": "2026-12-23",
+   "types": [
+    "Poison",
+    "Candy"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "14 lb",
+   "signature": "Brine Burp",
+   "image": "creatures/dillowhaler.jpg",
+   "tile": "creatures/dillowhaler-tile.jpg",
+   "box": [
+    9.0,
+    33.0,
+    57.0,
+    64.0
+   ],
+   "looks": "A chunky clear lime-gelatin pickle with a crackly golden deep-fried batter crust on its back, slices of cherry and pineapple floating inside its body, a candy-shine surface with sticky fingerprints, a flip phone stuck in its belly like a trapped fruit, and a tiny wrinkled grandparent of the same kind beside it with a droopy, cloudy body and sagging batter.",
+   "backstory": "It was made when a candy maker's fruit gelatin tipped into a fryer next to a barrel of pickles and somehow all of it stayed alive. It is convinced it left the oven on in a kitchen it has never visited. It frets and giggles at the same time, since the worry makes it jumpy and jumpiness makes it ticklish.",
+   "weird": "Today it sat at a very windy cliffside picnic table just as the castle drawbridge began to rise, gripping the tablecloth with both stubby arms and muttering that the oven was definitely on. Its grandparent patiently held the napkins down while a gust tickled the creature, who wobbled so hard that a cherry slid out of its ear and rolled off the cliff. The phone in its belly buzzed, and it answered with, 'Did I turn it off?'",
+   "notes": [
+    [
+     "Personality",
+     "It worries about everything at once and cheerfully admits it. Every compliment makes it check its pockets, though it has none. It giggles when stressed, which is always."
+    ],
+    [
+     "Habits",
+     "It checks the phone in its belly every eleven seconds and leaves the screen smeared with sticky prints. It sleeps standing up in case it needs to run home. Its grandparent keeps a spare oven mitt on hand, just in case."
+    ],
+    [
+     "The phone belly",
+     "The flip phone floats inside the gel like a trapped fruit and lights up whenever it laughs. It has never received a call, but it keeps answering anyway."
+    ],
+    [
+     "Does it evolve?",
+     "Only if someone first confirms the oven is off."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Wobble Brine",
+    "effect": "When hit by a contact move, the attacker has a 30% chance to be poisoned, and Dillowhaler's Speed rises by 1 stage if it was tickled by a move that failed"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 50,
+    "Defense": 70,
+    "Sp. Atk": 95,
+    "Sp. Def": 65,
+    "Speed": 55,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "Brine Burp",
+     "type": "Poison",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "30% chance to poison the target"
+    },
+    {
+     "name": "Sour Gumdrop Toss",
+     "type": "Candy",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Fryer Fizzle",
+     "type": "Poison",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Hits hard; the user takes 1/8 of its max HP as recoil from the hot batter"
+    },
+    {
+     "name": "Sticky Giggle",
+     "type": "Candy",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Attack by 1 stage and has a 50% chance to confuse it for 1 to 3 turns"
+    }
+   ]
+  },
+  {
+   "no": "060",
+   "name": "Hushalupine",
+   "date": "2026-12-23",
+   "types": [
+    "Cosmic",
+    "Ground"
+   ],
+   "height": "1 ft 6 in",
+   "weight": "22 lb",
+   "signature": "Crater Stamp",
+   "image": "creatures/hushalupine.jpg",
+   "tile": "creatures/hushalupine-tile.jpg",
+   "box": [
+    22.5,
+    32.5,
+    76.5,
+    65.5
+   ],
+   "looks": "A baked potato the size of a beach ball with a tight cracked tan-brown skin of matte moon-dust speckled with small crater marks and faint pinprick stars, wrapped in torn crinkled foil that hangs off like a librarian's shawl, with a wide beaming grin split across the front, round paper-thin spectacles perched on a lumpy brow, and a stubby brass handbell held in one short stumpy arm.",
+   "backstory": "Hushalupine fell to earth inside a crate of overdue returns and dug itself into the basement of a reading room before anyone checked the manifest. It took the post of keeper of silence, then discovered it was far better at keeping the opposite. It holds a deep and cheerful grudge against old giraffes, who once shushed it from a great height and who were, it maintains, wrong about the lending period.",
+   "weird": "Today, in a glass-blowing workshop during the awkward silence at a royal banquet, Hushalupine climbed onto the annealing oven and announced the due date of every guest's unreturned goblet. It beamed the whole time, and the foil caught the furnace glow like a party banner. When the head glassblower asked for the goblets back, it stamped each one with a small crater.",
+   "notes": [
+    [
+     "Personality",
+     "Hushalupine is relentlessly sunny, even while ringing a bell at a battlefield. It treats every fight as a lively reading hour that it is leading. It never raises its voice, because its voice only comes in one setting."
+    ],
+    [
+     "Habits",
+     "It stamps a date on anything that stays still too long. It naps in loose soil at the base of a bookcase with its spectacles on. It will not stand next to a tall window."
+    ],
+    [
+     "The foil",
+     "The torn foil is worn as a shawl and rustles every time Hushalupine says a word it thinks is quiet. Trainers report it is audible from the next floor."
+    ],
+    [
+     "Does it evolve?",
+     "It has put in a request for a larger desk and is waiting to hear back."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Overdue Cheer",
+    "effect": "When hit by a super effective move, raises its Attack by 1 stage and its Special Attack by 1 stage, and it smiles about it"
+   },
+   "stats": {
+    "HP": 95,
+    "Attack": 88,
+    "Defense": 110,
+    "Sp. Atk": 72,
+    "Sp. Def": 70,
+    "Speed": 30,
+    "Total": 465
+   },
+   "moves": [
+    {
+     "name": "Crater Stamp",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Silence Fine",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "Deals damage and the target cannot use sound-based moves for 3 turns"
+    },
+    {
+     "name": "Moondust Shush",
+     "type": "Cosmic",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30% chance to lower the target's Special Attack by 1 stage"
+    },
+    {
+     "name": "Orbiting Return Slip",
+     "type": "Cosmic",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/8 of its max HP in recoil and the target's Speed is lowered by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "059",
+   "name": "Vernon Floaty",
+   "date": "2026-12-24",
+   "types": [
+    "Fighting",
+    "Electric"
+   ],
+   "height": "3 ft 2 in",
+   "weight": "9 lb",
+   "signature": "Ribbon Cutting",
+   "image": "creatures/vernon-floaty.jpg",
+   "tile": "creatures/vernon-floaty-tile.jpg",
+   "box": [
+    1.0,
+    18.0,
+    73.0,
+    84.0
+   ],
+   "looks": "A waist-high tapir built entirely of bundled foam pool noodles in sun-faded orange, teal and lime, hollow round ends showing at his ears and feet, with a long bendy noodle snout, small shiny dark eyes, paper napkins clinging to his sides by static, a red satin sash across his chest and an enormous pair of ribbon-cutting scissors.",
+   "backstory": "When the town pool shut for the season, forty-one foam noodles were left in a shed beside a box of old campaign flyers. By spring they had wound themselves into a tapir with views on parking. He has never run for mayor, because nobody has told him he isn't already. He shakes every hand in the room and gives everyone a small shock.",
+   "weird": "The county pickle festival is held inside a covered bridge, and this year the power went out and left everybody with one candle on a barrel. Vernon Floaty declared it the town's new power plant and called for a ribbon cutting. He spoke for twelve minutes, raised the big scissors and snipped the only ribbon he could see, which was the wick.",
+   "notes": [
+    [
+     "Personality",
+     "Vernon is warm, confident and wrong about his job. He remembers everybody's name and promises all of them the same parking space."
+    ],
+    [
+     "Habits",
+     "He builds up enough static in an afternoon to run a table lamp. During the blackout he was asked if he had any ideas, and he didn't mention it."
+    ],
+    [
+     "The scissors",
+     "He carries them everywhere in case something opens. He has cut the ribbon on two bakeries, a car door and somebody's birthday present."
+    ],
+    [
+     "Does it evolve?",
+     "He is not ruling out a run for governor."
+    ]
+   ],
+   "level": 36,
+   "ability": {
+    "name": "Ran Unopposed",
+    "effect": "Opponents can't lower its stats, because it doesn't believe it has any opponents"
+   },
+   "stats": {
+    "HP": 90,
+    "Attack": 80,
+    "Defense": 75,
+    "Sp. Atk": 55,
+    "Sp. Def": 70,
+    "Speed": 60,
+    "Total": 430
+   },
+   "moves": [
+    {
+     "name": "Ribbon Cutting",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Cuts through any barrier or shield on the target's side and removes it"
+    },
+    {
+     "name": "Campaign Handshake",
+     "type": "Electric",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "30% chance to paralyze the target, who was only being polite"
+    },
+    {
+     "name": "Foam Filibuster",
+     "type": "Fighting",
+     "category": "Special",
+     "power": "50",
+     "accuracy": "95%",
+     "pp": "15",
+     "effect": "Traps the target for 4 to 5 turns and does a little damage each turn"
+    },
+    {
+     "name": "Few Brief Remarks",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "The target falls asleep at the end of its next turn; they are not brief"
+    }
+   ]
+  },
   {
    "no": "057",
    "name": "Hoohahachew",
