@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:37+00:00",
+ "updated": "2026-12-24T00:46+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -76,13 +76,37 @@
  ],
  "drawings": [
   {
-   "item": "Best Buy Canada Begins Selling Pokémon Cards, Starting With 30th Anniversary Drop",
+   "item": "WALMART LOTTERY DECEMBER 21ST",
+   "date": "2027-12-21",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5",
+   "contents": "Walmart · drop or drawing · collector-reported deal · deal",
+   "price": "",
+   "image": ""
+  }
+ ],
+ "past": [
+  {
+   "item": "🎯 6 Pokémon TCG drawings are live at Target! The Night UPC, Mew Figure Collection, Hop’s Zacian ex, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’",
    "date": "2026-12-23",
    "kind": "drawing",
-   "where": "Best Buy",
-   "source": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkFPUW9sTEZaeEtpd0NORGx2NHhlOVpIdUtxYXBDSEFkZmViU21zc1ZhSkp6WGN4LUFGYXhVa2kzTHg2LTRpazdpWWZndnpWR29tdUxXZ2dINWI3R254UFZNeVg1LWwtWU9QcDFqejBhc3gyc0IzMmRyMU5YTm9GSThtT0Y2ODNqNHhVOGo2SWxLeGc5VHNNVw?oc=5",
-   "contents": "Best Buy · drop or drawing",
+   "where": "Target",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QUVFtbTMycnpPM3NBSHFaZnRYMW5HR1BwV0RTVkdUaDh1eFdYZlhiRzZwN2VRdllreVkwc1VFMTZwY21xektCUjNHc1ppWXRLZUJoVDhpYV8tZ2cwREl1aUZ3LUxZa2c?oc=5",
+   "contents": "Target · $249.99 · drop or drawing · above the store ceiling · deal",
+   "price": "$249.99",
+   "image": ""
+  },
+  {
+   "item": "The Pokemon market has crashed 47% since October. Is this the bottom, or will we see a bigger drop coming?",
+   "date": "2026-12-23",
+   "kind": "drawing",
+   "where": "Multiple / TBD",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0laS0JpN3FremtEZC04aVRXZTZBbjBMZF9jTVg3WV9ST0l5dWhjS21vNm1BdUZMN3RJVU9YWVNNU2l6MUU0UjNXUGZZQmhTNDI2RDRqWTQ1d2FmSkZ1dTdMZS1ZbktCdGt5cDNYdFF4dlV5RERHZzc5RFZ4dC12MTExTEpuY0lFd2xGUGF4cU55c016RThtRXc0UmtiQkIxRV9oRnpIWQ?oc=5",
+   "contents": "drop or drawing · sealed and market discussion",
    "price": "",
    "image": ""
   },
@@ -98,29 +122,16 @@
    "image": ""
   },
   {
-   "item": "The Pokemon market has crashed 47% since October. Is this the bottom, or will we see a bigger drop coming?",
+   "item": "Best Buy Canada Begins Selling Pokémon Cards, Starting With 30th Anniversary Drop",
    "date": "2026-12-23",
    "kind": "drawing",
-   "where": "Multiple / TBD",
-   "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0laS0JpN3FremtEZC04aVRXZTZBbjBMZF9jTVg3WV9ST0l5dWhjS21vNm1BdUZMN3RJVU9YWVNNU2l6MUU0UjNXUGZZQmhTNDI2RDRqWTQ1d2FmSkZ1dTdMZS1ZbktCdGt5cDNYdFF4dlV5RERHZzc5RFZ4dC12MTExTEpuY0lFd2xGUGF4cU55c016RThtRXc0UmtiQkIxRV9oRnpIWQ?oc=5",
-   "contents": "drop or drawing · sealed and market discussion",
+   "where": "Best Buy",
+   "source": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkFPUW9sTEZaeEtpd0NORGx2NHhlOVpIdUtxYXBDSEFkZmViU21zc1ZhSkp6WGN4LUFGYXhVa2kzTHg2LTRpazdpWWZndnpWR29tdUxXZ2dINWI3R254UFZNeVg1LWwtWU9QcDFqejBhc3gyc0IzMmRyMU5YTm9GSThtT0Y2ODNqNHhVOGo2SWxLeGc5VHNNVw?oc=5",
+   "contents": "Best Buy · drop or drawing",
    "price": "",
    "image": ""
   },
-  {
-   "item": "🎯 6 Pokémon TCG drawings are live at Target! The Night UPC, Mew Figure Collection, Hop’s Zacian ex, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’",
-   "date": "2026-12-23",
-   "kind": "drawing",
-   "where": "Target",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QUVFtbTMycnpPM3NBSHFaZnRYMW5HR1BwV0RTVkdUaDh1eFdYZlhiRzZwN2VRdllreVkwc1VFMTZwY21xektCUjNHc1ppWXRLZUJoVDhpYV8tZ2cwREl1aUZ3LUxZa2c?oc=5",
-   "contents": "Target · $249.99 · drop or drawing · above the store ceiling · deal",
-   "price": "$249.99",
-   "image": ""
-  }
- ],
- "past": [
   {
    "item": "🚨 Just went live [QUEUE] Pokemon TCG: Perfect Order Elite Trainer Box (9:00 PM ET)",
    "date": "2026-12-22",
@@ -382,17 +393,6 @@
    "source": "X",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84LUJVY01KY1lRcjdQcW9tTi0tQ2I3eDdaT3RQcUUwRnRZelRLcXpNWC14Sk1oOHVCTGw1MV9jZGY5Zk1xQmc1UGNjbkZIclNzYUJrZEp0cmZCOWZCUmRQUlBuRlU?oc=5",
    "contents": "Walmart Draw Update 🚨 Pokemon 30th Celebration Binder Collection limit is 5. Draw page for entries: Destined Rivals Elite Trainer Box limit is 5. Unova Heavy Hitters Premium Collection limit is also 5. Drawing closes at 3 PM PST. X",
-   "price": "",
-   "image": ""
-  },
-  {
-   "item": "WALMART LOTTERY DECEMBER 21ST",
-   "date": "2026-12-21",
-   "kind": "drawing",
-   "where": "Walmart",
-   "source": "Reddit",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1JIOU1Jd1RSbFB6ZEozRUJONzJCblVrdmdObFd1QXFGQTRSXzRxUzZrQmxFSlpmdXktd19OMHdlWmJBT1A4MW9wZWpwTGw0MC1ocW5qcmFTdXktaW9IQWM4QV9vSVJabG9Lb25tdUhlOGp1VExWV3g3RmZGZVpveTRDWkNSTWlLTHJ4QXNR?oc=5",
-   "contents": "Walmart · drop or drawing · collector-reported deal · deal",
    "price": "",
    "image": ""
   },
