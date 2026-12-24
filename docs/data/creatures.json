@@ -2,6 +2,99 @@
  "updated": "2026-12-23",
  "creatures": [
   {
+   "no": "057",
+   "name": "Hoohahachew",
+   "date": "2026-12-23",
+   "types": [
+    "Storm",
+    "Spore"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "32 lb",
+   "signature": "Drizzle Chant",
+   "image": "creatures/hoohahachew.jpg",
+   "tile": "creatures/hoohahachew-tile.jpg",
+   "box": [
+    9.0,
+    51.0,
+    75.0,
+    90.0
+   ],
+   "looks": "A three-headed gremlin about the size of a beagle, its whole body made of damp avocado-green shag carpet with a small gray rain cloud trailing above it, each head sporting a thin comb-over of pale mushroom caps and pale gills on a mostly bald scalp, one head yawning, one mid-sneeze and one grinning, and it holds a foam finger with a worn red stripe.",
+   "backstory": "It was born when a damp rec room carpet was left behind in a marsh after a spring flood. Mushrooms moved into the pile and the carpet got up to see what the noise was about. It heard a distant ballgame on a radio and decided it was a lifelong fan. It has never seen a game, but it knows every chant.",
+   "weird": "Today it stood at a sunscreen stand on Mercury just as a time machine sputtered and died behind the counter. All three heads cheered the broken machine on in a calm, happy voice. The machine restarted out of what looked like politeness.",
+   "notes": [
+    [
+     "Personality",
+     "Hoohahachew is quietly delighted by almost everything. The three heads never argue, they just take turns being the one who says 'well, that was nice.' It hums when it is happy, which is always."
+    ],
+    [
+     "Habits",
+     "It sits in the sun to dry out for exactly one hour each day, then rains on itself again on purpose. It collects foam fingers and has never once thrown one."
+    ],
+    [
+     "The comb-overs",
+     "Each head carries a few carefully arranged mushroom caps across its bald scalp, and all three groom them with the same tiny comb."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but the middle head insists it is waiting for a better seat."
+    ]
+   ],
+   "level": 28,
+   "ability": {
+    "name": "Damp Pile Pride",
+    "effect": "When hit by a Water or Storm move, it takes no damage and raises its Special Attack by 1 stage"
+   },
+   "stats": {
+    "HP": 85,
+    "Attack": 60,
+    "Defense": 70,
+    "Sp. Atk": 95,
+    "Sp. Def": 80,
+    "Speed": 45,
+    "Total": 435
+   },
+   "moves": [
+    {
+     "name": "Drizzle Chant",
+     "type": "Storm",
+     "category": "Special",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Downpour Delirium",
+     "type": "Storm",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "Has a 30% chance to confuse the target for 1 to 4 turns"
+    },
+    {
+     "name": "Gill Puff",
+     "type": "Spore",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Has a 30% chance to poison the target"
+    },
+    {
+     "name": "Cap Nap Dust",
+     "type": "Spore",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "90%",
+     "pp": "15",
+     "effect": "Puts the target to sleep for 1 to 3 turns"
+    }
+   ]
+  },
+  {
    "no": "056",
    "name": "Hubert the Adieu",
    "date": "2026-12-23",
