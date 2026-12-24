@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T20:38+00:00",
+ "updated": "2026-12-24T01:23+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-23",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: Chaos Rising Booster Bundle",
    "store": "Amazon",
@@ -18,26 +26,10 @@
    "image": ""
   },
   {
-   "item": "Pokemon TCG: Delta Reign Booster Display Box",
-   "store": "Amazon",
-   "price": 179.99,
-   "date": "2026-12-23",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
-  },
-  {
    "item": "Pokemon TCG: Prismatic Evolutions Booster Bundle",
    "store": "Amazon",
    "price": 86.87,
    "date": "2026-12-23",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Charizard ex Special Collection",
-   "store": "Amazon",
-   "price": 42.19,
-   "date": "2026-12-22",
    "source": "Restockd",
    "image": ""
   }
@@ -226,7 +218,7 @@
    "note": "",
    "name": "Pokemon Restocks and Alerts",
    "members": 123504,
-   "online": 18980,
+   "online": 21726,
    "source": "Discord"
   },
   {
@@ -234,8 +226,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105554,
-   "online": 19317,
+   "members": 105556,
+   "online": 0,
    "source": "Discord"
   },
   {
@@ -243,8 +235,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69916,
-   "online": 8995,
+   "members": 69923,
+   "online": 10173,
    "source": "Discord"
   },
   {
@@ -252,8 +244,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22536,
-   "online": 4336,
+   "members": 22535,
+   "online": 4520,
    "source": "Discord"
   },
   {
@@ -262,7 +254,7 @@
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
    "members": 7113,
-   "online": 1552,
+   "online": 1720,
    "source": "Discord"
   },
   {
@@ -270,8 +262,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4846,
-   "online": 753,
+   "members": 4844,
+   "online": 794,
    "source": "Discord"
   },
   {
@@ -279,8 +271,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3630,
-   "online": 633,
+   "members": 3632,
+   "online": 571,
    "source": "Discord"
   },
   {
@@ -289,7 +281,7 @@
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
    "members": 2628,
-   "online": 309,
+   "online": 352,
    "source": "Discord"
   }
  ],
