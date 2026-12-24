@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -60,8 +60,17 @@ DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trus
 LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
+UID:3ef287ed6915e6fb@pokemon-restock-radar
+DTSTAMP:20261224T215823Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:@EvrythingsJake No confirmed drops right now\, but we'll post if any Costco queues go live as always!
+DESCRIPTION:Costco · drop or drawing · deal · Costco
+LOCATION:Costco
+END:VEVENT
+BEGIN:VEVENT
 UID:0ed8233f98a97d19@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🚨 WALMART POKÉMON TCG STOCK UPDATE! Missed the recent drops? Walmart still has a TON of Pokémon products available\, including Delta Reign\, Destined Rivals\, Charizard and more! 🔥 ✨ Delta Reign ETB: ✨ Destined Rivals
@@ -69,8 +78,17 @@ DESCRIPTION:Walmart · drop or drawing · deal · Walmart
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:dce9889b8e10b88c@pokemon-restock-radar
+DTSTAMP:20261224T215823Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Prismatic Evolutions ETB\, Destined Rivals\, Black Bolt & More Walmart Drawings Confirmed for December 29th at 2PM PT / 5PM ET! ✨ ➡️ Drawings will be free to enter with no membership required. Entry window will be only 1 hour. Sa
+DESCRIPTION:Walmart · drop or drawing · deal · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:dd5b3952d5e1aa8c@pokemon-restock-radar
-DTSTAMP:20261224T162524Z
+DTSTAMP:20261224T215823Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:WALMART LOTTERY DECEMBER 21ST
