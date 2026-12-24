@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:44+00:00",
+ "updated": "2026-12-24T16:25+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
@@ -37,7 +37,7 @@
  "pokedata": [
   {
    "name": "Delta Reign 3 Pack Blister Seel",
-   "market": 19.75,
+   "market": 18.74,
    "type": "BLISTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -45,7 +45,7 @@
   },
   {
    "name": "Delta Reign Booster Box",
-   "market": 170.33,
+   "market": 171.92,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -53,7 +53,7 @@
   },
   {
    "name": "Delta Reign Booster Box Case",
-   "market": 940.75,
+   "market": 909.93,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -61,7 +61,7 @@
   },
   {
    "name": "Delta Reign Booster Bundle",
-   "market": 35.98,
+   "market": 35.08,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -69,7 +69,7 @@
   },
   {
    "name": "Delta Reign Booster Bundle Case",
-   "market": 811.62,
+   "market": 768.87,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -217,8 +217,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123522,
-   "online": 14332,
+   "members": 123530,
+   "online": 14222,
    "source": "Discord"
   },
   {
@@ -226,8 +226,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105556,
-   "online": 15227,
+   "members": 105561,
+   "online": 14696,
    "source": "Discord"
   },
   {
@@ -235,8 +235,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69918,
-   "online": 7117,
+   "members": 69925,
+   "online": 6940,
    "source": "Discord"
   },
   {
@@ -244,8 +244,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22533,
-   "online": 3198,
+   "members": 22545,
+   "online": 3400,
    "source": "Discord"
   },
   {
@@ -253,8 +253,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7115,
-   "online": 1157,
+   "members": 7118,
+   "online": 1276,
    "source": "Discord"
   },
   {
@@ -262,8 +262,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4845,
-   "online": 552,
+   "members": 4850,
+   "online": 589,
    "source": "Discord"
   },
   {
@@ -271,8 +271,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3635,
-   "online": 293,
+   "members": 3638,
+   "online": 355,
    "source": "Discord"
   },
   {
@@ -280,8 +280,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2627,
-   "online": 245,
+   "members": 2628,
+   "online": 238,
    "source": "Discord"
   }
  ],
