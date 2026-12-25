@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:18+00:00",
+ "updated": "2026-12-25T17:41+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
@@ -8,6 +8,14 @@
    "date": "2026-12-25",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
+  {
+   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+   "store": "Amazon",
+   "price": 110.87,
+   "date": "2026-12-25",
+   "source": "Restockd",
+   "image": ""
   },
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
@@ -40,14 +48,6 @@
    "date": "2026-12-23",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684456_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Paldean Fates Tech Sticker Collection",
-   "store": "Amazon",
-   "price": 32.03,
-   "date": "2026-12-23",
-   "source": "Restockd",
-   "image": ""
   }
  ],
  "pokedata": [
@@ -233,8 +233,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123517,
-   "online": 11528,
+   "members": 123512,
+   "online": 14552,
    "source": "Discord"
   },
   {
@@ -242,8 +242,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105565,
-   "online": 12189,
+   "members": 105575,
+   "online": 15002,
    "source": "Discord"
   },
   {
@@ -251,8 +251,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69875,
-   "online": 5757,
+   "members": 69874,
+   "online": 7116,
    "source": "Discord"
   },
   {
@@ -260,8 +260,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22544,
-   "online": 2811,
+   "members": 22540,
+   "online": 3544,
    "source": "Discord"
   },
   {
@@ -269,8 +269,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7119,
-   "online": 1014,
+   "members": 7120,
+   "online": 1291,
    "source": "Discord"
   },
   {
@@ -278,8 +278,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4852,
-   "online": 353,
+   "members": 4853,
+   "online": 572,
    "source": "Discord"
   },
   {
@@ -287,8 +287,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3641,
-   "online": 309,
+   "members": 3642,
+   "online": 550,
    "source": "Discord"
   },
   {
@@ -296,8 +296,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2630,
-   "online": 218,
+   "members": 2632,
+   "online": 269,
    "source": "Discord"
   }
  ],
