@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T02:29+00:00",
+ "updated": "2026-12-25T10:18+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Delta Reign Booster Display Box",
+   "store": "Amazon",
+   "price": 179.99,
+   "date": "2026-12-25",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: Delta Reign Booster Display Box",
    "store": "Amazon",
@@ -225,8 +233,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123523,
-   "online": 19501,
+   "members": 123517,
+   "online": 11528,
    "source": "Discord"
   },
   {
@@ -234,8 +242,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105569,
-   "online": 20156,
+   "members": 105565,
+   "online": 12189,
    "source": "Discord"
   },
   {
@@ -243,8 +251,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69884,
-   "online": 9111,
+   "members": 69875,
+   "online": 5757,
    "source": "Discord"
   },
   {
@@ -252,8 +260,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22543,
-   "online": 4035,
+   "members": 22544,
+   "online": 2811,
    "source": "Discord"
   },
   {
@@ -262,7 +270,7 @@
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
    "members": 7119,
-   "online": 1584,
+   "online": 1014,
    "source": "Discord"
   },
   {
@@ -270,8 +278,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4851,
-   "online": 727,
+   "members": 4852,
+   "online": 353,
    "source": "Discord"
   },
   {
@@ -280,7 +288,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3641,
-   "online": 527,
+   "online": 309,
    "source": "Discord"
   },
   {
@@ -288,8 +296,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2629,
-   "online": 318,
+   "members": 2630,
+   "online": 218,
    "source": "Discord"
   }
  ],
