@@ -1,6 +1,192 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "creatures": [
+  {
+   "no": "070",
+   "name": "Trombonk",
+   "date": "2026-12-25",
+   "types": [
+    "Dark",
+    "Steel"
+   ],
+   "height": "4 ft 6 in",
+   "weight": "610 lb",
+   "signature": "Low Note of Concern",
+   "image": "creatures/trombonk.jpg",
+   "tile": "creatures/trombonk-tile.jpg",
+   "box": [
+    15.4,
+    19.9,
+    69.7,
+    70.9
+   ],
+   "looks": "A pony-sized trombone made entirely of pitted black cast iron, greasy as an old skillet, with a flared bell for a face, chipped lemon yellow enamel lining the bell, two round rivet eyes on its rim, a long double slide for a neck that stretches in and out, four bowed pipe legs, a pan handle for a tail and a violet inspection hammer swinging from its slide, followed by its older sibling, the same kind of creature but taller, polished and wearing a violet rosette.",
+   "backstory": "A foundry that made skillets once got an order for a trombone and saw no reason to change the recipe. The result was too heavy for any band, so it was left under a railway bridge, where it learned to listen to rivets. Its older sibling came out of the same mold an hour earlier and has been in four parades. Trombonk says it doesn't mind, at length, in B flat.",
+   "weird": "The power went out at the demolition derby with two cars jammed nose to nose over the drainage ditch, so Trombonk declared them a bridge and inspected them. It slid its neck out to measure the span, hit one fender, listened to the note and failed the bridge on nine counts. The lights came back on just as its older sibling was strolling across, waving, and the judges gave the sibling first place.",
+   "notes": [
+    [
+     "Personality",
+     "Trombonk is stern, thorough and secretly hoping to be thanked. It hands out fines it has no right to collect."
+    ],
+    [
+     "Habits",
+     "It sleeps under overpasses and wakes up for trucks. It keeps a list of every bridge it has failed, and some of them are footstools."
+    ],
+    [
+     "The sliding neck",
+     "The neck slides out to nine feet so it can look at the far side of things. In damp weather it sticks, and everything it says comes out as the same note."
+    ],
+    [
+     "Does it evolve?",
+     "It applied. Its older sibling got in."
+    ]
+   ],
+   "level": 37,
+   "ability": {
+    "name": "Surprise Inspection",
+    "effect": "When it enters battle, the opposing creature's Defense falls by 1 stage"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 95,
+    "Defense": 130,
+    "Sp. Atk": 75,
+    "Sp. Def": 75,
+    "Speed": 35,
+    "Total": 490
+   },
+   "moves": [
+    {
+     "name": "Low Note of Concern",
+     "type": "Dark",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "30% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Skillet Slide",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a high critical hit ratio"
+    },
+    {
+     "name": "Nine Violations",
+     "type": "Dark",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Defense and Sp. Def by 1 stage each"
+    },
+    {
+     "name": "Load Test",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "130",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user takes 1/4 of the damage dealt as recoil"
+    }
+   ]
+  },
+  {
+   "no": "069",
+   "name": "Mulchelle",
+   "date": "2026-12-25",
+   "types": [
+    "Ground",
+    "Dream"
+   ],
+   "height": "3 ft 4 in",
+   "weight": "720 lb",
+   "signature": "Uncharted Flop",
+   "image": "creatures/mulchelle.jpg",
+   "tile": "creatures/mulchelle-tile.jpg",
+   "box": [
+    22.5,
+    30.5,
+    99.5,
+    80.0
+   ],
+   "looks": "A manatee as long as a rowboat, built from snout to tail out of stacked terracotta flowerpots with their rims overlapping like armor, white mineral crust and moss in the cracks, clay edges that go soft and blur into fog, two small dark eyes over a whiskery snout made of two pots side by side, one front flipper twice the size of the other, rolled paper maps sticking out of the open pots along her back, and a thumb-sized Ice type friend riding on her head, a pale blue hailstone with eyes, matchstick legs and a thimble for a hat.",
+   "backstory": "A greenhouse stacked its spare flowerpots in a corner and forgot about them for thirty winters. The pots dreamed about going somewhere so often that one night they went. Mulchelle has seen very little of the world, so she draws the rest of it the way she feels it ought to be. She has never called one of her maps wrong, only early.",
+   "weird": "Mulchelle set up a tree stump in a Gold Rush camp and sold all forty miners a map to Upper Gravy, a town she had made up at breakfast. They left in such a hurry that one boot stayed behind in the mud, and she had the place to herself when a rainbow came down squarely through the outhouse roof. Then the mail arrived, and it was a letter from Upper Gravy, asking her to send the boot.",
+   "notes": [
+    [
+     "Personality",
+     "Mulchelle is warm, unhurried and never in doubt. She gives directions before anyone asks and pats them on the arm with the big flipper."
+    ],
+    [
+     "Habits",
+     "She draws a new map every night with clay dust and river water. Whenever the paper gets wet, she adds a lake."
+    ],
+    [
+     "The hailstone",
+     "Her tiny friend signs every map as Chief Surveyor. He has never left her head, which he lists as the highest point in the territory."
+    ],
+    [
+     "Does it evolve?",
+     "Yes, just past Upper Gravy, second left after the lake."
+    ]
+   ],
+   "level": 29,
+   "ability": {
+    "name": "Not to Scale",
+    "effect": "The first attack that hits it after it enters battle does half damage"
+   },
+   "stats": {
+    "HP": 125,
+    "Attack": 65,
+    "Defense": 95,
+    "Sp. Atk": 80,
+    "Sp. Def": 70,
+    "Speed": 30,
+    "Total": 465
+   },
+   "moves": [
+    {
+     "name": "Uncharted Flop",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "85",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to lower the target's accuracy by 1 stage, because it no longer knows where it is"
+    },
+    {
+     "name": "Made-Up Shortcut",
+     "type": "Dream",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Always goes first if the user has less than half its HP left"
+    },
+    {
+     "name": "Potted Thud",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "30% chance to make the target flinch"
+    },
+    {
+     "name": "You Are Here",
+     "type": "Psychic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "The target can't switch out for 3 turns and its evasion falls by 1 stage"
+    }
+   ]
+  },
   {
    "no": "068",
    "name": "Hingeley",
