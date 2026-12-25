@@ -2,6 +2,285 @@
  "updated": "2026-12-24",
  "creatures": [
   {
+   "no": "068",
+   "name": "Hingeley",
+   "date": "2026-12-24",
+   "types": [
+    "Time",
+    "Electric"
+   ],
+   "height": "15 ft 0 in",
+   "weight": "640 lb",
+   "signature": "Hinge Slam",
+   "image": "creatures/hingeley.jpg",
+   "tile": "creatures/hingeley-tile.jpg",
+   "box": [
+    22.0,
+    10.0,
+    90.0,
+    87.0
+   ],
+   "looks": "A 15-foot-tall, narrow, stretched creature built from old louvered wooden shutters and iron hinges, the left half freshly painted glossy mustard yellow with bright brass hinges and the right half gray, sun-bleached and rust-streaked, with two long folding shutter arms ending in cracked white outlet plates with three-prong faces that sparkle, a tall neck of stacked hinged slats, a face of two round screw-head eyes under drooping slat brows, and a coil of orange extension cord slung over one shoulder, standing about as tall as a giraffe with its knees bent inward and visibly sore.",
+   "backstory": "Hingeley was once the shutters of a wiring shop that closed on a Tuesday, and it woke up the following Wednesday with a strong sense it had left something plugged in. It spent decades as an electrician and has bad knees from kneeling under every porch in the county. It will not say what it did to the fuse box at the competitive eating hall. It insists it was never there.",
+   "weird": "This morning Hingeley stood in the empty competitive eating stage hall while an alarm clock rang in another room, and it quietly plugged the giant hot dog scoreboard into its left hand to make it stop blinking. The scoreboard now shows the time as 1987 and the score as a very confident 9. Hingeley has been looking at the floor since.",
+   "notes": [
+    [
+     "Personality",
+     "Hingeley is polite, helpful and visibly hiding something. It answers every question about yesterday with a long talk about grounding wires. It offers to fix things nobody has asked about."
+    ],
+    [
+     "Habits",
+     "It rests by folding its arms shut like shutters and facing the wall. It checks every outlet it passes and nods as if it knows something. It tests doorbells and walks away quickly."
+    ],
+    [
+     "The outlet hands",
+     "Each hand is a cracked white outlet plate that hums softly when Hingeley feels guilty. It hums most of the day."
+    ],
+    [
+     "Does it evolve?",
+     "Only if somebody finally asks about the fuse box, and nobody has dared."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Old Wiring",
+    "effect": "When hit by an Electric move, restores 1/4 of its max HP and raises its Speed by one stage, but its Defense falls by one stage"
+   },
+   "stats": {
+    "HP": 120,
+    "Attack": 55,
+    "Defense": 95,
+    "Sp. Atk": 85,
+    "Sp. Def": 70,
+    "Speed": 25,
+    "Total": 450
+   },
+   "moves": [
+    {
+     "name": "Hinge Slam",
+     "type": "Time",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 20% chance to lower the target's Speed by one stage"
+    },
+    {
+     "name": "Rust Forward",
+     "type": "Time",
+     "category": "Special",
+     "power": "95",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Ages the target; 30% chance to lower its Defense by one stage"
+    },
+    {
+     "name": "Outlet Jolt",
+     "type": "Electric",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Has a 30% chance to paralyze the target"
+    },
+    {
+     "name": "Breaker Flip",
+     "type": "Electric",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Raises the user's Special Attack by two stages and lowers its own Speed by one stage"
+    }
+   ]
+  },
+  {
+   "no": "067",
+   "name": "Cobblick",
+   "date": "2026-12-24",
+   "types": [
+    "Candy",
+    "Grass"
+   ],
+   "height": "1 ft 10 in",
+   "weight": "64 lb",
+   "signature": "Lollipetal Storm",
+   "image": "creatures/cobblick.jpg",
+   "tile": "creatures/cobblick-tile.jpg",
+   "box": [
+    18.8,
+    38.0,
+    63.2,
+    75.6
+   ],
+   "looks": "A knee-high flower with a stout stem and a fat head of petals all made of glossy hard-boiled sugar in orange and pink, a body of rounded gray cobblestones stacked like a little street, two round wire glasses perched on its face, sticky fingerprints on every stone, and a tiny crinkled wrapper umbrella held tight over its head, standing beside a friend that is a tall, narrow, striped brass kettle-bee creature of Bug type wearing a matching tiny wire pair of glasses and a matching wrapper-paper bow tie.",
+   "backstory": "Cobblick grew up between the stones of a candy shop's back alley, where a spilled batch of syrup set into the cracks. It put on glasses after it read a small sign and found the words were true. It fears rain because one drop once dissolved a petal, and it is quietly delighted by bees for reasons it will not discuss. It is polite, tidy and always thinking about something three streets away.",
+   "weird": "Today Cobblick wandered into a memory rental store on the anniversary of nothing and stood at the edge of the checkout counter, lost in thought about a rented memory of a sunny meadow. It then took a running jump and did a cannonball off the counter into a tub of returned memories, tucking its stone knees to its petals, while its friend the kettle-bee held the wrapper umbrella over the splash. The tub did not get wet, which was the only reason it went through with it.",
+   "notes": [
+    [
+     "Personality",
+     "Cobblick is thoughtful to a fault and often forgets what it was doing mid-step. It apologizes to puddles before walking around them."
+    ],
+    [
+     "Habits",
+     "It checks the sky every eleven minutes and keeps a sheet of wrapper paper folded in its petals. It follows bees at a respectful distance and writes down what they do."
+    ],
+    [
+     "The glasses",
+     "The round wire glasses are lens-free, and Cobblick insists they help it think. It polishes them with the hem of its wrapper umbrella."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it is pondering whether it wants to."
+    ]
+   ],
+   "level": 24,
+   "ability": {
+    "name": "Umbrella Sugar",
+    "effect": "Halves damage from Water moves and raises Defense by 1 stage when hit by one"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 60,
+    "Defense": 120,
+    "Sp. Atk": 75,
+    "Sp. Def": 70,
+    "Speed": 25,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "Lollipetal Storm",
+     "type": "Candy",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "10% chance to lower the target's Speed by 1 stage with sticky sugar"
+    },
+    {
+     "name": "Cobble Cannonball",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "5",
+     "effect": "User takes 1/4 of the damage dealt as recoil from splashing the stones"
+    },
+    {
+     "name": "Sticky Fingerprint",
+     "type": "Candy",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target's Speed by 1 stage and the target cannot switch out for 3 turns"
+    },
+    {
+     "name": "Sweet Pollen Pat",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Heals the user for 1/8 of its max HP after hitting"
+    }
+   ]
+  },
+  {
+   "no": "066",
+   "name": "Mirrorly",
+   "date": "2026-12-24",
+   "types": [
+    "Ghost",
+    "Gear"
+   ],
+   "height": "1 ft 2 in",
+   "weight": "19 lb",
+   "signature": "Oil Slick Glide",
+   "image": "creatures/mirrorly.jpg",
+   "tile": "creatures/mirrorly-tile.jpg",
+   "box": [
+    1.0,
+    41.0,
+    96.0,
+    95.0
+   ],
+   "looks": "A long slippery snake built entirely from jagged broken mirror shards glued with a sheen of clear oil, with two oversized floppy elephant ears made of cracked hand mirrors, a pair of big chipped buckteeth of brass-edged glass, and a small brass wind-up key turning in its back, carrying a tiny tarnished pocket watch on a chain.",
+   "backstory": "Mirrorly was once the hall mirror of a boarding house that closed before anyone alive remembers. When the mirror cracked, a wind-up key from the hall clock fell into the pieces and the whole thing started moving. It misses the old hallway and slides toward anything that looks like a doorway. It is polite and a little sad, and it apologizes to its own reflection.",
+   "weird": "Today Mirrorly slid the full length of a hot air balloon basket during a séance for a goldfish, leaving a long oily streak on the wicker floor. It stopped under the fishbowl, showed the goldfish its reflection from thirty years ago, and sighed. The goldfish, who was three weeks old, said nothing but agreed to hold the table.",
+   "notes": [
+    [
+     "Personality",
+     "Mirrorly is gentle and wistful and treats every room as one it used to know. It is quietly proud of its ears and will not be told they are cracked."
+    ],
+    [
+     "Habits",
+     "It sleeps coiled beneath hallway tables and winds its own key every evening at six. It collects lost buttons and displays each one beside its reflection."
+    ],
+    [
+     "The ears",
+     "The ears are two hand mirrors that flap slowly when Mirrorly remembers something, and they reflect whatever room it is thinking of."
+    ],
+    [
+     "Does it evolve?",
+     "Not yet, but it has been looking at old photographs of something larger."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Old Hallway",
+    "effect": "When hit by a contact move, the attacker has a 30% chance to be confused for 2 turns by its own reflection"
+   },
+   "stats": {
+    "HP": 65,
+    "Attack": 50,
+    "Defense": 85,
+    "Sp. Atk": 90,
+    "Sp. Def": 80,
+    "Speed": 95,
+    "Total": 465
+   },
+   "moves": [
+    {
+     "name": "Oil Slick Glide",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Raises the user's Speed by 1 stage after hitting"
+    },
+    {
+     "name": "Buck Clatter",
+     "type": "Gear",
+     "category": "Physical",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to lower the target's Defense by 1 stage"
+    },
+    {
+     "name": "Reminisce",
+     "type": "Ghost",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Power doubles if the target has already used a move this turn"
+    },
+    {
+     "name": "Thirty Years Ago",
+     "type": "Ghost",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "5",
+     "effect": "The user must recharge next turn unless the target is confused"
+    }
+   ]
+  },
+  {
    "no": "065",
    "name": "Fivemoreminnit",
    "date": "2026-12-23",
