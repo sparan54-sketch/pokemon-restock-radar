@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:57+00:00",
+ "updated": "2026-12-25T00:41+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -76,28 +76,6 @@
  ],
  "drawings": [
   {
-   "item": "@EvrythingsJake No confirmed drops right now, but we'll post if any Costco queues go live as always!",
-   "date": "2026-12-24",
-   "kind": "drawing",
-   "where": "Costco",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPbnlOR21lbE52a0oxcGZFX0dyVk1sa2xOSHJoWXlZTVZPTkVqTzVOcEpESEJZd0pmYlZDUG51M1M5WTQ5a1RnVlpPRE02TUVKX1RDZ1VoMHlTc0hHRWVJZTNuVVAyRkE?oc=5",
-   "contents": "Costco · drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
-   "item": "🚨 WALMART POKÉMON TCG STOCK UPDATE! Missed the recent drops? Walmart still has a TON of Pokémon products available, including Delta Reign, Destined Rivals, Charizard and more! 🔥 ✨ Delta Reign ETB: ✨ Destined Rivals",
-   "date": "2026-12-24",
-   "kind": "drawing",
-   "where": "Walmart",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcFJXZERyeGU3dElDX0lSM3hET0o5a3QxaXZjbDQ5X1JnLW0yS0dydU8tREU0RjFBWHFtRUVZZGlWLURzR05BT2x6YThINE5WZHZ2anlGY0dWbERZSTFkcjFNQk4tU2N0Q3ViRlI5c2dpZw?oc=5",
-   "contents": "Walmart · drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
    "item": "Prismatic Evolutions ETB, Destined Rivals, Black Bolt & More Walmart Drawings Confirmed for December 29th at 2PM PT / 5PM ET! ✨ ➡️ Drawings will be free to enter with no membership required. Entry window will be only 1 hour. Sa",
    "date": "2026-12-29",
    "kind": "drawing",
@@ -121,6 +99,28 @@
   }
  ],
  "past": [
+  {
+   "item": "🚨 WALMART POKÉMON TCG STOCK UPDATE! Missed the recent drops? Walmart still has a TON of Pokémon products available, including Delta Reign, Destined Rivals, Charizard and more! 🔥 ✨ Delta Reign ETB: ✨ Destined Rivals",
+   "date": "2026-12-24",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcFJXZERyeGU3dElDX0lSM3hET0o5a3QxaXZjbDQ5X1JnLW0yS0dydU8tREU0RjFBWHFtRUVZZGlWLURzR05BT2x6YThINE5WZHZ2anlGY0dWbERZSTFkcjFNQk4tU2N0Q3ViRlI5c2dpZw?oc=5",
+   "contents": "Walmart · drop or drawing · deal",
+   "price": "",
+   "image": ""
+  },
+  {
+   "item": "@EvrythingsJake No confirmed drops right now, but we'll post if any Costco queues go live as always!",
+   "date": "2026-12-24",
+   "kind": "drawing",
+   "where": "Costco",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPbnlOR21lbE52a0oxcGZFX0dyVk1sa2xOSHJoWXlZTVZPTkVqTzVOcEpESEJZd0pmYlZDUG51M1M5WTQ5a1RnVlpPRE02TUVKX1RDZ1VoMHlTc0hHRWVJZTNuVVAyRkE?oc=5",
+   "contents": "Costco · drop or drawing · deal",
+   "price": "",
+   "image": ""
+  },
   {
    "item": "🎯 6 Pokémon TCG drawings are live at Target! The Night UPC, Mew Figure Collection, Hop’s Zacian ex, and all three Mega Forces Tins are up for grabs. ⏰ Enter by Wednesday, Dec. 23 at 8 AM PT / 11 AM ET Night UPC · $249.99 Hop’",
    "date": "2026-12-23",
