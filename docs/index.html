@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pokémon Restock Radar</title>
-<meta name="description" content="Pokémon cards at store price near 08638, and what they sell for.">
+<meta name="description" content="Pokémon cards at store price in central NJ, and what they sell for.">
 <meta name="theme-color" content="#DC0A2D">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Restock Radar">
@@ -603,7 +603,7 @@
       <div>
         <p class="dex-kicker">Pokédex · Trainer Radar · TCG binder</p>
         <h1 id="title">Restock Radar</h1>
-        <p class="lede">Pokémon cards at store price near <span id="zip">08638</span>, and what they really sell for.</p>
+        <p class="lede">Pokémon cards at store price in <span id="area">central NJ</span>, and what they really sell for.</p>
         <p class="status" id="status">Loading prices…</p>
       </div>
       <div class="hero-art" aria-label="Featured Pokémon artwork">
@@ -1087,7 +1087,7 @@
   fetch("data/market.json?v=" + Date.now(), { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => {
-      $("zip").textContent = d.zip;
+      if (d.area) $("area").textContent = d.area;
       const days = d.snapshot_days;
       $("status").textContent = `Prices as of ${d.prices_as_of}.` +
         (days < 7 ? ` Trends start after a week of daily prices (${days} so far).` : "");

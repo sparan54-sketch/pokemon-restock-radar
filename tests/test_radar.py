@@ -93,7 +93,7 @@ def test_bestbuy_online_instore_and_filters():
     assert low.low_stock
     # store lookups only for the in-store item; ZIP passed through
     store_calls = [c for c in s.calls if "/stores.json" in c[0]]
-    assert len(store_calls) == 1 and store_calls[0][1]["postalCode"] == "08638"
+    assert len(store_calls) == 1 and store_calls[0][1]["postalCode"] == str(CFG["location"]["zip"])
 
 
 def test_bestbuy_no_key_is_skipped_and_bad_key_fails():
@@ -371,3 +371,16 @@ def test_news_collect_merge_and_alerts():
     kept2, new2 = news.merge(kept, items, now)
     assert new2 == [] and len(kept2) == 3  # nothing new the second time
     assert [a["title"] for a in news.alert_items(new, now, first_run=False)] == [deal["title"]]
+
+
+def test_public_page_shows_an_area_not_a_zip():
+    """The search ZIP belongs in config.yaml only: the page and its data name an area."""
+    import json
+    import re
+
+    root = Path(__file__).resolve().parent.parent
+    market = json.loads((root / "docs" / "data" / "market.json").read_text(encoding="utf-8"))
+    assert "zip" not in market and market["area"]
+    page = (root / "docs" / "index.html").read_text(encoding="utf-8")
+    assert not re.search(r"near (<[^>]+>)?\d{5}\b", page)
+    assert str(CFG["location"]["zip"]) not in page

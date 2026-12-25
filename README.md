@@ -2,7 +2,7 @@
 
 # Pokémon Restock Radar
 
-Phone alerts when Pokémon TCG products are in stock **at MSRP**, online or in stores near ZIP 08638.
+Phone alerts when Pokémon TCG products are in stock **at MSRP**, online or in stores around central NJ.
 It runs free on GitHub every 5 minutes. It only uses official store APIs and never buys anything:
 an alert means "go check now."
 
@@ -96,7 +96,8 @@ run against a live approved key yet, so expect a small fix the first time.
 ## 🔧 Changing settings
 
 Edit `config.yaml` on github.com (open it, tap the pencil, commit):
-- `zip` and `radius_miles`: where to look in stores.
+- `zip` and `radius_miles`: where to look in stores. This repo is public, so use a downtown ZIP near you, not your own.
+- `area`: the name the web page shows for it.
 - `msrp`: the price ceiling for each product type. **Update it when a new set launches**; prices
   have shifted between sets (ETBs ran $49.99 to $59.99 in 2025-26).
 - `searches`: what to search Best Buy for.

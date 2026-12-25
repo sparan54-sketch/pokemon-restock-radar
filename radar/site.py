@@ -29,7 +29,7 @@ def build(index: dict, cfg: dict, now: datetime) -> dict:
         "prices_as_of": index.get("source_updated", "")[:10],
         "built_at": now.isoformat(timespec="minutes"),
         "snapshot_days": len(snapshots),
-        "zip": str(cfg["location"]["zip"]),
+        "area": str(cfg["location"].get("area", "")),
         "radius_miles": cfg["location"]["radius_miles"],
         "rows": public,
         "msrp": [{"type": m["type"], "max": m["max"]} for m in cfg.get("msrp", [])],

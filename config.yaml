@@ -3,7 +3,8 @@
 # Settings > Secrets and variables > Actions. See README.
 
 location:
-  zip: "08638"          # Ewing / Trenton area
+  zip: "08608"          # downtown Trenton: a public center point, not anyone's own ZIP
+  area: central NJ      # what the web page shows; the ZIP itself stays off the page
   radius_miles: 25      # in-store results farther than this are ignored
 
 alerts:
