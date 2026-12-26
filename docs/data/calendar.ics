@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -60,44 +60,8 @@ DESCRIPTION:1 foil Mega Rayquaza ex promo\, 3 foil Trainer promos (Zinnia's Trus
 LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
-UID:451298adae167304@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:@oscardubs11 Results have been sent out for last week's drawings as of now!
-DESCRIPTION:drop or drawing · deal · Multiple / TBD
-LOCATION:Multiple / TBD
-END:VEVENT
-BEGIN:VEVENT
-UID:9125b51ccbbe5eff@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops!
-DESCRIPTION:Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops! X · Multiple / TBD
-LOCATION:Multiple / TBD
-END:VEVENT
-BEGIN:VEVENT
-UID:c8da96b2cd0526d5@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Pokémon Yarn Shop Release Date: fragment design x Pokémon Center Japan Drop\, Teaser and Details
-DESCRIPTION:Pokémon Center · drop or drawing · deal · Pokémon Center
-LOCATION:Pokémon Center
-END:VEVENT
-BEGIN:VEVENT
-UID:42d7a7fccc4e8b9c@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link
-DESCRIPTION:💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link: X · $15.97 · Walmart
-LOCATION:Walmart
-END:VEVENT
-BEGIN:VEVENT
 UID:dce9889b8e10b88c@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Prismatic Evolutions ETB\, Destined Rivals\, Black Bolt & More Walmart Drawings Confirmed for December 29th at 2PM PT / 5PM ET! ✨ ➡️ Drawings will be free to enter with no membership required. Entry window will be only 1 hour. Sa
@@ -106,7 +70,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:863e00ac6aceb9f9@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:The next Walmart draw goes live on 12/29🚨 Prismatic Evolutions Elite Trainer Box\, Pokemon 30th Celebration Binder Collection\, and more will be available via Walmart drawing entry on December 29 at 2 PM PST. View full drawing: W
@@ -115,7 +79,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:24ed210f71be024c@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Walmart Lottery announced for December 29th
@@ -124,7 +88,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:dd5b3952d5e1aa8c@pokemon-restock-radar
-DTSTAMP:20261225T224701Z
+DTSTAMP:20261226T003249Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:WALMART LOTTERY DECEMBER 21ST

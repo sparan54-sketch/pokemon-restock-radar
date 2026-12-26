@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:46+00:00",
+ "updated": "2026-12-26T00:32+00:00",
  "releases": [
   {
    "item": "Prize Pack Series 10",
@@ -76,50 +76,6 @@
  ],
  "drawings": [
   {
-   "item": "@oscardubs11 Results have been sent out for last week's drawings as of now!",
-   "date": "2026-12-25",
-   "kind": "drawing",
-   "where": "Multiple / TBD",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTV09YVjBaWEZ0Q1Z5T0E2Qlc0cE91YUdOR3drSmRvaVBvSzFlc21BZTRWYUZSSk9kUHJrbUFnbXhmSU9hTHNDVzgtYXk1Q2VDaUlWT0pveGdSWDBTV2EwMmZwOHVvNjg?oc=5",
-   "contents": "drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
-   "item": "Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops!",
-   "date": "2026-12-25",
-   "kind": "drawing",
-   "where": "Multiple / TBD",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWM1JNZWxNb1EtX3VMeW8tZnRzZUJYdE9IV1liSHpCdm9ITzFfZWEtcFk1M2F2ZXNyRFZsYzFrdlpSc2xuSmVRRng4NDFZeUpnRldtOU5IMG9UcTFZN2tnMUY4SlBKeXM?oc=5",
-   "contents": "Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops! X",
-   "price": "",
-   "image": ""
-  },
-  {
-   "item": "Pokémon Yarn Shop Release Date: fragment design x Pokémon Center Japan Drop, Teaser and Details",
-   "date": "2026-12-25",
-   "kind": "drawing",
-   "where": "Pokémon Center",
-   "source": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3FjOUMwWDAyNFBEVzVjcjJvQlhLcnJYNlJSdkRNeDR4MVNmTGxoYU9sWk52MFRSTnBSU1JWcDRzVnVWVjNQUlNaMWJ5aG5Ub3lULWhLaWVGZG52Q3owN3YxU29lYVVRRWdqc2pYTnRKQ2VMNkZXRXp4NnByQklyZTVSQXBuaGIyS3Z2aWlLaTZlZ2FnRGpIMHl4OTJMMmdQalJjRw?oc=5",
-   "contents": "Pokémon Center · drop or drawing · deal",
-   "price": "",
-   "image": ""
-  },
-  {
-   "item": "💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link",
-   "date": "2026-12-25",
-   "kind": "drawing",
-   "where": "Walmart",
-   "source": "X",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yWURCOUZZLW9WVUZBclVXTXBCNExmdWl0OGJBVERCV1BoY3RPWjBiakU2emFFTS0zNjNZOHJXV2tqaXVGd08tQm1lNTB2bGFkeUsxNDh5MUxONXJWQm5ROTA4WGxiTFdBSW5pMWhCYmx6QQ?oc=5",
-   "contents": "💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link: X",
-   "price": "$15.97",
-   "image": ""
-  },
-  {
    "item": "Prismatic Evolutions ETB, Destined Rivals, Black Bolt & More Walmart Drawings Confirmed for December 29th at 2PM PT / 5PM ET! ✨ ➡️ Drawings will be free to enter with no membership required. Entry window will be only 1 hour. Sa",
    "date": "2026-12-29",
    "kind": "drawing",
@@ -165,6 +121,50 @@
   }
  ],
  "past": [
+  {
+   "item": "💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link",
+   "date": "2026-12-25",
+   "kind": "drawing",
+   "where": "Walmart",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yWURCOUZZLW9WVUZBclVXTXBCNExmdWl0OGJBVERCV1BoY3RPWjBiakU2emFFTS0zNjNZOHJXV2tqaXVGd08tQm1lNTB2bGFkeUsxNDh5MUxONXJWQm5ROTA4WGxiTFdBSW5pMWhCYmx6QQ?oc=5",
+   "contents": "💫Pokémon Trading Card Game: Valentine's Box is loaded on Walmart for $15.97 (not live yet) Early link: X",
+   "price": "$15.97",
+   "image": ""
+  },
+  {
+   "item": "Pokémon Yarn Shop Release Date: fragment design x Pokémon Center Japan Drop, Teaser and Details",
+   "date": "2026-12-25",
+   "kind": "drawing",
+   "where": "Pokémon Center",
+   "source": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3FjOUMwWDAyNFBEVzVjcjJvQlhLcnJYNlJSdkRNeDR4MVNmTGxoYU9sWk52MFRSTnBSU1JWcDRzVnVWVjNQUlNaMWJ5aG5Ub3lULWhLaWVGZG52Q3owN3YxU29lYVVRRWdqc2pYTnRKQ2VMNkZXRXp4NnByQklyZTVSQXBuaGIyS3Z2aWlLaTZlZ2FnRGpIMHl4OTJMMmdQalJjRw?oc=5",
+   "contents": "Pokémon Center · drop or drawing · deal",
+   "price": "",
+   "image": ""
+  },
+  {
+   "item": "Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops!",
+   "date": "2026-12-25",
+   "kind": "drawing",
+   "where": "Multiple / TBD",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWM1JNZWxNb1EtX3VMeW8tZnRzZUJYdE9IV1liSHpCdm9ITzFfZWEtcFk1M2F2ZXNyRFZsYzFrdlpSc2xuSmVRRng4NDFZeUpnRldtOU5IMG9UcTFZN2tnMUY4SlBKeXM?oc=5",
+   "contents": "Merry Christmas & Happy Holidays! 🎄 Have a great day and best luck with any packs you’re opening! Let us know if you get any good pulls or gifts. We’ll share any important restocks or drops! X",
+   "price": "",
+   "image": ""
+  },
+  {
+   "item": "@oscardubs11 Results have been sent out for last week's drawings as of now!",
+   "date": "2026-12-25",
+   "kind": "drawing",
+   "where": "Multiple / TBD",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTV09YVjBaWEZ0Q1Z5T0E2Qlc0cE91YUdOR3drSmRvaVBvSzFlc21BZTRWYUZSSk9kUHJrbUFnbXhmSU9hTHNDVzgtYXk1Q2VDaUlWT0pveGdSWDBTV2EwMmZwOHVvNjg?oc=5",
+   "contents": "drop or drawing · deal",
+   "price": "",
+   "image": ""
+  },
   {
    "item": "🚨 WALMART POKÉMON TCG STOCK UPDATE! Missed the recent drops? Walmart still has a TON of Pokémon products available, including Delta Reign, Destined Rivals, Charizard and more! 🔥 ✨ Delta Reign ETB: ✨ Destined Rivals",
    "date": "2026-12-24",
