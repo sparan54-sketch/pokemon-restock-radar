@@ -1,8 +1,43 @@
 {
- "updated": "2026-12-25T22:46+00:00",
- "feeds_ok": 18,
- "errors": [],
+ "updated": "2026-12-26T02:55+00:00",
+ "feeds_ok": 0,
+ "errors": [
+  "X @PokemonRestocks: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokemonRestocks+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @PokemonTCGIntel: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokemonTCGIntel+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @PokemonRestockr: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokemonRestockr+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @switchstock: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2Fswitchstock+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @PokemonDealsX: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokemonDealsX+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @PokemonFindr: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokemonFindr+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X @PokeGuardian: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ax.com%2FPokeGuardian+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "TCGplayer Infinite: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atcgplayer.com%2Fcontent+pokemon+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "TrackaLacker: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atrackalacker.com+pokemon+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "Google News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+tcg+when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "Google News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+tcg+%28restock+OR+%22in+stock%22+OR+%22price+cut%22+OR+%22under+market%22+OR+preorder%29+when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "Google News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22pokemon+center%22+%28drop+OR+queue+OR+restock+OR+exclusive%29+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "Google News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+cards+%28target+OR+walmart+OR+costco+OR+%22best+buy%22+OR+gamestop+OR+%22sam%27s+club%22%29+when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "Google News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+card+prices+%28market+OR+sales+OR+graded+OR+psa%29+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "Reddit: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FPKMNTCGDeals+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "Reddit: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FPokeInvesting+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Ax.com%2FPokemonRestocks+OR+site%3Ax.com%2FPokemonTCGIntel+OR+site%3Ax.com%2FPokemonRestockr+OR+site%3Ax.com%2Fswitchstock%29+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "X: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Ax.com%2FPokemonDealsX+OR+site%3Ax.com%2FPokemonFindr+OR+site%3Ax.com%2FPokeGuardian%29+when%3A7d&hl=en-US&gl=US&ceid=US:en"
+ ],
  "items": [
+  {
+   "title": "This Crazy Deck Only Plays One Basic Pokemon!",
+   "link": "https://www.pokebeach.com/forums/threads/this-crazy-deck-only-plays-one-basic-pokemon.157217/",
+   "source": "PokéBeach",
+   "published": "2026-12-26T01:54+00:00",
+   "kind": "news",
+   "via": "PokéBeach",
+   "store": "",
+   "key": "thiscrazydeckonlyplaysonebasicpokemon",
+   "summary": "Acerola's Mischief 's effect is theoretically broken: total invincibility. And yet, Acerola's Mischief has seen hardly any competitive play since its release. It actually did win a Regional in Europe awhile back, but it was only a one-of accessory in a Dragapult ex deck, and one could argue the deck would have been just the same without it. In any case, aside from that one...",
+   "image": "https://dz3we2x72f7ol.cloudfront.net/expansions/mega-evolution/en-us/JL2G_EN_165-2x.png",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-21T22:32+00:00"
+  },
   {
    "title": "Pokémon card transaction volume surges 217-fold in the second half of the year; high-priced trading spreads",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybVRGSjE3dEhCNENCOWtBNkRPY2FxWTJlNUFyYXU3SE1hZmp1U3REYnh6U1RFc0J4dUlrck9LN3ZZQl8wNmpMTE5YblFORk5EMEpHNjlHNXB3ZVNqSDRtVmZB?oc=5",
@@ -302,22 +337,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-25T17:40+00:00"
-  },
-  {
-   "title": "This Crazy Deck Only Plays One Basic Pokemon!",
-   "link": "https://www.pokebeach.com/forums/threads/this-crazy-deck-only-plays-one-basic-pokemon.157217/",
-   "source": "PokéBeach",
-   "published": "2026-12-25T11:17+00:00",
-   "kind": "news",
-   "via": "PokéBeach",
-   "store": "",
-   "key": "thiscrazydeckonlyplaysonebasicpokemon",
-   "summary": "Acerola's Mischief 's effect is theoretically broken: total invincibility. And yet, Acerola's Mischief has seen hardly any competitive play since its release. It actually did win a Regional in Europe awhile back, but it was only a one-of accessory in a Dragapult ex deck, and one could argue the deck would have been just the same without it. In any case, aside from that one...",
-   "image": "https://dz3we2x72f7ol.cloudfront.net/expansions/mega-evolution/en-us/JL2G_EN_165-2x.png",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-21T22:32+00:00"
   },
   {
    "title": "Shoppers push, clash over limited Pokemon cards at Costco in NYC | Tap to know more | Inshorts",
@@ -2252,6 +2271,22 @@
    "first_seen": "2026-12-19T03:32+00:00"
   },
   {
+   "title": "Mega Charizard X, Y and Gardevoir Showcased on New 'Pokémon TCG' Tins",
+   "link": "https://icv2.com/articles/news/view/64154/mega-charizard-x-y-gardevoir-showcased-new-pokemon-tcg-tins",
+   "source": "ICv2",
+   "published": "2026-12-22T12:04+00:00",
+   "kind": "news",
+   "via": "ICv2",
+   "store": "",
+   "key": "megacharizardxyandgardevoirshowcasedonnewpokmontcgtins",
+   "summary": "ICv2: Mega Charizard X, Y and Gardevoir Showcased on New 'Pokémon TCG' Tins Mega Charizard X, Y and Gardevoir Showcased on New 'Pokémon TCG' Tins The Pokémon Company International will release new Stacking Tins for Pokémon TCG into retail. 12/22/2026 --> ICv2 Menu Games Comics Showbiz Columns Sales Pro Articles Pro Articles Games Comics Showbiz Sign In Go Pro ICv2 Direct ICv2 Direct --> IC v 2 Pro --> News Calendar…",
+   "image": "https://icv2.com/images/uploads/b41f6b0771ce07180d903f1c8fdf27b2ce95b6bd1bddc7ba68345a4e.jpg",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-26T02:55+00:00"
+  },
+  {
    "title": "Perfect order and Pitch black walmart queue",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDRfN3ltaHg5WHIyRkN2a3hSX2w5enNXLUxjYjczLTUyMjNpcF9oVE9IczZNMTBQaVhObnN6cGZIeWlmTmhMUW9DNm85Z3NXTWNCQWxnWV9JMVRCYzFZbnlHNS03QmM3MlFLbzRJUnR0clBmNWIyU2RLcmlwdm1URTViNFRtWTN0TEFBYzZCRmg2eDZzXzVmUFY5OF9mVUJ5?oc=5",
    "source": "r/PKMNTCGDeals",
@@ -2796,22 +2831,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-19T10:17+00:00"
-  },
-  {
-   "title": "M7 Aura Seeker All SR/AR/SAR/MUR Cards",
-   "link": "https://www.pokeguardian.com/3504559_m7-aura-seeker-all-sr-ar-sar-mur-cards",
-   "source": "PokéGuardian",
-   "published": "2026-11-26T00:00+00:00",
-   "kind": "news",
-   "via": "PokéGuardian",
-   "store": "",
-   "key": "m7auraseekerallsrarsarmurcards",
-   "summary": "M7 MEGA Expansion Pack Aura Seeker is scheduled for release on November 27, 2026",
-   "image": "https://primary.jwwb.nl/public/h/t/i/temp-zjpebgcobmaxydcmrfwb/image-standard-yqxq5k.png",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-25T17:40+00:00"
   }
  ]
 }
