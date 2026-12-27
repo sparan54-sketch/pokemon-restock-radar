@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-27T19:40+00:00",
+ "updated": "2026-12-27T23:45+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+   "store": "Amazon",
+   "price": 110.87,
+   "date": "2026-12-27",
+   "source": "Restockd",
+   "image": ""
+  },
   {
    "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
    "store": "Walmart",
@@ -24,14 +32,6 @@
    "date": "2026-12-27",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692938_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
-   "store": "Amazon",
-   "price": 119.99,
-   "date": "2026-12-27",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
   }
  ],
  "pokedata": [
@@ -217,8 +217,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123647,
-   "online": 17723,
+   "members": 123654,
+   "online": 21333,
    "source": "Discord"
   },
   {
@@ -226,8 +226,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105581,
-   "online": 17989,
+   "members": 105585,
+   "online": 21630,
    "source": "Discord"
   },
   {
@@ -236,7 +236,7 @@
    "note": "",
    "name": "PokePings - Restock Alerts",
    "members": 69948,
-   "online": 8451,
+   "online": 10071,
    "source": "Discord"
   },
   {
@@ -244,8 +244,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22565,
-   "online": 4058,
+   "members": 22566,
+   "online": 4485,
    "source": "Discord"
   },
   {
@@ -254,7 +254,7 @@
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
    "members": 7136,
-   "online": 1465,
+   "online": 1643,
    "source": "Discord"
   },
   {
@@ -263,7 +263,7 @@
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
    "members": 4868,
-   "online": 663,
+   "online": 762,
    "source": "Discord"
   },
   {
@@ -272,7 +272,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3647,
-   "online": 603,
+   "online": 597,
    "source": "Discord"
   },
   {
@@ -281,7 +281,7 @@
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
    "members": 2638,
-   "online": 311,
+   "online": 351,
    "source": "Discord"
   }
  ],
