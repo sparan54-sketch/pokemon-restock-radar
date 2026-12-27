@@ -1,7 +1,7 @@
 """Tests for tab-collection MSRP, written prices, LIVE drops, noise scrubbing, calendar split, and ICS."""
 from __future__ import annotations
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -345,6 +345,76 @@ def test_pokeinvesting_feed_stays_market_unless_retail_deal():
     assert not news.keep_investing("Hi I'm nobody I'm addicted to Pokemon")
     assert not news.keep_investing("Localized Rip")
     assert not news.keep_investing("Mail Day! What Did You Pick Up This Week?")
+
+
+def test_cap_keeps_a_post_from_every_x_handle():
+    now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+    items = []
+    for i in range(50):
+        title = f"Walmart restock wave {i} Pokemon TCG Elite Trainer Box"
+        items.append({
+            "title": title, "link": f"https://x/{i}", "source": "X · @PokemonRestocks",
+            "kind": "deal", "via": "X", "handle": "PokemonRestocks",
+            "published": (now - timedelta(hours=i)).isoformat(timespec="minutes"),
+            "key": news.key_of(title),
+        })
+    intel = {
+        "title": "WALMART DRAWING NOW LIVE 30th Celebration Destined Rivals",
+        "link": "https://x/intel", "source": "X · @PokemonTCGIntel",
+        "kind": "deal", "via": "X", "handle": "PokemonTCGIntel",
+        "published": (now - timedelta(days=5)).isoformat(timespec="minutes"),
+        "key": news.key_of("WALMART DRAWING NOW LIVE 30th Celebration Destined Rivals"),
+    }
+    items.append(intel)
+    kept = news._cap(items)
+    assert any(i.get("handle") == "PokemonTCGIntel" for i in kept)
+
+
+def test_serebii_items_are_kept_longer_than_the_default_window():
+    now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+    previous = [{
+        "title": "Thursday: Pokémon TCG - Flowing Fists + Pokémon Masters EX",
+        "link": "https://www.serebii.net/news/2026/19-November-2026.shtml",
+        "source": "Serebii", "via": "Serebii", "kind": "news",
+        "published": "2026-11-19T00:00+00:00",
+        "first_seen": "2026-11-19T00:00+00:00",
+        "key": news.key_of("Thursday: Pokémon TCG - Flowing Fists + Pokémon Masters EX"),
+    }]
+    kept, _ = news.merge(previous, [], now)
+    assert kept and kept[0]["source"] == "Serebii"
+
+
+def test_fetch_retries_transient_youtube_errors(monkeypatch):
+    calls = {"n": 0}
+
+    class Resp:
+        def __init__(self, status, text=""):
+            self.status_code = status
+            self.text = text
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise news.requests.HTTPError(f"{self.status_code} Server Error")
+
+    def fake_get(url, timeout=None, headers=None):
+        calls["n"] += 1
+        if calls["n"] < 3:
+            return Resp(503)
+        return Resp(200, ATOM)
+
+    monkeypatch.setattr(news.time, "sleep", lambda *_: None)
+    cfg = {"news": {"feeds": [{
+        "name": "YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcWWKSAKzPkwGCr7B7QJ1hA",
+        "format": "atom", "kind": "market", "via": "YouTube",
+        "source_badge": "YouTube · Danny Phantump", "assume_pokemon": True,
+    }]}}
+    session = news.requests.Session()
+    monkeypatch.setattr(news.requests, "Session", lambda: session)
+    monkeypatch.setattr(session, "get", fake_get)
+    items, errors = news.collect(cfg)
+    assert errors == []
+    assert items and items[0]["via"] == "YouTube"
+    assert calls["n"] == 3
 
 
 def test_icv2_parser_keeps_short_product_names():
