@@ -1302,7 +1302,8 @@
   function isDrop(i) { return !!i.drop; }
   function snippetOf(i) {
     const text = (i.summary || "").trim();
-    if (text && text !== i.title) return text;
+    const title = (i.title || "").trim();
+    if (text && text !== title && text.length >= 24) return text;
     const bits = [];
     if (i.store) bits.push(i.store);
     if (i.price) bits.push("$" + Number(i.price).toFixed(2));
@@ -1312,10 +1313,9 @@
     if (i.source === "r/PokeInvesting") bits.push("sealed and market discussion");
     if (i.source === "r/PKMNTCGDeals") bits.push("collector-reported deal");
     if (i.via === "YouTube") bits.push("market video you can play on this page");
-    if (bits.length) return bits.join(" · ");
-    return i.kind === "deal" ? "Deal details are in the headline, including store and price when posted."
-      : i.kind === "market" ? "Market discussion from the sealed and singles feed."
-      : "News takeaway from the live feed.";
+    const kind = i.kind === "deal" ? "Deal" : i.kind === "market" ? "Market note" : i.via === "YouTube" ? "Market video" : "News";
+    const lead = `${kind}: ${title}`.replace(/\.\.$/, ".");
+    return bits.length ? `${lead}. ${bits.join(" · ")}.` : `${lead}.`;
   }
   function openVideo(id, title) {
     if (!id) return;

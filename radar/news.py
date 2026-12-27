@@ -185,28 +185,41 @@ def strip_urls(text: str) -> str:
     return " ".join(cleaned.split())
 
 
-def takeaway(item: dict) -> str:
-    """Readable in-app summary so a card never depends on a Source click."""
+THIN_TAKEAWAYS = {
+    "deal", "news", "market", "price cut", "under market price",
+    "sealed and market discussion", "collector-reported deal",
+    "pokémon tcg news", "pokemon tcg news", "pokémon tcg update",
+    "news takeaway", "deal details from the headline",
+}
+
+
+BOILERPLATE_RE = re.compile(
+    r"indien je speciale wensen|opmerkingen-veld|cookie|subscribe to our|sign in to",
+    re.I,
+)
+
+
+def readable_takeaway(text: str, title: str = "") -> bool:
+    """True when a snippet is a real takeaway, not a label or a repeated headline."""
+    value = " ".join((text or "").split())
+    if len(value) < 24:
+        return False
+    if value.lower() in THIN_TAKEAWAYS:
+        return False
+    if BOILERPLATE_RE.search(value):
+        return False
+    compact_text = re.sub(r"[^a-z0-9]+", "", value.lower())
+    compact_title = re.sub(r"[^a-z0-9]+", "", (title or "").lower())
+    if compact_title and compact_text == compact_title:
+        return False
+    # Chip lists like "Amazon · $40.00 · deal" are facts, not a takeaway sentence.
+    if re.match(r"^(Amazon|Walmart|Target|Best Buy|GameStop|Costco|Pokémon Center|Sam's Club)\s+·", value):
+        return False
+    return True
+
+
+def _title_facts(item: dict) -> list[str]:
     title = item.get("title") or ""
-    raw = strip_urls(item.get("summary") or "")
-    if item.get("via") == "YouTube":
-        raw = clean_video_summary(raw)
-    summary = useful_summary(raw, title)
-    rebuilt = (
-        "deal details from the headline",
-        "Pokémon TCG news",
-        "sealed and market discussion",
-        "collector-reported deal",
-        "market video you can play on this page",
-        "news takeaway",
-        "deal details from the headline",
-    )
-    if summary and any(m in summary.lower() for m in rebuilt):
-        summary = ""
-    if summary and len(summary) < 48 and not PRICE_RE.search(summary):
-        summary = ""
-    if summary:
-        return summary
     bits = []
     store = item.get("store") or store_of(title)
     if store:
@@ -220,6 +233,12 @@ def takeaway(item: dict) -> str:
             bits.append(f"${float(price):.2f}")
         except (TypeError, ValueError):
             pass
+    if re.search(r"under market|below market|closer to market", title, re.I):
+        bits.append("under or closer to market price")
+    elif re.search(r"price cut|price drop|cuts? .+ price", title, re.I):
+        bits.append("price cut")
+    if re.search(r"back in stock|in stock|restock", title, re.I):
+        bits.append("back in stock")
     if item.get("drop"):
         bits.append("drop or drawing")
     tag = item.get("msrp_tag")
@@ -233,20 +252,41 @@ def takeaway(item: dict) -> str:
         bits.append("collector-reported deal")
     if item.get("source") == "r/PokeInvesting":
         bits.append("sealed and market discussion")
-    kind = item.get("kind")
-    if item.get("kind") == "deal":
-        if re.search(r"under market|below market", title, re.I):
-            bits.append("under market price")
-        elif re.search(r"price cut|price drop", title, re.I):
-            bits.append("price cut")
-        else:
-            bits.append("deal")
-    extra = " · ".join(dict.fromkeys(bits))
-    if extra and extra.lower() not in {"amazon", "walmart", "target", "best buy", "gamestop", "costco"}:
-        return clip_summary(extra)
-    if extra:
-        return clip_summary(f"{extra} · {strip_urls(title)}")
-    return clip_summary(strip_urls(title) or "Pokémon TCG update")
+    return list(dict.fromkeys(bits))
+
+
+def compose_takeaway(item: dict) -> str:
+    """Turn a headline into a readable in-app sentence with the facts we have."""
+    title = strip_urls(item.get("title") or "").rstrip(".")
+    title = re.sub(r"^best pok[eé]mon tcg deals?:\s*", "", title, flags=re.I).strip() or title
+    facts = _title_facts(item)
+    kind = item.get("kind") or "news"
+    source = (item.get("source") or "").strip()
+    if kind == "deal":
+        lead = f"Deal: {title}"
+    elif kind == "market":
+        lead = f"Market note: {title}"
+    elif item.get("via") == "YouTube":
+        lead = f"Market video: {title}"
+    else:
+        lead = f"News: {title}"
+    if source and source.lower() not in lead.lower():
+        lead = f"{lead} ({source})"
+    if facts:
+        return clip_summary(f"{lead}. {'; '.join(facts)}.")
+    return clip_summary(f"{lead}.")
+
+
+def takeaway(item: dict) -> str:
+    """Readable in-app summary so a card never depends on a Source click."""
+    title = item.get("title") or ""
+    raw = strip_urls(item.get("summary") or "")
+    if item.get("via") == "YouTube":
+        raw = clean_video_summary(raw)
+    summary = useful_summary(raw, title)
+    if readable_takeaway(summary, title):
+        return summary
+    return compose_takeaway(item)
 
 
 def youtube_id(link: str = "", explicit: str = "") -> str:
@@ -798,7 +838,7 @@ def attach_media(item: dict, row: dict | None = None) -> dict:
     return item
 
 
-def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
+def fill_summaries(items: list[dict], fetch=None, limit: int = 36) -> None:
     """Fetch a few article pages when the feed only gave a headline or a tiny lead."""
     session = None
     if fetch is None:
@@ -819,10 +859,9 @@ def fill_summaries(items: list[dict], fetch=None, limit: int = 18) -> None:
         attach_media(item)
         link = item.get("link") or ""
         summary = item.get("summary") or ""
-        thin = len(useful_summary(summary, item.get("title") or "")) < 80
-        needs_summary = thin and any(
-            host in link for host in ("pokeguardian.com/", "serebii.net/news/", "pokebeach.com/", "icv2.com/")
-        )
+        thin = not readable_takeaway(useful_summary(summary, item.get("title") or ""), item.get("title") or "")
+        skip_fetch = item.get("via") == "YouTube" or "youtube.com/" in link or "youtu.be/" in link
+        needs_summary = thin and link.startswith("http") and not skip_fetch
         needs_image = (not item.get("image") and not item.get("thumbnail")
                        and any(host in link for host in ("pokebeach.com/", "pokeguardian.com/", "serebii.net/")))
         if (not needs_summary and not needs_image) or fetched >= limit:
@@ -928,6 +967,8 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
         kept.append(it)
     for p in previous:
         if not _is_dup(p, kept):
+            p = dict(p)
+            p["summary"] = takeaway(p)
             kept.append(p)
     cutoff = now - timedelta(days=KEEP_DAYS)
     kept = [i for i in kept if _when(i) >= cutoff and not is_noise(i.get("title", ""))
