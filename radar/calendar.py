@@ -165,24 +165,26 @@ def _icv2_urls(cfg: dict | None = None) -> list[str]:
 
 def _title_date(title: str, published: str, today: date) -> str | None:
     hit = DAY_IN_TITLE.search(title or "")
+    published_day = None
     year = today.year
     if published:
         try:
-            year = datetime.fromisoformat(published).year
+            published_day = datetime.fromisoformat(published).date()
+            year = published_day.year
         except ValueError:
             pass
+    anchor = published_day or today
     if hit:
         iso = _iso(hit.group(1), hit.group(2), str(year))
         if iso:
-            d = date.fromisoformat(iso)
-            if d < today - timedelta(days=2):
-                iso = _iso(hit.group(1), hit.group(2), str(year + 1))
+            parsed = date.fromisoformat(iso)
+            # Wrap only for a year boundary, such as a December post about January 5.
+            # A finished drawing must keep its original year after the date has passed.
+            if parsed < anchor - timedelta(days=45):
+                iso = _iso(hit.group(1), hit.group(2), str(year + 1)) or iso
             return iso
-    if published:
-        try:
-            return datetime.fromisoformat(published).date().isoformat()
-        except ValueError:
-            return None
+    if published_day:
+        return published_day.isoformat()
     return today.isoformat()
 
 
