@@ -107,7 +107,11 @@ def is_drop_event(title: str) -> bool:
         return False
     if RETAIL_LIVE_RE.search(t):
         return True
-    return bool(re.search(r"\bdrops?\b", t, re.I))
+    # Bare "drop" is too loose for calendar events ("face drop", holiday "drops").
+    if re.search(r"\bdrops?\b", t, re.I) and (
+            store_of(t) or SEALED_RE.search(t) or re.search(r"pok[eé]mon center|preorder", t, re.I)):
+        return True
+    return False
 MARKET_RE = re.compile(r"price trends?|market|prices? (climb|drop|rise|fall|jump)|worth|value|sold for|sales|"
                        r"most expensive|investing|graded|psa|population", re.I)
 POKEMON_RE = re.compile(r"pok[eé]mon|pikachu|charizard|elite trainer box", re.I)

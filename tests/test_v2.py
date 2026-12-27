@@ -117,6 +117,12 @@ def test_noise_is_excluded_from_every_feed_kind():
     guide = "Bangkok Pokémon Center Guide (2027): Exclusive Merchandise & Events"
     assert news.classify(guide, "deal") == "news"
     assert not news.is_drop_event("New Pokémon TCG Pocket Expansion Is Now Live With Lugia ex")
+    assert not news.is_drop_event("'You see their little face drop': The heartbreak of fake Pokemon cards")
+    assert not news.is_drop_event(
+        "Merry Christmas & Happy Holidays! Have a great day and best luck with any packs you're opening! "
+        "We'll share any important restocks or drops!"
+    )
+    assert news.is_drop_event("SAMS CLUB 30TH DROP LIVE")
 
 
 ICV2 = """
