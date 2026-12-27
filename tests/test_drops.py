@@ -126,6 +126,30 @@ def test_takeaway_replaces_title_only_summaries():
     text = news.takeaway(item)
     assert text != item["title"]
     assert "Amazon" in text
+    assert news.readable_takeaway(text, item["title"])
+    assert text.lower() != "deal"
+
+
+def test_takeaway_never_returns_a_bare_label_or_repeated_headline():
+    samples = [
+        {"title": "Best Pokémon TCG deal: Delta Reign Booster Bundles are closer to market price just in time for Christmas",
+         "summary": "deal", "kind": "deal", "source": "Mashable"},
+        {"title": "A dentist is now accepting Pokémon TCG trades to pay for dental procedures",
+         "summary": "A dentist is now accepting Pokémon TCG trades to pay for dental procedures",
+         "kind": "news", "source": "GoNintendo"},
+        {"title": "Pokemon TCG Collectors Are Paying Over $20,000 for One Classic Set, and Prices Are Still Climbing",
+         "summary": "$20000.00", "kind": "news", "source": "ComicBook.com"},
+        {"title": "Sell or Hold 30th Anniversary Charizard?",
+         "summary": "sealed and market discussion", "kind": "market", "source": "r/PokeInvesting"},
+        {"title": "The Pokémon TCG 30th Celebration Poster Collection is back under $40 at Amazon",
+         "summary": "Amazon · $40.00 · above the store ceiling · deal", "kind": "deal",
+         "store": "Amazon", "price": 40.0, "msrp_tag": "over_msrp"},
+    ]
+    for item in samples:
+        text = news.takeaway(item)
+        assert news.readable_takeaway(text, item["title"]), (item["title"], text)
+        assert text != item["title"]
+        assert text.lower() not in {"deal", "news", "market"}
 
 
 def test_page_shows_drop_details_without_source_cta():
