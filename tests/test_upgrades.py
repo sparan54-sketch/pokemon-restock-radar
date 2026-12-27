@@ -244,6 +244,25 @@ def test_calendar_parses_set_pages_and_drawings():
          "store": "", "link": "https://n", "kind": "news"},
     ], today=date(2026, 12, 19))
     assert any(d["item"].startswith("WALMART LOTTERY") and d["date"] == "2026-12-21" for d in drawings)
+    # A finished drawing must keep its original year after the date has passed.
+    stale = calendar.drawings_from_items([
+        {"title": "WALMART LOTTERY DECEMBER 21ST", "published": "2026-12-18T21:59+00:00",
+         "store": "Walmart", "link": "https://r/l", "kind": "deal", "via": "Reddit"},
+    ], today=date(2026, 12, 27))
+    assert stale[0]["date"] == "2026-12-21"
+    wrapped = calendar.drawings_from_items([
+        {"title": "TARGET LOTTERY JANUARY 5TH", "published": "2026-12-28T18:00+00:00",
+         "store": "Target", "link": "https://r/j", "kind": "deal", "via": "Reddit"},
+    ], today=date(2026, 12, 28))
+    assert wrapped[0]["date"] == "2027-01-05"
+    late = calendar.drawings_from_items([
+        {"title": "WALMART LOTTERY DECEMBER 28TH", "published": "2027-01-02T18:00+00:00",
+         "store": "Walmart", "link": "https://r/d", "kind": "deal", "via": "Reddit"},
+    ], today=date(2027, 1, 2))
+    assert late[0]["date"] == "2026-12-28"
+    assert not news.is_drop_event("'You see their little face drop': The heartbreak of fake Pokemon cards")
+    assert not news.is_drop_event(
+        "Merry Christmas & Happy Holidays! We'll share any important restocks or drops!")
     built = calendar.build(
         fetch=lambda url: JUSTIN if "justinbasil" in url else GUARDIAN,
         news_items=[],
