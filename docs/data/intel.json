@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:05+00:00",
+ "updated": "2026-12-27T09:00+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
@@ -233,8 +233,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123609,
-   "online": 18671,
+   "members": 123615,
+   "online": 14180,
    "source": "Discord"
   },
   {
@@ -243,7 +243,7 @@
    "note": "",
    "name": "PKMNTCGDeals",
    "members": 105587,
-   "online": 19153,
+   "online": 14946,
    "source": "Discord"
   },
   {
@@ -251,8 +251,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69954,
-   "online": 8899,
+   "members": 69955,
+   "online": 6965,
    "source": "Discord"
   },
   {
@@ -260,8 +260,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22564,
-   "online": 3789,
+   "members": 22562,
+   "online": 3181,
    "source": "Discord"
   },
   {
@@ -270,7 +270,7 @@
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
    "members": 7133,
-   "online": 1426,
+   "online": 1178,
    "source": "Discord"
   },
   {
@@ -279,7 +279,7 @@
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
    "members": 4866,
-   "online": 685,
+   "online": 550,
    "source": "Discord"
   },
   {
@@ -288,7 +288,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3644,
-   "online": 333,
+   "online": 308,
    "source": "Discord"
   },
   {
@@ -296,8 +296,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2636,
-   "online": 299,
+   "members": 2637,
+   "online": 264,
    "source": "Discord"
   }
  ],

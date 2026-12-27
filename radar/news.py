@@ -35,6 +35,7 @@ from .msrp import check_price
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; pokemon-restock-radar/1.3; +https://sparan54-sketch.github.io/pokemon-restock-radar/)"
 KEEP_DAYS = 30
+SEREBII_KEEP_DAYS = 60
 MAX_ITEMS = 180
 SUMMARY_LEN = 420
 RESERVE = {"deal": 50, "reddit": 25, "pokeinvesting": 12, "x": 35, "youtube": 12, "serebii": 6,
@@ -660,10 +661,31 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
     def get(url, timeout=None, pause=None):
         if fetch:
             return fetch(url)
-        r = session.get(url, timeout=timeout or feed_timeout)
-        time.sleep(pause if pause is not None else 0.4)
-        r.raise_for_status()
-        return r.text
+        last_exc = None
+        headers = {}
+        if "youtube.com/feeds/" in url:
+            headers["User-Agent"] = (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            )
+        for attempt in range(3):
+            try:
+                r = session.get(url, timeout=timeout or feed_timeout, headers=headers or None)
+                if r.status_code in {429, 500, 502, 503, 504} and attempt < 2:
+                    time.sleep(2 * (attempt + 1))
+                    continue
+                time.sleep(pause if pause is not None else 0.4)
+                r.raise_for_status()
+                return r.text
+            except requests.RequestException as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(2 * (attempt + 1))
+                    continue
+                raise
+        if last_exc:
+            raise last_exc
+        raise requests.RequestException(f"failed to fetch {url}")
 
     def parse_feed(feed, raw):
         fmt = feed.get("format") or ""
@@ -705,22 +727,31 @@ def collect(cfg: dict, fetch=None) -> tuple[list[dict], list[str]]:
             rows = parse_feed(feed, raw)
             if (feed.get("format") == "serebii" or "serebii.net/index2" in url) and not fetch:
                 now = datetime.now(timezone.utc)
-                for when in (now, now.replace(day=1) - timedelta(days=1)):
-                    month_url = f"https://www.serebii.net/news/{when.year}/{when.strftime('%B')}.shtml"
+                cursor = now
+                for _ in range(3):
+                    month_url = f"https://www.serebii.net/news/{cursor.year}/{cursor.strftime('%B')}.shtml"
                     try:
                         rows.extend(parse_serebii(get(month_url, timeout=feed_timeout)))
                     except Exception as exc:  # noqa: BLE001
-                        errors.append(f"Serebii {when.strftime('%B')}: {exc}")
+                        errors.append(f"Serebii {cursor.strftime('%B')}: {exc}")
+                    cursor = cursor.replace(day=1) - timedelta(days=1)
         except Exception as exc:  # noqa: BLE001 - one dead feed shouldn't stop the rest
             rows = []
             errors.append(f"{feed['name']}: {exc}")
         if not rows and feed.get("fallback_google"):
-            try:
-                raw = get(google_news(feed["fallback_google"]), pause=GOOGLE_PAUSE)
-                rows = parse_rss(raw)
-                google_feed = True
-            except Exception as exc:  # noqa: BLE001
-                errors.append(f"{feed['name']} fallback: {exc}")
+            queries = [feed["fallback_google"]]
+            if feed.get("name") == "Serebii":
+                queries.append('site:serebii.net/news "Pokemon TCG" when:30d')
+            for query in queries:
+                try:
+                    raw = get(google_news(query), pause=GOOGLE_PAUSE)
+                    rows = parse_rss(raw)
+                    google_feed = True
+                    if rows:
+                        break
+                except Exception as exc:  # noqa: BLE001
+                    errors.append(f"{feed['name']} fallback: {exc}")
+            if not rows and errors and str(errors[-1]).startswith(f"{feed['name']} fallback"):
                 continue
         elif not rows and errors and errors[-1].startswith(feed["name"]):
             continue
@@ -876,6 +907,18 @@ def _cap(items: list[dict]) -> list[dict]:
     take(lambda i: i.get("via") == "Reddit" and i.get("source") != "r/PokeInvesting", RESERVE["reddit"])
     take(lambda i: i.get("source") == "r/PokeInvesting", RESERVE["pokeinvesting"])
     take(lambda i: i.get("via") == "X", RESERVE["x"])
+    # Keep at least one recent post from every tracked X account, even if quieter.
+    for handle in X_HANDLES:
+        if any(i.get("via") == "X" and (i.get("handle") == handle or f"@{handle}" in (i.get("source") or ""))
+               for i in picked):
+            continue
+        for it in items:
+            if it["key"] in seen or it.get("via") != "X":
+                continue
+            if it.get("handle") == handle or f"@{handle}" in (it.get("source") or ""):
+                picked.append(it)
+                seen.add(it["key"])
+                break
     take(lambda i: i.get("via") == "YouTube", RESERVE["youtube"])
     take(lambda i: i.get("via") == "Serebii" or i.get("source") == "Serebii", RESERVE["serebii"])
     take(lambda i: i.get("via") == "PokéGuardian" or i.get("source") == "PokéGuardian", RESERVE["pokeguardian"])
@@ -926,8 +969,10 @@ def merge(previous: list[dict], fresh: list[dict], now: datetime) -> tuple[list[
         if not _is_dup(p, kept):
             kept.append(p)
     cutoff = now - timedelta(days=KEEP_DAYS)
-    kept = [i for i in kept if _when(i) >= cutoff and not is_noise(i.get("title", ""))
-            and (i.get("source") != "r/PokeInvesting" or keep_investing(i.get("title", "")))]
+    serebii_cutoff = now - timedelta(days=SEREBII_KEEP_DAYS)
+    kept = [i for i in kept if not is_noise(i.get("title", ""))
+            and (i.get("source") != "r/PokeInvesting" or keep_investing(i.get("title", "")))
+            and _when(i) >= (serebii_cutoff if (i.get("via") == "Serebii" or i.get("source") == "Serebii") else cutoff)]
     return _cap(kept), new
 
 
