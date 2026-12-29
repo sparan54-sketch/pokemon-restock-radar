@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-28T16:24+00:00",
+ "updated": "2026-12-29T01:02+00:00",
  "restocks": [
   {
-   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+   "item": "Pokemon TCG: Charizard ex Special Collection",
    "store": "Amazon",
-   "price": 110.87,
+   "price": 42.19,
    "date": "2026-12-28",
    "source": "Restockd",
    "image": ""
   },
   {
-   "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
-   "store": "Walmart",
-   "price": 62.0,
+   "item": "Pokemon TCG: Chaos Rising Booster Display Box",
+   "store": "Amazon",
+   "price": 169.87,
    "date": "2026-12-28",
    "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg"
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/684444_200w.jpg"
   },
   {
    "item": "Pokemon TCG: Pitch Black 3-Pack Blister",
@@ -26,18 +26,18 @@
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692938_200w.jpg"
   },
   {
-   "item": "Pokemon TCG: Chaos Rising Booster Bundle",
+   "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
    "store": "Amazon",
-   "price": 44.37,
+   "price": 119.99,
    "date": "2026-12-28",
    "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/684456_200w.jpg"
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
   },
   {
    "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
    "store": "Amazon",
    "price": 110.87,
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "source": "Restockd",
    "image": ""
   }
@@ -225,8 +225,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123734,
-   "online": 13998,
+   "members": 123810,
+   "online": 22572,
    "source": "Discord"
   },
   {
@@ -234,8 +234,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105620,
-   "online": 14705,
+   "members": 105608,
+   "online": 23223,
    "source": "Discord"
   },
   {
@@ -243,8 +243,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69943,
-   "online": 7016,
+   "members": 69942,
+   "online": 10960,
    "source": "Discord"
   },
   {
@@ -252,8 +252,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22558,
-   "online": 3602,
+   "members": 22564,
+   "online": 4650,
    "source": "Discord"
   },
   {
@@ -261,8 +261,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7138,
-   "online": 1321,
+   "members": 7143,
+   "online": 1727,
    "source": "Discord"
   },
   {
@@ -270,8 +270,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4869,
-   "online": 587,
+   "members": 4873,
+   "online": 872,
    "source": "Discord"
   },
   {
@@ -279,8 +279,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3648,
-   "online": 526,
+   "members": 3649,
+   "online": 632,
    "source": "Discord"
   },
   {
@@ -288,8 +288,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2639,
-   "online": 277,
+   "members": 2640,
+   "online": 355,
    "source": "Discord"
   }
  ],
