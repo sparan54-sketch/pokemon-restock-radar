@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -61,7 +61,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:fb1c1df01225e04a@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Mega Lucario Z Premium Collection
@@ -69,8 +69,44 @@ DESCRIPTION:Official contents & MSRP not announced yet · Retail · Official con
 LOCATION:Retail
 END:VEVENT
 BEGIN:VEVENT
+UID:41aa39e0c896d048@pokemon-restock-radar
+DTSTAMP:20261229T081327Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:@hodlfox The Valentine's Box will be a queue drop at 9PM ET!
+DESCRIPTION:Deal: @hodlfox The Valentine's Box will be a queue drop at 9PM ET! (X · @PokemonRestocks). drop or drawing · Multiple / TBD
+LOCATION:Multiple / TBD
+END:VEVENT
+BEGIN:VEVENT
+UID:123fa863f9063471@pokemon-restock-radar
+DTSTAMP:20261229T081327Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Pokemon TCG Valentine's Box Walmart Queue Drop Confirmed for Tomorrow 12/29 at 6PM PT / 9PM ET! 💘 ➡️ All Pokemon TCG Queue Drops: No Membership Required. Use the pages above and refresh at th
+DESCRIPTION:Deal: Pokemon TCG Valentine's Box Walmart Queue Drop Confirmed for Tomorrow 12/29 at 6PM PT / 9PM ET! 💘 ➡️ All Pokemon TCG Queue Drops: No Membership Required. Use the pages above and refresh at th (X · @PokemonRestocks). Walmart\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:72ece1031ba7a449@pokemon-restock-radar
+DTSTAMP:20261229T081327Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Pokemon Valentines Box drop is confirmed for tomorrow at 9 PM ET at Walmart ➡️ Valentines Box: ➡️ Collectibles Queue drop page: We’ll notify when the queue for this upcoming drop goes live
+DESCRIPTION:Pokemon Valentines Box drop is confirmed for tomorrow at 9 PM ET at Walmart ➡️ Valentines Box: ➡️ Collectibles Queue drop page: We’ll notify when the queue for this upcoming drop goes live. X · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:dc526a355af99093@pokemon-restock-radar
+DTSTAMP:20261229T081327Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Prismatic Evolutions ETB\, Destined Rivals ETB\, Ascended Heroes\, Black Bolt & More Walmart Online Drops 12/29 at 2PM PT / 5PM ET! 🔥 Prismatic Evolutions ETB: Destined Rivals ETB: Ascended Heroes Tins
+DESCRIPTION:Deal: Prismatic Evolutions ETB\, Destined Rivals ETB\, Ascended Heroes\, Black Bolt & More Walmart Online Drops 12/29 at 2PM PT / 5PM ET! 🔥 Prismatic Evolutions ETB: Destined Rivals ETB: Ascended Heroes Tins: (X · @PokemonRestocks). Walmart\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:51cbce73448ca46a@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Reminder of the Walmart Lottery tomorrow with 30th Celebration\, Prismatic Evolutions\, Destined Rivals\, and Black Bolt Pokémon Products Starts Tuesday\, December 29th at 5pm ET/2pm PT
@@ -78,8 +114,17 @@ DESCRIPTION:Deal: Reminder of the Walmart Lottery tomorrow with 30th Celebration
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:410ccb9c862cc210@pokemon-restock-radar
+DTSTAMP:20261229T081327Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:WALMART QUEUE GOING UP TOMORROW🚨 The Pokémon TCG Valentine's Box will be dropping on Walmart 12/29 at 6PM PT / 9PM ET. Queue Page: 1 TCG Item: -Pokémon TCG Valentine's Box: $15.97 - MSRP $14.99 - Market Price
+DESCRIPTION:Deal: WALMART QUEUE GOING UP TOMORROW🚨 The Pokémon TCG Valentine's Box will be dropping on Walmart 12/29 at 6PM PT / 9PM ET. Queue Page: 1 TCG Item: -Pokémon TCG Valentine's Box: $15.97 - MSRP $14.99 - Market Price (X · @PokemonTCGIntel). Walmart\; $14.99\; drop or drawing · $14.99 · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:24ed210f71be024c@pokemon-restock-radar
-DTSTAMP:20261229T031302Z
+DTSTAMP:20261229T081327Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Walmart Lottery announced for December 29th
