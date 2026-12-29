@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T08:13+00:00",
+ "updated": "2026-12-29T17:10+00:00",
  "restocks": [
   {
-   "item": "Pokemon TCG: Charizard ex Special Collection",
+   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
    "store": "Amazon",
-   "price": 42.19,
+   "price": 110.87,
    "date": "2026-12-29",
    "source": "Restockd",
    "image": ""
   },
   {
-   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+   "item": "Pokemon TCG: Charizard ex Special Collection",
    "store": "Amazon",
-   "price": 110.87,
+   "price": 42.19,
    "date": "2026-12-29",
    "source": "Restockd",
    "image": ""
@@ -40,28 +40,12 @@
    "date": "2026-12-28",
    "source": "Restockd",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684444_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Pitch Black 3-Pack Blister",
-   "store": "Amazon",
-   "price": 19.95,
-   "date": "2026-12-28",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/692938_200w.jpg"
-  },
-  {
-   "item": "Pokemon TCG: Ascended Heroes Elite Trainer Box",
-   "store": "Amazon",
-   "price": 119.99,
-   "date": "2026-12-28",
-   "source": "Restockd",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg"
   }
  ],
  "pokedata": [
   {
    "name": "Delta Reign 3 Pack Blister Seel",
-   "market": 18.74,
+   "market": 17.86,
    "type": "BLISTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -69,7 +53,7 @@
   },
   {
    "name": "Delta Reign Booster Box",
-   "market": 171.92,
+   "market": 180.58,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -77,7 +61,7 @@
   },
   {
    "name": "Delta Reign Booster Box Case",
-   "market": 909.93,
+   "market": 939.34,
    "type": "BOOSTERBOX",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -85,7 +69,7 @@
   },
   {
    "name": "Delta Reign Booster Bundle",
-   "market": 35.08,
+   "market": 41.31,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -93,7 +77,7 @@
   },
   {
    "name": "Delta Reign Booster Bundle Case",
-   "market": 768.87,
+   "market": 758.98,
    "type": "BOOSTERPACK",
    "released": "Fri, 06 Nov 2026",
    "source": "PokéData",
@@ -241,8 +225,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123853,
-   "online": 15332,
+   "members": 123888,
+   "online": 15427,
    "source": "Discord"
   },
   {
@@ -250,8 +234,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105603,
-   "online": 16374,
+   "members": 105611,
+   "online": 16024,
    "source": "Discord"
   },
   {
@@ -259,8 +243,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69930,
-   "online": 7486,
+   "members": 69946,
+   "online": 7480,
    "source": "Discord"
   },
   {
@@ -268,8 +252,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22561,
-   "online": 3453,
+   "members": 22565,
+   "online": 3800,
    "source": "Discord"
   },
   {
@@ -277,8 +261,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7146,
-   "online": 1224,
+   "members": 7152,
+   "online": 1403,
    "source": "Discord"
   },
   {
@@ -286,8 +270,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4877,
-   "online": 600,
+   "members": 4879,
+   "online": 670,
    "source": "Discord"
   },
   {
@@ -295,8 +279,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3651,
-   "online": 355,
+   "members": 3649,
+   "online": 536,
    "source": "Discord"
   },
   {
@@ -304,8 +288,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2640,
-   "online": 290,
+   "members": 2644,
+   "online": 271,
    "source": "Discord"
   }
  ],
