@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:29+00:00",
+ "updated": "2026-12-30T11:47+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Valentine's Box",
@@ -233,8 +233,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123934,
-   "online": 24571,
+   "members": 123940,
+   "online": 10741,
    "source": "Discord"
   },
   {
@@ -242,8 +242,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105625,
-   "online": 25028,
+   "members": 105623,
+   "online": 11041,
    "source": "Discord"
   },
   {
@@ -251,8 +251,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69937,
-   "online": 11502,
+   "members": 69974,
+   "online": 5385,
    "source": "Discord"
   },
   {
@@ -260,8 +260,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22560,
-   "online": 4750,
+   "members": 22568,
+   "online": 2793,
    "source": "Discord"
   },
   {
@@ -269,8 +269,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7158,
-   "online": 1838,
+   "members": 7164,
+   "online": 1023,
    "source": "Discord"
   },
   {
@@ -278,8 +278,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4889,
-   "online": 921,
+   "members": 4890,
+   "online": 352,
    "source": "Discord"
   },
   {
@@ -287,8 +287,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3650,
-   "online": 621,
+   "members": 3654,
+   "online": 321,
    "source": "Discord"
   },
   {
@@ -296,8 +296,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2645,
-   "online": 534,
+   "members": 2648,
+   "online": 213,
    "source": "Discord"
   }
  ],
