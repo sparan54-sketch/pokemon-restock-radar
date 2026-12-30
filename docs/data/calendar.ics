@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Prize Pack Series 10
@@ -16,7 +16,7 @@ LOCATION:Participating Play! Pokémon stores\, handed out at League events
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +25,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +34,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +43,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +52,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -61,7 +61,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:fb1c1df01225e04a@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Mega Lucario Z Premium Collection
@@ -70,7 +70,7 @@ LOCATION:Retail
 END:VEVENT
 BEGIN:VEVENT
 UID:f0605c4629ca41da@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Anyone get through the Walmart Queue?
@@ -79,7 +79,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:503ae96f4bdf67f3@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Delta Reign ETBs up at Walmart for $62 and no queue 🐉 Not sure if it ever went out of stock (someone plz tell me) but a couple of yall dm'd me about it. Under market as TCGPlayer has it at $84.23 on their market price
@@ -88,7 +88,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:cb8ca5bea9312b35@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:LIVE NOW: Walmart's Pokémon TCG Valentine's Box Queue is OPEN! 💘 Join the queue: Valentine's Box\, $15.97 Get in line now and have your payment and shipping ready. Good luck! 🍀 Comment WALMART for our free Discord #
@@ -97,7 +97,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:2c793a6228383292@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:New Valentine’s Box Queue Drop Tonight at 9PM ET! Prismatic Evolutions ETB & More Walmart Drawing Results Confirmed by 1/1 at 3PM PT! 🎉 Valentine’s Box ➡️ Upcoming Pokemon TCG Queue Drops (9PM ET) ➡️
@@ -105,8 +105,26 @@ DESCRIPTION:Deal: New Valentine’s Box Queue Drop Tonight at 9PM ET! Prismatic 
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:ed315dba8e8403e6@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Pokemon Trading Card Game Valentine's Box $15.97 is now live at Walmart
+DESCRIPTION:Pokemon Trading Card Game Valentine's Box $15.97 is now live at Walmart X · $15.97 · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
+UID:23abcb24a0799616@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Pokemon Valentines Box is dropping soon at Walmart 🚨 Pokemon Valentines Box is dropping at Walmart via queue drop at 9 PM ET. ➡️ Upcoming Collectibles queue drop page: Pokemon Valentine’s Box: We’
+DESCRIPTION:Deal: Pokemon Valentines Box is dropping soon at Walmart 🚨 Pokemon Valentines Box is dropping at Walmart via queue drop at 9 PM ET. ➡️ Upcoming Collectibles queue drop page: Pokemon Valentine’s Box: We’ (X · @PokemonDealsX). Walmart\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:41890debb9956bed@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Pokemon Valentines Box is now available at Walmart via queue. Pokemon Valentines box: Includes 20 three-card Collect & Share booster packs
@@ -114,8 +132,17 @@ DESCRIPTION:Pokemon Valentines Box is now available at Walmart via queue. Pokemo
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:f93f96e1382e5eb4@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Pokemon Valentines Day Box is still available at Walmart with a limit of 5. ✅ Let us know if you were able to secure this queue drop
+DESCRIPTION:Pokemon Valentines Day Box is still available at Walmart with a limit of 5. ✅ Let us know if you were able to secure this queue drop X · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:9364e9fe98a056e7@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Pokemon Valentines box drops in 1 minute at Walmart
@@ -124,7 +151,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd05b7ec6adb946@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Pokémon TCG Valentine’s Box will be available at Walmart via Queue in 2 Hours 9pm EST/6pm PT Queue Page: Product Page
@@ -132,8 +159,17 @@ DESCRIPTION:Deal: Pokémon TCG Valentine’s Box will be available at Walmart vi
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:30cab69bcfcbcb9d@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prismatic Evolutions ETB & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 : Prismatic Evolutions ETB: Destined Rivals ETB
+DESCRIPTION:Deal: Prismatic Evolutions ETB & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 : Prismatic Evolutions ETB: Destined Rivals ETB: (X · @PokemonRestocks). Walmart\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:91966b885778a157@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Valentine's Box Checking Out at Walmart! Limit 5! 🔥 ➡️ Seeing checkouts coming in slowly\, it may take some time to get through the queue! Let us know if you have any luck!
@@ -141,8 +177,17 @@ DESCRIPTION:Valentine's Box Checking Out at Walmart! Limit 5! 🔥 ➡️ Seeing
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:9f825b51dd723e7c@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Valentine's Box Queue Going Live at Walmart: Load the page above and refresh at the top of the hour to join the queue! Good luck!
+DESCRIPTION:Deal: Valentine's Box Queue Going Live at Walmart: Load the page above and refresh at the top of the hour to join the queue! Good luck! (X · @PokemonRestocks). Walmart\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:f105a787deba4420@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Valentine's Box up at Walmart! 💘 ➡️ Use the page above to join the queue! It may take some time to get through\, hang in there! Let us know if you score!
@@ -150,8 +195,17 @@ DESCRIPTION:Valentine's Box up at Walmart! 💘 ➡️ Use the page above to joi
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:20c75dae983f12c7@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Valentine's box now showing out of stock at Walmart\, congrats if you scored! We'll post if there are any other important drops\, restocks or updates! 🙌
+DESCRIPTION:Deal: Valentine's box now showing out of stock at Walmart\, congrats if you scored! We'll post if there are any other important drops\, restocks or updates! 🙌 (X · @PokemonRestocks). Walmart\; back in stock\; drop or drawing · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:750a7f28bc044dd6@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:WALMART QUEUE IS LIVE NOW🚨 Pokémon TCG Valentine's Box: $15.97 Queue Page
@@ -159,8 +213,17 @@ DESCRIPTION:WALMART QUEUE IS LIVE NOW🚨 Pokémon TCG Valentine's Box: $15.97 Q
 LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
+UID:392153f0137b5469@pokemon-restock-radar
+DTSTAMP:20261230T232212Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Walmart drawing wins are going out 🎉 Winners from yesterday's Walmart Pokémon TCG drawings are being notified. Check your order history and email to see if you hit
+DESCRIPTION:Walmart drawing wins are going out 🎉 Winners from yesterday's Walmart Pokémon TCG drawings are being notified. Check your order history and email to see if you hit. : X · Walmart
+LOCATION:Walmart
+END:VEVENT
+BEGIN:VEVENT
 UID:11d6e9f3495aefad@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:💫 Pokemon TCG Valentine's Day Box Going Live on Walmart! Queue Link
@@ -169,7 +232,7 @@ LOCATION:Walmart
 END:VEVENT
 BEGIN:VEVENT
 UID:3c602ec43fbafdcb@pokemon-restock-radar
-DTSTAMP:20261230T114734Z
+DTSTAMP:20261230T232212Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🚨 ONE HOUR until Walmart’s Pokémon Valentine’s Box queue opens! 💘 for those getting this for your "kids" 📦 Valentine’s Box: $15.97 ⏰ TONIGHT at 6 PM PT / 9 PM ET ➡️ Sign in now and make sure your payment and shipping info
