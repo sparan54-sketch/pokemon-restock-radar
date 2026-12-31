@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T01:00+00:00",
+ "updated": "2026-12-31T07:55+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+   "store": "Amazon",
+   "price": 110.87,
+   "date": "2026-12-31",
+   "source": "Restockd",
+   "image": ""
+  },
+  {
+   "item": "Pokemon TCG: Mimikyu ex Box",
+   "store": "Amazon",
+   "price": 30.11,
+   "date": "2026-12-31",
+   "source": "Restockd",
+   "image": ""
+  },
+  {
+   "item": "Pokemon TCG: Charizard ex Special Collection",
+   "store": "Amazon",
+   "price": 42.19,
+   "date": "2026-12-31",
+   "source": "Restockd",
+   "image": ""
+  },
   {
    "item": "Pokemon TCG: Prismatic Evolutions Tech Sticker Collection",
    "store": "Amazon",
@@ -45,30 +69,6 @@
    "item": "Pokemon TCG: Mega Venusaur ex Premium Collection",
    "store": "Amazon",
    "price": 74.49,
-   "date": "2026-12-30",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
-   "store": "Amazon",
-   "price": 110.87,
-   "date": "2026-12-30",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Mega Forces Tin",
-   "store": "Amazon",
-   "price": 33.98,
-   "date": "2026-12-30",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Valentine's Box",
-   "store": "Amazon",
-   "price": 69.99,
    "date": "2026-12-30",
    "source": "Restockd",
    "image": ""
@@ -142,8 +142,8 @@
   },
   {
    "name": "30th Celebration: Umbreon ex Ultra-Premium Collection",
-   "trend": 342.65,
-   "low": 95.0,
+   "trend": 348.25,
+   "low": 275.0,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -153,7 +153,7 @@
   },
   {
    "name": "Mega Evolution Enhanced Booster Box",
-   "trend": 311.25,
+   "trend": 310.45,
    "low": 260.0,
    "avg7": null,
    "avg30": null,
@@ -164,8 +164,8 @@
   },
   {
    "name": "30th Celebration: Espeon ex Ultra-Premium Collection",
-   "trend": 304.55,
-   "low": 119.0,
+   "trend": 305.9,
+   "low": 249.0,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -186,7 +186,7 @@
   },
   {
    "name": "Destined Rivals Booster Box",
-   "trend": 283.47,
+   "trend": 284.75,
    "low": 179.99,
    "avg7": null,
    "avg30": null,
@@ -257,8 +257,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123999,
-   "online": 22374,
+   "members": 123990,
+   "online": 16961,
    "source": "Discord"
   },
   {
@@ -266,8 +266,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105629,
-   "online": 22891,
+   "members": 105634,
+   "online": 17585,
    "source": "Discord"
   },
   {
@@ -275,8 +275,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69975,
-   "online": 10480,
+   "members": 70004,
+   "online": 8208,
    "source": "Discord"
   },
   {
@@ -284,8 +284,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22562,
-   "online": 4718,
+   "members": 22566,
+   "online": 3607,
    "source": "Discord"
   },
   {
@@ -293,8 +293,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7165,
-   "online": 1795,
+   "members": 7171,
+   "online": 1356,
    "source": "Discord"
   },
   {
@@ -302,8 +302,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4890,
-   "online": 864,
+   "members": 4891,
+   "online": 650,
    "source": "Discord"
   },
   {
@@ -312,7 +312,7 @@
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
    "members": 3652,
-   "online": 635,
+   "online": 337,
    "source": "Discord"
   },
   {
@@ -320,8 +320,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2653,
-   "online": 503,
+   "members": 2656,
+   "online": 289,
    "source": "Discord"
   }
  ],
