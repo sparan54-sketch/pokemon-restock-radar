@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:46+00:00",
+ "updated": "2027-01-01T12:40+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Ascended Heroes 2-Pack Blister",
@@ -241,8 +241,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123982,
-   "online": 20558,
+   "members": 123970,
+   "online": 10636,
    "source": "Discord"
   },
   {
@@ -250,8 +250,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105630,
-   "online": 21447,
+   "members": 105623,
+   "online": 11203,
    "source": "Discord"
   },
   {
@@ -259,8 +259,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 70010,
-   "online": 9444,
+   "members": 70030,
+   "online": 5313,
    "source": "Discord"
   },
   {
@@ -268,8 +268,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22565,
-   "online": 4198,
+   "members": 22572,
+   "online": 2824,
    "source": "Discord"
   },
   {
@@ -277,8 +277,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7177,
-   "online": 1647,
+   "members": 7179,
+   "online": 1032,
    "source": "Discord"
   },
   {
@@ -286,8 +286,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4890,
-   "online": 817,
+   "members": 4892,
+   "online": 346,
    "source": "Discord"
   },
   {
@@ -295,8 +295,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3659,
-   "online": 531,
+   "members": 3657,
+   "online": 319,
    "source": "Discord"
   },
   {
@@ -304,8 +304,8 @@
    "kind": "trade",
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
-   "members": 2662,
-   "online": 334,
+   "members": 2664,
+   "online": 216,
    "source": "Discord"
   }
  ],
