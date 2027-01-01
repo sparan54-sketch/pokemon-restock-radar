@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-31T22:38+00:00",
+ "updated": "2027-01-01T03:46+00:00",
  "restocks": [
+  {
+   "item": "Pokemon TCG: Ascended Heroes 2-Pack Blister",
+   "store": "Amazon",
+   "price": 22.68,
+   "date": "2027-01-01",
+   "source": "Restockd",
+   "image": ""
+  },
+  {
+   "item": "Pokemon TCG: Delta Reign Elite Trainer Box",
+   "store": "Walmart",
+   "price": 62.0,
+   "date": "2027-01-01",
+   "source": "Restockd",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg"
+  },
   {
    "item": "Pokemon TCG: Ascended Heroes 2-Pack Blister",
    "store": "Amazon",
@@ -37,14 +53,6 @@
    "item": "Pokemon TCG: Mega Forces Tin",
    "store": "Amazon",
    "price": 33.98,
-   "date": "2026-12-31",
-   "source": "Restockd",
-   "image": ""
-  },
-  {
-   "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
-   "store": "Amazon",
-   "price": 110.87,
    "date": "2026-12-31",
    "source": "Restockd",
    "image": ""
@@ -118,8 +126,8 @@
   },
   {
    "name": "30th Celebration: Umbreon ex Ultra-Premium Collection",
-   "trend": 348.25,
-   "low": 275.0,
+   "trend": 351.32,
+   "low": 25.0,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -140,8 +148,8 @@
   },
   {
    "name": "30th Celebration: Espeon ex Ultra-Premium Collection",
-   "trend": 305.9,
-   "low": 249.0,
+   "trend": 308.52,
+   "low": 25.0,
    "avg7": null,
    "avg30": null,
    "added": "2026-06-30",
@@ -151,7 +159,7 @@
   },
   {
    "name": "Phantasmal Flames Booster Box",
-   "trend": 304.23,
+   "trend": 300.37,
    "low": 145.0,
    "avg7": null,
    "avg30": null,
@@ -162,7 +170,7 @@
   },
   {
    "name": "Destined Rivals Booster Box",
-   "trend": 284.75,
+   "trend": 285.84,
    "low": 179.99,
    "avg7": null,
    "avg30": null,
@@ -218,7 +226,7 @@
   {
    "name": "Journey Together Pokémon Center Elite Trainer Box",
    "trend": 237.2,
-   "low": 189.99,
+   "low": 200.0,
    "avg7": null,
    "avg30": null,
    "added": "2025-01-10",
@@ -233,8 +241,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 123995,
-   "online": 20483,
+   "members": 123982,
+   "online": 20558,
    "source": "Discord"
   },
   {
@@ -242,8 +250,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105636,
-   "online": 21211,
+   "members": 105630,
+   "online": 21447,
    "source": "Discord"
   },
   {
@@ -251,8 +259,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 70003,
-   "online": 9726,
+   "members": 70010,
+   "online": 9444,
    "source": "Discord"
   },
   {
@@ -260,8 +268,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22566,
-   "online": 4358,
+   "members": 22565,
+   "online": 4198,
    "source": "Discord"
   },
   {
@@ -269,8 +277,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7176,
-   "online": 1674,
+   "members": 7177,
+   "online": 1647,
    "source": "Discord"
   },
   {
@@ -278,8 +286,8 @@
    "kind": "trade",
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
-   "members": 4892,
-   "online": 792,
+   "members": 4890,
+   "online": 817,
    "source": "Discord"
   },
   {
@@ -287,8 +295,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3658,
-   "online": 580,
+   "members": 3659,
+   "online": 531,
    "source": "Discord"
   },
   {
@@ -297,7 +305,7 @@
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
    "members": 2662,
-   "online": 342,
+   "online": 334,
    "source": "Discord"
   }
  ],

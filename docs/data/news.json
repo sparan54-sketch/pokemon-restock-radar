@@ -1,13 +1,16 @@
 {
- "updated": "2026-12-31T22:37+00:00",
- "feeds_ok": 18,
- "errors": [],
+ "updated": "2027-01-01T03:45+00:00",
+ "feeds_ok": 16,
+ "errors": [
+  "YouTube: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcWWKSAKzPkwGCr7B7QJ1hA",
+  "YouTube: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8FyZ-7SuPVVaoxpFOE5pvA"
+ ],
  "items": [
   {
    "title": "“CoroCoro Ichiban!” Magazine to End Publication After 22 Years",
    "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Ccorocoro-ichiban-%E2%80%9D-magazine-to-end-publication-after-22-years.157229/",
    "source": "PokéBeach",
-   "published": "2026-12-31T22:30+00:00",
+   "published": "2027-01-01T01:31+00:00",
    "kind": "news",
    "via": "PokéBeach",
    "store": "",
@@ -18,6 +21,22 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T22:37+00:00"
+  },
+  {
+   "title": "As 2026 comes to an end, what was your favorite Pokémon memory of the year? Here’s to a great 2027!",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TSWp2MUNOUmhidVV1QTJaYW9va1Atdl9fdUpBZEp4dFZyUHpQdlJkb1hEUzVrSjJpT3FDTGFpdFNQZEdPMzh6UV9EVHdMY2RmVkRwYlNUQ0Flb3VZZmllUVVB?oc=5",
+   "source": "X · @switchstock",
+   "published": "2027-01-01T01:07+00:00",
+   "kind": "news",
+   "via": "X",
+   "store": "",
+   "key": "as2026comestoanendwhatwasyourfavoritepokmonmemoryoftheyearherestoagrea",
+   "handle": "switchstock",
+   "summary": "News: As 2026 comes to an end, what was your favorite Pokémon memory of the year? Here’s to a great 2027! (X · @switchstock).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Scalper prices on Poke-Vending machines Oakland airport",
@@ -66,6 +85,22 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T22:37+00:00"
+  },
+  {
+   "title": "Prismatic Evolution SPCs at Walmart for $150 Sold by GTs https://t.co/6O6v3WtX3Z",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NNmVXbi1mRDlGcXBTY28tUVJHQkZHVGJlUjdvSlJkRzJQU1lKZGJfS3hqTFdnZ250U1VqaGtxZkx2cGFwN3ZUNXhNbWFmNzVHUHJFTFZvdkowSDY4a1JNMnFB?oc=5",
+   "source": "X · @switchstock",
+   "published": "2026-12-31T18:44+00:00",
+   "kind": "deal",
+   "via": "X",
+   "store": "Walmart",
+   "key": "prismaticevolutionspcsatwalmartfor150soldbygtshttpstco6o6v3wtx3z",
+   "handle": "switchstock",
+   "summary": "Deal: Prismatic Evolution SPCs at Walmart for $150 Sold by GTs (X · @switchstock). Walmart; $150.00.",
+   "price": 150.0,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Price Watch: Pokemon Card Market Movers for December 30, 2026",
@@ -162,21 +197,6 @@
    "first_seen": "2026-12-29T22:41+00:00"
   },
   {
-   "title": "How did Pokémon cards go from kids toys to collectibles?",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNUVITnluOEZfakJCa2JSdGU0OUlSWHhTV2x2bS1LOC1ScEFCS2xieUs3SW84NXg1RlNURDA2VVQzSFBVNUdTM0tNb2MzZU9BY2txRjJnMmFtZw?oc=5",
-   "source": "CBC",
-   "published": "2026-12-31T16:18+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "howdidpokmoncardsgofromkidstoystocollectibles",
-   "summary": "News: How did Pokémon cards go from kids toys to collectibles? (CBC).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T22:37+00:00"
-  },
-  {
    "title": "Today’s Top Deals: Pokémon TCG Restocks, LG xboom Speaker, Logitech G PRO X Superlight Mouse, and More",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GM2piQW9tRmtxa2d1bGRTYnNiSU9xaG1Od1NzdkdKZ0YyUVVvM1Z4RGhrYzJXcFJabEhfd3JuczBHQk04eGdHTVJNRGpoQjd0NVF3SGZjdFNpbkNRNnIwMmh6ckJyOGlxSmpUaQ?oc=5",
    "source": "IGN",
@@ -190,6 +210,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T16:18+00:00"
+  },
+  {
+   "title": "How did Pokémon cards go from kids toys to collectibles?",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNUVITnluOEZfakJCa2JSdGU0OUlSWHhTV2x2bS1LOC1ScEFCS2xieUs3SW84NXg1RlNURDA2VVQzSFBVNUdTM0tNb2MzZU9BY2txRjJnMmFtZw?oc=5",
+   "source": "CBC",
+   "published": "2026-12-31T15:48+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "howdidpokmoncardsgofromkidstoystocollectibles",
+   "summary": "News: How did Pokémon cards go from kids toys to collectibles? (CBC).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-31T22:37+00:00"
   },
   {
    "title": "Are Pokémon Cards Worth Grading? Kalshi Markets Reveal a Hidden Concern",
@@ -220,6 +255,36 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T22:37+00:00"
+  },
+  {
+   "title": "Spending tens of thousands of dollars on Pokemon cards, hoping for a profit greater than stocks.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEtxLUxiemF4TWVTeXVnVW5XbjVnZXdyOERfa1dKYW40LXQ1aVdrcld4TG1STHNqd21fWjJkWm91bWYzYmxNa0pkQ2NEcEhUMHFvUHFNMHZUNDhqbTJWS2xtNm9ySW9IX25PbEI3NGRVdFVhV2NRX25Nck9fXzFjSk1QcWVFazZITG5lQTMxR0VvZk0?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-31T15:01+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "spendingtensofthousandsofdollarsonpokemoncardshopingforaprofitgreatert",
+   "summary": "News: Spending tens of thousands of dollars on Pokemon cards, hoping for a profit greater than stocks (Vietnam.vn).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
+   "title": "On today’s episode of wildy underrated modern slabs I bring you… Sylveon! So many people still call this card bulk.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnF3X0t1UGlZaTFQLXExdFFaVkdUbDlFWE50ZXU4NXRDSDNQbmhCbW8zTk5Xa3R0TVloNk1VUjM4aWdEc1ZjOFVsMnVEM1U2b2NQclhuaXFtRGcySXV4aG5YLUV3cURvRWZxRGd4T0lfVWczeG8yRFN3Rl96b0tLa0RNNl9MeGFDS2ozeS1ZWUVMOElQWFhDWHdycHIzZ0d1SjBJ?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-31T14:48+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "ontodaysepisodeofwildyunderratedmodernslabsibringyousylveonsomanypeopl",
+   "summary": "Market note: On today’s episode of wildy underrated modern slabs I bring you… Sylveon! So many people still call this card bulk (r/PokeInvesting). sealed and market discussion.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Pokémon TCG Valentine's Day 2027 Set Revealed with Heart-Shaped Holo Cards",
@@ -388,21 +453,6 @@
    "first_seen": "2026-12-31T16:18+00:00"
   },
   {
-   "title": "One Piece One Piece Heroines Gift Collection In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1RQdGlkMExZODVmZjVRRElmN3Y5eEVEMjFkMzU0dEdNeFJqYi1JbElLcjM1b2hVMjZXY0tESDIxdHQxRXB3aVdYUGVJMlRkUzZIY0hPV0V3WEVIUklwem9iTGN6b3ZuX3N2eWZJbi1tLVpIX2xMU1ljOGM4bXh6LXlrejA0dXBHSE15Sms5MmNHTjlFVXc?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-31T11:41+00:00",
-   "kind": "deal",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "onepieceonepieceheroinesgiftcollectioninstockavailabilityandpricetrack",
-   "summary": "Deal: One Piece One Piece Heroines Gift Collection In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
-  },
-  {
    "title": "Track 2026 Topps Holiday Football Mega Box at Fanatics",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdGOEJ0cFhoRGNYNTBMVmlzSkJVMDNYM09hSG9ocldGMHZaSDczQmJDM0pPUEZPUnlUUkVodVF4LXVMNEFkUFRCRXE0Rm1sRmdLWnYyZHN6ajBWRXFaRjhJUm52a0dDbDlTQW04TlNiajJDLVB4Q3BiX3JVbHR3a24xZVdHOFRQMXM4UEJQWTNOXzh4ekp1Y1BDaXhCZFhHaGNJamdtbzdqcjFvRVZDMVZ6YnJWbXhiem9SVllKTUljTDlwQmg1bEtRZ2poRDdiSEE?oc=5",
    "source": "TrackaLacker",
@@ -540,21 +590,6 @@
    "first_seen": "2026-12-31T16:18+00:00"
   },
   {
-   "title": "One Piece Illustration Box Vol. 10 In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1QwbWhvRDVIYlBDM1lPZWRINmRQTVg2LTRsem1QNkxVYTJBUVIxYlB3elU4Snl4MGR5TzE2NGFkdXhPLVY2bHNBblZaNTR3eEU0Zm1pM3pscExldlkxQVBLT25wUnJBbGZwSmpqRUlUN19jQ2VJYXYtUlNEUjVCa1JHVV9idkU?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-31T08:14+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "onepieceillustrationboxvol10instockavailabilityandpricetracking",
-   "summary": "News: One Piece Illustration Box Vol. 10 In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
-  },
-  {
    "title": "Track Pokemon Prismatic Evolutions Mini Tin (Styles May Vary) at Costco",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTG4zc2RJVUdYTkc3cGZnT2xMenoyWlYxMjFwUFdOcWNNNHdpU3M3WC1RVDIxa1NGWHFOVGdpek0xT21XVnk4QzRwOU0ycVUxV1dIVUNCZHppSnNObzN1UW5INnZGcUpfUEpQRjFrd2xyeVEtM2p4eC1UcDVkX1BTbGFtUnJ2blhsS2tFY3V2S0FSMk40bmNLdnFDRGo3bGE4dnRvZS1zTWpOYUFHTjg2LVhLYjdfUzh4Mm9uV2lxRXVTR0hNZmcwV054eFozX2pWT3JoTW9aemNwb2t3MjlDYnhMZ1U1MVhhMmc?oc=5",
    "source": "TrackaLacker",
@@ -583,6 +618,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T16:18+00:00"
+  },
+  {
+   "title": "Here’s What a Pokémon 30th Celebration Master Set Costs",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aWjNCTGEycjBNNDdUTjlQbXVpTEk4cGxjWVNVdEFlRkM5ejdUY1ZJVEpUbWhTS3RwSFBYc1l0elBXZGVnSm1LLUdYY2pXUzJXVnZsMzU3TklHNURGS3hxbnBDMVAzT0NVSWFLd0tlY2U0NnhDX254Rw?oc=5",
+   "source": "Cardlines",
+   "published": "2026-12-31T07:39+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "hereswhatapokmon30thcelebrationmastersetcosts",
+   "summary": "News: Here’s What a Pokémon 30th Celebration Master Set Costs (Cardlines).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Pokémon Valentine's Day collection resale prices reach $109 ahead of release",
@@ -629,6 +679,21 @@
    "msrp_tag": "over_msrp",
    "drop": false,
    "first_seen": "2026-12-31T07:54+00:00"
+  },
+  {
+   "title": "Current undervalued? What should the present value be and in 5 years?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1NiX0dOcFBQUHJfQVhpQ0Nsd0x2V2xlT3RleV9Ma2Q3M1pMSnh2X2wwSjRjZzB5cGMwWXZVMkhVTWdVTDR6bmJ6aEs1eWdHTkpBZldMdVF2dmRJVV9LaTVuYzY0SHNSVklfM1F3T0N4Mk5JSk5NLWJZQkxuSnZicWUySU8yWDBkM2owQ3JSZWliUHZpZDlMZ09SSlBjTTFzRm1SV2tpS2pidw?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-31T06:22+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "currentundervaluedwhatshouldthepresentvaluebeandin5years",
+   "summary": "Market note: Current undervalued? What should the present value be and in 5 years? (r/PokeInvesting). sealed and market discussion.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Adoomie releases Pokémon TCG Advanced, a fan game for Game Boy Advance",
@@ -776,8 +841,8 @@
    "via": "X",
    "store": "Amazon",
    "key": "justwentlivepokemontcgscarletandviolet85prismaticevolutionstechsticker",
-   "handle": "PokemonRestockr",
    "summary": "🚨 Just went live Pokemon TCG Scarlet and Violet 8.5 Prismatic Evolutions Tech Sticker Collection (Random Promo) Sold and shipped by Amazon for - $19.99 X",
+   "handle": "PokemonRestockr",
    "price": 19.99,
    "msrp_tag": "over_msrp",
    "drop": false,
@@ -925,6 +990,21 @@
    "first_seen": "2026-12-31T07:54+00:00"
   },
   {
+   "title": "Best way to get into investing in sealed product over slabs",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmRFQUlkbWFiWHdkVzFnck5SLTIxRTBmSFQxdllCZ0I1bGt0aWVZVGUtNGtKbENkeUV1OXJQWlMxWDNIa2J3OHRSeUJwYXRIWVFPbUhXLUozTmxuUnExM00xeFpBZTdpRXdwVzBaU1ZpaDNDcEJSWkdQQzJzR2c4a1Nmc2J1dGtJOEpqQXpqRkJGOGRKTnRjWUxFR1JJWE1YNkNEVEc5ZUI?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2026-12-31T00:02+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "bestwaytogetintoinvestinginsealedproductoverslabs",
+   "summary": "Market note: Best way to get into investing in sealed product over slabs (r/PokeInvesting). sealed and market discussion.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
    "title": "💝 POKÉMON VALENTINE'S BOX AT TARGET 💝 The Pokémon Valentine's Box launches in most Target stores on Thursday, January 15! 🔢 DPCI: 361-00-4702 🛒 Limit: 1 per guest 📦 Expected volume: Mid-volume 👀 EARLY STOCK POSSIBLE: Select stores ar",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nY0MwWWlnaE9DZVFUcWpoMWZuZkRPUnZxeGItalR3OTdXcmJuWl9WMjMteUIyd196OUNNclByMDVRdWRZOGt3RFJRY0pJeDZ5NGNDanBrM0liS2ZLTjE5bnNRSFZEeUU?oc=5",
    "source": "X · @PokemonRestockr",
@@ -1019,10 +1099,25 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
+   "title": "All New One Piece Trading Cards In Stock Availability and Price Tracking",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ21JU3JsT3RuaHBnVDlvSjFFYzExMWFSWnhEbkNpdW1FMi0zd3k0MnZBT0I0UTBBMTdnS2tFVS1xVER2NW1UQUlFSWRKcUFTYXhOeDJDak02Z1BIeFoxT29QVENCTThUYzMwbHFnd3hhaGJkWmNFZFA5ZmNqdko4dTVHMkw?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T21:36+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "allnewonepiecetradingcardsinstockavailabilityandpricetracking",
+   "summary": "News: All New One Piece Trading Cards In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
    "title": "Pokémon’s $15 Valentine’s box is already listed for $100 in presales",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnJILWVBbW5TVWpkd0hJYkRBZmp6eFNMcFd3QzNUeVNFM1hvMFhJeXdxcGxaOFdhYWE3RmhIZDhiQmFJMDItbTRhZTYxdEppQjcyZEdDdmFHVE1tb1pxQlh6UTFpZ3hpenBKTjlqZmNwbzlTY0ZjUVhCVmlRcTZIQkUwbnJsUTlrcWNZRnlxMU40MUlGWFBMYlhzaFlSUQ?oc=5",
    "source": "Softonic",
-   "published": "2026-12-30T21:11+00:00",
+   "published": "2026-12-30T21:19+00:00",
    "kind": "market",
    "via": "Google News",
    "store": "",
@@ -1032,6 +1127,36 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-30T23:21+00:00"
+  },
+  {
+   "title": "Track Pokemon Delta Reign Booster Bundle at Amazon",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMzBGaG9mWUlQdTVsLXE5bTJob3VzYkhST2NSeHE0cUduN01qb1R2M0tyblM0TF8yRjFpOXBwZ19peFhBZXduTmY5bHFJZXlYZG1DR0hsbHNUbHZJNU5hMzlFRDBKVmtNUUVNWFU0eUdoWHlJazRId3Q0WmF2VDJOby13d3RsQmpUQ2NrOFEybHc4NnNwbmJkYnRvNHlxcEgzNThZZjBGWVZ4YnV6TWJmeUM3VDhkQVhpMVNROV85UENzNnJSLWYxQVR4VUw?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T21:16+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "Amazon",
+   "key": "trackpokemondeltareignboosterbundleatamazon",
+   "summary": "News: Track Pokemon Delta Reign Booster Bundle at Amazon (TrackaLacker). Amazon.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
+   "title": "2026 Topps Midnight Football Hobby Box In Stock Availability and Price Tracking",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUluVDdsVkNjOFdfTlRrZ2k2OTBnRzlQdHRvUXhHSHY3cXczdFBwYXhXQWpHc0g4OE5nR21nQmwzNklKQVVfX2VfT3JWTjI4OXVpY2V0VURNU2R1VWZkVHBWUXMzUkNWTDU5YnNMUGhfSjU3bEtZM1VKV0JkU1dNWjZwVmRjVkE0eEdJaFZn?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T21:01+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "2026toppsmidnightfootballhobbyboxinstockavailabilityandpricetracking",
+   "summary": "News: 2026 Topps Chrome Marvel Studios Hobby Box In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-30T11:46+00:00"
   },
   {
    "title": "Track Pokemon Prismatic Evolutions - Elite Trainer Box at Target",
@@ -1047,6 +1172,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T22:37+00:00"
+  },
+  {
+   "title": "Track Taylor Swift folklore Album Flocked Hoodie - 2XL at Taylor Swift Official Store",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcmk2TDVLSnVEaFFMeWhwNGpRUHk0ZjJhQmJPTWtzVGNuNXVMX3ppVGlBMXU3OVA5YXFUeTFZZk1xdEtVQzExeHdEZXhBOWRJZklzMVRSX3djSW9YRzY5UU9GZFJuNS1tYks5b0dvQi1CX3hKaGtMWmxTTnMtbHdHNnY4MVl1bzlfUm9zRk1WbFR3OWgtUkFhWk1ZOHZyM2VvVFdteVcyU0t2TlB6RHZtZUhRNGN0Z1BvS1BIcl9nNTdKUjJCZ29kUFNkNFlDYUdWWko5eHNYd0tYeDY3TFpPTjJGVXZxalU?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T20:32+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "tracktaylorswiftfolklorealbumflockedhoodie2xlattaylorswiftofficialstor",
+   "summary": "News: Track Taylor Swift folklore Album Flocked Hoodie - 2XL at Taylor Swift Official Store (TrackaLacker).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Pokemon Cards in 2027...JUST. GOT. INTERESTING!",
@@ -1110,6 +1250,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T07:54+00:00"
+  },
+  {
+   "title": "Track Taylor Swift My House of Stone Ceramic Plate at Taylor Swift Official Store",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSG5wUXA2cElXOHhYbktWN0NNVTlHY2dlOC1NQUFwYWRzZG1YWk5fa2tQTUstdW1Dc0d4QklOaEpmZjM4VGM5Tm9NX18tbm5jcjU5YWlIeTFYQWlrRHdqNGZ1QWg0VjJBYlVVdkMtTmZSUzhCYnVHM0tUNGdNMl9rWXhianotVGVab25DUjZIa21JbW5YN29rRjkyV2lad1RXR1pQbWhUbEhKd3hrUnhaOWtvV3F4ck54NXUwbGllUHNNamxPVDlaSzVnRlpKWjVfOXlQZmN3STlRZmZPOHJPYmFpN2QwR0k?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T19:56+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "tracktaylorswiftmyhouseofstoneceramicplateattaylorswiftofficialstore",
+   "summary": "News: Track Taylor Swift My House of Stone Ceramic Plate at Taylor Swift Official Store (TrackaLacker).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "@ErikC117 It is random unfortunately, no matter the quantity selected! Results are still going out though until 1/1 at 3PM PT!",
@@ -1200,8 +1355,8 @@
    "via": "X",
    "store": "",
    "key": "ohsupyallletsgocongratsonthescore",
-   "handle": "PokemonRestocks",
    "summary": "News: @OhSupYall Let’s go!! Congrats on the score! 💫 (X · @PokemonRestocks).",
+   "handle": "PokemonRestocks",
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
@@ -1312,6 +1467,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T07:54+00:00"
+  },
+  {
+   "title": "Track Pokemon 30th Celebration Ditto Premium Collection at GameStop",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdVJobG9pb2RIamFsLVRmOFBTUGd4elFGZnJMZEFpalhqU0lpSDYzWGV0dFdPYXRId0ZKUW9rbXdYUXhQbkF5ZmpxOVc1cUxEX2lLV244NkM3X09wcHV3R1hQdEVZMl9ZeGJQaDMwVWZRREM5VzBid2I4RmgwVElqY2FTRFp5NHhHbVFnWHdZeUlBYThRREwwUWttNlNMOXdaVklhbDAxaVNZMUdhZV9SeGRWX3V3aV80ZWNEX1p2RlJzSDdSeEhLbkp2ejhHbUpwOEQxZ2VvZHBuQzljV3prN2JNeW0zN0c2ZUp6eGdVUVpfNGNq?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T18:06+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "GameStop",
+   "key": "trackpokemon30thcelebrationdittopremiumcollectionatgamestop",
+   "summary": "News: Track Pokemon 30th Celebration Ditto Premium Collection at GameStop (TrackaLacker). GameStop.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "@SwooBoo313 @palomino0527 Glad it came through!! 💪",
@@ -1425,19 +1595,19 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
-   "title": "MTG Nauctis: The Sunken Realm Commander Deck Bundle In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3RqamNEZGJ2eVpocFhPSEV4TmNIVGx0aFZaWF9Eb05SMXFQNW9tOVNSUTF5OUFGeVhZMzlNY3JpZUE3ZVlLc0lVejB3ZXMyVVV1cUNCSjVSeHNCd0hyMktKV3ZsUUNycTlVQTcydTZWZGQ5SXB3THFEVUMzTFluTFphOTdpWUhtemZvNVFiMU9aWDBzeERaUjBPLTNjQQ?oc=5",
+   "title": "Track Pokemon Mega Evolution Pitch Black Booster Display Box at Target",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRkRGbDVKRHp5cDc0NnZaTFp1R0FmUzZ2a1Z2QlpEMjI2YXVidnVNX0VHTzMtY1k2QU5fc1pTXzRmc1NTaXRESjB5Ykx4Q1NVUmRrOGdmTjNCN2VPYmNHTGpmVmhvRF80NC1aRlV4aXdXYWRXWnVhSkIzclVwOUxRblhaRXlRR3NTaEFqdXlOa1BwRXBObWNvdmdkLVg1QXZjeTQ0SVd5OUFFLURNZ0FjUkJvRUJXZEF1M1E2ZGszQUwxVTJwMmlBaENoNFltSVVrUWJHWFJVNzdUdDZRYzlPRl9wMW15NnRZeWhZc25QUy03NDZFN1k1MF9lSWlicmVnYnc?oc=5",
    "source": "TrackaLacker",
-   "published": "2026-12-30T17:42+00:00",
+   "published": "2026-12-30T17:37+00:00",
    "kind": "news",
    "via": "TrackaLacker",
-   "store": "",
-   "key": "mtgnauctisthesunkenrealmcommanderdeckbundleinstockavailabilityandprice",
-   "summary": "News: MTG Nauctis: The Sunken Realm Premium Commander Bundle In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
+   "store": "Target",
+   "key": "trackpokemonmegaevolutionpitchblackboosterdisplayboxattarget",
+   "summary": "News: Track Pokemon Mega Evolution Pitch Black Booster Display Box at Target (TrackaLacker). Target.",
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Prismatic Evolutions SPC is available at Walmart ICYMI",
@@ -1547,6 +1717,21 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
+   "title": "Track One Piece Ace & Luffy Starter Deck (ST-30) at Walmart",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEN1MEhaa0xpZjRRYTV4eGtYT0pneFRjZzNiTTJSZlhuUkt0eVdPbEllb0R0Q1NVUjJWazJkM21jN3RON0hfMU1USWozRXlkMnp2d2xOelhqckJNZW9NbkdXR3AyQzhYbzQ1TmVMeGF4Z3BaU0dCeVY5UzBvOHB5UlJub2N4SFdPbTdNQnVDY0phbVhSOXlFWlh2N0R4eXF1ZjJzcVJKMmJoZk83QXBVenRBNWZqdUZZNm0wOE9MZTQ0MENoMHItWDQzeG1ZM0IxV2NUUUJVOA?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T16:08+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "Walmart",
+   "key": "trackonepieceaceluffystarterdeckst30atwalmart",
+   "summary": "News: Track One Piece Ace & Luffy Starter Deck (ST-30) at Walmart (TrackaLacker). Walmart.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
    "title": "Delta Reign ETBs available at Macy’s for $69.99 https://t.co/31s7KereRE",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZaDdIOVBsdHIwZWxMME4tZi1MUE56cUtwRFhtbjE1MTJCM3E0S3Flck1kYVdXSXM1NjRrRjFjeHFLMVlYT3dlVDNGLXJxSFREd21vQ2ZGa00wdDJGSm5vX013?oc=5",
    "source": "X · @switchstock",
@@ -1607,6 +1792,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T22:37+00:00"
+  },
+  {
+   "title": "Track Pokemon Mega Greninja ex League Battle Deck at TCGplayer",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVllUjdBTVRQd1gwSmphT0I4RUoyanRFM2g1dVB4NlNWS1Jack04aTEzOGRGdjhWRVY0M2VDbS1WU1BNSV9lYW1pY3BabFNUa0xZY3BMZFdzOEpNZnp3VWM0d1c4N0xoZlpQT2x1VnJHenlWRWtiWVBPSWotc0ZHVWMxMnNjQnRSakkzWHFJRFBRZHdxT2Z1TnpGMzdIVHZCOVhOd1VReGVJMHVGcklvY3JfS1RLcjJSckpUN2JIR2RwZ3hiVjJqT3h5ZzhOLU1WNkhaYmJhNVluRVBUQ3ZVOEY2YzI?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T15:32+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "TCGplayer",
+   "key": "trackpokemonmegagreninjaexleaguebattledeckattcgplayer",
+   "summary": "News: Track Pokemon Mega Greninja ex League Battle Deck at TCGplayer (TrackaLacker). TCGplayer.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
   },
   {
    "title": "Pokémon’s Original Singing Sensation Gets Its Own Official Gaming Keyboard",
@@ -1701,6 +1901,21 @@
    "first_seen": "2026-12-31T22:37+00:00"
   },
   {
+   "title": "Track Pokemon Pitch Black 3-pack Blister at Target",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWNFZGJMMHJ3cE5FSWVTVnNLU3dDLXFTOGFNM3JXSmpBRDZGOXFkc0hvUUU5NXRVcGtndVNWTWlBSXVWLW1naGlRTkw2ZFBhWHBGeHpVR0JXd2piU0hBb1Y3UWVmdmRhOVd2R3FaMXJ5VW1wMVQ1d1VwSktEQktZbWw3aHNiU0ZIZkpFaENQRWZFczgxTXVlRHVYOTJHMzV3RDVCQ0lmYWZ1cjR1YWFOX2tqb3hWVkFwOWtMX2gwTk84UW96SzlXeEp1UTg?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T14:42+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "Target",
+   "key": "trackpokemonpitchblack3packblisterattarget",
+   "summary": "News: Track Pokemon Pitch Black 3-pack Blister at Target (TrackaLacker). Target.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
    "title": "Prismatic Evolutions ETB & More Walmart Drawing Results Going Out Now! Check Your Order History! 🎉 See Order History: https://t.co/TNptpxjUB4 Drawing Page: https://t.co/kCI4ujgJ3O Prismatic Evolutions ETB: https://t.co/cOtpSpnE4U Destined Rivals ETB:",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SQ2NfcjhmUWw0TXZUSDBrTlBuSHVKdzA1VmRRRjZXQ1dzZ3hQbFJuRmJCM2pwSXJwcEx5VkE3dVM4NEdRQ0pmYzdCX1hldjJZR2wzeXBqOVhLOXIxVEVJblM3ZGw4Z3c?oc=5",
    "source": "X · @PokemonRestocks",
@@ -1778,21 +1993,6 @@
    "first_seen": "2026-12-31T16:18+00:00"
   },
   {
-   "title": "Japanese Pokemon card prices this week: 5 high-value cards down 15-40% in 7 days (5,747 shop observations, Dec 23-30)",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3FEaHYtX05fM2tVN0lfTkZwZXRYY2U2UDlDYjNUWktfY09RczNLYWh6aHhKVGtjb1JudFN0cnRwaTYyMTljcEFtckxtRkgxTmo3UXpGZDNhTEpqVklQaFlMS3hkNEdsV2VLblF6RGctNU9zbVZ1TzFLWDZjcXUxX1ZBV0pPRThLck9IR3JXWVBlR0FhUURLZUFQbTBmZw?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-30T13:05+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "japanesepokemoncardpricesthisweek5highvaluecardsdown1540in7days5747sho",
-   "summary": "Market note: Japanese Pokemon card prices this week: 5 high-value cards down 15-40% in 7 days (5,747 shop observations, Dec 23-30) (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T07:54+00:00"
-  },
-  {
    "title": "Pokemon Black Kyurem Ex Melmetal Ex Special Collection In Stock Availability and Price Tracking",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkU2NlppU053d0ZQR3d5MlMtRy11eFFjMDFJMkZ2bUJxWGlBT0lfdGhfMDlXQy1tY1EtaU5HVWdBVjFyVG1hLXJlU2NFNTVNZGVaSmtBX09LVHROWTNRTEMtbml2d3RweVVtV3FRSUlrMkQ2a09FVjdDb1o2VkpxSkVJXy1WZ3Q5R1Y3YzJPQS1WYlRndVBCeGhxZ0lQV0JIRzFZ?oc=5",
    "source": "TrackaLacker",
@@ -1824,6 +2024,21 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
+   "title": "MTG Nauctis: The Sunken Realm Premium Commander Bundle In Stock Availability and Price Tracking",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVXRDcG5WZE1NSG41cnNhOTdUbU1CWTRqQ3dsVG5wT3Q3VEhzZkhiczVsam9nZjBiQzZUTXRHakN0UEYxSXlRUVdBNGdUTGdYcWdoTzhFR0JOcHZodVlGcU1vWjFiTnJsSXlNaENabnVIUmtOUk1nallYVnRDZk1MQXZCNk5mX2NBZzRLVEtJSzBkQnlSdUFjTnNZNWV2M1NYTlE?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T12:22+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "mtgnauctisthesunkenrealmpremiumcommanderbundleinstockavailabilityandpr",
+   "summary": "News: MTG Nauctis: The Sunken Realm Premium Commander Bundle In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-31T16:18+00:00"
+  },
+  {
    "title": "MTG Star Wars Commander Deck In Stock Availability and Price Tracking",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQllNZ3dpRUxObHNlY0ZMbjJicTBFNTlrZXBlc0pUaW1naTJvc1R1N3VFc051Mi1xYnM2bU0ybFZUcm44TktIYkNSRkprbUJpc1d0QmppR2JOUzdNX0ZERnk4eUZDbGk5cnR0cnZlUnFBbnl5d1pnVE5WUVZSNXdKXw?oc=5",
    "source": "TrackaLacker",
@@ -1852,21 +2067,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
-   "title": "Selling a vintage PSA 9 slab for a modern PSA 10 grail",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9fazVHWGlGTUliVlloaE1OSFo4R2J3VEZoU2E0bUJQQTFGbjV2c2ZuanVFaWY2UjUzR25JcU5ubG1SVmo4WTlxN1ZRSWhtLWZXNmM4cXQxSWpYclpuT245S0NLVFVZZGpRS3pHajM3YWZaWGc0Wm1hMmZSeUlUSFhXcEZ0YUxTcElSUmdmcW1pQ001T1o4OTJZazhVZzVoRjBjMTZlYXo?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-30T11:50+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "sellingavintagepsa9slabforamodernpsa10grail",
-   "summary": "Market note: Selling a vintage PSA 9 slab for a modern PSA 10 grail (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
   },
   {
    "title": "Pokemon TCG: Scarlet & Violet Prismatic Evolutions Accessory Pouch Special Collection is available at Amazon ➡️ https://t.co/EmvxdvN9hr ➡️ Other Sellers: https://t.co/D4PBtrjDaW #Pokemon #ad",
@@ -1932,21 +2132,6 @@
    "first_seen": "2026-12-30T11:46+00:00"
   },
   {
-   "title": "Pokemon's Valentine's Box Will Include A New Type Of Card",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEQzamh5ckd3bGpUVVl4bkxBeXhLbDN0ZXlQZ0JyVHlpWGQ1YnJ5TEFDVFNTVFRabkwtRW4xTm9ucXF3a1FVOTdQZkdIajVhRXJBZmJaenU2RUJ1MmlPbzF4ZlUya21yQjJpUmtqSkJXN1Y2UEJ1bUNwQTJxZTlNWVBPR0Y?oc=5",
-   "source": "TheGamer",
-   "published": "2026-12-30T11:41+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "pokemonsvalentinesboxwillincludeanewtypeofcard",
-   "summary": "News: Pokemon's Valentine's Box Will Include A New Type Of Card (TheGamer).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
    "title": "Pokemon Korea is releasing MORNING SUN Pokemon Card Game Merchandise Starting on January 4, 2027. Playmat 20000 Korean Won Double Deck Box 10000 Won #PokemonTCG #ポケモンカード #ポケカ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpSnRicnFUTEhVQmNYcjRCbk1FMXc3bGxUbHFoTmpBaWc4Y21rQUZXLUxKVXR2eFc1dEQ3RDBVal8xUGZPN0JRT0gzNVBKLVdXQm91alJIc29nbGpkN1J2b2llRQ?oc=5",
    "source": "X · @PokeGuardian",
@@ -1961,171 +2146,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
-   "title": "Patients visit Mexican dentist for tooth extractions and fillings, then get the option to pay with Pokémon cards: ‘Use your collection’",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3JNSjNZVWhTUWJTRlBYdS04bVhQXzlwdzVlQS03OGJSOUZhdTZUbFNXSXBLbUNiMm9yRW1nOHBTOHRxeERsWDVoX3BHYXNqenA5a1Z6SUVGMl9Yc3lQc3VTOFVaeEV0RDFwa1JNWjJRdzlMc0VualByemtNc25YVm9ESERkd19xc2ZxTU9neFdsWjFFYk1aWnF1TUV6eFNfZV8tSHdEa3F6WE9aZUw3S3YtbTM2N1NRQnB2VFZsVzhQLXZadm5jQlFZTlhCOWIzb2hhWUl1UXNidTNrOGVBUE8xSlZPRjRLSTk2S0RSM25QcUpBZVY5d1R3?oc=5",
-   "source": "We Got This Covered",
-   "published": "2026-12-30T10:00+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "patientsvisitmexicandentistfortoothextractionsandfillingsthengettheopt",
-   "summary": "News: Patients visit Mexican dentist for tooth extractions and fillings, then get the option to pay with Pokémon cards: ‘Use your collection’ (We Got This Covered).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
-   "title": "Track Crazy Fun Smushmart Squishy at Walmart",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEMwTldBYUJZbXFrWl9iN3JhNE5TUHNudzZqbUg0TDhkNEVablV3dFVCZVhvMTVVc1JxOFVIenV6UGQ2bUh6R3pkbkhyMzNBclNvWlI3OU5UeElkcnV3ampfTmY5bVRoSWxsUGt1YndzZHVKSFoyS05zSTVCSF9acGUwRXhreEdOd2FRMjVteXNWOE43N182c0dLdHdQTklEQUtpbExZMFhwTTMyUTlRYTJ4TQ?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T09:54+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "Walmart",
-   "key": "trackcrazyfunsmushmartsquishyatwalmart",
-   "summary": "News: Track Crazy Fun Smushmart Squishy at Walmart (TrackaLacker). Walmart.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Samsung microSDXC T9 512GB for $135.99 at Best Buy",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FQU50V1diWE1JZm5zbTFpQVNsbXpOYzh1MHpyRTJSZk1YRzl3UVgwV0tCeDRocG9FZzNKVThURk1WaVFjejFxWWUzNVMwbG50clZYUG4zbnh3aWRTZUpySmNoR18zMjdRQW9qQU5fd3lsWkEwLS1QaA?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T09:06+00:00",
-   "kind": "deal",
-   "via": "TrackaLacker",
-   "store": "Best Buy",
-   "key": "samsungmicrosdxct9512gbfor13599atbestbuy",
-   "summary": "Deal: Samsung microSDXC T9 512GB for $135.99 at Best Buy (TrackaLacker). Best Buy; $135.99.",
-   "price": 135.99,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "NYX Butter Gloss Lip Gloss Vault In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDc1cFpvUFh2THlmdlcwNUplU3VZUk8yb3UyLUdULWhrNGV4dzQ2R3FzRGtraUNEVmpwYlRPcWgxTFZzVXNpcmQtd29oakJNRE5VcVV4UHVlV0xmZzNBRkwyUllGRnRJZzlYMVJvTkY3TGlvSFZYdE5FeEdIVUpnWTdWNFRaZw?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T08:39+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "nyxbutterglosslipglossvaultinstockavailabilityandpricetracking",
-   "summary": "News: NYX Butter Gloss Lip Gloss Vault In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Starbucks Bearista Cup Holder In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQm5sa05IN2ZBMHp3ZFlBWDBzTGFYZ01vcm5wck9lb1p2eXRCdmtVcWl5ckY5cUFjcUEtR1p4c05ka0Etb05xc3pTSkptNjdEQ2ZneXFGU2swX3h3bF9wNDdIdF8wNHc3NkM1dWxCOG9oWThobjgySmdLa0UzbktpbzR3?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T08:39+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "starbucksbearistacupholderinstockavailabilityandpricetracking",
-   "summary": "News: Starbucks Bearista Cup Holder In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Pokémon TCG’s Mega Evolution era reportedly ends in April with one final special set",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMXNVU0JWUDJadDVYXzlzai1YQjRnMDllclpkbXAzQ2YzeVA3aHFyX0hDSDYzMWJaZnlIWmpPMC1aeE1JLXRQVVFFcXRQQ0UtVUdpUDRGWGg2cm1sczhfVXA5cnBISWZCMnphQ2lNWFVTUGs?oc=5",
-   "source": "Kanto Post",
-   "published": "2026-12-30T08:09+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "pokmontcgsmegaevolutionerareportedlyendsinaprilwithonefinalspecialset",
-   "summary": "News: Pokémon TCG’s Mega Evolution era reportedly ends in April with one final special set (Kanto Post).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Level 100 in Pokémon Red, Blue & Yellow: how much Exp.?",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa3NuejlYZ0Z0RDhBQ3dXVkExMVU2VWpJWDBaeUN5clotdElJeTJBZkdHVVlHdEc5TDFlcmtaUnlBUV9fNWd5TENmajdXU1FpSnE1VmZXdXZ3U2JabzNJOEYtWEZKY3lmZVNPajdxT0tFOUNmYnNTbWJjNnVBRHM2QUl6d09adnZJZzF2UG14cXRENlMwaFpXWld0TGhadk5oQWJnQmVISmIyVnV4dTVhUXl6MHhRUQ?oc=5",
-   "source": "Pokemon-France.com",
-   "published": "2026-12-30T08:08+00:00",
-   "kind": "news",
-   "via": "Google News",
-   "store": "",
-   "key": "level100inpokmonredblueyellowhowmuchexp",
-   "summary": "News: Level 100 in Pokémon Red, Blue & Yellow: how much Exp.? (Pokemon-France.com).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Pokemon Destined Rivals 1 Pk Blister In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEdRLUYwTGQ3MVhhMXlhOUxyOUQ0TjV3Y09TX0xFQXpXYW9tbDZMTW1QRlNtaU1Qa1ZfOHJWelBsUm5LV3ExS2J1UDNJVFpDUXVfV0ZMV3d6cnRZNWM2NVk1VmlyOHdsbHpHeF9pYTViMjhKTTlkbE9ZX2RiaVg0S2ZRLWlGbl9Tb0FF?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T07:59+00:00",
-   "kind": "deal",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "pokemondestinedrivals1pkblisterinstockavailabilityandpricetracking",
-   "summary": "Deal: Pokemon Destined Rivals 1 Pk Blister In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
-  },
-  {
-   "title": "Track Pokemon Unova Heavy Hitters Premium Collection at Walmart",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNajdyM3pzS0hlaHcySENPb0h6em5zNWZSTnhZU1dWYTNZMU9LckNoclRJUlFSeWlZZTg5WldSZGtpOWo1dHFiTlNuY3UwQjdUcWNhSzJlTmo1Uk1SbkloWWhwUnhOZjhxYl9wRzhLSTQ5bXdqOW1vcjhSUUN2eTlfQ2w0OEhHS05XZEZOdjJSNE9LOEpHNXplX0pyeVdIcDczd0pNWGxuOXBaS2ZnZHpZcXJIWlQybjk0R2JkUHZac3hDbkJNVGVTb1MwTldpcE9nOHIwTVRMNjVZWUd2MzluV2l0ZkpiTmZjek0yag?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T07:40+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "Walmart",
-   "key": "trackpokemonunovaheavyhitterspremiumcollectionatwalmart",
-   "summary": "News: Track Pokemon Unova Heavy Hitters Premium Collection at Walmart (TrackaLacker). Walmart.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T22:37+00:00"
-  },
-  {
-   "title": "2026 Topps Chrome Marvel Studios Hobby Box In Stock Availability and Price Tracking",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWFHWERCVHd1YVVkLUVtYnliUERvS3B2MEYxc3FxTWF2UTVWVmtOMERsNVIxeVNtY2RvOE1HRVhfY3B1R0M2WktaOHA0MzM1M01CbUo4dDlnOU10QlVWcm8zNEFtWmZBaXBWaTlmUW1US1hnQnZSQnctLXcwZ204NXBNT0d2N0hyZmRraHJRYkhBZUU?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T07:39+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "2026toppschromemarvelstudioshobbyboxinstockavailabilityandpricetrackin",
-   "summary": "News: 2026 Topps Chrome Marvel Studios Hobby Box In Stock Availability and Price Tracking (TrackaLacker). back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
-  },
-  {
-   "title": "Is it worth grading exceptionally clean vintage commons and uncommons?",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1RXNVhkZXBJQjhLUGNmSFZhdzBBaUlWRFdIaGpiaE1GUUFxQl9aY2NUcE1fR0JJZklOSGtvRFc4LVdpV21DLVhMeno4VDNvaEtXUDFMNzB1bTZHQm9PRHdxalRSTENxQWtDY0lPdmZFUGxRSmxZbU5zLUZlS2h1WURZZ2tib05nVndYa0tIYUpQVWM5YXk1SVdxMld5NC1XVlA1d19tSQ?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-30T05:21+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "isitworthgradingexceptionallycleanvintagecommonsanduncommons",
-   "summary": "Market note: Is it worth grading exceptionally clean vintage commons and uncommons? (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T11:46+00:00"
   },
   {
    "title": "I'm Changing What I Collect in 2027 | Off The Top w/ TBJake",
@@ -2729,22 +2749,6 @@
    "key": "pokemoncardgamedecember2026merchandiserevealed",
    "summary": "The Pokemon Card Game Merchandise line-up for December 2026 has been revealed.",
    "image": "https://primary.jwwb.nl/public/h/t/i/temp-zjpebgcobmaxydcmrfwb/deckshield_nigepika_kabigon_02-standard-fr97ev.jpg",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-19T10:17+00:00"
-  },
-  {
-   "title": "Heroic Charge Tin revealed",
-   "link": "https://www.pokeguardian.com/3474913_heroic-charge-tin-revealed",
-   "source": "PokéGuardian",
-   "published": "2026-12-02T00:00+00:00",
-   "kind": "news",
-   "via": "PokéGuardian",
-   "store": "",
-   "key": "heroicchargetinrevealed",
-   "summary": "News: Heroic Charge Tin revealed (PokéGuardian).",
-   "image": "https://primary.jwwb.nl/public/h/t/i/temp-zjpebgcobmaxydcmrfwb/tuhmbnail-tin-standard.jpg",
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
