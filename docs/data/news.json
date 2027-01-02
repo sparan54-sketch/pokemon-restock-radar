@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:49+00:00",
+ "updated": "2027-01-02T01:56+00:00",
  "feeds_ok": 18,
  "errors": [],
  "items": [
@@ -7,7 +7,7 @@
    "title": "Here’s What a Pokémon 30th Celebration Master Set Costs",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aWjNCTGEycjBNNDdUTjlQbXVpTEk4cGxjWVNVdEFlRkM5ejdUY1ZJVEpUbWhTS3RwSFBYc1l0elBXZGVnSm1LLUdYY2pXUzJXVnZsMzU3TklHNURGS3hxbnBDMVAzT0NVSWFLd0tlY2U0NnhDX254Rw?oc=5",
    "source": "Cardlines",
-   "published": "2027-01-01T20:46+00:00",
+   "published": "2027-01-01T23:48+00:00",
    "kind": "news",
    "via": "Google News",
    "store": "",
@@ -17,6 +17,69 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
+   "title": "HAPPY NEW YEARS! Here is a list of every active Target lottery!",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanZoMG9TOE1FU1ZRUUVOdGFoZ1lfUHVrVDJoV09iVHVYUF9QendlcmIta21hdWllVGNlajhzZnVISUk4bmZoNmI1a2FSZmlKUk9nT0R0eXJ1OF9oTWZCSGJPOFc0aF81MXl0Wk5aNktTVFhpS01pU0lmcEc3YTVZTVhJbVluZXE0bHRSb1d0NzhYbEdoWGFxVU1aOTdCOFNaTmMxdg?oc=5",
+   "source": "r/PKMNTCGDeals",
+   "published": "2027-01-01T22:24+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "Target",
+   "key": "happynewyearshereisalistofeveryactivetargetlottery",
+   "summary": "Deal: HAPPY NEW YEARS! Here is a list of every active Target lottery! (r/PKMNTCGDeals). Target; drop or drawing; collector-reported deal.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": true,
+   "first_seen": "2027-01-02T01:56+00:00"
+  },
+  {
+   "title": "What's Hot & What's Not in Pokémon Cards for 2027!",
+   "link": "https://www.youtube.com/watch?v=5GCI6qua_xU",
+   "source": "YouTube · TwicebakedJake",
+   "published": "2027-01-01T22:00+00:00",
+   "kind": "market",
+   "via": "YouTube",
+   "store": "",
+   "key": "whatshotwhatsnotinpokmoncardsfor2027",
+   "summary": "_______________________________ My predictions for what's going to be hot and what's not in Pokémon cards in 2027. I think the 151 UPC still has room to drop, Gen 2 is about to have a big year, and Mimikyu is one to watch with the Pokémon TCG movie coming this summer. What's the one card or product you think pops off in 2027? Let me know in the comments. 0:00 2026 was a weird year 1:45 HOT: XY and Sun & Moon sealed…",
+   "image": "https://i2.ytimg.com/vi/5GCI6qua_xU/hqdefault.jpg",
+   "video_id": "5GCI6qua_xU",
+   "thumbnail": "https://i2.ytimg.com/vi/5GCI6qua_xU/hqdefault.jpg",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
+  },
+  {
+   "title": "Restock Tracker & Stock Checker: Free Alerts - TrackaLacker",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oc2xFS2RPZTVTRktkV0JTcHcyT0VvUzBHM2xDZ0xGdVJwc0t0ZVBBWUtpNXlKUThtX194UlNLY2Zkdm8?oc=5",
+   "source": "TrackaLacker",
+   "published": "2027-01-01T21:36+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "",
+   "key": "restocktrackerstockcheckerfreealertstrackalacker",
+   "summary": "News: Restock Tracker & Stock Checker: Free Alerts - TrackaLacker. back in stock.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2026-12-31T07:54+00:00"
+  },
+  {
+   "title": "January 2027 Sports Card and Pokémon Release Calendar",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0JQeUlWZkZDVURkQU5HRW5XMnpqV3k5bGtDdThxSXZaVm1wVUEyM0FqQTRfYVdmeXpPRE1XSHc4SG5tOUhIUjNKR1dIRTVfZ3dWdGN5XzJERHR3Smx0SjJUekJkaENidWdiaFdsWlBvUGxzc3Z6SUNXeFBtRzdra3pxVW9Pa1lnYWxpajRBWFhrOTVOMjBqVk1KajZqYlZrYVYzRU0zUUVrYU9mRXc?oc=5",
+   "source": "Cardlines",
+   "published": "2027-01-01T21:32+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "january2027sportscardandpokmonreleasecalendar",
+   "summary": "News: January 2027 Sports Card and Pokémon Release Calendar (Cardlines).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "The RETRACE of Black Bolt and White Flare Pokemon Cards",
@@ -35,6 +98,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2027-01-01T20:49+00:00"
+  },
+  {
+   "title": "Would you sell a $13-15k Pokémon collection to pay off debt, or hold it hoping it appreciates? Looking for honest advice",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3VLVXRhZjNGLVVORFVQMlFuUmtpSVJReFhPRDF0VTRLeUxTMzN4NUNpSWtBUXBWVFRWRmRPY2lZQ3lUZnAxd3RkZHJQYlVGeFh6NVhVMGJVbXVfQmM4M1YyYUt5MURYMTBDemZBLXRfVU5vSUxvU2lrS2lqaldLSmZmaUtBdXJpaFNnWDMwRkJ5SkhEb05BWHJzYklDTHhHT1dSNTNFdTAxZXBXNmgw?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2027-01-01T18:47+00:00",
+   "kind": "deal",
+   "via": "Reddit",
+   "store": "",
+   "key": "wouldyousella1315kpokmoncollectiontopayoffdebtorholdithopingitapprecia",
+   "summary": "Deal: Would you sell a $13-15k Pokémon collection to pay off debt, or hold it hoping it appreciates? Looking for honest advice (r/PokeInvesting). $13.00; at or under the store ceiling; sealed and market discussion.",
+   "price": 13.0,
+   "msrp_tag": "at_msrp",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "“CoroCoro Ichiban!” Magazine to End Publication After 22 Years",
@@ -83,6 +161,21 @@
    "first_seen": "2027-01-01T20:49+00:00"
   },
   {
+   "title": "Get Ampharos and Ampharosite to Celebrate the New Year in Pokémon Champions",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzl3Q2JYZi1KSjBYN0FEWTBXU0h5NW4xc3BqWjlyajVxRjV5Nkg4ZG1KUGt0SkM4VGtMaTdhN0N4V2c5a3cyTG1kYVlLd0lLTEN3dFRIdTdtVjVBOTlhYmNFdnZXR1V5U05hQU8wMGV3Q1J4bFRWR25TMUp6WXllWU9wV2xuNDNQNElkV2hXR0FCTzA0M0pfWnl2Z2wyZkVYZ1dPNm83TWxzbkE?oc=5",
+   "source": "Pokemon.com",
+   "published": "2027-01-01T14:32+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "",
+   "key": "getampharosandampharositetocelebratethenewyearinpokmonchampions",
+   "summary": "News: Get Ampharos and Ampharosite to Celebrate the New Year in Pokémon Champions (Pokemon.com).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-01T20:49+00:00"
+  },
+  {
    "title": "Pokémon TCG: Valentine’s Box 2027, contents, date, price",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzU3Q0hDVUJqLWt0RHJaVmY4aVhRSXVKQjhFaW10bm1ySkNMYzE1ZUJNaThBVUVPVkRZSXlSVkU5TGZaQ2hLZzBnNzhKYVIyOC13LThDT3lQbEY0RDR6MEp1d19mY0hSTjZqUU5seXpYT1Z5UHVHd1VJZ0dKUEdWWDg0UU1QR3FHOU0yM1p2eUw2cEpzYU1ONFlyYmM0bEZ0OUIyU2FaQVMwdw?oc=5",
    "source": "Pokemon-France.com",
@@ -98,19 +191,19 @@
    "first_seen": "2027-01-01T20:49+00:00"
   },
   {
-   "title": "Get Ampharos and Ampharosite to Celebrate the New Year in Pokémon Champions",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzl3Q2JYZi1KSjBYN0FEWTBXU0h5NW4xc3BqWjlyajVxRjV5Nkg4ZG1KUGt0SkM4VGtMaTdhN0N4V2c5a3cyTG1kYVlLd0lLTEN3dFRIdTdtVjVBOTlhYmNFdnZXR1V5U05hQU8wMGV3Q1J4bFRWR25TMUp6WXllWU9wV2xuNDNQNElkV2hXR0FCTzA0M0pfWnl2Z2wyZkVYZ1dPNm83TWxzbkE?oc=5",
-   "source": "Pokemon.com",
-   "published": "2027-01-01T14:26+00:00",
-   "kind": "news",
-   "via": "Google News",
+   "title": "Has there been a Japanese 151 sv2a 2026 reprint?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeldjNHdTZnFkeUdYVFdoeFJ3VUNpQWNLM2QyZ3hxamwwWnhJd0hYeE1JVFQyN1FiYkk3bkZMZU95aUJCQVR2Q0dlYktocXJ5b2QxWkU3ZUdoWTBnZ2NtaFVTaWp0WnhDYV9mS1dFZVhGRk41cmFRb1FNc2Q3V0sxNXJVbnNJOXR4NUZKaHA0WHI4bnJlUGZpU01qNU82YXVZTm8zNmRlTQ?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2027-01-01T13:41+00:00",
+   "kind": "market",
+   "via": "Reddit",
    "store": "",
-   "key": "getampharosandampharositetocelebratethenewyearinpokmonchampions",
-   "summary": "News: Get Ampharos and Ampharosite to Celebrate the New Year in Pokémon Champions (Pokemon.com).",
+   "key": "hastherebeenajapanese151sv2a2026reprint",
+   "summary": "Market note: Has there been a Japanese 151 sv2a 2026 reprint? (r/PokeInvesting). sealed and market discussion.",
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2027-01-01T20:49+00:00"
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "New January 2027 LEGO Sets now available at the LEGO Store https://t.co/Dt652Nldxq",
@@ -175,21 +268,6 @@
    "first_seen": "2027-01-01T12:39+00:00"
   },
   {
-   "title": "Restock Tracker & Stock Checker: Free Alerts - TrackaLacker",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oc2xFS2RPZTVTRktkV0JTcHcyT0VvUzBHM2xDZ0xGdVJwc0t0ZVBBWUtpNXlKUThtX194UlNLY2Zkdm8?oc=5",
-   "source": "TrackaLacker",
-   "published": "2027-01-01T09:28+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "",
-   "key": "restocktrackerstockcheckerfreealertstrackalacker",
-   "summary": "News: Restock Tracker & Stock Checker: Free Alerts - TrackaLacker. back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T07:54+00:00"
-  },
-  {
    "title": "Track Cooler Master NR2 Pro Desktop Gaming Computer at B&H Photo",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQkFIZ0gyb0JpZ0NjU0J2NDQ1a1BMeFU3ajhGUDV5bnYzV3g1aERyaFFvVDA5UTZiM3hTU1ZmVUg1RXNxQmpWNXlVRVlENml1ZWtyb0Z5ZDlINHVpZm8tRnRVdUo2bUVpaUtieEVpS1hlYVVrUjhVU1NmRThaNk9vODROM0YzN2s2UzhTaWJyRVdWdUhoYVVZeXJ0UmJ2c0JIN0FkTWRRUFV2bUoxRmoxWmk4b1RvNnpxN0loNjBnZmxRRE96Sk5UTk9SX2lTTjQwVS1VcA?oc=5",
    "source": "TrackaLacker",
@@ -252,7 +330,7 @@
   },
   {
    "title": "Ascended Heroes Mega Lucario/Mega Gardevoir ex Premium Poster Collections available at Walmart for $89.99 Sold by GTs https://t.co/c4sy12Zptf",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nbjlrc3ZtamxPNzNRX1lPbjN3ai1COXVoOWhBM29CckRIQ1NiM09uOTU5VzVDbk5KRDdjTGZNV3BmREpRYTNiYXBXdGdKYngxNkVkSmlhalhCd09ibDBzRWtn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcHlVRVJReGU5VXk1Z09mSEpsdXNWejBwdjFlYTZqaHRSTmJsaHlRT184cVc4RWxzTjdiRXU1anVrUFFJMWpFVldDSjJtSHJQUV80QzlDOXZleVlWNjduLU9LVWlrcW9TWVFtVA?oc=5",
    "source": "X · @switchstock",
    "published": "2027-01-01T07:47+00:00",
    "kind": "deal",
@@ -346,6 +424,21 @@
    "first_seen": "2027-01-01T20:49+00:00"
   },
   {
+   "title": "Psa at it again",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HRXA3WUZLT21jNGkzMXFrM1hwRjk0NEs1VWc2Q2p2QWw2NGRWYThtN1BGalRvbTVIWE5fdkY1M05pV2lYUnNwNmgySnFobThlNGZET1Z5TVk5Mk9YbG1hRE45SC13WGpGTzktX19SeDdXaUVWWWdJdnFqbkI?oc=5",
+   "source": "r/PokeInvesting",
+   "published": "2027-01-01T05:29+00:00",
+   "kind": "market",
+   "via": "Reddit",
+   "store": "",
+   "key": "psaatitagain",
+   "summary": "Market note: Psa at it again (r/PokeInvesting). sealed and market discussion.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
+  },
+  {
    "title": "Special English TCG Set to Release in April, Ending the Mega Evolution Series!",
    "link": "https://www.pokebeach.com/forums/threads/special-english-tcg-set-to-release-in-april-ending-the-mega-evolution-series.157226/",
    "source": "PokéBeach",
@@ -406,6 +499,22 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2027-01-01T03:45+00:00"
+  },
+  {
+   "title": "Juice Poll Results",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRkpkNEFwSnBSYlM0UjVCU255S245UkRPMmtvT2laM01iejFVQk1ONzlvZU9FWEhEeTg3Tl9WV1pyTkxoZWltc1h1Zi1PN1F5V2Q4NFRIZTFwWHViQkdhekNR?oc=5",
+   "source": "X · @switchstock",
+   "published": "2027-01-01T01:07+00:00",
+   "kind": "news",
+   "via": "X",
+   "store": "",
+   "key": "juicepollresults",
+   "handle": "switchstock",
+   "summary": "News: Juice Poll Results (X · @switchstock).",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "I've been gone for a while. What might these be worth?",
@@ -898,6 +1007,21 @@
    "first_seen": "2026-12-31T16:18+00:00"
   },
   {
+   "title": "Pokémon News This Week: Best of 2026 Pokémon Center, Pokopia Delibird Gift Swap, Lil' Friends Plushies and More",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcWZoVFRrcXVSNWh4dzNlS01PbW5QV0ZiWDcwdUhjTlNxeTlkSGpOVWxuemtiNXg2UHNod19QRU9La0t3RDZUTXlGSVEzMTJMQTZ6ZnNETVg1d01meDBNekwtN29DUkttMzE5T042cnFPUk13XzNEemIzMlcxN2pGTUhIdXF6bnRwWEUxYU1WMFN6b3YzSWxRV2ZYdXh3YUFqTVBEbWtUS2hXTUZCUWRKMEZrcnFmZ0tfVmx2QmJNNTVWNDJkZmxma3VxNi05eWtvbnRFMmxsRU1VRlE?oc=5",
+   "source": "Pokémon GO Hub",
+   "published": "2026-12-31T10:20+00:00",
+   "kind": "news",
+   "via": "Google News",
+   "store": "Pokémon Center",
+   "key": "pokmonnewsthisweekbestof2026pokmoncenterpokopiadelibirdgiftswaplilfrie",
+   "summary": "News: Pokémon News This Week: Best of 2026 Pokémon Center, Pokopia Delibird Gift Swap, Lil' Friends Plushies and More (Pokémon GO Hub). Pokémon Center.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
+  },
+  {
    "title": "Track Taylor Swift Out Of The Woods Sweater - M at Taylor Swift Official Store",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNkk0aF9oSTZkN1BQS05LbHZscDhaQUF6ZnVMX0dGVDktSG1Cb1VFSXl0MnVtcVR5WnJBaFZLeUdEUFNjZm5HMkhKSXZCbEV6Nk1VV3o0Qi1JdmJMYUczOXozMUJCWVFVbFVHZ192eVFzV1l1WGpaVExRVWZ2UHNxamd0TTlvbUxjR08xZkp5QlR0VmJLbnAtWFFRRnR3ZTFXQi04UURlejZoTHhHZkhMSVU3LUdaeHRHdEY4OUVOeHNTbUxjTk5SZ1lYYTBWTTNTOU5EaWNmOA?oc=5",
    "source": "TrackaLacker",
@@ -1079,21 +1203,6 @@
    "first_seen": "2026-12-31T07:54+00:00"
   },
   {
-   "title": "Rgb mew wondering on holding, sell or grading",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3RmMjFPTkNwdFpPb0RXWWx2dHc2S0ZJbFlMbkhnUVVOcXgwUUtoNWdrd1h3bkJzNUZvb2c5YWhuSWZDYnVfbEUtbGI4RHpBdG9wV1d3T29pbHNjZzl5ai13VXdqa3JydXFRVDRQaFM0bFdkeDJWdVBselpkUGRyQjNwdHB6T3AtRE5pN1RzLUY1SmVSWE1JVU1ybTF0S3hmZXNR?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-31T04:26+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "rgbmewwonderingonholdingsellorgrading",
-   "summary": "Market note: Rgb mew wondering on holding, sell or grading (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T07:54+00:00"
-  },
-  {
    "title": "Ascended Heroes Focused Fighters Premium Collection is available at Walmart ➡️ https://t.co/5t7EvJgkrF #Pokemon #ad",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BcE5URzltYVMzQndtSkc0UEg0ek9wcG5vQVc2dFAtdVhOMkxLLWpVWnpTa1Z4N3NJdjNSU1RYaE9NdXk5WWszeWN4MFpwYXM2dmRFQWlZRmEwbFh3ZjNYOGRiVjY?oc=5",
    "source": "X · @PokemonDealsX",
@@ -1108,36 +1217,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-31T07:54+00:00"
-  },
-  {
-   "title": "Strong PSA Partner offer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVNiYU9zOE5hZlhxd3V1YlpEakJZQUt3aGpNRmtvcEpMX05tQm50S2ctaXhWNEk0emw5bEtQUW9yQ0dxUlBNSjd5TTNJWEJreGcxUGg1RVltdDA2czVfWmVpNHZHRV9Ca09ER0t6YU5KVFdyWmM1LXo5eW56eVpFaXFEaHpGbXd1?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-31T03:01+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "strongpsapartneroffer",
-   "summary": "Market note: Strong PSA Partner offer? (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
-  },
-  {
-   "title": "VMAX Climax 185-277 all PSA 10 — how do you think this set does long term?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnBQY2k0VUtRa1pwaHlxN0VGcUdCM1BUdnJibzdLS1cxTlkzNmxBZ2lGVkgxMGdyMVZJTkc3eThzcjBQUGpXZF9TeE5Na2FmSGNvOHpTRE9jSG5MNjVsWHlYS3dRM3JUdkYyR3lHOG1ycjctQzNseVNqYUFCREEtaHIwc1E2VngxZ2JLS1RaczN4MERVMHcyVklIVlRZRzF2Z3pKbU1B?oc=5",
-   "source": "r/PokeInvesting",
-   "published": "2026-12-31T02:07+00:00",
-   "kind": "market",
-   "via": "Reddit",
-   "store": "",
-   "key": "vmaxclimax185277allpsa10howdoyouthinkthissetdoeslongterm",
-   "summary": "Market note: VMAX Climax 185-277 all PSA 10 — how do you think this set does long term? (r/PokeInvesting). sealed and market discussion.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T16:18+00:00"
   },
   {
    "title": "🔔 Available again Pokemon TCG: Perfect Order Elite Trainer Box (8:34 PM ET) https://t.co/46wjd7DCBP #PokemonTCG #Pokemon #ad",
@@ -1483,21 +1562,6 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
-   "title": "Track Magic: The Gathering Reality Fracture Collector Booster at Amazon",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcnBIYU1UTmthZThvbXFaZFVfQkhNZy10aENFRjlJVkNscVMzcGp1dDBhR3V3MjllVVNDWWpMSXhkQzhjMDhMSmYzaFAwbHBURHNjMjcxRXZSLUZnTmotbFNDWFp5eXNnc21ZbWNKRDRoWHl3Vm5vZU12eFFVTlF2NHV0OFpkV2FHVWdndVdyYVREeExDalN4T3ZuUmNqbHp1a04tMEhwNXFFOEFkUlFLSFpNd3Jha2tVSV9nbU1vcjloQTNUUjJpREZvWDN5VnFxV1U0ckc3ZTBuc0VoOUJuRHZ3TzVaRkdEdFZSMHdKMU9wWGZaTnFlbmhySWR6RzhEbHc?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T21:41+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "Amazon",
-   "key": "trackmagicthegatheringrealityfracturecollectorboosteratamazon",
-   "summary": "News: Track Magic: The Gathering Reality Fracture Collector Booster at Amazon (TrackaLacker). Amazon.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2027-01-01T12:39+00:00"
-  },
-  {
    "title": "All New One Piece Trading Cards In Stock Availability and Price Tracking",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ21JU3JsT3RuaHBnVDlvSjFFYzExMWFSWnhEbkNpdW1FMi0zd3k0MnZBT0I0UTBBMTdnS2tFVS1xVER2NW1UQUlFSWRKcUFTYXhOeDJDak02Z1BIeFoxT29QVENCTThUYzMwbHFnd3hhaGJkWmNFZFA5ZmNqdko4dTVHMkw?oc=5",
    "source": "TrackaLacker",
@@ -1664,6 +1728,21 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2027-01-01T12:39+00:00"
+  },
+  {
+   "title": "Track One Piece One Piece Heroines Gift Collection at Walmart",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSWFoa1NyNTUySW9odXVhc3QtQ3NyQ2JONnJjLXVkZDBQcm10REVnR2dHYmVCa0VaVVFRZ2ZHLUtNQkdfMFoyVTdQVDk5VWhaUVRxQzJTTnV5V1FUQUF5T2hxaVVGZmlvSWdFeHppWmpUampuVG9vX3VjRjVmWld0enVrdnF1S3NFWjk1YjUxdnNEWVNDV2F5MkZBRUZ5UDZLSjFpcFUybFF5UG52dVhRLU56eHFBUnRKUjFZM2RmX2U5Szh2cTB2Uk4wa3lUMWtndFpnclk5Q0d1a2dnSjhwY3hGOGF2MUU?oc=5",
+   "source": "TrackaLacker",
+   "published": "2026-12-30T19:29+00:00",
+   "kind": "news",
+   "via": "TrackaLacker",
+   "store": "Walmart",
+   "key": "trackonepieceonepieceheroinesgiftcollectionatwalmart",
+   "summary": "News: Track One Piece One Piece Heroines Gift Collection at Walmart (TrackaLacker). Walmart.",
+   "price": null,
+   "msrp_tag": "unknown",
+   "drop": false,
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "Track 2026 Topps Allen & Ginter Baseball Value Box at Target",
@@ -2056,79 +2135,19 @@
    "first_seen": "2026-12-30T23:21+00:00"
   },
   {
-   "title": "Deals on Sennheiser Premium Headphones",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzI1cW1RdnFrUTRidGF1YUR0dTVPbUVZc1NYUFVFNWhTTjZZY05iN1VGVDFtMXg3NkNnaWtELVBGbTBUc0VtNzZzdjhwV1VsWjVOeFdIdXp4ZDYxdHhzWm4tVGJRUDNfZ0NIdHFXdzRIM1J4SHk3ZkcwWWlQRkdNbjFVWkp6X0R5?oc=5",
+   "title": "Track MTG Reality Fracture Secret Lair Bundle at Target",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNEdxdllCMmk3N0hOMWxEXzNRcWt5YzBVaGhqN0JFaUpBeG5MSTlKU29WNGpFbjloUkctazNRQWtPQkwzT3JaMWNmRGFzQmdLaERaLTBwYW5Zc2xTVnFMSGZPdGtXUlBUZUpwclUtdE1XUURMd0JJNHlGYnJneVBjT1M3X05WaDVKRWpFajhtNkhvSGFnUHVBUGNCbHdKTFUwSjdKcnRORGRlUFM1c1JtWHNoRmdKR1hmUXBsXzhxN3BPS2F6d1ltR0t3VTdLWDJCdnFEVjdaR2gxQQ?oc=5",
    "source": "TrackaLacker",
-   "published": "2026-12-30T16:58+00:00",
+   "published": "2026-12-30T17:00+00:00",
    "kind": "news",
    "via": "TrackaLacker",
-   "store": "",
-   "key": "dealsonsennheiserpremiumheadphones",
-   "summary": "News: Deals on Sennheiser Premium Headphones (TrackaLacker).",
+   "store": "Target",
+   "key": "trackmtgrealityfracturesecretlairbundleattarget",
+   "summary": "News: Track MTG Reality Fracture Secret Lair Bundle at Target (TrackaLacker). Target.",
    "price": null,
    "msrp_tag": "unknown",
    "drop": false,
-   "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
-   "title": "Track Pokemon 30th Celebration Poster Collection at Amazon",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTVZWeGQ1eFZxVkFtS2FNQllTRDVPM09MOHgzNVdUaWZGaDVVT3ZVMzQyaENZQU5yZXZIRHp3czBjN0J0UWtucW9RdlFROEpRcmxmZzJJelJZRkpiTFRyLXA1SFV4STJTTVI1eXU3VlFqcWl0aFBacERwUG1XRzdUdFFUeU54ZmxtWU44NGhDcHJSTjZtXzNSMUNKdF9yV2RELVM0UUxEMjh0YjlIQXR0djY5SHJqUWtnMFRmQ3dRTWRFbmNKd3F3SEU3dVRJOWVJQ096VzhQbmJFWlN3bDdGTjRB?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T16:31+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "Amazon",
-   "key": "trackpokemon30thcelebrationpostercollectionatamazon",
-   "summary": "News: Track Pokemon 30th Celebration Poster Collection at Amazon (TrackaLacker). Amazon.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2027-01-01T20:49+00:00"
-  },
-  {
-   "title": "The Biggest Price Spikes in Pokémon This Week - 12/30/2026",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUw0VzhDcXZsaEZPX3JrTDFvRWY4SWlmMnR5WllnSGs1X21XS1RPUnk2cG1wdHg4X3BZamJGQjBCSU9zN2FHMnN4NHAxMHVkUjNlNXlfNm9EaUN4Mk5JdjMxSWk2NFZXVzg3Unh2d0NRa19QV0FOTzJrZ1Jtd0ZCWGVEYnNsdEVzX21UY28xZThSeTcyMlFlVXkwM0xlcTEwTll3OGdndllXMXVvc0JJSDVBcjMyTjZyV0I2S3dDUm54YXY1TU56MVNLajd0VWlpX18xbWg2bjY?oc=5",
-   "source": "TCGplayer Infinite",
-   "published": "2026-12-30T16:20+00:00",
-   "kind": "market",
-   "via": "TCGplayer Infinite",
-   "store": "",
-   "key": "thebiggestpricespikesinpokmonthisweek12302026",
-   "summary": "Market note: The Biggest Price Spikes in Pokémon This Week - 12/30/2026 (TCGplayer Infinite).",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-31T22:37+00:00"
-  },
-  {
-   "title": "Pokémon TCG: Valentine’s Box Preorders Restock on TCGplayer After Selling Out",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0hCWGZUV2x6WTd6WGlVMW1tYUZZODMxM2lTenlZM19waldvM0hHbDRzczZ2c3A0U19rdGE2SElVWDg1LW5GNmxRRmZRZGNyS3dTS3JkbUVfeEs5alFncks0THRVeUdfR1dQdzAxVkViX1QyOUk5aWhMVWEzaHQxd0EyelJaNUZKWER2V3RTNGFZSGRVTWpPT2xUYi15QTJTakJRWDd2eHVON200dG1zNQ?oc=5",
-   "source": "Joseph Writer Anderson",
-   "published": "2026-12-30T16:16+00:00",
-   "kind": "deal",
-   "via": "Google News",
-   "store": "TCGplayer",
-   "key": "pokmontcgvalentinesboxpreordersrestockontcgplayeraftersellingout",
-   "summary": "Deal: Pokémon TCG: Valentine’s Box Preorders Restock on TCGplayer After Selling Out (Joseph Writer Anderson). TCGplayer; back in stock.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-30T23:21+00:00"
-  },
-  {
-   "title": "Track One Piece Ace & Luffy Starter Deck (ST-30) at Walmart",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEN1MEhaa0xpZjRRYTV4eGtYT0pneFRjZzNiTTJSZlhuUkt0eVdPbEllb0R0Q1NVUjJWazJkM21jN3RON0hfMU1USWozRXlkMnp2d2xOelhqckJNZW9NbkdXR3AyQzhYbzQ1TmVMeGF4Z3BaU0dCeVY5UzBvOHB5UlJub2N4SFdPbTdNQnVDY0phbVhSOXlFWlh2N0R4eXF1ZjJzcVJKMmJoZk83QXBVenRBNWZqdUZZNm0wOE9MZTQ0MENoMHItWDQzeG1ZM0IxV2NUUUJVOA?oc=5",
-   "source": "TrackaLacker",
-   "published": "2026-12-30T16:08+00:00",
-   "kind": "news",
-   "via": "TrackaLacker",
-   "store": "Walmart",
-   "key": "trackonepieceaceluffystarterdeckst30atwalmart",
-   "summary": "News: Track One Piece Ace & Luffy Starter Deck (ST-30) at Walmart (TrackaLacker). Walmart.",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2027-01-01T03:45+00:00"
+   "first_seen": "2027-01-02T01:56+00:00"
   },
   {
    "title": "Pokemon Korea is releasing MORNING SUN Pokemon Card Game Merchandise Starting on January 4, 2027. Playmat 20000 Korean Won Double Deck Box 10000 Won #PokemonTCG #ポケモンカード #ポケカ",
@@ -2442,24 +2461,6 @@
    "msrp_tag": "unknown",
    "drop": false,
    "first_seen": "2026-12-21T22:32+00:00"
-  },
-  {
-   "title": "They Absolutely DESTROYED My Pokemon Cards...Let's Open Them!",
-   "link": "https://www.youtube.com/watch?v=s-13TBCLfBI",
-   "source": "YouTube · Danny Phantump",
-   "published": "2026-12-20T20:30+00:00",
-   "kind": "market",
-   "via": "YouTube",
-   "store": "",
-   "key": "theyabsolutelydestroyedmypokemoncardsletsopenthem",
-   "summary": "Do you have any Pokemon Boxes or products with broken seals? Any Elite Trainer Boxes or Booster Boxes with little tears or imperfections? Have you ever heard the rumor that Damaged Pokemon Boxes have better hits? Well in today's video, we put that theory to the test! Huge shoutout to FedEx for running a pallet jack through this box of Pokemon Card Tins so we can finally find out if damaged Pokemon Products actually…",
-   "image": "https://i4.ytimg.com/vi/s-13TBCLfBI/hqdefault.jpg",
-   "video_id": "s-13TBCLfBI",
-   "thumbnail": "https://i4.ytimg.com/vi/s-13TBCLfBI/hqdefault.jpg",
-   "price": null,
-   "msrp_tag": "unknown",
-   "drop": false,
-   "first_seen": "2026-12-20T23:25+00:00"
   },
   {
    "title": "WALMART LOTTERY DECEMBER 21ST",

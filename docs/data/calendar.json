@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:36+00:00",
+ "updated": "2027-01-02T01:56+00:00",
  "releases": [
   {
    "item": "Valentine's Box",
@@ -98,6 +98,17 @@
    "contents": "Each pack has 6 cards, one of them holo, from an 85-card pool covering Mega Evolution through Pitch Black. Every card has the Play! Pokémon stamp. Revealed cards include Mega Darkrai ex, Mega Greninja ex, Alakazam, and tournament staples.",
    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/play-pokemon-169-en.png",
    "note": "Distribution varies by store; busier Leagues get more packs."
+  },
+  {
+   "item": "HAPPY NEW YEARS! Here is a list of every active Target lottery!",
+   "date": "2027-01-01",
+   "kind": "drawing",
+   "where": "Target",
+   "source": "Reddit",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanZoMG9TOE1FU1ZRUUVOdGFoZ1lfUHVrVDJoV09iVHVYUF9QendlcmIta21hdWllVGNlajhzZnVISUk4bmZoNmI1a2FSZmlKUk9nT0R0eXJ1OF9oTWZCSGJPOFc0aF81MXl0Wk5aNktTVFhpS01pU0lmcEc3YTVZTVhJbVluZXE0bHRSb1d0NzhYbEdoWGFxVU1aOTdCOFNaTmMxdg?oc=5",
+   "contents": "Deal: HAPPY NEW YEARS! Here is a list of every active Target lottery! (r/PKMNTCGDeals). Target; drop or drawing; collector-reported deal",
+   "price": "",
+   "image": ""
   },
   {
    "item": "Pokémon Mega Charizard X ex UPC Drops Direct from Amazon for New Year’s",
