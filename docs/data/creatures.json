@@ -1,6 +1,1308 @@
 {
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "creatures": [
+  {
+   "no": "084",
+   "name": "Bolsterby",
+   "date": "2027-01-01",
+   "types": [
+    "Dream",
+    "Steel"
+   ],
+   "height": "12 ft 0 in",
+   "weight": "3,900 lb",
+   "signature": "Kneel to Be Safe",
+   "image": "creatures/bolsterby.jpg",
+   "tile": "creatures/bolsterby-tile.jpg",
+   "box": [
+    13.0,
+    14.0,
+    65.1,
+    93.2
+   ],
+   "looks": "A musk ox as big as a one-car garage, about twelve feet tall and just as wide, sewn from sagging emerald green velvet pillows with marigold tassels, white stuffing puffing out at every seam, edges that go soft like fog, one front hoof a size too big, curled horns of polished brass bed rail and two small solemn black button eyes, with its whole family of the same kind lined up behind it, from one as big as a cow down to one the size of a footstool.",
+   "backstory": "When a palace was sold off, all the royal pillows and one brass bed were piled in the stable, on top of a sleeping musk ox. What stood up in the morning was all of it. It swore an oath to the king on the spot and was too shy to ask his name. By the time it had the nerve, nobody knew.",
+   "weird": "Nobody remembers Bolsterby's king, and that includes Bolsterby, but it is fairly sure he had curly hair. So it took the whole family to a wig shop and they bowed to all two hundred wigs, to be safe. The last wig nodded back, because there was a swallow under it. They have a king again, and he leaves for Africa in the morning.",
+   "notes": [
+    [
+     "Personality",
+     "Bolsterby is solemn, loyal and very soft to lean on. It answers every question about the king with \"a fine man,\" and then looks out the window."
+    ],
+    [
+     "Habits",
+     "The family lines up from biggest to smallest every evening for inspection. Nobody has ever come to inspect them, so the smallest one does it, and she is strict."
+    ],
+    [
+     "The open seams",
+     "A little stuffing comes out every time it bows. Swallows line their nests with it, so most of the barns in the county are technically royal."
+    ],
+    [
+     "Does it evolve?",
+     "Only by order of the king."
+    ]
+   ],
+   "level": 52,
+   "ability": {
+    "name": "Sworn to Somebody",
+    "effect": "It can't be confused or charmed, because it already works for someone"
+   },
+   "stats": {
+    "HP": 140,
+    "Attack": 95,
+    "Defense": 100,
+    "Sp. Atk": 60,
+    "Sp. Def": 90,
+    "Speed": 25,
+    "Total": 510
+   },
+   "moves": [
+    {
+     "name": "Kneel to Be Safe",
+     "type": "Dream",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Goes down on one knee and on the target, with a 10% chance to lower its Speed by 1 stage"
+    },
+    {
+     "name": "Bed Rail Charge",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "The user's Speed drops by 1 stage while it gets back up"
+    },
+    {
+     "name": "Burst Seam Blizzard",
+     "type": "Dream",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "20% chance to make the target drowsy, so it falls asleep next turn"
+    },
+    {
+     "name": "Long Live Whoever",
+     "type": "Steel",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the Defense and Sp. Def of the user's whole side by 1 stage"
+    }
+   ]
+  },
+  {
+   "no": "083",
+   "name": "Oomlow",
+   "date": "2027-01-01",
+   "types": [
+    "Grass",
+    "Ground"
+   ],
+   "height": "3 ft 2 in",
+   "weight": "92 lb",
+   "signature": "One Corner Left",
+   "image": "creatures/oomlow.jpg",
+   "tile": "creatures/oomlow-tile.jpg",
+   "box": [
+    2.6,
+    4.5,
+    54.8,
+    83.4
+   ],
+   "looks": "A carved rocking horse as tall as a kitchen counter, made of living wood in dappled cream and gray paint worn down to the grain, with blinking brown eyes, big square wooden teeth, a mane and tail of tall dune grass, nine little drawers with brass knobs down its chest, curved rockers packed with sand, and a bent dessert fork on a string around its neck, next to its older sibling, a taller, glossier one with a blue ribbon on its bridle.",
+   "backstory": "A rocking horse lived by a kitchen table, where one small child fed it the last bite of every supper. The child grew up, and the horse went on collecting. It asks nicely, it waits, and it has never once rushed anybody. Its older sibling won a ribbon at a fair, and the family has never stopped bringing it up.",
+   "weird": "The movers drove off and forgot a whole lasagna on top of the sledding dune, which was no use to Oomlow, because it only eats the last bite. It asked eleven gulls to please eat the rest, and they stood around a perfectly good lasagna and stared at Oomlow instead. An hour later its older sibling rocked up, ate everything but one corner, and is now the gulls' favorite too.",
+   "notes": [
+    [
+     "Personality",
+     "Oomlow is patient, hopeful and sits a little too close. It says take your time, and it means it."
+    ],
+    [
+     "Habits",
+     "It rocks in place while it waits, so it has worn a groove beside most picnic tables. Its older sibling rocks in place too, and people call that graceful."
+    ],
+    [
+     "The nine drawers",
+     "Every bite it doesn't eat goes in a drawer, wrapped in wax paper and dated. The bottom drawer is for birthdays, and it is all frosting roses."
+    ],
+    [
+     "Does it evolve?",
+     "It is saving that for last."
+    ]
+   ],
+   "level": 19,
+   "ability": {
+    "name": "Are You Finishing That",
+    "effect": "Its moves do half again as much damage to a target below a third of its HP"
+   },
+   "stats": {
+    "HP": 75,
+    "Attack": 85,
+    "Defense": 80,
+    "Sp. Atk": 45,
+    "Sp. Def": 65,
+    "Speed": 70,
+    "Total": 420
+   },
+   "moves": [
+    {
+     "name": "One Corner Left",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Power doubles if the target has already taken damage this turn"
+    },
+    {
+     "name": "Downhill Rocker",
+     "type": "Ground",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "The user can't stop, and takes a quarter of the damage it deals"
+    },
+    {
+     "name": "Dune Grass Swish",
+     "type": "Grass",
+     "category": "Special",
+     "power": "55",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "20% chance to lower the target's accuracy by 1 stage"
+    },
+    {
+     "name": "Wax Paper Savings",
+     "type": "Ground",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores half of the user's HP with something from the third drawer down"
+    }
+   ]
+  },
+  {
+   "no": "082",
+   "name": "Glowaglow",
+   "date": "2026-12-31",
+   "types": [
+    "Light",
+    "Fighting"
+   ],
+   "height": "10 ft 0 in",
+   "weight": "1,400 lb",
+   "signature": "Nine Pigeon Blitz",
+   "image": "creatures/glowaglow.jpg",
+   "tile": "creatures/glowaglow-tile.jpg",
+   "box": [
+    42.0,
+    2.0,
+    76.0,
+    87.0
+   ],
+   "looks": "A round ribbed paper lantern as big as an elephant, about ten feet tall, made from top to bottom of stacked rings of scuffed orange traffic cones and silver reflective tape, with a soft steady glow coming from under its skin, two round white road reflectors for eager eyes, a wide mouth that opens like a paper fold, two long arms of reflective tape, a steel whistle on a cord, and a baby of its kind the size of a beach ball clinging to its back.",
+   "backstory": "A road crew left a heap of cones behind a school the same week somebody threw out a paper lantern. The lantern moved into the cones, lit up, and found nine pigeons already looking at it. It took that as tryouts.",
+   "weird": "Glowaglow called pigeon practice for six o'clock in the school computer lab, and not one pigeon came. It was a holiday, and only the pigeons had remembered. They had left a hand-drawn map on a keyboard with Glowaglow marked in the middle and a flight path going all the way around it, and it is the best play they have ever drawn up.",
+   "notes": [
+    [
+     "Personality",
+     "Glowaglow is loud, loyal and impressed by everything. All nine pigeons have won most improved, some of them twice."
+    ],
+    [
+     "Habits",
+     "It sets out tiny cones and a saucer of seed for each player an hour early, then paces. The baby on its back has the only other whistle and calls fouls on the furniture."
+    ],
+    [
+     "The folding middle",
+     "It folds flat like any paper lantern, all ten feet of it, down to about the height of a doormat. It does this for doorways, and for a minute or so after a loss."
+    ],
+    [
+     "Does it evolve?",
+     "It says that is up to the team."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Good Hustle Out There",
+    "effect": "Raises an ally's Speed by 1 stage whenever that ally misses"
+   },
+   "stats": {
+    "HP": 130,
+    "Attack": 85,
+    "Defense": 60,
+    "Sp. Atk": 80,
+    "Sp. Def": 75,
+    "Speed": 30,
+    "Total": 460
+   },
+   "moves": [
+    {
+     "name": "Nine Pigeon Blitz",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "95",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Hits every opponent. Fails if the pigeons have the day off"
+    },
+    {
+     "name": "Lantern Pep Talk",
+     "type": "Light",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "10% chance to raise the user's Sp. Atk by 1 stage"
+    },
+    {
+     "name": "Weave the Cones",
+     "type": "Fighting",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Raises the user's Speed by 1 stage"
+    },
+    {
+     "name": "Halftime Oranges",
+     "type": "Light",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores a quarter of max HP to everybody on the user's side"
+    }
+   ]
+  },
+  {
+   "no": "081",
+   "name": "Mabel Due",
+   "date": "2026-12-31",
+   "types": [
+    "Slime",
+    "Psychic"
+   ],
+   "height": "5 ft 0 in",
+   "weight": "1,850 lb",
+   "signature": "Nearly Finished",
+   "image": "creatures/mabel-due.jpg",
+   "tile": "creatures/mabel-due-tile.jpg",
+   "box": [
+    9.4,
+    5.8,
+    53.1,
+    93.2
+   ],
+   "looks": "A nautilus as big as a cow and wider, about five feet tall, with a chipped cream and rust striped shell cut open along one side into a spiral of little shelves packed with swollen old books, a wet, see-through sea green gel body full of trapped air bubbles with three more books half sunk inside it, two calm pinhole eyes behind brass spectacles, about ninety soft gel arms, and a red silk bookmark ribbon for a tongue.",
+   "backstory": "A ship carrying a whole town library sank one spring. A nautilus moved in among the shelves, liked it there, and grew the rest of its shell to match. It considers every one of those books borrowed. So does the library.",
+   "weird": "Mabel Due is wanted in four ports for overdue library books, and this morning it slid up to a counter on the whaling dock and asked for its money back on one, because it didn't care for the ending. The woman explained that library books are free and that this was a rope shop. Mabel Due thanked her and borrowed a rope.",
+   "notes": [
+    [
+     "Personality",
+     "Mabel Due is polite, well read and completely calm about deadlines. It says it is nearly finished with every book, including the atlas."
+    ],
+    [
+     "Habits",
+     "It reads ninety books at once, one to an arm, and turns all the pages at the same moment. On a quiet dock people mistake this for applause."
+    ],
+    [
+     "The ribbon tongue",
+     "Its tongue is a red silk bookmark, and it leaves it in whatever it was reading last. That is why it says so little after lunch."
+    ],
+    [
+     "Does it evolve?",
+     "There is a book about that, and it has it out."
+    ]
+   ],
+   "level": 44,
+   "ability": {
+    "name": "Long Grace Period",
+    "effect": "Status conditions reach it three turns late"
+   },
+   "stats": {
+    "HP": 125,
+    "Attack": 60,
+    "Defense": 105,
+    "Sp. Atk": 95,
+    "Sp. Def": 90,
+    "Speed": 20,
+    "Total": 495
+   },
+   "moves": [
+    {
+     "name": "Nearly Finished",
+     "type": "Slime",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Hits again next turn at half power, because it wasn't"
+    },
+    {
+     "name": "Damp Hardcover",
+     "type": "Slime",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "20% chance to lower the target's Speed by 1 stage"
+    },
+    {
+     "name": "Give Away the Ending",
+     "type": "Psychic",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "10% chance to make the target flinch"
+    },
+    {
+     "name": "Borrow the Rope",
+     "type": "Psychic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Takes the target's held item and fully means to bring it back"
+    }
+   ]
+  },
+  {
+   "no": "080",
+   "name": "Filedith",
+   "date": "2026-12-30",
+   "types": [
+    "Time",
+    "Normal"
+   ],
+   "height": "10 ft 0 in",
+   "weight": "9,400 lb",
+   "signature": "Pop Quiz at Midnight",
+   "image": "creatures/filedith.jpg",
+   "tile": "creatures/filedith-tile.jpg",
+   "box": [
+    13.0,
+    3.0,
+    63.0,
+    93.0
+   ],
+   "looks": "A green steel filing cabinet as big as a school bus, about ten feet tall and four times as long, with a curved glowing jukebox front for a face, two spinning red-labeled records for eyes, a chrome coin slot for a small patient mouth, thin chrome record-changer arms and rows of drawers down both sides, the left side freshly painted and the right side faded and rusted, with a top bunk balanced flat on its head like a graduation cap and a baby of its kind, the size of a nightstand, clinging to its back.",
+   "backstory": "A school shut for good one New Year's Eve, with the files still in the office and the jukebox still playing in the gym. Nobody told the night class. By morning the files and the jukebox were one large thing with a lesson plan. No student has ever signed up, and it puts that down to the parking.",
+   "weird": "At half past midnight on New Year's, Filedith gave its final exam in the bunk room of a ski hostel, to a class with no students. The class didn't make a sound for the full hour, and it was very proud of them. Then it noticed that two of the blank answer sheets matched, and now there has to be a meeting.",
+   "notes": [
+    [
+     "Personality",
+     "Filedith is patient, fair and a little strict about lateness, which has never come up."
+    ],
+    [
+     "Habits",
+     "It reads the roll every evening, which is a blank page, and leaves a polite pause at the end. The baby on its back isn't enrolled but says here anyway, and gets marked down as a visitor."
+    ],
+    [
+     "The sixty-four drawers",
+     "Each one holds a report card with no grades and one kind remark. Put a quarter in its mouth and it plays a slow song and opens a drawer, and neither is the one you asked for."
+    ],
+    [
+     "Does it evolve?",
+     "It says that will be covered next term."
+    ]
+   ],
+   "level": 48,
+   "ability": {
+    "name": "Never Missed a Class",
+    "effect": "Can't be forced to switch out, because somebody has to be here"
+   },
+   "stats": {
+    "HP": 140,
+    "Attack": 75,
+    "Defense": 115,
+    "Sp. Atk": 90,
+    "Sp. Def": 95,
+    "Speed": 20,
+    "Total": 535
+   },
+   "moves": [
+    {
+     "name": "Pop Quiz at Midnight",
+     "type": "Time",
+     "category": "Special",
+     "power": "85",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to confuse the target, who did not study"
+    },
+    {
+     "name": "See Me After Class",
+     "type": "Time",
+     "category": "Special",
+     "power": "120",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Hits two turns later, once the target has had time to worry"
+    },
+    {
+     "name": "Bottom Drawer Shin",
+     "type": "Normal",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to make the target flinch"
+    },
+    {
+     "name": "Read the Blank Roll",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "The target can't switch out until it says here"
+    }
+   ]
+  },
+  {
+   "no": "079",
+   "name": "Murray Soggy",
+   "date": "2026-12-30",
+   "types": [
+    "Storm",
+    "Fire"
+   ],
+   "height": "8 ft 0 in",
+   "weight": "2,150 lb",
+   "signature": "Have You Two Met",
+   "image": "creatures/murray-soggy.jpg",
+   "tile": "creatures/murray-soggy-tile.jpg",
+   "box": [
+    20.0,
+    4.0,
+    65.0,
+    86.0
+   ],
+   "looks": "A stack of thick golden pancakes eight feet tall and as big as a garden shed, with two blueberries for eyes, a wide hopeful mouth between two of the pancakes, long floppy pancake arms, a pat of butter as big as a sofa cushion tilted on top, maple syrup that runs sideways as if in a wind, a small low gray cloud at its shoulder and a royal blue enamel lantern in one hand.",
+   "backstory": "Somebody at a campground made far too many pancakes, and when nobody came back for seconds, the stack got up and left. It settled in the middle of a hedge maze to be alone. One cold morning its steam ran into the fog, and the two of them got talking. That was thirty years ago, and the fog still drops by most days.",
+   "weird": "Murray Soggy has forgotten the fog's name, and after thirty years it is much too late to ask. So at five this morning it walked the fog over to the maze's one guard, a bored donkey, said \"have you two met?\" and waited for somebody to say a name. They had met. They go way back.",
+   "notes": [
+    [
+     "Personality",
+     "Murray Soggy is shy, warm and terrible at goodbyes. It says \"hey, you\" with so much feeling that the fog has never noticed."
+    ],
+    [
+     "Habits",
+     "It sweeps the dead end by its door every morning in case of company, and hides if there is any. Three goats stack up on the donkey at dawn to watch it chat with the weather."
+    ],
+    [
+     "The butter on top",
+     "The pat has never melted, not even in July. It slides toward whoever Murray Soggy is listening to, so everybody can tell when it has stopped."
+    ],
+    [
+     "Does it evolve?",
+     "Somebody explained how once. It nodded, and now it can't ask."
+    ]
+   ],
+   "level": 34,
+   "ability": {
+    "name": "Too Late to Ask",
+    "effect": "Ignores the target's ability, because it was told once and has forgotten"
+   },
+   "stats": {
+    "HP": 130,
+    "Attack": 60,
+    "Defense": 70,
+    "Sp. Atk": 85,
+    "Sp. Def": 95,
+    "Speed": 25,
+    "Total": 465
+   },
+   "moves": [
+    {
+     "name": "Have You Two Met",
+     "type": "Storm",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Swaps the target for a random teammate and leaves the two of them to talk"
+    },
+    {
+     "name": "Seconds for Nobody",
+     "type": "Fire",
+     "category": "Physical",
+     "power": "95",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "Falls over on the target, with a 10% chance to burn it"
+    },
+    {
+     "name": "Sideways Syrup",
+     "type": "Storm",
+     "category": "Special",
+     "power": "55",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Lowers the target's Speed by 1 stage"
+    },
+    {
+     "name": "Lost in the Hedge",
+     "type": "Storm",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's evasion by 1 stage while the fog covers for it"
+    }
+   ]
+  },
+  {
+   "no": "078",
+   "name": "Trinkglub",
+   "date": "2026-12-29",
+   "types": [
+    "Fairy",
+    "Water"
+   ],
+   "height": "3 ft 2 in",
+   "weight": "96 lb",
+   "signature": "Pick Up First Ring",
+   "image": "creatures/trinkglub.jpg",
+   "tile": "creatures/trinkglub-tile.jpg",
+   "box": [
+    6.0,
+    9.0,
+    39.0,
+    67.0
+   ],
+   "looks": "A floating jellyfish as tall as a kitchen counter with its arms trailing, made from top to bottom of stained glass panes in faded carnival red, mustard, turquoise and candy pink held together by gray lead seams, with two round amber panes for worried eyes, a scalloped glass skirt that rings when it moves, about forty jointed glass ribbon arms, and a turquoise first aid tin hugged to its front.",
+   "backstory": "It used to be a window in the chapel, the round one over the door. A nervous groom filling in the paperwork got to the line for an emergency contact, looked up, and wrote down the window. By morning it had climbed out of the frame and packed a bag. He has been perfectly fine ever since, and it is trying to be happy for him.",
+   "weird": "Trinkglub is the emergency contact for a groom it has never spoken to, so it waits at the chapel bar every day in case he needs somebody. At last call the telephone finally rang, and it answered with eleven arms at once. It was the duck sitting four feet away, reporting a dropped stitch. Trinkglub stayed on the line until they found it.",
+   "notes": [
+    [
+     "Personality",
+     "Trinkglub is kind, quick and always slightly too ready. It says no trouble at all before anybody has said what the trouble is."
+    ],
+    [
+     "Habits",
+     "It checks the dial tone every ten minutes and keeps a coat on for leaving in. The bandages in its tin have never been used, so it changes them every spring to keep them fresh."
+    ],
+    [
+     "The glass arms",
+     "It has about forty, and each one knows a different way to pat a back. When the sun is out they throw red and turquoise spots over everybody, which people say helps."
+    ],
+    [
+     "Does it evolve?",
+     "It would rather not be out of reach for that long."
+    ]
+   ],
+   "level": 31,
+   "ability": {
+    "name": "In Case of Anything",
+    "effect": "The first time an ally drops below a quarter of its HP, restores a quarter of it and asks whether it has eaten"
+   },
+   "stats": {
+    "HP": 70,
+    "Attack": 40,
+    "Defense": 55,
+    "Sp. Atk": 90,
+    "Sp. Def": 110,
+    "Speed": 75,
+    "Total": 440
+   },
+   "moves": [
+    {
+     "name": "Pick Up First Ring",
+     "type": "Fairy",
+     "category": "Special",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Usually goes first, because it was already holding the phone"
+    },
+    {
+     "name": "Leadlight Rinse",
+     "type": "Water",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "10% chance to lower the target's Sp. Def by 1 stage"
+    },
+    {
+     "name": "Forty Arm Fuss",
+     "type": "Fairy",
+     "category": "Physical",
+     "power": "75",
+     "accuracy": "95%",
+     "pp": "10",
+     "effect": "30% chance to make the target flinch by checking its forehead"
+    },
+    {
+     "name": "Soup and a Blanket",
+     "type": "Water",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Restores half of an ally's HP and cures its status condition, whether it had one or not"
+    }
+   ]
+  },
+  {
+   "no": "077",
+   "name": "Detourini",
+   "date": "2026-12-29",
+   "types": [
+    "Junk",
+    "Dark"
+   ],
+   "height": "3 ft 0 in",
+   "weight": "148 lb",
+   "signature": "Merge Politely",
+   "image": "creatures/detourini.jpg",
+   "tile": "creatures/detourini-tile.jpg",
+   "box": [
+    11.0,
+    36.0,
+    48.0,
+    87.0
+   ],
+   "looks": "A waist-high star-nosed mole patched together from curled black truck tire tread, brown carpet scraps and gray tape, with a dented hubcap for a belly, broad digging hands made of bent license plate metal, two tiny squinting eyes, a star of 22 pink rubber glove fingers wiggling around its nose, and a faded orange reflective vest that matches the one on its Water type friend, a knee-high teal rubber boot full of pond water with frog legs and one eye on a reed.",
+   "backstory": "Forty years of things fell off trucks at the same bend in the highway, and one autumn the pile stood up and started digging. The first night, something cold went past it and said excuse me. Nobody had ever been that polite to it before. It has looked out for Marjorie ever since, and it bought the vest with its own money.",
+   "weird": "Detourini closed the left lane of the highway so nobody would drive through Marjorie, the only ghost it believes in. Traffic merged nicely for an hour. Then two trains went by on the bridge at the same time, and all eleven cones slid across into the right lane by themselves. Detourini told her it was sorry and closed that one instead.",
+   "notes": [
+    [
+     "Personality",
+     "Detourini is earnest, helpful and impossible to argue with. It has a long list of reasons why every other ghost is just the wind."
+    ],
+    [
+     "Habits",
+     "It leaves half a sandwich on the guardrail each evening and is pleased when it's gone by morning. Its friend the boot doesn't believe in Marjorie at all, but holds the flag anyway, and eats the sandwich."
+    ],
+    [
+     "The star of glove fingers",
+     "It sees almost nothing, so it feels its way along with 22 rubber fingers. They can tell a bolt from a washer in the dark, and they all point the same way when Marjorie is in."
+    ],
+    [
+     "Does it evolve?",
+     "Not this week. The road there is closed, and it's the one who closed it."
+    ]
+   ],
+   "level": 27,
+   "ability": {
+    "name": "Only Marjorie",
+    "effect": "Ghost type moves have no effect on it, because it knows the one ghost there is and she wouldn't"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 95,
+    "Defense": 90,
+    "Sp. Atk": 45,
+    "Sp. Def": 75,
+    "Speed": 40,
+    "Total": 425
+   },
+   "moves": [
+    {
+     "name": "Merge Politely",
+     "type": "Junk",
+     "category": "Physical",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Lowers the target's Speed by 1 stage"
+    },
+    {
+     "name": "Twenty-Two Finger Pat",
+     "type": "Dark",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Never misses, because 22 fingers are looking for you"
+    },
+    {
+     "name": "Fender Backhand",
+     "type": "Junk",
+     "category": "Physical",
+     "power": "100",
+     "accuracy": "90%",
+     "pp": "10",
+     "effect": "10% chance to make the target flinch"
+    },
+    {
+     "name": "Mind the Lady",
+     "type": "Dark",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Protects the user from all moves this turn, and an empty spot next to it too"
+    }
+   ]
+  },
+  {
+   "no": "076",
+   "name": "Popperkin",
+   "date": "2026-12-28",
+   "types": [
+    "Electric",
+    "Candy"
+   ],
+   "height": "18 ft 0 in",
+   "weight": "9,200 lb",
+   "signature": "Kernel Panic",
+   "image": "creatures/popperkin.jpg",
+   "tile": "creatures/popperkin-tile.jpg",
+   "box": [
+    2.0,
+    3.0,
+    54.0,
+    83.0
+   ],
+   "looks": "A popcorn cart shaped like a giant toaster, as big as a small house and about 18 feet tall, with a broad butter yellow metal body glazed in cracked caramel with bits of candy wrapper stuck to it, royal blue trim and spoked cart wheels, two browning dials for eyes, a sagging crumb tray for a mouth that never stops dropping crumbs, popcorn as big as pillows bursting from the slots on top, a sparking cord for a tail and a blue satin champion's sash, with a teacup-sized Grass type friend riding on its head, a walking green pear with moth antennae and a brass whistle.",
+   "backstory": "A movie theater ordered one popcorn cart and one toaster, and somebody wrote them both on the same line of the form. What the factory sent didn't fit through the lobby, so it went to live at the snowplow garage, where the doors are bigger and nobody is busy in July. It had no one to play with there. So it made up a game, and it won.",
+   "weird": "Four pelicans outside the snowplow garage agreed to play Butterfoot until their ride came, and two hours later there was still no ride and Popperkin was ahead 900 to nothing. Then a loose goat trotted across the yard and ate the ball, which is a piece of popcorn. Under rule 1,104, whoever eats the ball is the new champion, and Popperkin had added that one at breakfast for itself.",
+   "notes": [
+    [
+     "Personality",
+     "Popperkin is a gracious winner, since it has had the practice. It tells everyone they nearly had it, including people who were only walking by."
+    ],
+    [
+     "Habits",
+     "It rolls out at sunset to repaint the lines on the court, which are never where they were yesterday. The pear on its head is the referee and once sent off a parked car."
+    ],
+    [
+     "The crumb tray",
+     "The tray has never been emptied. Two sparrows and a folding chair live in it, and all of it counts as in bounds."
+    ],
+    [
+     "Does it evolve?",
+     "Only the champion is allowed to, and at the moment that's the goat."
+    ]
+   ],
+   "level": 44,
+   "ability": {
+    "name": "Undefeated So Far",
+    "effect": "Raises its Attack and Sp. Atk by 1 stage when it enters battle, and loses both the first time it is hit"
+   },
+   "stats": {
+    "HP": 140,
+    "Attack": 85,
+    "Defense": 95,
+    "Sp. Atk": 90,
+    "Sp. Def": 70,
+    "Speed": 25,
+    "Total": 505
+   },
+   "moves": [
+    {
+     "name": "Kernel Panic",
+     "type": "Electric",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to confuse the target with popcorn going off in every direction"
+    },
+    {
+     "name": "Darkest Setting",
+     "type": "Electric",
+     "category": "Special",
+     "power": "120",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "30% chance to burn the target, and the whole house smells it"
+    },
+    {
+     "name": "Caramel Bodyblock",
+     "type": "Candy",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Speed by 1 stage"
+    },
+    {
+     "name": "New Rule Just Now",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "10",
+     "effect": "Swaps all stat changes between the user and the target"
+    }
+   ]
+  },
+  {
+   "no": "075",
+   "name": "Floomuff",
+   "date": "2026-12-28",
+   "types": [
+    "Fire",
+    "Sound"
+   ],
+   "height": "6 ft 4 in",
+   "weight": "640 lb",
+   "signature": "One Good Ting",
+   "image": "creatures/floomuff.jpg",
+   "tile": "creatures/floomuff-tile.jpg",
+   "box": [
+    33.0,
+    30.0,
+    73.0,
+    86.0
+   ],
+   "looks": "A chimney a little shorter than a front door, built from head to foot out of hundreds of stacked dominoes in turquoise, coral and old ivory with worn pips, with two plum-sized black pips for solemn eyes, a small arched hearth with a low fire for a mouth, a brass horn for a chimney pot that trembles when it hums, and two thin arms of linked dominoes holding a steel triangle on a string and its little beater.",
+   "backstory": "A domino champion in a seaside town won so many sets that he ran out of shelves and built a chimney with them. The first fire woke it up, and the first thing it heard was somebody ringing a triangle for dinner, which it took as a calling. It has studied the instrument for eleven years. It owns all the sheet music, which is mostly blank.",
+   "weird": "Floomuff was booked for the tailgate before the ferry race and counted 4,216 beats of rest so it could play one note at the height of the eclipse. By then everybody had wandered down to the water, and nobody was looking up or at Floomuff. The note was perfect, and it shook loose one domino at the bottom, so Floomuff spent the next hour falling over in order.",
+   "notes": [
+    [
+     "Personality",
+     "Floomuff is grave, punctual and very easy to knock over. It has never laughed during a performance, or during the eleven months between them."
+    ],
+    [
+     "Habits",
+     "It polishes the triangle every morning and then puts it away without ringing it, because that would be showing off. People tend to prop an umbrella over it, since it is open at the top."
+    ],
+    [
+     "The brass horn",
+     "The horn on its head quivers for a full minute before a note, and dogs leave the room. The smoke comes out in rings, always in time."
+    ],
+    [
+     "Does it evolve?",
+     "It has 900 more beats to count first, and now you've made it lose its place."
+    ]
+   ],
+   "level": 29,
+   "ability": {
+    "name": "Hold Your Applause",
+    "effect": "Takes half damage from Sound type moves, which it considers talking"
+   },
+   "stats": {
+    "HP": 60,
+    "Attack": 50,
+    "Defense": 55,
+    "Sp. Atk": 105,
+    "Sp. Def": 85,
+    "Speed": 45,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "One Good Ting",
+     "type": "Sound",
+     "category": "Special",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Can't be used twice in a row, because it said one"
+    },
+    {
+     "name": "Flue Season",
+     "type": "Fire",
+     "category": "Special",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to burn the target"
+    },
+    {
+     "name": "Counting the Rests",
+     "type": "Sound",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Sp. Atk by 2 stages, but it moves last on its next turn"
+    },
+    {
+     "name": "Topple in Order",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "The user takes one third of the damage it deals and has to be stacked again"
+    }
+   ]
+  },
+  {
+   "no": "074",
+   "name": "Dennis Nope",
+   "date": "2026-12-27",
+   "types": [
+    "Ice",
+    "Cosmic"
+   ],
+   "height": "7 ft 0 in",
+   "weight": "310 lb",
+   "signature": "Lap the Moon",
+   "image": "creatures/dennis-nope.jpg",
+   "tile": "creatures/dennis-nope-tile.jpg",
+   "box": [
+    13.0,
+    3.0,
+    75.0,
+    84.0
+   ],
+   "looks": "A lanky narwhal seven feet tall, a little higher than a front door, standing upright on two long knock-kneed legs in yellow rubber boots, with rubbery slate-blue skin full of faint pinprick stars and dusty moon craters, a pale speckled belly, wide alarmed eyes, two flapping flippers and a long spiral tusk that ends in a copper arrow weathervane.",
+   "backstory": "Dennis Nope grew up in the only warm pool on the moon, where nothing ever happened. A weathervane came in where the end of his tusk should be, and with no wind up there it had nothing to point at until a pigeon arrived. Pigeons love to sit on a weathervane. Nobody asked Dennis, and he has been leaving ever since.",
+   "weird": "On the hottest day of the year, a pigeon walked into the lunar ice mine to enjoy the shade. Dennis Nope ran out the other end and didn't look back, and since the moon is round he came in again at the front, right behind the pigeon. That makes him the one chasing it. The herons on their lunch break agreed that the pigeon was being very good about it.",
+   "notes": [
+    [
+     "Personality",
+     "Dennis is friendly, polite and already halfway out of the room. He apologizes to people as he passes them, so most only hear the second half."
+    ],
+    [
+     "Habits",
+     "He sits near exits and sleeps in his boots. He once left a surprise party before it was a surprise."
+    ],
+    [
+     "The weathervane",
+     "The copper arrow on his tusk ignores the wind and points at the nearest pigeon. When it starts to spin, there is more than one."
+    ],
+    [
+     "Does it evolve?",
+     "He was about to, but something cooed."
+    ]
+   ],
+   "level": 23,
+   "ability": {
+    "name": "Vane Attempt",
+    "effect": "Raises its Speed by 1 stage whenever a Flying type enters the battle"
+   },
+   "stats": {
+    "HP": 75,
+    "Attack": 70,
+    "Defense": 50,
+    "Sp. Atk": 65,
+    "Sp. Def": 55,
+    "Speed": 130,
+    "Total": 445
+   },
+   "moves": [
+    {
+     "name": "Lap the Moon",
+     "type": "Cosmic",
+     "category": "Physical",
+     "power": "90",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Always goes last, but hits from behind and ignores the target's Defense changes"
+    },
+    {
+     "name": "Cold Feet Sprint",
+     "type": "Ice",
+     "category": "Physical",
+     "power": "60",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Raises the user's Speed by 1 stage"
+    },
+    {
+     "name": "Copper Jab",
+     "type": "Steel",
+     "category": "Physical",
+     "power": "65",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Deals double damage to Flying types, entirely by accident"
+    },
+    {
+     "name": "Nervous Glance",
+     "type": "Cosmic",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's evasiveness by 1 stage, or by 2 if a Flying type is on the field"
+    }
+   ]
+  },
+  {
+   "no": "073",
+   "name": "Dangleby",
+   "date": "2026-12-27",
+   "types": [
+    "Crystal",
+    "Psychic"
+   ],
+   "height": "8 ft 0 in",
+   "weight": "900 lb",
+   "signature": "Spoiler Drip",
+   "image": "creatures/dangleby.jpg",
+   "tile": "creatures/dangleby-tile.jpg",
+   "box": [
+    31.0,
+    12.0,
+    59.0,
+    87.0
+   ],
+   "looks": "A narrow eight-foot stalactite, taller than a front door and widest at the top, made of honey and cream banded stone that breaks into chipped, cloudy quartz facets, with two heavy half-closed eyes, a flat straight mouth, two thin stone arms hooked overhead to hang by, a paper ticket stub tied to one wrist and a single drop of water waiting at its pointed tip.",
+   "backstory": "Dangleby took eleven thousand years to grow, all of them still ahead of us. One day it let go of its ceiling, fell for some time and landed in the wrong century. It has been looking for something to be impressed by ever since, and has crossed off waterfalls, trumpets and spring. It still hangs from things out of habit and will not be told to stand.",
+   "weird": "The mountain lodge plays its basketball on a plank court built over a trout stream, and last night's game stopped at halftime because Dangleby was hanging from the hoop. It had already seen how the game ended and said the second half dragged. By the time every leaf on the maple came down at once, everybody had gone to bed and the suggestion box had burst. All four hundred suggestions were from Dangleby, and they were dated next October.",
+   "notes": [
+    [
+     "Personality",
+     "Dangleby is very dry for something so damp. The kindest thing it has ever said about anything is that it was brief."
+    ],
+    [
+     "Habits",
+     "It arrives a day early to everything, so that people find it already hanging there. It also answers questions a day early, which is why it seems to be talking to itself."
+    ],
+    [
+     "The drop",
+     "One drop of water hangs from its point and has never fallen. Dangleby knows exactly when it will, and has only said to bring a hat."
+    ],
+    [
+     "Does it evolve?",
+     "It already did, later on, and it says not to bother."
+    ]
+   ],
+   "level": 47,
+   "ability": {
+    "name": "Seen It Already",
+    "effect": "Takes half damage from any move that has already been used against it in this battle"
+   },
+   "stats": {
+    "HP": 80,
+    "Attack": 55,
+    "Defense": 120,
+    "Sp. Atk": 100,
+    "Sp. Def": 110,
+    "Speed": 20,
+    "Total": 485
+   },
+   "moves": [
+    {
+     "name": "Spoiler Drip",
+     "type": "Psychic",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Reveals the move the target will use next turn"
+    },
+    {
+     "name": "As I Will Say",
+     "type": "Crystal",
+     "category": "Special",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Hits again next turn for half the damage, because it already happened"
+    },
+    {
+     "name": "Rim Hang",
+     "type": "Crystal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "15",
+     "effect": "Raises the user's Defense and Sp. Def by 1 stage each, but it can't switch out next turn"
+    },
+    {
+     "name": "Loose Ceiling",
+     "type": "Rock",
+     "category": "Physical",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "The user takes one quarter of the damage it deals"
+    }
+   ]
+  },
+  {
+   "no": "072",
+   "name": "Whiffmill",
+   "date": "2026-12-26",
+   "types": [
+    "Poison",
+    "Flying"
+   ],
+   "height": "9 ft 0 in",
+   "weight": "2,300 lb",
+   "signature": "Rental Breeze",
+   "image": "creatures/whiffmill.jpg",
+   "tile": "creatures/whiffmill-tile.jpg",
+   "box": [
+    26.0,
+    2.0,
+    72.0,
+    82.0
+   ],
+   "looks": "A windmill as big as a delivery van and about nine feet tall, its broad squat tower sewn from worn bowling-shoe leather in cream, oxblood and navy panels, laced up the front with thick white laces, with two brass eyelets for weary eyes, a long leather shoe tongue hanging out for a mouth, four slow sails made of flattened shoe soles, two stubby feet with scuffed toe caps and a pencil stub tied to one loose lace.",
+   "backstory": "A bowling alley next to a flour mill closed for good and left nine hundred pairs of rental shoes out in the yard. So many strangers had worn them that the shoes had picked up opinions, and one windy night they laced themselves into something with a view. Whiffmill has been stood in, sweated in and returned damp, so it considers itself an expert on comfort. It believes every place can do better and leaves a note to say so.",
+   "weird": "There was a thump behind a honeymoon motel at four in the afternoon, and nobody could explain it. It was Whiffmill getting into the heart-shaped hot tub, which sent every drop of water over the side and across the lawn. It sat there for two hours, thinking it over, and then left its review: two stars, no water.",
+   "notes": [
+    [
+     "Personality",
+     "Whiffmill is fair, weary and hard to impress. It has never given five stars, though a gravel pit once got four."
+    ],
+    [
+     "Habits",
+     "It tests a place by sitting in it, then ties a short review to it with a double knot. It never signs them, and it has never needed to."
+    ],
+    [
+     "The tongue",
+     "Its long leather tongue hangs down the front like any shoe's. When it thinks hard the tongue rolls up, and everyone goes indoors until it rolls back down."
+    ],
+    [
+     "Does it evolve?",
+     "Not until it gets its own shoes back from behind the counter."
+    ]
+   ],
+   "level": 41,
+   "ability": {
+    "name": "Shoe Deposit",
+    "effect": "The first creature to touch it with a physical move can't use its held item until it leaves battle"
+   },
+   "stats": {
+    "HP": 125,
+    "Attack": 80,
+    "Defense": 85,
+    "Sp. Atk": 90,
+    "Sp. Def": 65,
+    "Speed": 30,
+    "Total": 475
+   },
+   "moves": [
+    {
+     "name": "Rental Breeze",
+     "type": "Poison",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "30% chance to poison the target"
+    },
+    {
+     "name": "Flat Sole Slap",
+     "type": "Flying",
+     "category": "Physical",
+     "power": "70",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "10% chance to make the target flinch"
+    },
+    {
+     "name": "Insole Cyclone",
+     "type": "Poison",
+     "category": "Special",
+     "power": "110",
+     "accuracy": "85%",
+     "pp": "10",
+     "effect": "Clears hazards from both sides of the field, because nothing wants to stay"
+    },
+    {
+     "name": "Two Stars, No Water",
+     "type": "Normal",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "100%",
+     "pp": "15",
+     "effect": "Lowers the target's Attack and Sp. Atk by 1 stage each"
+    }
+   ]
+  },
+  {
+   "no": "071",
+   "name": "Nib-Loaf",
+   "date": "2026-12-26",
+   "types": [
+    "Grass",
+    "Light"
+   ],
+   "height": "2 ft 10 in",
+   "weight": "6 lb",
+   "signature": "Grand Flourish",
+   "image": "creatures/nib-loaf.jpg",
+   "tile": "creatures/nib-loaf-tile.jpg",
+   "box": [
+    35.0,
+    25.0,
+    50.0,
+    75.0
+   ],
+   "looks": "A baguette as long as a baseball bat made entirely of corn on the cob, with rows of plump gold kernels that glow softly from under the skin, slashes across its front like a crusty loaf, a small hopeful face under a tuft of corn silk, peeled green husks for arms and a bottom end sharpened to a pen nib that drips fuchsia ink, held like a pen by its cow-sized Ground type friend, a shaggy fuchsia four-legged creature with one long arm growing out of the middle of its back.",
+   "backstory": "A baker ran out of flour the night before a holiday, shaped a baguette out of sweetcorn and hoped. It came out of the oven glowing, looked at the only customer in the shop and asked who to make it out to. It has been getting ready for its fans ever since. So far it has one, and he does the carrying.",
+   "weird": "Nib-Loaf practiced its autograph on the longest bench in town, which runs past every house, and since it signs in one unbroken line, its friend had to carry it the whole half mile. By the far end everybody had gone in to supper, a radio was playing to an empty room, and somebody had taken Nib-Loaf for a coat rack and left a jacket on it. Then it remembered it had to go back and dot the i.",
+   "notes": [
+    [
+     "Personality",
+     "Nib-Loaf is gracious, hopeful and ready. It thanks people for waiting, including people who are waiting for a bus."
+    ],
+    [
+     "Habits",
+     "It writes at night by its own glow and sleeps with its tip in a jar of fuchsia ink. Its big friend carries it everywhere and has never once asked for an autograph, which comes up."
+    ],
+    [
+     "The nib",
+     "The pointed end never runs dry, but it leaks when it is flattered. Its friend has learned to keep compliments short and stand on the grass."
+    ],
+    [
+     "Does it evolve?",
+     "It would, but it has already signed everything under this name."
+    ]
+   ],
+   "level": 18,
+   "ability": {
+    "name": "One at a Time, Please",
+    "effect": "Moves that hit several times in a row only hit it once"
+   },
+   "stats": {
+    "HP": 55,
+    "Attack": 60,
+    "Defense": 50,
+    "Sp. Atk": 95,
+    "Sp. Def": 75,
+    "Speed": 65,
+    "Total": 400
+   },
+   "moves": [
+    {
+     "name": "Grand Flourish",
+     "type": "Light",
+     "category": "Special",
+     "power": "80",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "20% chance to lower the target's accuracy by 1 stage"
+    },
+    {
+     "name": "Dot the I",
+     "type": "Light",
+     "category": "Physical",
+     "power": "50",
+     "accuracy": "100%",
+     "pp": "20",
+     "effect": "Power doubles if the user used Grand Flourish on its last turn"
+    },
+    {
+     "name": "Day-Old Whack",
+     "type": "Grass",
+     "category": "Physical",
+     "power": "75",
+     "accuracy": "100%",
+     "pp": "10",
+     "effect": "Gains 10 power for every turn the user has been in battle, up to 115"
+    },
+    {
+     "name": "Butter Both Sides",
+     "type": "Grass",
+     "category": "Status",
+     "power": "—",
+     "accuracy": "—",
+     "pp": "20",
+     "effect": "Raises the user's Sp. Atk and Sp. Def by 1 stage each"
+    }
+   ]
+  },
   {
    "no": "070",
    "name": "Trombonk",
