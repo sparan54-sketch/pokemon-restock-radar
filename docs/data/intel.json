@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:01+00:00",
+ "updated": "2027-01-02T16:12+00:00",
  "restocks": [
   {
    "item": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
@@ -225,8 +225,8 @@
    "kind": "restock",
    "note": "",
    "name": "Pokemon Restocks and Alerts",
-   "members": 124027,
-   "online": 15132,
+   "members": 124037,
+   "online": 13375,
    "source": "Discord"
   },
   {
@@ -234,8 +234,8 @@
    "kind": "restock",
    "note": "",
    "name": "PKMNTCGDeals",
-   "members": 105620,
-   "online": 15808,
+   "members": 105622,
+   "online": 13839,
    "source": "Discord"
   },
   {
@@ -243,8 +243,8 @@
    "kind": "restock",
    "note": "",
    "name": "PokePings - Restock Alerts",
-   "members": 69933,
-   "online": 7155,
+   "members": 69937,
+   "online": 6531,
    "source": "Discord"
   },
   {
@@ -252,8 +252,8 @@
    "kind": "trade",
    "note": "The biggest of these.",
    "name": "Buy/Sell/Trade Pokemon TCG Lowpopping",
-   "members": 22571,
-   "online": 3269,
+   "members": 22568,
+   "online": 3462,
    "source": "Discord"
   },
   {
@@ -261,8 +261,8 @@
    "kind": "trade",
    "note": "Reddit's trading group. Tracks each person's completed trades.",
    "name": "r/PKMNTCGTrades",
-   "members": 7187,
-   "online": 1212,
+   "members": 7188,
+   "online": 1260,
    "source": "Discord"
   },
   {
@@ -271,7 +271,7 @@
    "note": "Also has free restock alerts.",
    "name": "FastBreakCards",
    "members": 4896,
-   "online": 594,
+   "online": 573,
    "source": "Discord"
   },
   {
@@ -279,8 +279,8 @@
    "kind": "trade",
    "note": "Also has a free restock bot.",
    "name": "Pokémon Card Community",
-   "members": 3659,
-   "online": 326,
+   "members": 3663,
+   "online": 504,
    "source": "Discord"
   },
   {
@@ -289,7 +289,7 @@
    "note": "Based in the Pacific Northwest. Needs a verified phone.",
    "name": "PxC | Pokemon TCG Buy Sell Trade",
    "members": 2663,
-   "online": 263,
+   "online": 242,
    "source": "Discord"
   }
  ],
