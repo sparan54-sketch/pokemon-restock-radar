@@ -6,17 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Pokemon Restock Radar
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:4650f29be079f340@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Prize Pack Series 10
-DESCRIPTION:Each pack has 6 cards\, one of them holo\, from an 85-card pool covering Mega Evolution through Pitch Black. Every card has the Play! Pokémon stamp. Revealed cards include Mega Darkrai ex\, Mega Greninja ex\, Alakazam\, and tournament staples. · Free event prize\, not sold at retail · Participating Play! Pokémon stores\, handed out at League events · Distribution varies by store\; busier Leagues get more packs.
-LOCATION:Participating Play! Pokémon stores\, handed out at League events
-END:VEVENT
-BEGIN:VEVENT
 UID:1c6dae8d394ca384@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valentine's Box
@@ -25,7 +16,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:10b14d78d2bac14b@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Flowing Fists prerelease events begin
@@ -34,7 +25,7 @@ LOCATION:Participating Play! Pokémon stores
 END:VEVENT
 BEGIN:VEVENT
 UID:623bcb6c342c0f08@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Pokémon Day 2027 Collection
@@ -43,7 +34,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:0beadc27ac740c18@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Flowing Fists
@@ -52,7 +43,7 @@ LOCATION:All retailers on the Saturday launch\, plus Pokémon Center
 END:VEVENT
 BEGIN:VEVENT
 UID:23270fd1442db0fb@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mega Rayquaza ex: Premium Tournament Collection
@@ -61,7 +52,7 @@ LOCATION:Stores that sell Pokémon TCG products
 END:VEVENT
 BEGIN:VEVENT
 UID:fb1c1df01225e04a@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Mega Lucario Z Premium Collection
@@ -70,7 +61,7 @@ LOCATION:Retail
 END:VEVENT
 BEGIN:VEVENT
 UID:09bde9ead062b6a7@pokemon-restock-radar
-DTSTAMP:20270101T205036Z
+DTSTAMP:20270102T013632Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Target Valentine's Box drop date for In-Store 🚨🎯 A Target internal memo says the Pokémon TCG Valentine's Box drops in-store at most locations on Friday\, January 15th. - Price: $14.99 - Limit: 1 per guest - Expected stock: Mid-volume - Includes 20 three-card
